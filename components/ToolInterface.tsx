@@ -332,7 +332,9 @@ export const ToolInterface: React.FC<ToolInterfaceProps> = ({
 
                 <div className="relative z-10 space-y-6">
                     <div className="space-y-2">
-                        <h3 className="text-3xl md:text-5xl font-[1000] text-modern-neutral-900 tracking-tighter lowercase italic leading-none">{tool?.title[lang] || tool?.title['en']}</h3>
+                        {/* Plain text, not a heading: the page H1 already names the tool, and the
+                            config title carries a "| pdfcanada.ca" suffix that should not read as a heading. */}
+                        <p className="text-3xl md:text-5xl font-[1000] text-modern-neutral-900 tracking-tighter lowercase italic leading-none">{(tool?.title[lang] || tool?.title['en'] || '').split(/\s[-|–]\s/)[0].trim()}</p>
                         <p className="text-modern-neutral-600 font-bold max-w-sm mx-auto leading-relaxed text-sm md:text-base">
                             {t.uploadDesc} <br />
                             <span className="text-canada-red font-black text-[10px] tracking-[0.2em] uppercase mt-2 inline-block">({tool?.accept})</span>

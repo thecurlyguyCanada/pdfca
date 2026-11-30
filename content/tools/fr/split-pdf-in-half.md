@@ -1,5 +1,5 @@
 ---
-title: "Couper les pages d’un PDF en deux gratuitement, sans envoi"
+title: "Couper les pages d’un PDF en deux gratuitement"
 h1: "Couper les pages d’un PDF en deux"
 lead: "Séparez chaque double page d’un livre numérisé ou d’un PDF deux pages par feuille en deux pages simples. La coupe se fait dans votre navigateur; rien n’est téléversé."
 description: "Coupez chaque page d’un PDF en deux gratuitement : coupe verticale ou horizontale, réglable de 30 à 70 %, couvertures intactes, sans perte ni téléversement."

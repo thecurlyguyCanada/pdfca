@@ -1,5 +1,5 @@
 ---
-title: "PHP to PDF Free: Open a .php or .aspx Download as a PDF"
+title: "PHP to PDF Free: Open a .php or .aspx as a PDF"
 h1: "PHP to PDF: Open a Statement Saved as .php or .aspx"
 lead: "Your bank statement, bill or form downloaded as statement.php or GetDocument.aspx instead of a PDF? Drop it here: if a PDF is inside, you get it back as a .pdf in one click. Real PHP code is printed to PDF instead."
 description: "Statement or bill saved as .php or .aspx? It is usually a PDF with the wrong name. Drop it here to get the .pdf back, or print PHP code to PDF. Free, no upload."

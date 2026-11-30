@@ -1,8 +1,8 @@
 ---
-title: "Alterner recto et verso dans un PDF gratuitement, sans envoi"
+title: "Alterner recto et verso d’un PDF gratuitement"
 h1: "Alterner et mélanger les pages de deux PDF"
 lead: "Réunissez un PDF des rectos et un PDF des versos en un seul document, dans le bon ordre : recto 1, verso 1, recto 2, verso 2. Tout se passe dans votre navigateur; rien n’est téléversé."
-description: "Intercalez rectos et versos numérisés dans un seul PDF gratuitement : versos inversés pris en charge, écart de pages signalé, copie sans perte, rien de téléversé."
+description: "Intercalez rectos et versos numérisés dans un seul PDF gratuitement : versos inversés pris en charge, écart de pages signalé, copie sans perte, sans envoi."
 answer: "Déposez le PDF des rectos dans la case de gauche et celui des versos dans la case de droite, vérifiez l’aperçu Nouvel ordre et cliquez sur Alterner les pages. Le résultat, melange.pdf, alterne recto 1, verso 1, recto 2, verso 2. La case Les versos sont en ordre inverse est cochée par défaut, ce qui convient quand vous avez retourné la pile pour numériser les versos. Les pages sont copiées sans perte; 320 pages ont pris moins d’une demi-seconde dans nos essais."
 updated: 2026-11-12
 limits:

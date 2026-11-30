@@ -19,17 +19,14 @@ export async function generateMetadata({
     const { lang } = await params;
 
     return constructMetadata({
-        title: lang === 'fr' ? 'À propos de pdfcanada.ca - Outils PDF Sécurisés et Privés | pdfcanada.ca' : (lang === 'pt' ? 'Sobre pdfcanada.ca - Ferramentas PDF Seguras e Privadas | pdfcanada.ca' : 'About pdfcanada.ca: Secure PDF Tools & Privacy-First Processing | pdfcanada.ca'),
+        title: lang === 'fr' ? 'À propos : outils PDF privés, sans envoi | pdfcanada.ca' : (lang === 'pt' ? 'Sobre pdfcanada.ca - Ferramentas PDF Seguras e Privadas | pdfcanada.ca' : 'About Us: Private, No-Upload PDF Tools | pdfcanada.ca'),
         description: lang === 'fr'
-            ? 'À propos de pdfcanada.ca - Découvrez des outils PDF 100% privés avec traitement local. Pas d\'upload serveur, pas d\'inscription, conformité totale. Essayez maintenant.'
+            ? 'À propos de pdfcanada.ca - Des outils PDF 100 % privés, traités sur votre appareil. Aucun envoi vers un serveur, aucune inscription. Essayez maintenant.'
             : (lang === 'pt'
                 ? 'Sobre pdfcanada.ca - Descubra ferramentas PDF 100% privadas com processamento local. Sem upload para servidor, sem cadastro, segurança total. Experimente agora.'
                 : 'About pdfcanada.ca - Discover 100% private, local-first PDF tools optimized for security. No server uploads, no sign-ups, and PIPEDA compliant. Try it now.'),
         path: '/about',
-        lang,
-        keywords: lang === 'fr'
-            ? ['à propos', 'mission', 'sécurité PDF', 'outils locaux', 'confidentialité']
-            : (lang === 'pt' ? ['sobre nós', 'missão', 'ferramentas PDF seguras', 'privacidade'] : ['about us', 'mission', 'secure PDF tools', 'local PDF processing', 'privacy first'])
+        lang
     });
 }
 

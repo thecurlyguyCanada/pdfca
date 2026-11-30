@@ -148,7 +148,7 @@ export const GuidesIndexPage: React.FC<GuidesIndexPageProps> = ({ lang, toolGuid
 
                                 {/* Title */}
                                 <h3 className="text-2xl font-black text-gray-900 dark:text-white mb-3 group-hover:text-canada-red transition-colors">
-                                    {lang === 'fr' ? guide.titleFr : guide.titleEn}
+                                    {(lang === 'fr' ? guide.titleFr : guide.titleEn).replace(/\s*\|\s*pdfcanada\.ca\s*$/i, '')}
                                 </h3>
 
                                 {/* Description */}

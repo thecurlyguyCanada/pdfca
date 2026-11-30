@@ -1,8 +1,8 @@
 ---
-title: "Convertir Excel en PDF gratuitement : une page par feuille"
+title: "Convertir Excel en PDF gratuitement"
 h1: "Convertir Excel en PDF"
 lead: "Transformez un classeur .xlsx en PDF où chaque feuille devient un tableau. La conversion se fait dans l'onglet de votre navigateur; le fichier n'est jamais téléversé."
-description: "Convertissez un .xlsx Excel en PDF gratuitement, dans votre navigateur. Chaque feuille devient un tableau sur sa page, formules en valeurs, rien n'est téléversé."
+description: "Convertissez un .xlsx Excel en PDF gratuitement, dans votre navigateur. Chaque feuille devient un tableau sur sa page, formules en valeurs, sans envoi."
 answer: "Sélectionnez le .xlsx, cliquez sur Convertir en PDF et le PDF se télécharge quelques secondes plus tard. C'est gratuit, sans compte et sans téléversement : le classeur est lu et dessiné en PDF dans votre navigateur. Chaque feuille devient sa propre page, les cellules affichent leurs valeurs calculées et la largeur des colonnes suit le contenu. La limite à connaître : graphiques, images et couleurs de cellules ne sont pas dessinés, et les feuilles très larges se replient au lieu de rétrécir."
 updated: 2026-11-09
 limits:

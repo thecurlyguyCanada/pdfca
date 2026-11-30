@@ -1,5 +1,5 @@
 ---
-title: "Organize PDF Pages Free: Drag to Reorder, No Upload"
+title: "Organize PDF Pages Free: Drag to Reorder"
 h1: "Organize PDF Pages"
 lead: "Drag page thumbnails into the order you want and click Save. The new sequence is written in your browser; nothing is uploaded."
 description: "Reorder PDF pages for free in your browser: drag thumbnails into a new order and click Save. Pages copied as-is, no quality loss, original untouched. No upload."

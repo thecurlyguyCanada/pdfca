@@ -1,5 +1,5 @@
 ---
-title: "PDF to Word Converter: Free Editable DOCX, No Upload"
+title: "PDF to Word Converter: Free Editable DOCX"
 h1: "PDF to Word Converter"
 lead: "Turn a text-based PDF into a .docx you can edit in Word or Google Docs. The conversion runs in your browser; the file is never uploaded."
 description: "Convert a PDF to an editable Word (.docx) file for free in your browser. Text, headings and simple tables carry over; scanned PDFs need OCR first. No upload."

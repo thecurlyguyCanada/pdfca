@@ -1,5 +1,5 @@
 ---
-title: "Add Page Numbers to PDF Free: 4 Formats, Skip the Cover"
+title: "Add Page Numbers to PDF Free, 4 Formats"
 h1: "Add Page Numbers to a PDF"
 lead: "Number the pages of a PDF in six positions and four formats, starting wherever you like. It runs in your browser; nothing is uploaded."
 description: "Add page numbers to a PDF for free: 6 positions, 4 formats including Page 1 of 10, skip the cover, any start number. Bookmarks and forms kept, no upload."

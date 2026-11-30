@@ -1,5 +1,5 @@
 ---
-title: "HEIC to PDF Converter: iPhone Photos in 1–3 Seconds, Free"
+title: "HEIC to PDF Converter: iPhone Photos, Free"
 h1: "HEIC to PDF Converter"
 lead: "Convert an iPhone HEIC photo into a PDF that Windows, the CRA and any upload form will accept. The decoding runs in your browser; the photo stays on your device."
 description: "Convert HEIC to PDF for free in your browser in 1–3 seconds per photo. The iPhone image is decoded locally, never uploaded, and the PDF opens on any Windows PC."

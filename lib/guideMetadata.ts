@@ -191,8 +191,8 @@ export const ALL_GUIDES: GuideMetadata[] = [
     },
     {
         slug: 'edit-xfa-pdf',
-        titleEn: 'XFA Form Cannot Be Edited? Open and Fill IRCC PDF Forms',
-        titleFr: 'Formulaire XFA impossible à modifier : ouvrir un formulaire IRCC',
+        titleEn: 'XFA Form Cannot Be Edited? Open IRCC PDF Forms',
+        titleFr: 'Formulaire XFA impossible à modifier (IRCC)',
         descEn: 'XFA form shows “Please wait…” or cannot be edited in Acrobat? Open IRCC and other government forms in free Adobe Reader, not a browser, Preview or phone.',
         descFr: 'Formulaire XFA qui affiche « Please wait… » ou impossible à modifier? Ouvrez les formulaires d’IRCC dans Adobe Reader (gratuit), pas dans un navigateur.',
         category: 'Advanced',
@@ -343,10 +343,10 @@ export const ALL_GUIDES: GuideMetadata[] = [
     },
     {
         slug: 'acsm-to-pdf',
-        titleEn: 'ACSM to PDF: Open the eBook in Adobe Digital Editions (Free)',
-        titleFr: 'ACSM en PDF : ouvrir le livre avec Adobe Digital Editions',
+        titleEn: 'ACSM to PDF: Open the eBook in Digital Editions',
+        titleFr: 'ACSM en PDF : ouvrir le livre (Digital Editions)',
         descEn: 'An .acsm file is a download ticket, not the book. Open it in free Adobe Digital Editions with your Adobe ID to get the PDF or EPUB. No converter can do it.',
-        descFr: 'Un fichier .acsm est un bon de téléchargement, pas le livre. Ouvrez-le dans Adobe Digital Editions (gratuit) pour obtenir le PDF ou l’EPUB. Aucun convertisseur ne le peut.',
+        descFr: 'Un .acsm est un bon de téléchargement, pas le livre : ouvrez-le dans Adobe Digital Editions (gratuit) pour obtenir le PDF ou l’EPUB. Pas de convertisseur.',
         category: 'Conversion',
         icon: '🔑'
     },

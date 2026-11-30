@@ -1,5 +1,5 @@
 ---
-title: "Alternate and Mix PDF Free: Interleave Front and Back Scans"
+title: "Alternate and Mix PDF Free: Front and Back Scans"
 h1: "Alternate and Mix PDF Pages"
 lead: "Combine a PDF of front sides and a PDF of back sides into one document in the right order: front 1, back 1, front 2, back 2. It runs in your browser; nothing is uploaded."
 description: "Interleave front and back scans into one PDF for free: reversed back sides handled, unequal page counts flagged, lossless page copy, nothing uploaded."

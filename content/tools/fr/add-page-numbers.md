@@ -1,5 +1,5 @@
 ---
-title: "Numéroter les pages d’un PDF gratuitement, sans envoi"
+title: "Numéroter les pages d’un PDF gratuitement"
 h1: "Numéroter les pages d’un PDF"
 lead: "Ajoutez des numéros de page à un PDF, dans six positions et quatre formats, à partir du numéro de votre choix. Tout se passe dans votre navigateur; rien n’est téléversé."
 description: "Numérotez les pages d’un PDF gratuitement : 6 positions, 4 formats dont Page 1 de 10, page couverture sautée, signets et formulaires conservés, sans envoi."

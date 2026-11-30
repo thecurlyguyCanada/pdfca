@@ -1,5 +1,5 @@
 ---
-title: "Convertir OFX en Excel gratuitement : Desjardins, QFX, CSV"
+title: "Convertir OFX en Excel : Desjardins, QFX, CSV"
 h1: "Convertir OFX en Excel (ou en CSV)"
 lead: "Ouvrez le fichier .ofx ou .qfx de votre banque dans Excel ou en CSV : une ligne par transaction, de vraies dates, des montants numériques. Le fichier est lu dans votre navigateur et n'est jamais téléversé."
 description: "Convertissez un fichier OFX ou QFX de votre banque en Excel ou CSV, gratuitement et dans votre navigateur. Compatible Desjardins et Tangerine. Aucun envoi."

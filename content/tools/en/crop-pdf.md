@@ -1,5 +1,5 @@
 ---
-title: "Crop PDF Free: Trim Margins on One or All Pages, No Upload"
+title: "Crop PDF Free: Trim Margins, No Upload"
 h1: "Crop PDF"
 lead: "Drag a crop box over the page, apply it to one page or every page, and download. The crop runs in your browser; nothing is uploaded."
 description: "Crop a PDF for free in your browser: drag a box over the page, apply it to one page or all pages, preview, download. Trims margins without re-rendering."

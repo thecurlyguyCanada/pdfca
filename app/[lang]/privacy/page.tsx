@@ -19,15 +19,14 @@ export async function generateMetadata({
     const { lang } = await params;
 
     return constructMetadata({
-        title: lang === 'fr' ? 'Politique de Confidentialité - Outils PDF Sécurisés | pdfcanada.ca' : (lang === 'pt' ? 'Política de Privacidade - Ferramentas PDF Seguras | pdfcanada.ca' : 'Privacy Policy - Secure PDF Processing Standards | pdfcanada.ca'),
+        title: lang === 'fr' ? 'Politique de confidentialité | pdfcanada.ca' : (lang === 'pt' ? 'Política de Privacidade - Ferramentas PDF Seguras | pdfcanada.ca' : 'Privacy Policy - Secure PDF Processing Standards | pdfcanada.ca'),
         description: lang === 'fr'
             ? 'Politique de Confidentialité - Découvrez comment pdfcanada.ca assure la protection des données avec un traitement 100% local. Conforme LPRPDE. En savoir plus.'
             : (lang === 'pt'
                 ? 'Política de Privacidade - Saiba como o pdfcanada.ca garante a proteção de dados com processamento 100% local. Seguro e privado. Leia mais agora.'
                 : 'Privacy Policy - Learn how PDF Canada ensures complete data protection with 100% private, local-first processing. PIPEDA compliant and secure. Read more.'),
         path: '/privacy',
-        lang,
-        keywords: lang === 'fr' ? ['confidentialité', 'sécurité', 'protection', 'LPRPDE', 'traitement local'] : (lang === 'pt' ? ['privacidade', 'segurança', 'proteção', 'processamento local'] : ['privacy', 'security', 'PIPEDA', 'data protection', 'local processing', 'secure pdf'])
+        lang
     });
 }
 

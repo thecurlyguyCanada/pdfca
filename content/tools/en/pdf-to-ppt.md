@@ -1,5 +1,5 @@
 ---
-title: "PDF to PowerPoint Converter: Free, 1 Slide per Page"
+title: "PDF to PowerPoint Converter Free: 1 Slide per Page"
 h1: "PDF to PowerPoint Converter"
 lead: "Turn a PDF into a .pptx with one slide per page so you can present it in PowerPoint, Keynote or Google Slides. The conversion runs in your browser; nothing is uploaded."
 description: "Convert a PDF to a PowerPoint .pptx for free in your browser: each page becomes one slide rendered as a sharp picture. Nothing uploaded; text not editable."

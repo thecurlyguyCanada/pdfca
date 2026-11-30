@@ -1,5 +1,5 @@
 ---
-title: "Faire pivoter un PDF gratuitement : 90° sans perte de qualité"
+title: "Faire pivoter un PDF gratuitement, sans perte"
 h1: "Faire pivoter un PDF"
 lead: "Tournez les pages de 90°, 180° ou 270°, cliquez sur Appliquer et téléchargez un fichier qui s'ouvre à l'endroit partout. Tout se passe dans votre navigateur."
 description: "Faites pivoter un PDF gratuitement dans votre navigateur et enregistrez-le : 90°, 180° ou 270°, sans perte, rotation inscrite dans le fichier."

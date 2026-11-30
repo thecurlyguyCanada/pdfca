@@ -21,12 +21,12 @@ export function generateStaticParams() {
 
 const metadata: Record<string, { title: string; description: string }> = {
     en: {
-        title: 'PDF Canada: Free PDF Tools in English and French, No Upload',
+        title: 'Free PDF Tools in English and French, No Upload',
         description: 'Free Canadian PDF tools in English and French that run in your browser: compress for IRCC, merge, OCR, sign, OFX to Excel. No upload, no sign-up, no watermark.',
     },
     fr: {
-        title: 'PDF Canada : outils PDF gratuits en français, sans envoi',
-        description: 'Outils PDF canadiens gratuits, en français et en anglais, dans votre navigateur : compresser pour IRCC, fusionner, OCR, signer, OFX en Excel. Sans envoi ni inscription.',
+        title: 'Outils PDF gratuits en français, sans envoi',
+        description: 'Outils PDF canadiens gratuits, en français et en anglais, dans le navigateur : compresser pour IRCC, fusionner, OCR, signer, OFX en Excel. Sans envoi.',
     },
     pt: {
         title: 'Ferramentas PDF Gratuitas Canadá | Serviço Online Seguro Sem Upload',
@@ -44,60 +44,12 @@ export async function generateMetadata({
     const { lang } = await params;
     const content = metadata[lang] || metadata.en;
 
-    const getKeywords = (l: Locale) => {
-        if (l === 'fr') {
-            return [
-                'outils PDF gratuits',
-                'fusionner PDF en ligne',
-                'compresser PDF gratuit',
-                'diviser PDF en ligne',
-                'convertir PDF en Word',
-                'convertir PDF gratuit',
-                'PDF Canada',
-                'outils PDF sécurisés',
-                'sans téléchargement',
-                'outils PDF Québec',
-                'outils PDF Ontario',
-                'PDF gratuit Canada'
-            ];
-        } else if (l === 'pt') {
-            return [
-                'ferramentas pdf gratuitas',
-                'juntar pdf online',
-                'comprimir pdf',
-                'dividir pdf',
-                'converter pdf para word',
-                'pdf canadá',
-                'ferramentas pdf seguras',
-                'sem upload',
-                'privacidade pdf'
-            ];
-        }
-        return [
-            'free PDF tools',
-            'free PDF tools Canada',
-            'merge PDF online free',
-            'compress PDF free',
-            'split PDF online',
-            'convert PDF to Word free',
-            'PDF editor no upload',
-            'secure PDF tools',
-            'PDF tools Ontario',
-            'PDF tools Toronto',
-            'Canadian PDF editor',
-            'privacy PDF tools',
-            'local PDF processing',
-            'offline PDF tools',
-            'browser-based PDF editor'
-        ];
-    };
 
     return constructMetadata({
         title: content.title,
         description: content.description,
         path: '/',
         lang,
-        keywords: getKeywords(lang),
     });
 }
 

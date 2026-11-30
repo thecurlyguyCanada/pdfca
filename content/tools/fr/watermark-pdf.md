@@ -1,5 +1,5 @@
 ---
-title: "Filigrane PDF gratuit : BROUILLON ou CONFIDENTIEL, sans envoi"
+title: "Filigrane PDF gratuit : BROUILLON, CONFIDENTIEL"
 h1: "Ajouter un filigrane texte à un PDF"
 lead: "Apposez BROUILLON, CONFIDENTIEL ou votre propre texte sur les pages d'un PDF, avec un aperçu en direct. Tout se fait dans votre navigateur; rien n'est téléversé."
 description: "Ajoutez un filigrane texte à un PDF gratuitement : BROUILLON, CONFIDENTIEL ou votre texte, en diagonale ou en motif, opacité, couleur, pages au choix."

@@ -1,5 +1,5 @@
 ---
-title: "PDF to EPUB Converter: Free Reflowable Ebook, No Upload"
+title: "PDF to EPUB Converter: Free Reflowable Ebook"
 h1: "PDF to EPUB Converter"
 lead: "Turn a text PDF into a reflowable EPUB 3 with chapters, pop-up footnotes and a cover, built entirely inside your browser. Nothing is uploaded."
 description: "Convert a PDF to a reflowable EPUB for Kobo, Kindle or Apple Books, free and in your browser. Detects headings and footnotes; 300 pages take 20–60 seconds."

@@ -1,5 +1,5 @@
 ---
-title: "Aplatir un PDF gratuitement : figer champs et annotations"
+title: "Aplatir un PDF gratuitement : figer les champs"
 h1: "Aplatir les formulaires et annotations d'un PDF"
 lead: "Intégrez à la page les champs remplis, les commentaires et les tampons, ou transformez chaque page en image. Tout se fait dans votre navigateur; rien n'est téléversé."
 description: "Aplatissez un PDF gratuitement : champs remplis, commentaires et tampons intégrés à la page, texte sélectionnable, ou pages en images. Aucun téléversement."

@@ -1,5 +1,5 @@
 ---
-title: "Compare Two PDFs Free: Word-by-Word Differences, No Upload"
+title: "Compare Two PDFs Free: Word-by-Word Differences"
 h1: "Compare Two PDFs and See What Changed"
 lead: "Drop in the original and the changed version, click Compare, and read every added, removed or replaced word. Both files stay in your browser."
 description: "Compare two PDFs word by word for free: added, removed and replaced text, flagged numbers, dates and negations, and an HTML report. Nothing is uploaded."

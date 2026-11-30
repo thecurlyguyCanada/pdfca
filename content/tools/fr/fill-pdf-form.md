@@ -1,5 +1,5 @@
 ---
-title: "Remplir un formulaire PDF en ligne gratuit, sans envoi"
+title: "Remplir un formulaire PDF en ligne gratuitement"
 h1: "Remplir un formulaire PDF en ligne, gratuitement"
 lead: "Tapez vos réponses dans les champs d'un PDF remplissable, cochez ses cases, choisissez dans ses listes, puis enregistrez la copie remplie. Tout se fait dans votre navigateur; le formulaire n'est jamais téléversé."
 description: "Remplissez un formulaire PDF en ligne gratuitement : texte, cases, boutons radio et listes, accents compris. Copie remplie ou aplatie, sans téléversement."

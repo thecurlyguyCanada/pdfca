@@ -1,5 +1,5 @@
 ---
-title: "Add Image to PDF Free: Logo, Stamp or Photo, No Upload"
+title: "Add Image to PDF Free: Logo, Stamp or Photo"
 h1: "Add an Image to a PDF"
 lead: "Choose a PDF and an image, tap the page where the image should go, size it, and download. It runs in your browser; nothing is uploaded."
 description: "Add a logo, stamp, photo or signature image to any PDF page for free: drag, resize, set opacity, repeat on all pages. Transparency and forms kept, no upload."

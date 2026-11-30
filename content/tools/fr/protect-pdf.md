@@ -1,5 +1,5 @@
 ---
-title: "Protéger un PDF par mot de passe gratuitement (AES-256)"
+title: "Protéger un PDF par mot de passe gratuitement"
 h1: "Protéger un PDF par mot de passe"
 lead: "Ajoutez un mot de passe que toute personne devra entrer pour ouvrir votre PDF. Le chiffrement se fait dans votre navigateur; ni le fichier ni le mot de passe ne quittent votre appareil."
 description: "Protégez un PDF par mot de passe gratuitement, avec un chiffrement AES-256. Impression et copie au choix, champs conservés, rien n'est téléversé."

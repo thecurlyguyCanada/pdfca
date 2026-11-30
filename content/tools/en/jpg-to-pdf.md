@@ -1,5 +1,5 @@
 ---
-title: "JPG to PDF Converter: Free, No Upload, No Watermark"
+title: "JPG to PDF Converter: Free, No Watermark"
 h1: "JPG to PDF Converter"
 lead: "Turn a photo, scan, screenshot or iPhone picture into a PDF at full quality, then combine several into one file. Everything runs in your browser; nothing is uploaded."
 description: "Convert JPG, PNG, WEBP or HEIC images to PDF for free in your browser in about 2 seconds each, then merge them into one ordered PDF. No upload, no watermark."

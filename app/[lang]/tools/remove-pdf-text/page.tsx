@@ -26,7 +26,7 @@ export async function generateMetadata({
             description: 'Remove Text from PDF - Easily cover and remove sensitive text from PDF documents online. 100% private, local-first processing keeps your data safe. Free tool.',
         },
         fr: {
-            title: 'Supprimer du texte d\'un PDF - Outil de masquage sécurisé | pdfcanada.ca',
+            title: 'Supprimer du texte d\'un PDF gratuitement | pdfcanada.ca',
             description: 'Supprimer du texte d\'un PDF - Masquez facilement les informations sensibles. Traitement 100% local, vos fichiers ne quittent jamais votre appareil. Gratuit.',
         },
         pt: {
@@ -40,16 +40,6 @@ export async function generateMetadata({
     return {
         title: meta.title,
         description: meta.description,
-        keywords: [
-            'remove text from pdf',
-            'whiteout pdf',
-            'pdf whiteout tool',
-            'mask pdf text',
-            'redact pdf online free',
-            'hide sensitive info in pdf',
-            'pdf text remover',
-            'edit pdf text safely'
-        ],
         alternates: {
             canonical: `${baseUrl}/${lang}/tools/remove-pdf-text`,
             languages: {
@@ -87,7 +77,7 @@ export default async function RemovePdfTextPage({ params }: { params: Promise<{ 
             description: 'Remove Text from PDF - Easily cover and remove sensitive text from PDF documents online. 100% private, local-first processing keeps your data safe. Free tool.',
         },
         fr: {
-            title: 'Supprimer du texte d\'un PDF - Outil de masquage sécurisé | pdfcanada.ca',
+            title: 'Supprimer du texte d\'un PDF gratuitement | pdfcanada.ca',
             description: 'Supprimer du texte d\'un PDF - Masquez facilement les informations sensibles. Traitement 100% local, vos fichiers ne quittent jamais votre appareil. Gratuit.',
         },
         pt: {
