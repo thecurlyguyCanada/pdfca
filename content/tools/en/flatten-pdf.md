@@ -1,5 +1,5 @@
 ---
-title: "Flatten PDF Free: Lock Form Fields and Comments, No Upload"
+title: "Flatten PDF Free: Lock Form Fields and Comments"
 h1: "Flatten PDF Forms and Annotations"
 lead: "Turn filled-in form fields, comments and stamps into a fixed part of the page, or turn every page into an image. It runs in your browser; nothing is uploaded."
 description: "Flatten a PDF for free: filled form fields, comments and stamps become part of the page and text stays selectable, or convert pages to images. No upload."

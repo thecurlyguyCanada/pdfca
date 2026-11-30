@@ -7,7 +7,6 @@ interface MetadataOptions {
     path: string;
     lang: Locale;
     image?: string;
-    keywords?: string[];
     noIndex?: boolean;
 }
 
@@ -23,7 +22,6 @@ export function constructMetadata({
     path,
     lang,
     image = '/og-image.png',
-    keywords = [],
     noIndex = false,
 }: MetadataOptions): Metadata {
     const cleanTitle = title.endsWith(' | pdfcanada.ca') ? title.slice(0, -15) : title;
@@ -47,12 +45,6 @@ export function constructMetadata({
     return {
         title: displayTitle,
         description,
-        keywords: [
-            ...keywords,
-            'PDF Canada',
-            'free PDF tools',
-            'secure PDF processing',
-        ],
         alternates: {
             canonical: fullUrl,
             languages,

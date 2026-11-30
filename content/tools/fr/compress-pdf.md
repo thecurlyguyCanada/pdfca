@@ -1,5 +1,5 @@
 ---
-title: "Compresser un PDF gratuit : jusqu'à 98 % plus léger"
+title: "Compresser un PDF gratuitement, sans envoi"
 h1: "Compresser un PDF"
 lead: "Choisissez un niveau, cliquez sur Compresser PDF et voyez la taille avant et après. Les numérisations maigrissent le plus; les PDF texte gardent leur texte. Tout se passe dans votre navigateur."
 description: "Compressez un PDF gratuitement dans votre navigateur. Sur nos numérisations de test : 55 à 93 % (Équilibré), 71 à 98 % (Extrême). Niveaux de gris, sans envoi."

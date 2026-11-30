@@ -1,5 +1,5 @@
 ---
-title: "PDF to JPG Converter: Every Page at 144 DPI, Free, No Upload"
+title: "PDF to JPG Converter: Convert PDF to Image Free"
 h1: "PDF to JPG Converter"
 lead: "Render every page of a PDF as a JPG image and download them together in a ZIP. The rendering runs in your browser; the PDF never leaves your device."
 description: "Convert a PDF to JPG for free in your browser: each page becomes a 144 DPI JPEG (1224×1584 px for Letter), zipped together. No upload, no account, no watermark."

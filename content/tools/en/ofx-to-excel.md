@@ -1,5 +1,5 @@
 ---
-title: "OFX to Excel or CSV Free, in Your Browser (QFX Too)"
+title: "OFX to Excel or CSV Converter Free (QFX Too)"
 h1: "OFX to Excel and CSV Converter"
 lead: "Open the .ofx or .qfx file your bank gave you as an Excel sheet or a CSV: one row per transaction, real dates, numeric amounts. The file is read in your browser and never uploaded."
 description: "Convert an OFX or QFX bank download to Excel or CSV for free, in your browser. Works with Desjardins and Tangerine exports. Nothing is uploaded, no account."

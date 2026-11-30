@@ -1,5 +1,5 @@
 ---
-title: "Extract PDF Pages Free: Pick Pages, Get One New PDF"
+title: "Extract PDF Pages Free: Save Pages as a New PDF"
 h1: "Extract PDF Pages"
 lead: "Select the pages you need, click Extract Pages and download a new PDF containing only those pages. Runs in your browser; nothing is uploaded."
 description: "Extract pages from a PDF for free in your browser: click thumbnails or type 3-7, 12, then Extract Pages. Nothing is uploaded."

@@ -1,5 +1,5 @@
 ---
-title: "Delete PDF Pages Free: Remove Pages Online, No Upload"
+title: "Delete PDF Pages Free: Remove Pages, No Upload"
 h1: "Delete PDF Pages"
 lead: "Click the pages you want gone, press Remove Pages and download the shorter file. The pages are removed in your browser; nothing is uploaded."
 description: "Delete pages from a PDF for free in your browser: click thumbnails or type 2, 5-7, click Remove Pages and download. Pages are fully removed. No upload."

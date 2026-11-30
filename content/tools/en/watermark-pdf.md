@@ -1,5 +1,5 @@
 ---
-title: "Watermark PDF Free: Add DRAFT or CONFIDENTIAL, No Upload"
+title: "Watermark PDF Free: Add DRAFT or CONFIDENTIAL"
 h1: "Add a Text Watermark to a PDF"
 lead: "Stamp DRAFT, CONFIDENTIAL or your own text across the pages of a PDF, with a live preview. It runs in your browser; nothing is uploaded."
 description: "Add a text watermark to a PDF for free: DRAFT, CONFIDENTIAL or your own words, diagonal or tiled, opacity, colour and pages. Live preview, no upload."

@@ -1,5 +1,5 @@
 ---
-title: "Compress PDF Free: Scans Up to 98% Smaller, No Upload"
+title: "Compress PDF Free: Scans Up to 98% Smaller"
 h1: "Compress PDF"
 lead: "Pick a level, click Compress PDF and see the before and after size. Scans shrink the most; text PDFs keep their text. Everything runs in your browser."
 description: "Compress a PDF free in your browser. On our test scans Balanced cut 55–93% and Extreme 71–98%; text PDFs 7–17%. Grayscale option, no upload."

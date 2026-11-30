@@ -50,23 +50,6 @@ export async function generateMetadata({
         pt: 'Ferramentas PDF Canadenses. 100% grátis e seguro. Junte, comprima e converta PDFs diretamente no seu navegador. Sem uploads. Privacidade em primeiro lugar.'
     };
 
-    const keywords = {
-        en: [
-            'PDF tools Canada', 'free PDF editor', 'merge PDF', 'split PDF', 'compress PDF',
-            'PDF converter', 'secure PDF tools', 'PIPEDA compliant', 'privacy-first PDF',
-            'no-upload PDF tools', 'local PDF processing'
-        ],
-        fr: [
-            'outils PDF Canada', 'éditeur PDF gratuit', 'fusionner PDF', 'diviser PDF',
-            'compresser PDF', 'convertisseur PDF', 'outils PDF sécurisés', 'conforme PIPEDA',
-            'PDF sans téléchargement', 'traitement PDF local'
-        ],
-        pt: [
-            'ferramentas PDF online', 'editor PDF grátis', 'juntar PDF', 'dividir PDF',
-            'comprimir PDF', 'converter PDF', 'PDF seguro', 'sem upload',
-            'processamento local PDF'
-        ]
-    };
 
     // Construct self-referencing canonical based on current route if possible,
     // but layout doesn't know the full path segment easily.
@@ -85,7 +68,6 @@ export async function generateMetadata({
         applicationName: 'pdfcanada.ca',
         authors: [{ name: 'pdfcanada.ca', url: baseUrl }],
         generator: 'Next.js',
-        keywords: keywords[lang] || keywords['en'],
         referrer: 'strict-origin-when-cross-origin',
         creator: 'pdfcanada.ca',
         publisher: 'pdfcanada.ca',

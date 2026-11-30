@@ -19,15 +19,14 @@ export async function generateMetadata({
     const { lang } = await params;
 
     return constructMetadata({
-        title: lang === 'fr' ? "Conditions d'utilisation - Usage Sécurisé & Protection | pdfcanada.ca" : (lang === 'pt' ? 'Termos de Serviço - Uso Seguro & Privacidade | pdfcanada.ca' : 'Terms of Service - Secure Usage & Privacy Rights | pdfcanada.ca'),
+        title: lang === 'fr' ? "Conditions d'utilisation | pdfcanada.ca" : (lang === 'pt' ? 'Termos de Serviço - Uso Seguro & Privacidade | pdfcanada.ca' : 'Terms of Service - Secure Usage & Privacy Rights | pdfcanada.ca'),
         description: lang === 'fr'
             ? "Conditions d'utilisation - Consultez nos politiques sur le traitement local 100% privé. En utilisant pdfcanada.ca, vous acceptez nos normes de sécurité."
             : (lang === 'pt'
                 ? 'Termos de Serviço - Leia nossas políticas sobre processamento local 100% privado. Ao usar o pdfcanada.ca, você concorda com nossos padrões de segurança.'
                 : 'Terms of Service - Read our policies on 100% private, local-first document processing. By using PDF Canada, you agree to our security standards. Learn more.'),
         path: '/terms',
-        lang,
-        keywords: lang === 'fr' ? ['conditions', 'légal', 'utilisation'] : (lang === 'pt' ? ['termos', 'legal', 'uso'] : ['terms', 'legal', 'usage rights', 'policies'])
+        lang
     });
 }
 

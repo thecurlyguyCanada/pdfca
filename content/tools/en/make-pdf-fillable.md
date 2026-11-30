@@ -1,5 +1,5 @@
 ---
-title: "Make PDF Fillable Free: Auto-Detect Form Fields, No Upload"
+title: "Make PDF Fillable Free: Auto-Detect Form Fields"
 h1: "Make a PDF Fillable"
 lead: "Turn the blank lines and checkboxes in a flat PDF into real form fields that anyone can type into. Detection and saving happen in your browser; nothing is uploaded."
 description: "Make a flat PDF fillable for free in your browser: blank lines (____) become text fields and [ ] boxes become checkboxes in seconds. Opens in Acrobat Reader."

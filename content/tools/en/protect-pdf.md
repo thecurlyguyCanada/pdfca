@@ -1,5 +1,5 @@
 ---
-title: "Protect PDF with a Password Free: AES-256, No Upload"
+title: "Protect PDF with a Password Free: AES-256"
 h1: "Protect PDF with a Password"
 lead: "Add a password that anyone must type to open your PDF. The encryption runs in your browser; the file and the password never leave your device."
 description: "Password-protect a PDF for free with AES-256 encryption. Optional no-print and no-copy settings, form fields kept, about a second, nothing uploaded."

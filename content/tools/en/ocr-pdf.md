@@ -1,5 +1,5 @@
 ---
-title: "OCR PDF Free: Make a Scanned PDF Searchable, No Upload"
+title: "OCR PDF Free: Make a Scanned PDF Searchable"
 h1: "OCR PDF"
 lead: "Turn a scanned PDF into one you can search, select and copy, in English and French. The scan looks exactly the same; the OCR runs in your browser and the file is never uploaded."
 description: "OCR a scanned PDF for free in your browser. English and French text becomes searchable and copyable, the pages look the same, and the file is never uploaded."

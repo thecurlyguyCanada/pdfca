@@ -1,5 +1,5 @@
 ---
-title: "PHP en PDF gratuit : ouvrir un fichier .php ou .aspx"
+title: "PHP en PDF gratuit : ouvrir un .php ou .aspx"
 h1: "PHP en PDF : ouvrir un relevé enregistré en .php ou .aspx"
 lead: "Votre relevé bancaire, facture ou formulaire s'est téléchargé en releve.php ou GetDocument.aspx au lieu d'un PDF? Déposez-le ici : s'il contient un PDF, vous le récupérez en .pdf en un clic. Du vrai code PHP est plutôt imprimé en PDF."
 description: "Relevé ou facture enregistré en .php ou .aspx? C'est souvent un PDF mal nommé. Déposez-le ici pour récupérer le .pdf, ou imprimez du code PHP en PDF. Gratuit."

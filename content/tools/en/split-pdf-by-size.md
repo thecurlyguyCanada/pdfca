@@ -1,5 +1,5 @@
 ---
-title: "Split PDF by Size Free: Parts Under 4 MB for IRCC, No Upload"
+title: "Split PDF by Size Free: Under 4 MB for IRCC"
 h1: "Split PDF by File Size"
 lead: "Pick a maximum size, such as 4 MB for IRCC or 20 MB for Outlook, and cut your PDF into parts that each fit. It runs in your browser; nothing is uploaded."
 description: "Split a PDF into parts under a size limit for free: 4 MB for IRCC, 20 MB Outlook, 25 MB Gmail or your own. Lossless, every part measured, no upload."

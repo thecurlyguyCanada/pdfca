@@ -1,5 +1,5 @@
 ---
-title: "Diviser un PDF par taille : parties de 4 Mo pour IRCC, gratuit"
+title: "Diviser un PDF par taille : 4 Mo pour IRCC"
 h1: "Diviser un PDF par taille de fichier"
 lead: "Choisissez une taille maximale, comme 4 Mo pour IRCC ou 20 Mo pour Outlook, et coupez votre PDF en parties qui la respectent. Tout se fait dans votre navigateur; rien n'est téléversé."
 description: "Divisez un PDF en parties sous une limite, gratuitement : 4 Mo pour IRCC, 20 Mo Outlook, 25 Mo Gmail ou au choix. Sans perte, chaque partie mesurée."

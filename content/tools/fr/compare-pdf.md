@@ -1,5 +1,5 @@
 ---
-title: "Comparer deux PDF gratuitement : chaque mot, sans envoi"
+title: "Comparer deux PDF gratuitement, mot à mot"
 h1: "Comparer deux PDF et voir ce qui a changé"
 lead: "Déposez la version d'origine et la version modifiée, cliquez sur Comparer et lisez chaque mot ajouté, supprimé ou remplacé. Les deux fichiers restent dans votre navigateur."
 description: "Comparez deux PDF mot à mot gratuitement : ajouts, suppressions, montants, dates et négations signalés, rapport HTML à télécharger. Aucun fichier envoyé."

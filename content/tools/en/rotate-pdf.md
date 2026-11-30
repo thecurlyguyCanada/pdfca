@@ -1,5 +1,5 @@
 ---
-title: "Rotate PDF Free: 90° Lossless, Saved for Good, No Upload"
+title: "Rotate PDF Free: 90° Lossless, No Upload"
 h1: "Rotate PDF"
 lead: "Turn the pages 90°, 180° or 270°, click Apply Rotation and download a file that opens the right way up everywhere. It runs in your browser."
 description: "Rotate a PDF for free in your browser and save it: 90°, 180° or 270°, lossless, with the rotation stored in the file so it sticks."

@@ -1,5 +1,5 @@
 ---
-title: "Ajouter une image à un PDF gratuitement, sans envoi"
+title: "Ajouter une image à un PDF gratuitement"
 h1: "Ajouter une image à un PDF"
 lead: "Choisissez un PDF et une image, touchez la page à l'endroit voulu, ajustez la taille et téléchargez. Tout se fait dans votre navigateur; rien n'est envoyé."
 description: "Ajoutez un logo, un tampon, une photo ou une signature sur un PDF : glisser, redimensionner, opacité, toutes les pages. Transparence et formulaires conservés."

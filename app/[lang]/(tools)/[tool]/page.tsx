@@ -55,9 +55,10 @@ export async function generateMetadata({
 
     // The long-form article (content/tools/<lang>/<slug>.md) owns the title and description when it exists.
     const article = getToolArticle(tool, lang);
-    const title = article?.meta.title || config.title[lang] || config.title['en'];
+    const baseTitle = article?.meta.title || config.title[lang] || config.title['en'];
+    // Brand suffix, as on the other pages. Config titles already carry it.
+    const title = baseTitle.includes('pdfcanada.ca') ? baseTitle : `${baseTitle} | pdfcanada.ca`;
     const description = article?.meta.description || config.description[lang] || config.description['en'];
-    const keywords = config.keywords[lang] || config.keywords['en'];
 
     const baseUrl = 'https://www.pdfcanada.ca';
     const path = `/${tool}`;
@@ -65,7 +66,6 @@ export async function generateMetadata({
     return {
         title: title,
         description: description,
-        keywords: keywords,
         alternates: {
             canonical: `${baseUrl}/${lang}${path}`,
             languages: {
@@ -75,7 +75,7 @@ export async function generateMetadata({
             },
         },
         openGraph: {
-            title: `${title} | pdfcanada.ca`,
+            title: title,
             description: description,
             url: `${baseUrl}/${lang}${path}`,
             type: 'website',
@@ -83,7 +83,7 @@ export async function generateMetadata({
         },
         twitter: {
             card: 'summary_large_image',
-            title: `${title} | pdfcanada.ca`,
+            title: title,
             description: description,
         },
     };

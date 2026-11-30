@@ -1,5 +1,5 @@
 ---
-title: "Sign PDF Free: Draw, Type or Upload a Signature, No Upload"
+title: "Sign PDF Free: Draw, Type or Upload a Signature"
 h1: "Sign PDF"
 lead: "Draw, type or upload your signature, drop it on the page with initials and today's date, and download the signed PDF. Everything stays in your browser."
 description: "Sign a PDF for free in your browser: draw, type or upload a signature, add initials and the date, and download in seconds. The file never leaves your device."
