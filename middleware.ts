@@ -1,13 +1,16 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 import { i18n } from './lib/i18n-config';
-import { GUIDE_REDIRECTS, GUIDE_TO_TOOL, HUB_GUIDES, RETIRED_GUIDES, RETIRED_LOCALES, RETIRED_PATHS, RETIRED_TOOLS, TOOL_REDIRECTS } from './lib/retired';
+import { GUIDE_REDIRECTS, GUIDE_TO_TOOL, HUB_GUIDES, RETIRED_GUIDES, RETIRED_FILES, RETIRED_LOCALES, RETIRED_PATHS, RETIRED_TOOLS, TOOL_REDIRECTS } from './lib/retired';
 
 const gone = () => new NextResponse('410 Gone: this page has been retired.\n', { status: 410, headers: { 'Content-Type': 'text/plain; charset=utf-8', 'X-Robots-Tag': 'noindex' } });
 
 // Optimized middleware for i18n routing
 export function middleware(request: NextRequest) {
     const { pathname } = request.nextUrl;
+
+    // Retired static files (off-topic PDFs, stale feeds) answer 410 before the static-file fast path.
+    if (RETIRED_FILES.has(pathname)) return gone();
 
     // Fast path: Skip all static files early
     if (
@@ -25,6 +28,8 @@ export function middleware(request: NextRequest) {
     // Retired whole pages, in every live language.
     const page = pathname.match(/^\/(\w\w)\/(.+?)\/?$/);
     if (page && RETIRED_PATHS.has(page[2])) return gone();
+    // ...and without a language prefix (/surah-yasin-pdf would otherwise 308 to /en/ first).
+    if (RETIRED_PATHS.has(pathname.replace(/^\/|\/$/g, ''))) return gone();
 
     // Retired and consolidated guides, in every live language.
     const guide = pathname.match(/^\/(\w\w)\/guides\/([a-z0-9-]+)\/?$/);

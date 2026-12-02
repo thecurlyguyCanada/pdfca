@@ -12,6 +12,14 @@ const GUIDE_UPDATED: Record<string, string> = {
     'acsm-to-pdf': '2026-11-25',
 };
 
+// Static pages whose content changed after the global date below (2 Dec 2026: unbacked "PIPEDA compliant" claim
+// removed; contact details added to /about).
+const STATIC_UPDATED: Record<string, string> = {
+    about: '2026-12-02',
+    privacy: '2026-12-02',
+    security: '2026-12-02',
+};
+
 // Static pages that should be in sitemap
 const staticPages = ['about', 'contact', 'privacy', 'terms', 'security', 'accessibility', 'tools/remove-pdf-text'];
 
@@ -74,7 +82,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         i18n.locales.forEach(locale => {
             routes.push({
                 url: `${baseUrl}/${locale}/${page}`,
-                lastModified,
+                lastModified: STATIC_UPDATED[page] ? new Date(`${STATIC_UPDATED[page]}T12:00:00Z`) : lastModified,
                 changeFrequency: 'monthly',
                 priority: 0.6,
                 alternates: getAlternates(`/${page}`),

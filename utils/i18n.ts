@@ -1388,8 +1388,6 @@ const en = {
   footerLegalSecurity: "Legal PDF Security",
   footerHealthcareSecurity: "Healthcare PDF",
   footerDownloads: "Downloads",
-  footerSurahBaqarah: "Surah Baqarah PDF",
-  footerSurahYasin: "Surah Yasin PDF",
   footerSecurityTitle: "Security",
 
 
@@ -2702,8 +2700,6 @@ export const translations: Record<Language, TranslationStructure> = {
     footerLegalSecurity: "PDF Juridique",
     footerHealthcareSecurity: "PDF Santé",
     footerDownloads: "Téléchargements",
-    footerSurahBaqarah: "Sourate Baqarah PDF",
-    footerSurahYasin: "Sourate Yasin PDF",
     footerSecurityTitle: "Sécurité"
   },
   pt: {
@@ -3860,8 +3856,6 @@ export const translations: Record<Language, TranslationStructure> = {
     footerLegalSecurity: "PDF Jurídico",
     footerHealthcareSecurity: "PDF Saúde",
     footerDownloads: "Downloads",
-    footerSurahBaqarah: "Surata Baqarah PDF",
-    footerSurahYasin: "Surata Yasin PDF",
     footerSecurityTitle: "Segurança"
   }
 };

@@ -179,8 +179,8 @@ export const TOOL_CONFIGS: ToolConfig[] = [
     },
     accept: '.pdf,application/pdf',
     featureList: {
-      en: ['Combine unlimited PDFs', 'Drag and drop reordering', 'Client-side merging', 'No file size limits'],
-      fr: ['Combinez PDFs illimités', 'Réorganisation glisser-déposer', 'Fusion côté client', 'Aucune limite de taille'],
+      en: ['Combine unlimited PDFs', 'Drag and drop reordering', 'Client-side merging', 'No fixed size cap (bounded by device memory)'],
+      fr: ['Combinez PDFs illimités', 'Réorganisation glisser-déposer', 'Fusion côté client', 'Pas de plafond fixe (limité par la mémoire de l’appareil)'],
       pt: ['Combine PDFs ilimitados', 'Reordenação arrastar e soltar', 'Fusão lado do cliente', 'Sem limites de tamanho']
     },
     guideSlug: 'merge-pdf',

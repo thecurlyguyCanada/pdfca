@@ -45,7 +45,7 @@ export async function generateMetadata({
     };
 
     const description = {
-        en: 'The Polite Canadian PDF Tools. 100% free & secure. Merge, compress, split, and convert PDFs directly in your browser. No uploads—your files never leave your device. PIPEDA compliant.',
+        en: 'The Polite Canadian PDF Tools. 100% free & secure. Merge, compress, split, and convert PDFs directly in your browser. No uploads—your files never leave your device.',
         fr: 'Les Outils PDF Canadiens Polis. 100% gratuits et sécurisés. Fusionnez, compressez et convertissez vos PDF directement dans votre navigateur. Aucun téléchargement. Respectueux de la vie privée.',
         pt: 'Ferramentas PDF Canadenses. 100% grátis e seguro. Junte, comprima e converta PDFs diretamente no seu navegador. Sem uploads. Privacidade em primeiro lugar.'
     };
@@ -165,10 +165,6 @@ export default async function RootLayout({
 
                 {/* Bing SEO: Content language declaration */}
                 <meta httpEquiv="content-language" content={lang === 'fr' ? 'fr-CA' : (lang === 'pt' ? 'pt-BR' : 'en-CA')} />
-
-                {/* RSS and JSON Feed autodiscovery */}
-                <link rel="alternate" type="application/rss+xml" title="pdfcanada.ca - PDF Guides RSS" href="https://www.pdfcanada.ca/feed.xml" />
-                <link rel="alternate" type="application/feed+json" title="pdfcanada.ca - PDF Guides JSON" href="https://www.pdfcanada.ca/feed.json" />
 
                 {/* Google AdSense: account ownership tag only. The ad script is off until traffic justifies ads, and
                     then only below the tool — ads above a tool slow it down and cost trust (see README "Ads"). */}

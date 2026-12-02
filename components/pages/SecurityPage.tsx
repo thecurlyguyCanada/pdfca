@@ -89,10 +89,10 @@ export const SecurityPage: React.FC<SecurityPageProps> = ({ lang }) => {
                         <div className="bg-white dark:bg-slate-950 p-6 rounded-2xl border border-blue-200/50 dark:border-blue-800/50">
                             <h4 className="font-bold text-lg mb-2 flex items-center gap-2">
                                 <CheckCircle2 className="text-green-500" size={18} />
-                                PIPEDA Compliant
+                                Your files are not collected
                             </h4>
                             <p className="text-sm text-slate-600 dark:text-slate-400">
-                                Our architecture exceeds the Personal Information Protection and Electronic Documents Act (PIPEDA) requirements by ensuring we never collect the data we process.
+                                PIPEDA governs the personal information an organization collects. The files you process here are never sent to us, so we never hold their contents. See the privacy policy for the little we do record (anonymous page views).
                             </p>
                         </div>
                         <div className="bg-white dark:bg-slate-950 p-6 rounded-2xl border border-blue-200/50 dark:border-blue-800/50">

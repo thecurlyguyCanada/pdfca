@@ -9,8 +9,9 @@
  *
  * - RETIRED_GUIDES → 410 Gone (no replacement page).
  * - GUIDE_REDIRECTS → 308 to the one page that owns the intent.
- * - NOINDEX_PAGES → stay live for existing visitors, out of the sitemap and robots:noindex, until they move
- *   to their own domain.
+ * - RETIRED_PATHS → whole pages returned as 410 in every language. Since 2 Dec 2026 this includes the Quran
+ *   download pages (surah-yasin-pdf, surah-baqarah-pdf), which were noindex until then.
+ * - RETIRED_FILES → static files (no language prefix) returned as 410.
  * - RETIRED_LOCALES → whole language trees returned as 410.
  */
 
@@ -140,9 +141,15 @@ export const HUB_GUIDES = new Set<string>(['pdf-conversions', 'pdf-editing', 'pd
 export const RETIRED_PATHS = new Set<string>([
     'pricing', 'changelog', 'compatibility', 'local-vs-cloud', 'howto', 'forms/irs-w4', 'forms',
     'tools/pdf-converter-tools', 'tools/pdf-editing-tools', 'tools/secure-pdf-tools', 'tools/business-pdf-tools',
+    // 2 Dec 2026: religious-text download pages are not PDF tools. They were noindex; now gone for good.
+    'surah-baqarah-pdf', 'surah-yasin-pdf',
 ]);
 
-/** Off-topic download pages: live, noindex, not in the sitemap. */
-export const NOINDEX_PAGES = new Set<string>(['surah-baqarah-pdf', 'surah-yasin-pdf']);
+/** Static files that are not part of a PDF-tools site → 410. The Quran PDFs behind the retired surah pages, the US
+ *  W-4 form behind the retired /forms/irs-w4 page, and the hand-written RSS/JSON feeds, which listed 30+ retired
+ *  guides and had no generator to keep them current. */
+export const RETIRED_FILES = new Set<string>([
+    '/pdfs/surah-baqarah.pdf', '/pdfs/surah-yasin.pdf', '/forms/irs-w4-2025.pdf', '/feed.xml', '/feed.json',
+]);
 
 export const isGuideLive = (slug: string) => !RETIRED_GUIDES.has(slug) && !(slug in GUIDE_REDIRECTS) && !(slug in GUIDE_TO_TOOL) && !HUB_GUIDES.has(slug) && !RETIRED_TOOLS.has(slug) && !(slug in TOOL_REDIRECTS);

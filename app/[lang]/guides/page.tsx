@@ -54,7 +54,6 @@ export async function generateMetadata({
             languages: {
                 'en-CA': `${baseUrl}/en/guides`,
                 'fr-CA': `${baseUrl}/fr/guides`,
-                'pt-BR': `${baseUrl}/pt/guides`,
                 'x-default': `${baseUrl}/en/guides`,
             },
         },

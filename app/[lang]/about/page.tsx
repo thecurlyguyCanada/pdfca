@@ -24,7 +24,7 @@ export async function generateMetadata({
             ? 'À propos de pdfcanada.ca - Des outils PDF 100 % privés, traités sur votre appareil. Aucun envoi vers un serveur, aucune inscription. Essayez maintenant.'
             : (lang === 'pt'
                 ? 'Sobre pdfcanada.ca - Descubra ferramentas PDF 100% privadas com processamento local. Sem upload para servidor, sem cadastro, segurança total. Experimente agora.'
-                : 'About pdfcanada.ca - Discover 100% private, local-first PDF tools optimized for security. No server uploads, no sign-ups, and PIPEDA compliant. Try it now.'),
+                : 'About pdfcanada.ca - Discover 100% private, local-first PDF tools optimized for security. No server uploads and no sign-ups. Try it now.'),
         path: '/about',
         lang
     });

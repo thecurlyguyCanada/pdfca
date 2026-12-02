@@ -122,7 +122,7 @@ export function generateSoftwareApplicationSchema(toolConfig: ToolConfig, lang: 
     operatingSystem: 'Any',
     browserRequirements: 'Requires JavaScript. Supports Chrome, Firefox, Safari, Edge.',
     permissions: 'Local file access only - no server uploads',
-    featureList: ['Local PDF processing', 'No server uploads', 'PIPEDA compliant', 'Privacy-first'],
+    featureList: ['Local PDF processing', 'No server uploads', 'Privacy-first'],
     offers: {
       '@type': 'Offer',
       price: '0',
