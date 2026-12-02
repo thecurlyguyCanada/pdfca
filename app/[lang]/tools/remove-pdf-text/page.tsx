@@ -45,7 +45,6 @@ export async function generateMetadata({
             languages: {
                 'en-CA': `${baseUrl}/en/tools/remove-pdf-text`,
                 'fr-CA': `${baseUrl}/fr/tools/remove-pdf-text`,
-                'pt-BR': `${baseUrl}/pt/tools/remove-pdf-text`,
                 'x-default': `${baseUrl}/en/tools/remove-pdf-text`,
             },
         },

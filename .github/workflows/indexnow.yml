@@ -1,10 +1,18 @@
 name: IndexNow after production deploy
 
-# Vercel reports each deployment to GitHub as a deployment status. After a successful production deploy,
-# push the pages whose sitemap lastmod changed in the last 7 days to IndexNow (Bing and the AI answer
-# engines that read Bing pick up new tools within days).
+# Vercel reports each deployment to GitHub as a deployment status. After a successful production deploy, push to
+# IndexNow (Bing, Yandex, Naver, Seznam) only the URLs that changed since the previous successful production deploy:
+# pages whose sitemap lastmod is on or after that deploy's date. Sitemap lastmod only moves when a page's facts
+# change, so an unchanged page is never re-submitted.
+#
+# One-shot full submission: when a deploy changes scripts/indexnow-full.txt, this run instead submits every
+# sitemap URL plus the URLs listed in that file (retired pages, so Bing re-crawls them and sees the 410).
 on:
   deployment_status:
+
+permissions:
+  contents: read
+  deployments: read
 
 jobs:
   indexnow:
@@ -12,9 +20,39 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.deployment.sha }}
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/indexnow-submit.mjs
+      - name: Find the previous successful production deploy
+        id: prev
         env:
-          DAYS: '7'
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          CURRENT: ${{ github.event.deployment.id }}
+        run: |
+          for id in $(gh api "repos/$REPO/deployments?environment=Production&per_page=30" --jq ".[] | select(.id != $CURRENT) | .id"); do
+            at=$(gh api "repos/$REPO/deployments/$id/statuses?per_page=10" --jq '[.[] | select(.state == "success")][0].created_at // empty')
+            if [ -n "$at" ]; then
+              echo "since=$at" >> "$GITHUB_OUTPUT"
+              echo "sha=$(gh api "repos/$REPO/deployments/$id" --jq .sha)" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          done
+      - name: Submit changed URLs (or the one-shot full list)
+        env:
+          SINCE: ${{ steps.prev.outputs.since }}
+          PREV_SHA: ${{ steps.prev.outputs.sha }}
+        run: |
+          if [ -n "$PREV_SHA" ] && git cat-file -e "$PREV_SHA^{commit}" 2>/dev/null \
+             && ! git diff --quiet "$PREV_SHA" HEAD -- scripts/indexnow-full.txt; then
+            echo "scripts/indexnow-full.txt changed in this deploy: one-shot full submission"
+            FULL=1 SINCE= node scripts/indexnow-submit.mjs $(grep -v '^#' scripts/indexnow-full.txt)
+          elif [ -n "$SINCE" ]; then
+            node scripts/indexnow-submit.mjs
+          else
+            echo "no previous production deploy found: falling back to the last 7 days"
+            DAYS=7 node scripts/indexnow-submit.mjs
+          fi

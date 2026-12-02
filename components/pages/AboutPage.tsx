@@ -437,6 +437,10 @@ export const AboutPage: React.FC<AboutPageProps> = ({ lang }) => {
                                 </p>
                                 <p className="text-sm text-gray-500 leading-relaxed">
                                     <a href={AUTHOR.linkedin} rel="me noopener" target="_blank" className="underline underline-offset-2">LinkedIn</a>
+                                    {' · '}
+                                    <a href="mailto:support@pdfcanada.ca" className="underline underline-offset-2">support@pdfcanada.ca</a>
+                                    {' · '}
+                                    <a href={`/${lang}/contact`} className="underline underline-offset-2">{lang === 'fr' ? 'Nous joindre' : 'Contact'}</a>
                                 </p>
                             </div>
                         </div>

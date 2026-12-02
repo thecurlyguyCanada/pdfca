@@ -17,7 +17,7 @@ const block = (name, endName) => retired.slice(retired.indexOf(`export const ${n
 const retiredTools = new Set([...block('RETIRED_TOOLS', 'TOOL_REDIRECTS').matchAll(/'([a-z0-9-]+)'/g)].map((m) => m[1]));
 const redirectedTools = new Set([...block('TOOL_REDIRECTS', 'isToolLive').matchAll(/'([a-z0-9-]+)': '/g)].map((m) => m[1]));
 const liveTools = [...new Set([...toolConfig.matchAll(/slug: '([a-z0-9-]+)'/g)].map((m) => m[1]))].filter((s) => !retiredTools.has(s) && !redirectedTools.has(s));
-const RETIRED_PATHS = new Set([...block('RETIRED_PATHS', 'NOINDEX_PAGES').matchAll(/'([a-z0-9/-]+)'/g)].map((m) => m[1]));
+const RETIRED_PATHS = new Set([...block('RETIRED_PATHS', 'RETIRED_FILES').matchAll(/'([a-z0-9/-]+)'/g)].map((m) => m[1]));
 const STATIC_PAGES = new Set(['about', 'contact', 'privacy', 'terms', 'security', 'accessibility', 'guides', 'tools/remove-pdf-text']);
 const liveGuides = ['acsm-to-pdf', 'edit-xfa-pdf', 'change-pdf-viewer-mac'];
 const BANNED = [/unlimited file size/i, /no file size limit/i, /military[- ]grade/i, /HIPAA[- ]compliant/i, /PIPEDA[- ]compliant/i, /AI[- ]powered/i, /guarantee/i, /100% accurate/i, /fastest in the world/i, /#1 /i];

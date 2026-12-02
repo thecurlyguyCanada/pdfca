@@ -1,0 +1,10 @@
+# Changing this file triggers ONE full IndexNow submission on the next production deploy
+# (.github/workflows/indexnow.yml): every sitemap URL plus the paths below, which now answer 410 Gone,
+# so Bing re-crawls them and drops them. Last changed 2026-12-02 (spam-update clean-up, Step 1).
+/en/surah-yasin-pdf
+/fr/surah-yasin-pdf
+/en/surah-baqarah-pdf
+/fr/surah-baqarah-pdf
+/pdfs/surah-yasin.pdf
+/pdfs/surah-baqarah.pdf
+/forms/irs-w4-2025.pdf
