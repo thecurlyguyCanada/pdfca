@@ -7,6 +7,9 @@ name: IndexNow after production deploy
 #
 # One-shot full submission: when a deploy changes scripts/indexnow-full.txt, this run instead submits every
 # sitemap URL plus the URLs listed in that file (retired pages, so Bing re-crawls them and sees the 410).
+#
+# Removed URLs (Dec 3, 2026): every run with a previous deploy also submits the URLs retired since that deploy
+# (new entries in lib/retired.ts, deleted pages), which answer 308/410 and are never in the sitemap.
 on:
   deployment_status:
 
@@ -50,6 +53,8 @@ jobs:
              && ! git diff --quiet "$PREV_SHA" HEAD -- scripts/indexnow-full.txt; then
             echo "scripts/indexnow-full.txt changed in this deploy: one-shot full submission"
             FULL=1 SINCE= node scripts/indexnow-submit.mjs $(grep -v '^#' scripts/indexnow-full.txt)
+          elif [ -n "$SINCE" ] && [ -n "$PREV_SHA" ] && git cat-file -e "$PREV_SHA^{commit}" 2>/dev/null; then
+            node scripts/indexnow-submit.mjs --removed-since "$PREV_SHA"
           elif [ -n "$SINCE" ]; then
             node scripts/indexnow-submit.mjs
           else
