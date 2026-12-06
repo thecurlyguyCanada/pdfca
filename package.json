@@ -15,7 +15,8 @@
     "predev": "node scripts/copy-vendor.mjs",
     "prebuild": "node scripts/copy-vendor.mjs && node scripts/check-content.mjs && node scripts/packs/qa.mjs",
     "test": "vitest run",
-    "packs:qa": "node scripts/packs/qa.mjs"
+    "packs:qa": "node scripts/packs/qa.mjs",
+    "packs:stripe-setup": "node --no-warnings=MODULE_TYPELESS_PACKAGE_JSON scripts/packs/stripe-setup.mjs"
   },
   "dependencies": {
     "@cantoo/pdf-lib": "^2.11.1",
