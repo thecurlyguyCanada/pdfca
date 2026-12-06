@@ -1,0 +1,2426 @@
+[
+  {
+    "id": "nclex-rn-physiological-adaptation-001",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 58-year-old client in the emergency department reports crushing substernal chest pressure. Vital signs: BP 132/84 mm Hg, HR 96, SpO2 95% on room air. The client mentions taking sildenafil for erectile dysfunction about 12 hours ago. Sublingual nitroglycerin is prescribed. What is the nurse's most appropriate action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Withhold the nitroglycerin and notify the prescriber about the recent sildenafil use"
+        },
+        "rationale": {
+          "en": "Correct. Nitrates must not be combined with phosphodiesterase-5 (PDE-5) inhibitors such as sildenafil because the combination can cause severe, refractory hypotension. The prescriber needs this information to choose another therapy."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the nitroglycerin because the client's blood pressure is above 90 mm Hg systolic"
+        },
+        "rationale": {
+          "en": "Incorrect. A normal blood pressure does not make the combination safe; the interaction with a PDE-5 inhibitor can cause profound hypotension even when baseline blood pressure is normal."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give half of the prescribed nitroglycerin dose and recheck blood pressure in 5 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Nurses do not independently alter a prescribed dose, and a reduced dose still carries the risk of a dangerous interaction with sildenafil."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give the nitroglycerin and place the client supine with legs elevated"
+        },
+        "rationale": {
+          "en": "Incorrect. Anticipating hypotension does not justify giving a drug that is contraindicated; the safe action is to withhold it and report the drug history."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Before giving nitroglycerin for chest pain, check blood pressure and ask about PDE-5 inhibitor use (sildenafil, tadalafil, vardenafil). Nitrates combined with PDE-5 inhibitors can cause significant hypotension and must not be given together."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/22-2-cardiac-emergency-drugs",
+        "section": "22.2 Cardiac Emergency Drugs",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-5-myocardial-infarction",
+        "section": "12.5 Myocardial Infarction",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-002",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is teaching a community group about warning signs of a heart attack. Which signs should the nurse include? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Sharp chest pain that occurs only when the area is pressed with a finger"
+        },
+        "rationale": {
+          "en": "Incorrect. Pain reproduced by pressing on the chest wall suggests a musculoskeletal cause and is not a listed heart attack warning sign, although any doubt still warrants assessment."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Chest pressure, squeezing, fullness or heaviness"
+        },
+        "rationale": {
+          "en": "Correct. These are classic descriptions of ischemic chest discomfort listed by Heart & Stroke."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Discomfort spreading to the neck, jaw, shoulders, arms or back"
+        },
+        "rationale": {
+          "en": "Correct. Upper-body discomfort beyond the chest is a recognized warning sign."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Chest discomfort that disappears completely after taking a deep breath"
+        },
+        "rationale": {
+          "en": "Incorrect. Ischemic discomfort does not typically resolve with deep breathing; this is not a listed warning sign."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Sweating with nausea"
+        },
+        "rationale": {
+          "en": "Correct. Diaphoresis and nausea commonly accompany myocardial ischemia."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Pressure in the upper abdomen with extreme fatigue, especially in women"
+        },
+        "rationale": {
+          "en": "Correct. Women may have a heart attack without chest pressure and may report upper abdominal pressure, fatigue, dizziness or shortness of breath."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "c",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Heart attack warning signs include chest discomfort, upper-body discomfort, sweating, nausea, shortness of breath and light-headedness. Women may present without chest pressure. Teach people to call 9-1-1 right away."
+    },
+    "references": [
+      {
+        "title": "Signs of a heart attack",
+        "publisher": "Heart and Stroke Foundation of Canada",
+        "url": "https://www.heartandstroke.ca/heart-disease/emergency-signs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-003",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is reviewing assessment findings for clients with heart failure. For each finding, indicate whether it is more typical of left-sided or right-sided heart failure."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Bibasilar crackles"
+        },
+        "rationale": {
+          "en": "Left-sided. When the left ventricle fails, blood backs up into the pulmonary circulation and fluid enters the alveoli."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Orthopnea requiring three pillows"
+        },
+        "rationale": {
+          "en": "Left-sided. Pulmonary congestion worsens lying flat, so the client needs to sleep more upright."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Pink, frothy sputum"
+        },
+        "rationale": {
+          "en": "Left-sided. Frothy, blood-tinged secretions signal pulmonary edema from left ventricular failure."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Ascites and an enlarged liver"
+        },
+        "rationale": {
+          "en": "Right-sided. Right ventricular failure causes systemic venous congestion, which leads to ascites and hepatosplenomegaly."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Jugular venous distension"
+        },
+        "rationale": {
+          "en": "Right-sided. Backup of blood into the systemic venous system distends the neck veins."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Left-sided heart failure"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Right-sided heart failure"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c2"
+    },
+    "rationale": {
+      "en": "Left-sided failure backs blood into the lungs (crackles, dyspnea, orthopnea, frothy sputum). Right-sided failure backs blood into the systemic veins (JVD, ascites, hepatomegaly, peripheral edema)."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-3-heart-failure",
+        "section": "12.3 Heart Failure",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-004",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client with known heart failure is admitted with acute dyspnea. Findings: RR 32, SpO2 86% on room air, crackles throughout both lung fields, pink frothy sputum and BP 168/94 mm Hg. The client is sitting upright and is anxious. Which action should the nurse take first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Draw blood for a B-type natriuretic peptide (BNP) level"
+        },
+        "rationale": {
+          "en": "Incorrect. BNP helps confirm a heart failure exacerbation, but diagnostic testing does not take priority over correcting hypoxemia."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep the client in high Fowler's position and apply supplemental oxygen"
+        },
+        "rationale": {
+          "en": "Correct. Oxygenation is the priority in acute pulmonary edema. High Fowler's position and oxygen to keep SpO2 above 92% address the immediate threat while other treatments are prepared."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Insert an indwelling urinary catheter to measure output"
+        },
+        "rationale": {
+          "en": "Incorrect. Accurate output monitoring matters once diuretics are given, but it does not address the client's immediate hypoxemia."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Weigh the client to compare with the last recorded weight"
+        },
+        "rationale": {
+          "en": "Incorrect. Daily weights track fluid status over time but are not an emergency intervention for a client in respiratory distress."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "In acute decompensated heart failure with pulmonary edema, the nursing priority is oxygenation: position upright (high Fowler's) and give oxygen as ordered, then anticipate IV diuretics and vasodilators."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-3-heart-failure",
+        "section": "12.3 Heart Failure",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-005",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is preparing discharge teaching for a client with heart failure. Complete the teaching statement by choosing the best option for each blank."
+    },
+    "template": {
+      "en": "Weigh yourself [[b1]]. Call your heart failure clinic or provider if you gain [[b2]]. Keep your sodium intake to [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "at the same time each morning, after voiding, on the same scale"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "once a week after your main meal"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "only when your ankles look swollen"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "every evening wearing your day clothes"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Daily weights taken at the same time after voiding, with the same scale and similar clothing, give comparable readings that reveal fluid retention early."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "any amount of weight over the previous day"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "more than about 1.4 kg in one day or 2.3 kg in one week"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "more than 5 kg in one month"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "more than 0.5 kg in one week"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "OpenStax lists a gain of 3 lb (about 1.4 kg) in a day or 5 lb (about 2.3 kg) in a week as suggestive of worsening heart failure; smaller day-to-day changes are normal variation, and waiting for a 5 kg monthly gain is too late."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "less than 2 g (2000 mg) per day"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "less than 5 g (5000 mg) per day"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "whatever amount you feel like, as long as you drink less water"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "zero; avoid all sodium"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Sodium drives fluid retention; OpenStax recommends keeping intake below 2 g per day. Eliminating all sodium is neither realistic nor recommended."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Heart failure self-management includes daily weights at the same time each morning, reporting rapid weight gain, limiting sodium to less than 2 g per day, and knowing when to seek help."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-3-heart-failure",
+        "section": "12.3 Heart Failure",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Weight-gain thresholds are converted from the source's 3 lb/day and 5 lb/week; confirm against the agency's or Canadian Cardiovascular Society teaching thresholds."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-006",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client taking digoxin and furosemide for heart failure reports nausea, poor appetite and seeing yellow-green halos around lights. The apical pulse is 54 and regular. Serum potassium is 3.1 mmol/L. What should the nurse do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the digoxin with food to reduce the nausea"
+        },
+        "rationale": {
+          "en": "Incorrect. The symptoms suggest digoxin toxicity, so giving another dose could worsen bradycardia and cause dangerous dysrhythmias."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the furosemide and recheck the potassium tomorrow"
+        },
+        "rationale": {
+          "en": "Incorrect. Furosemide further lowers potassium, and hypokalemia increases the risk of digoxin toxicity; waiting a day delays needed treatment."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Withhold the digoxin and notify the prescriber of the findings"
+        },
+        "rationale": {
+          "en": "Correct. Anorexia, nausea, visual halos and a pulse under 60 suggest toxicity. Withhold the dose and report so that a digoxin level, potassium replacement and monitoring can be ordered."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage oral fluids and reassess the client in 4 hours"
+        },
+        "rationale": {
+          "en": "Incorrect. Fluids do not treat digoxin toxicity or hypokalemia, and delaying action risks a life-threatening dysrhythmia."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Digoxin has a narrow therapeutic index. Early toxicity causes anorexia, nausea, vomiting and visual changes (yellow-green halos), and can progress to bradycardia and fatal dysrhythmias. Check the apical pulse for one full minute and hold if under 60; low potassium (often from diuretics) increases toxicity risk."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/19-6-adjunct-medications-used-in-heart-failure",
+        "section": "19.6 Adjunct Medications Used in Heart Failure",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-3-electrolyte-imbalance",
+        "section": "10.3 Electrolyte Imbalance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-007",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is reviewing the history of a client with newly diagnosed atrial fibrillation. Which factors increase this client's risk of stroke and support the need for anticoagulation? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Heart failure"
+        },
+        "rationale": {
+          "en": "Correct. Heart failure is listed as a stroke risk factor in atrial fibrillation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Regular moderate aerobic exercise"
+        },
+        "rationale": {
+          "en": "Incorrect. Regular activity is a healthy lifestyle habit, not a stroke risk factor."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hypertension"
+        },
+        "rationale": {
+          "en": "Correct. High blood pressure increases stroke risk in atrial fibrillation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Age 72 years"
+        },
+        "rationale": {
+          "en": "Correct. Age over 65 is a listed risk factor for stroke in atrial fibrillation."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Seasonal allergic rhinitis"
+        },
+        "rationale": {
+          "en": "Incorrect. Allergic rhinitis does not affect clot formation in the atria or stroke risk."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Previous transient ischemic attack"
+        },
+        "rationale": {
+          "en": "Correct. A prior stroke or TIA strongly increases the risk of another stroke."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "In atrial fibrillation, blood pools in the atria and can form clots that travel to the brain. Heart failure, hypertension, older age, diabetes and prior stroke or TIA raise stroke risk and point to anticoagulation."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+        "section": "12.2 Dysrhythmia",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Atrial fibrillation",
+        "publisher": "Heart and Stroke Foundation of Canada",
+        "url": "https://www.heartandstroke.ca/heart-disease/conditions/atrial-fibrillation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-008",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "Adenosine 6 mg IV is prescribed for a client with stable supraventricular tachycardia. How should the nurse give this medication?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Dilute it in 50 mL of 0.9% sodium chloride and infuse over 15 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Adenosine has a very short half-life; a slow infusion lets it be metabolized before it reaches the heart."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Inject it slowly over 2 to 3 minutes through a distal IV site"
+        },
+        "rationale": {
+          "en": "Incorrect. A slow push is ineffective, and a distal site increases the time the drug takes to reach the heart."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give it intramuscularly into the deltoid muscle"
+        },
+        "rationale": {
+          "en": "Incorrect. Adenosine for supraventricular tachycardia is given intravenously, not intramuscularly."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Push it rapidly over 1 to 2 seconds, followed immediately by a rapid saline flush"
+        },
+        "rationale": {
+          "en": "Correct. A rapid push with an immediate saline flush delivers the drug to the heart before it is metabolized. Continuous cardiac monitoring is required."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Adenosine converts supraventricular tachycardia by briefly slowing AV node conduction. Give it by rapid IV push over 1 to 2 seconds with an immediate rapid saline flush, with the client on a cardiac monitor."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/22-2-cardiac-emergency-drugs",
+        "section": "22.2 Cardiac Emergency Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-009",
+    "exam": "nclex-rn",
+    "type": "bowtie",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client on a telemetry unit is found unresponsive and not breathing normally. No carotid pulse is felt. The monitor shows a chaotic, irregular waveform with no identifiable P waves or QRS complexes. Complete the diagram: choose the condition the client is most likely experiencing, 2 actions the nurse should take, and 2 parameters to monitor."
+    },
+    "bowtie": {
+      "conditions": [
+        {
+          "id": "c1",
+          "text": {
+            "en": "Ventricular fibrillation (cardiac arrest)"
+          },
+          "rationale": {
+            "en": "Correct. A chaotic baseline with no discernible QRS complexes, in an unresponsive client without a pulse, is ventricular fibrillation, a form of cardiac arrest."
+          }
+        },
+        {
+          "id": "c2",
+          "text": {
+            "en": "Asystole"
+          },
+          "rationale": {
+            "en": "Incorrect. Asystole appears as a flat line with no electrical activity, not a chaotic waveform."
+          }
+        },
+        {
+          "id": "c3",
+          "text": {
+            "en": "Symptomatic sinus bradycardia"
+          },
+          "rationale": {
+            "en": "Incorrect. Bradycardia shows organized P waves and QRS complexes at a slow rate, and the client has a pulse."
+          }
+        },
+        {
+          "id": "c4",
+          "text": {
+            "en": "Ventricular tachycardia with a pulse"
+          },
+          "rationale": {
+            "en": "Incorrect. Ventricular tachycardia shows wide, regular QRS complexes, and this client has no pulse."
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "a1",
+          "text": {
+            "en": "Begin high-quality chest compressions"
+          },
+          "rationale": {
+            "en": "Correct. CPR at 100 to 120 compressions per minute with full recoil maintains some perfusion until defibrillation."
+          }
+        },
+        {
+          "id": "a2",
+          "text": {
+            "en": "Defibrillate as soon as the defibrillator or AED is available"
+          },
+          "rationale": {
+            "en": "Correct. Ventricular fibrillation is a shockable rhythm, and early defibrillation is the definitive treatment."
+          }
+        },
+        {
+          "id": "a3",
+          "text": {
+            "en": "Give atropine IV"
+          },
+          "rationale": {
+            "en": "Incorrect. Atropine treats symptomatic bradycardia; it has no role in ventricular fibrillation."
+          }
+        },
+        {
+          "id": "a4",
+          "text": {
+            "en": "Perform synchronized cardioversion"
+          },
+          "rationale": {
+            "en": "Incorrect. Synchronization needs an identifiable QRS complex; ventricular fibrillation is treated with unsynchronized defibrillation."
+          }
+        },
+        {
+          "id": "a5",
+          "text": {
+            "en": "Give adenosine by rapid IV push"
+          },
+          "rationale": {
+            "en": "Incorrect. Adenosine is used for supraventricular tachycardia, not for cardiac arrest."
+          }
+        }
+      ],
+      "parameters": [
+        {
+          "id": "p1",
+          "text": {
+            "en": "Cardiac rhythm at each 2-minute rhythm check"
+          },
+          "rationale": {
+            "en": "Correct. Rhythm is reassessed during brief pauses about every 2 minutes to decide whether further shocks are needed."
+          }
+        },
+        {
+          "id": "p2",
+          "text": {
+            "en": "Presence of a pulse when an organized rhythm appears"
+          },
+          "rationale": {
+            "en": "Correct. A pulse check confirms whether there is return of spontaneous circulation."
+          }
+        },
+        {
+          "id": "p3",
+          "text": {
+            "en": "Hourly urine output"
+          },
+          "rationale": {
+            "en": "Incorrect. Urine output is a useful perfusion measure after resuscitation, not during active CPR."
+          }
+        },
+        {
+          "id": "p4",
+          "text": {
+            "en": "Capillary blood glucose every 15 minutes"
+          },
+          "rationale": {
+            "en": "Incorrect. Glucose may be checked during the search for causes, but it does not guide the immediate resuscitation cycle."
+          }
+        },
+        {
+          "id": "p5",
+          "text": {
+            "en": "Pain score using a numeric scale"
+          },
+          "rationale": {
+            "en": "Incorrect. The client is unresponsive; pain scoring is not relevant during cardiac arrest."
+          }
+        }
+      ]
+    },
+    "answer": {
+      "condition": "c1",
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    },
+    "rationale": {
+      "en": "Ventricular fibrillation is cardiac arrest. Call for help, start high-quality CPR, and defibrillate as soon as possible, reassessing rhythm and pulse about every 2 minutes. Switch compressors about every 2 minutes to limit fatigue."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+        "section": "12.2 Dysrhythmia",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Signs of a heart attack",
+        "publisher": "Heart and Stroke Foundation of Canada",
+        "url": "https://www.heartandstroke.ca/heart-disease/emergency-signs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-010",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A code is called for a client in cardiac arrest. Which rhythm should the nurse expect the team to treat with CPR and epinephrine, without defibrillation?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Pulseless ventricular tachycardia"
+        },
+        "rationale": {
+          "en": "Incorrect. Pulseless ventricular tachycardia is a shockable rhythm and is treated with defibrillation along with CPR."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Asystole"
+        },
+        "rationale": {
+          "en": "Correct. Asystole is a non-shockable rhythm. Treatment is high-quality CPR, epinephrine, airway management and a search for reversible causes (the Hs and Ts)."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ventricular fibrillation"
+        },
+        "rationale": {
+          "en": "Incorrect. Ventricular fibrillation is the classic shockable rhythm and needs early defibrillation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Atrial fibrillation with rapid ventricular response"
+        },
+        "rationale": {
+          "en": "Incorrect. Atrial fibrillation with a pulse is not cardiac arrest; an unstable client may need synchronized cardioversion, not CPR."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Shockable arrest rhythms are ventricular fibrillation and pulseless ventricular tachycardia. Asystole and pulseless electrical activity are not shockable; they are treated with CPR, epinephrine and correction of reversible causes."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+        "section": "12.2 Dysrhythmia",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/22-2-cardiac-emergency-drugs",
+        "section": "22.2 Cardiac Emergency Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-011",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client's monitor shows third-degree (complete) heart block with a ventricular rate of 34. The client is dizzy and BP is 82/48 mm Hg. Which actions should the nurse anticipate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Prepare for transcutaneous pacing"
+        },
+        "rationale": {
+          "en": "Correct. Transcutaneous pacing is a temporary treatment for symptomatic bradycardia or heart block."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the scheduled dose of metoprolol"
+        },
+        "rationale": {
+          "en": "Incorrect. Beta-blockers slow the heart rate further and should be held in symptomatic heart block."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Have atropine ready to give as prescribed"
+        },
+        "rationale": {
+          "en": "Correct. Atropine is first-line for symptomatic bradycardia and may be given while pacing is prepared."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Walk the client to the bathroom to reduce anxiety"
+        },
+        "rationale": {
+          "en": "Incorrect. A hypotensive, dizzy client needs bed rest; ambulation risks syncope and falls."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Check potassium and magnesium levels"
+        },
+        "rationale": {
+          "en": "Correct. Electrolyte disturbances can contribute to conduction problems and should be checked and corrected."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Ask the client to bear down as if having a bowel movement"
+        },
+        "rationale": {
+          "en": "Incorrect. Bearing down increases vagal tone and can slow the heart rate further."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Symptomatic second- or third-degree heart block requires continuous monitoring, atropine as prescribed, preparation for transcutaneous pacing, holding rate-slowing drugs, checking electrolytes and bed rest. A permanent pacemaker is often needed."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+        "section": "12.2 Dysrhythmia",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-2-cardiovascular-concerns",
+        "section": "35.2 Cardiovascular Concerns",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-012",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A nurse in the emergency department is caring for four clients with signs of shock. For each client, select the type of shock the findings most likely represent."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Motor vehicle crash with femur fracture: HR 128, BP 84/62 mm Hg, flat neck veins, cool pale skin, urine output 15 mL/h"
+        },
+        "rationale": {
+          "en": "Hypovolemic. Blood loss lowers circulating volume, causing tachycardia, hypotension, flat neck veins and cool, pale skin."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Large anterior MI 6 hours ago: BP 82/56 mm Hg, HR 112, crackles, S3 heart sound, distended neck veins"
+        },
+        "rationale": {
+          "en": "Cardiogenic. Pump failure lowers cardiac output, and blood backs up into the lungs, producing crackles and an S3 like left-sided heart failure."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Pyelonephritis: temperature 39.2 °C, HR 118, BP 86/48 mm Hg, warm flushed skin, new confusion"
+        },
+        "rationale": {
+          "en": "Septic. Infection with fever, tachycardia, hypotension and early warm, vasodilated skin is consistent with septic (distributive) shock."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "C5 spinal cord injury: BP 78/44 mm Hg, HR 48, warm skin below the level of injury"
+        },
+        "rationale": {
+          "en": "Neurogenic. Loss of sympathetic tone causes vasodilation and unopposed vagal activity, giving hypotension with bradycardia and warm skin."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Hypovolemic"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Cardiogenic"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Septic"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Neurogenic"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4"
+    },
+    "rationale": {
+      "en": "All shock states cause inadequate tissue perfusion, but the cues differ. Hypovolemic shock shows flat neck veins and cool skin. Cardiogenic shock shows pulmonary congestion. Early septic shock shows fever and warm skin. Neurogenic shock is the only common type with hypotension plus bradycardia."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-1-shock-overview",
+        "section": "23.1 Shock Overview",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-2-hypovolemic-shock",
+        "section": "23.2 Hypovolemic Shock",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-2-cardiovascular-concerns",
+        "section": "35.2 Cardiovascular Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-3-septic-shock",
+        "section": "23.3 Septic Shock",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-4-neurogenic-shock",
+        "section": "23.4 Neurogenic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-013",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client returned from abdominal surgery 3 hours ago. The client is now restless and keeps trying to get out of bed. HR has risen from 82 to 108; BP is 118/76 mm Hg (baseline 124/80). Urine output was 28 mL in the last hour. What is the nurse's best interpretation?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The client is having expected emergence delirium from anesthesia"
+        },
+        "rationale": {
+          "en": "Incorrect. Attributing restlessness to anesthesia when HR is rising and urine output is falling risks missing early shock."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The client needs more analgesia because pain raises the heart rate"
+        },
+        "rationale": {
+          "en": "Incorrect. Pain can raise the heart rate, but the combination with falling urine output points to hypoperfusion that must be assessed first."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The findings may be early signs of hypovolemic shock from bleeding"
+        },
+        "rationale": {
+          "en": "Correct. Anxiety or restlessness, rising heart rate and falling urine output are early signs of hypovolemia; blood pressure is often maintained early by compensation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The client is stable because the blood pressure remains within normal limits"
+        },
+        "rationale": {
+          "en": "Incorrect. Blood pressure often stays normal in early shock because of compensatory mechanisms; hypotension is a late sign."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Early hypovolemic shock may show restlessness or anxiety, tachycardia and decreasing urine output (under 30 mL/h) while blood pressure is still normal. Recognize and report these trends before hypotension develops."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-2-hypovolemic-shock",
+        "section": "23.2 Hypovolemic Shock",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-1-shock-overview",
+        "section": "23.1 Shock Overview",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-014",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "An older adult client is admitted with suspected sepsis from pneumonia. BP is 84/50 mm Hg (MAP 61) and the serum lactate is 4.3 mmol/L. Which actions should the nurse anticipate in the first hour of care? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Obtain blood cultures before giving the first antibiotic dose"
+        },
+        "rationale": {
+          "en": "Correct. Cultures drawn before antibiotics give the best chance of identifying the organism, but they must not delay treatment."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give broad-spectrum IV antibiotics"
+        },
+        "rationale": {
+          "en": "Correct. Early broad-spectrum antibiotics are part of the one-hour sepsis bundle."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hold antibiotics until the culture and sensitivity results are available"
+        },
+        "rationale": {
+          "en": "Incorrect. Culture results take 1 to 3 days; waiting would delay life-saving treatment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Start rapid IV crystalloid fluid resuscitation"
+        },
+        "rationale": {
+          "en": "Correct. Hypotension and a lactate above 4 mmol/L call for aggressive volume resuscitation."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Restrict IV fluids to prevent pulmonary edema"
+        },
+        "rationale": {
+          "en": "Incorrect. Fluids are needed for hypotension and high lactate; the nurse monitors breath sounds for overload during resuscitation rather than withholding fluids."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Start norepinephrine if MAP remains below 65 mm Hg despite fluids"
+        },
+        "rationale": {
+          "en": "Correct. Norepinephrine is the first-line vasopressor when fluids alone do not restore a MAP of 65 mm Hg."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "The one-hour sepsis bundle includes measuring lactate, drawing blood cultures before antibiotics, giving broad-spectrum antibiotics, starting fluid resuscitation, and adding vasopressors (norepinephrine first) to keep MAP at 65 mm Hg or higher."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-3-septic-shock",
+        "section": "23.3 Septic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-015",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse in a long-term care home assesses an 84-year-old resident with a urinary tract infection. Highlight the findings that are criteria on the quick SOFA (qSOFA) sepsis screen."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Resident is "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "newly confused and unable to state the day,"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Selected. Altered mental status is a qSOFA criterion, and in older adults it may be the first sign of sepsis."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": " ate 75% of breakfast,"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Not selected. Appetite is not a qSOFA criterion, and this intake is reassuring."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": " respiratory rate 26 breaths/min,"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Selected. A respiratory rate above 22 breaths/min is a qSOFA criterion."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": " temperature 37.9 °C,"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Not selected. Temperature changes occur in sepsis, but temperature is not one of the three qSOFA criteria."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": " BP 92/54 mm Hg,"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Selected. A systolic blood pressure of 100 mm Hg or less is a qSOFA criterion."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": " skin intact with no pressure areas."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Not selected. Skin integrity is important but not a qSOFA criterion."
+        }
+      }
+    ],
+    "answer": [
+      "s2",
+      "s4",
+      "s6"
+    ],
+    "rationale": {
+      "en": "qSOFA scores one point each for altered mentation, a high respiratory rate and a low systolic blood pressure. A score of 2 or more suggests sepsis and should prompt urgent escalation. In older adults, new confusion may be the first sign."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-3-septic-shock",
+        "section": "23.3 Septic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-016",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client with an acute cervical spinal cord injury develops neurogenic shock. Which set of findings should the nurse expect?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Hypotension, tachycardia and cool, clammy skin"
+        },
+        "rationale": {
+          "en": "Incorrect. This pattern is typical of hypovolemic shock, where compensatory sympathetic activity raises the heart rate."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hypertension, bradycardia and irregular respirations"
+        },
+        "rationale": {
+          "en": "Incorrect. This is Cushing's triad, which signals rising intracranial pressure, not neurogenic shock."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hypotension, crackles and distended neck veins"
+        },
+        "rationale": {
+          "en": "Incorrect. Crackles and distended neck veins suggest cardiogenic shock or fluid overload; neurogenic shock has no JVD."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hypotension, bradycardia and warm skin"
+        },
+        "rationale": {
+          "en": "Correct. Loss of sympathetic tone causes vasodilation (hypotension, warm skin) and unopposed vagal activity (bradycardia)."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Neurogenic shock follows injury to the cervical or upper thoracic spinal cord. Loss of sympathetic control causes vasodilation and bradycardia, so the client is hypotensive and bradycardic with warm skin at first. Treatment includes fluids, vasopressors and atropine for bradycardia."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-4-neurogenic-shock",
+        "section": "23.4 Neurogenic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-017",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client develops hives, wheezing and throat tightness 5 minutes after an immunization in a community clinic. Complete the nurse's management by choosing the best option for each blank."
+    },
+    "template": {
+      "en": "The nurse calls 9-1-1 and gives epinephrine 1 mg/mL intramuscularly at a dose of [[b1]] (maximum 0.5 mg for an adult) into the [[b2]]. If symptoms persist, the dose may be repeated every [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "0.01 mg/kg"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "0.1 mg/kg"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1 mg/kg"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "0.001 mg/kg"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "The Canadian Immunization Guide dose is 0.01 mg/kg of 1 mg/mL epinephrine, to a maximum of 0.5 mg in an adult. The other choices are 10 or 100 times too high or too low."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "mid-anterolateral thigh"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "ventrogluteal site"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "subcutaneous tissue of the abdomen"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "dorsogluteal site"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "The mid-anterolateral thigh (vastus lateralis) is the recommended site for IM epinephrine in anaphylaxis because absorption is reliable and rapid."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "5 minutes"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "30 minutes"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "60 minutes"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "4 hours"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Epinephrine can be repeated every 5 minutes if symptoms persist; record the time of each dose. Longer intervals leave a life-threatening reaction untreated."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Anaphylaxis is a medical emergency. Call 9-1-1, give IM epinephrine (1 mg/mL, 0.01 mg/kg, adult maximum 0.5 mg) into the mid-anterolateral thigh, repeat every 5 minutes as needed, and transfer to hospital for observation."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide: Anaphylaxis and other acute reactions following vaccination",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-2-vaccine-safety/page-4-early-vaccine-reactions-including-anaphylaxis.html",
+        "section": "Management of anaphylaxis",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-018",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ten minutes after an influenza vaccine, a client in a pharmacy clinic reports throat tightness. The nurse notes generalized hives, audible wheezing and a weak, rapid pulse. Emergency services have been called. Which action should the nurse take next?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give IM epinephrine into the mid-anterolateral thigh"
+        },
+        "rationale": {
+          "en": "Correct. Epinephrine is the first-line drug for anaphylaxis and should be given immediately when two or more body systems are involved."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give an oral antihistamine and observe for 30 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Antihistamines do not treat the airway or circulatory effects of anaphylaxis and must never replace epinephrine."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Have the client walk to a private room to lie down"
+        },
+        "rationale": {
+          "en": "Incorrect. Walking a client with a weak, rapid pulse can worsen hypotension and cause collapse; position them where they are."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Observe the injection site for swelling before deciding on treatment"
+        },
+        "rationale": {
+          "en": "Incorrect. Delay is dangerous; the systemic signs already indicate anaphylaxis, and the local site is not the priority."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Anaphylaxis begins suddenly and involves two or more body systems (skin, respiratory, circulatory). Give IM epinephrine promptly. Antihistamines are adjuncts only and never replace epinephrine."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide: Anaphylaxis and other acute reactions following vaccination",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-2-vaccine-safety/page-4-early-vaccine-reactions-including-anaphylaxis.html",
+        "section": "Management of anaphylaxis",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/22-2-cardiac-emergency-drugs",
+        "section": "22.2 Cardiac Emergency Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-019",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client in the intensive care unit has a pulmonary artery catheter after a myocardial infarction. For each hemodynamic value, indicate whether it is within the expected adult range or outside it."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Pulmonary artery occlusion (wedge) pressure 22 mm Hg"
+        },
+        "rationale": {
+          "en": "Outside. The expected range is about 8 to 12 mm Hg; a high value reflects elevated left-sided filling pressure, as seen in cardiogenic shock or fluid overload."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Cardiac index 1.6 L/min/m²"
+        },
+        "rationale": {
+          "en": "Outside. The expected range is about 2.5 to 4.0 L/min/m²; a low value shows poor pump function."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Mean arterial pressure 58 mm Hg"
+        },
+        "rationale": {
+          "en": "Outside. A MAP below 65 mm Hg is associated with inadequate organ perfusion."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Stroke volume 72 mL/beat"
+        },
+        "rationale": {
+          "en": "Within. The expected range is about 60 to 100 mL/beat."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Systemic vascular resistance 1000 dynes/sec/cm⁻⁵"
+        },
+        "rationale": {
+          "en": "Within. The expected range is about 800 to 1200 dynes/sec/cm⁻⁵."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Within expected range"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Outside expected range"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c2",
+      "r2": "c2",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c1"
+    },
+    "rationale": {
+      "en": "Know key hemodynamic ranges: wedge pressure about 8 to 12 mm Hg, cardiac index about 2.5 to 4.0 L/min/m², stroke volume 60 to 100 mL/beat, SVR 800 to 1200 dynes/sec/cm⁻⁵, and a MAP target of 65 mm Hg or higher in critically ill clients. A high wedge pressure with a low cardiac index fits pump failure."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-2-cardiovascular-concerns",
+        "section": "35.2 Cardiovascular Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-1-shock-overview",
+        "section": "23.1 Shock Overview",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Normal hemodynamic ranges vary slightly between references; confirm against the agency's critical care values."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-020",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client who had hip replacement surgery 3 days ago suddenly reports shortness of breath. The nurse suspects a pulmonary embolism. Which findings support this suspicion? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Sudden dyspnea with anxiety"
+        },
+        "rationale": {
+          "en": "Correct. Sudden shortness of breath and anxiety are common presenting signs of pulmonary embolism."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Chest pain that worsens on inspiration"
+        },
+        "rationale": {
+          "en": "Correct. Pleuritic chest pain that worsens with breathing in is typical."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Heart rate 118"
+        },
+        "rationale": {
+          "en": "Correct. Tachycardia is a common compensatory finding."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Respiratory rate 10 and SpO2 99% on room air"
+        },
+        "rationale": {
+          "en": "Incorrect. Pulmonary embolism usually causes tachypnea and desaturation, not a slow rate with normal oxygenation."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Cough with blood-streaked sputum"
+        },
+        "rationale": {
+          "en": "Correct. Cough, sometimes with bloody sputum, can occur with pulmonary embolism."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Slow, bounding pulse with warm, dry skin"
+        },
+        "rationale": {
+          "en": "Incorrect. These findings are not consistent with pulmonary embolism, which more often causes tachycardia, sweating and pallor."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Suspect pulmonary embolism in a client with risk factors (recent surgery, immobility, prior VTE, cancer) who develops sudden dyspnea, pleuritic chest pain, tachycardia, cough or hemoptysis, and falling oxygen saturation."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-6-thrombotic-disorder",
+        "section": "16.6 Thrombotic Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-021",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse suspects a pulmonary embolism in a client who is suddenly short of breath, with SpO2 88% on room air. After calling the rapid response team, which action should the nurse take?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Apply sequential compression devices to both legs"
+        },
+        "rationale": {
+          "en": "Incorrect. Sequential compression devices prevent DVT but should not be applied when a clot may already be present, because pressure could dislodge it."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Massage the client's calf to relieve any cramping"
+        },
+        "rationale": {
+          "en": "Incorrect. Massaging a limb that may contain a clot can dislodge it and cause further embolism."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Raise the head of the bed to high Fowler's and apply oxygen"
+        },
+        "rationale": {
+          "en": "Correct. Hemodynamic stability and oxygenation are the priority. An upright position aids ventilation, and oxygen treats hypoxemia."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Assist the client to walk to improve circulation"
+        },
+        "rationale": {
+          "en": "Incorrect. Ambulation increases oxygen demand in a hypoxemic client and is not appropriate during an acute suspected embolism."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Priorities for suspected pulmonary embolism are oxygenation and hemodynamic stability: position upright, give oxygen, monitor vital signs and SpO2, and anticipate CT pulmonary angiography and anticoagulation."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-6-thrombotic-disorder",
+        "section": "16.6 Thrombotic Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-022",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "Shortly after a subclavian central venous catheter is inserted, a client becomes severely short of breath. Findings: RR 36, SpO2 82%, BP 78/40 mm Hg, absent breath sounds on the right, and the trachea shifted to the left. Which intervention should the nurse anticipate first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A stat portable chest X-ray to confirm the diagnosis"
+        },
+        "rationale": {
+          "en": "Incorrect. Tension pneumothorax is a clinical diagnosis. Waiting for imaging delays life-saving treatment while the client deteriorates."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Immediate needle decompression of the right chest"
+        },
+        "rationale": {
+          "en": "Correct. The findings show a tension pneumothorax. A large-bore needle in the second intercostal space at the midclavicular line releases trapped air and restores venous return; a chest tube follows."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A 1-litre bolus of 0.9% sodium chloride for hypotension"
+        },
+        "rationale": {
+          "en": "Incorrect. The hypotension comes from mediastinal shift that obstructs venous return; fluid will not correct it."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Nebulized bronchodilator for increased airway resistance"
+        },
+        "rationale": {
+          "en": "Incorrect. Bronchospasm does not cause tracheal deviation or one-sided absent breath sounds; a bronchodilator would delay definitive treatment."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Tension pneumothorax (absent breath sounds on one side, tracheal deviation away from the affected side, hypotension, severe hypoxemia) is an emergency treated by immediate needle decompression, without waiting for a chest X-ray. Central line insertion is a cause of iatrogenic pneumothorax."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-6-disorders-of-the-lower-respiratory-system-pneumothorax",
+        "section": "11.6 Disorders of the Lower Respiratory System: Pneumothorax",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning",
+        "section": "18.4 Management of Impaired Cardiopulmonary Functioning",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-023",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is caring for a client with a chest tube connected to a drainage system for a pneumothorax. Complete the statements by choosing the best option for each blank."
+    },
+    "template": {
+      "en": "Intermittent bubbling in the air-leak (water-seal) chamber as the client exhales is [[b1]]. If the chest tube comes out of the client's chest, the nurse should immediately [[b2]]. A gradual decrease in air bubbling over several days most likely indicates [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "expected while air drains from the pleural space"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a sign that the tube is blocked and needs milking"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a reason to clamp the tube right away"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "proof that the suction is set too high"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "In a pneumothorax, air leaving the pleural space produces bubbling in the air-leak chamber. Bubbling is not expected when the tube drains only fluid, where it may signal a system leak."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "cover the site with an occlusive dressing taped on three sides"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "reinsert the tube through the same site"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "cover the site with a dressing taped on all four sides"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "leave the site open and wait for the provider"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "A dressing taped on three sides acts as a flutter valve: it stops air entering on inspiration and lets trapped air escape on expiration. Taping all four sides can create a tension pneumothorax, and the nurse never reinserts a tube."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "the lung is re-expanding and the leak is resolving"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "the drainage system has disconnected"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a tension pneumothorax is developing"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "the client needs a second chest tube"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Decreasing air output from the drainage system suggests that the pneumothorax is resolving. The nurse confirms this with breath sounds, SpO2 and repeat imaging."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "With a chest tube for pneumothorax, bubbling in the air-leak chamber is expected while air drains. If the tube dislodges, apply an occlusive dressing taped on three sides and notify the provider. Decreasing bubbling indicates lung re-expansion."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-6-disorders-of-the-lower-respiratory-system-pneumothorax",
+        "section": "11.6 Disorders of the Lower Respiratory System: Pneumothorax",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-024",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is setting up oxygen therapy for several clients. For each delivery device, select the flow rate the nurse should use."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Nasal cannula"
+        },
+        "rationale": {
+          "en": "1 to 6 L/min. A nasal cannula delivers about 24% to 44% oxygen; higher flows dry the nasal mucosa without adding much oxygen."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Simple face mask"
+        },
+        "rationale": {
+          "en": "6 to 10 L/min. A simple mask needs enough flow to flush exhaled carbon dioxide from the mask; it delivers about 28% to 50% oxygen."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Non-rebreather mask"
+        },
+        "rationale": {
+          "en": "10 to 15 L/min. The flow must keep the reservoir bag partly inflated at all times; it delivers about 60% to 80% oxygen."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "High-flow nasal cannula"
+        },
+        "rationale": {
+          "en": "Up to 60 L/min. Heated, humidified high-flow systems can deliver up to 100% oxygen at flows far above a standard cannula."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "1 to 6 L/min"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "6 to 10 L/min"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "10 to 15 L/min"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Up to 60 L/min"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4"
+    },
+    "rationale": {
+      "en": "Oxygen is a medication that needs an order. Match the flow to the device: nasal cannula 1 to 6 L/min, simple mask 6 to 10 L/min, non-rebreather 10 to 15 L/min with the reservoir bag kept inflated, and high-flow nasal cannula up to 60 L/min."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning",
+        "section": "18.4 Management of Impaired Cardiopulmonary Functioning",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-025",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is caring for a client receiving mechanical ventilation through an endotracheal tube. Which interventions help prevent ventilator-associated pneumonia (VAP)? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep the head of the bed elevated at least 30 degrees"
+        },
+        "rationale": {
+          "en": "Correct. Elevating the head of the bed reduces aspiration of secretions and is part of the VAP prevention bundle."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Provide regular oral care with chlorhexidine"
+        },
+        "rationale": {
+          "en": "Correct. Oral care reduces the bacterial load in the mouth that can be aspirated into the lungs."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Take part in a daily sedation interruption as ordered"
+        },
+        "rationale": {
+          "en": "Correct. Daily sedation vacations allow neurologic assessment and evaluation of readiness to extubate, reducing ventilator days."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep the client flat to promote rest"
+        },
+        "rationale": {
+          "en": "Incorrect. A flat position increases the risk of aspiration and VAP."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Maintain the endotracheal tube cuff pressure"
+        },
+        "rationale": {
+          "en": "Correct. Proper cuff pressure helps prevent secretions from leaking around the cuff into the lower airway."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Deflate the cuff every 2 hours to prevent tracheal injury"
+        },
+        "rationale": {
+          "en": "Incorrect. Routinely deflating the cuff lets pooled secretions enter the lungs and is not part of the bundle."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "The VAP prevention bundle includes head-of-bed elevation of at least 30 degrees, oral care with chlorhexidine, daily sedation interruption, maintaining cuff pressure, and stress ulcer and DVT prophylaxis."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-3-respiratory-concerns",
+        "section": "35.3 Respiratory Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning",
+        "section": "18.4 Management of Impaired Cardiopulmonary Functioning",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

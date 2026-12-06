@@ -1,0 +1,423 @@
+[
+  {
+    "id": "nacc-psw-adl-assistance-051",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. MacLeod has heart failure and is weighed every morning. Today's weight is 2 kg more than yesterday. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Weigh her again tomorrow before reporting, in case it was a mistake"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting a day delays the nurse's assessment of possible fluid retention."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Record the weight only, since small changes are normal"
+        },
+        "rationale": {
+          "en": "Incorrect. Weight changes in a client with heart failure must be reported, not just recorded."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Check she was weighed the usual way, then report the gain promptly"
+        },
+        "rationale": {
+          "en": "Correct. Checking the method rules out a measuring error, and a sudden gain in a client with heart failure can mean fluid retention, which the nurse needs to know about."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell her to drink less today to bring her weight back down"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing fluid intake is not the PSW's decision; the care team sets fluid plans."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Weigh clients first thing in the morning after they void, in light clothing, on a scale balanced to zero, the same way each time. Clients with heart or kidney failure may be weighed daily to detect fluid retention; report any increase or decrease."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/weight-and-height/",
+        "section": "9.11 Weight and Height",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-052",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Côté, 84, lives in long-term care and has trouble falling asleep. She usually has coffee with her evening snack and watches TV in bed until late. Which suggestion by the PSW is best?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Bring her a stronger cup of coffee so she feels more relaxed at bedtime"
+        },
+        "rationale": {
+          "en": "Incorrect. Caffeine promotes wakefulness and makes it harder to fall asleep."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Offer a decaf drink and settle her with the TV off and lights dimmed"
+        },
+        "rationale": {
+          "en": "Correct. Avoiding caffeine and screens before bed and a dim, calm room support sleep."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Turn the TV volume up so she can fall asleep to the sound"
+        },
+        "rationale": {
+          "en": "Incorrect. Screens, light and noise near bedtime interfere with sleep."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give her one of the sleeping pills a friend left for her"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving medication outside the plan of care is not within the PSW role; sleep problems are reported to the nurse."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Sleep hygiene includes avoiding caffeine and alcohol before bed, keeping a regular bedtime routine (washing, mouth care, toileting), turning off screens and lights about an hour before bed, and keeping the room cool and comfortable. Report ongoing sleep problems to the nurse."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/28-4-nursing-care-to-promote-sleep-and-rest",
+        "section": "28.4 Nursing Care to Promote Sleep and Rest",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-053",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "During her bath, Mrs. Ramirez, 88, often tells the PSW stories about raising her family and her working life. Which response best supports her psychosocial development?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Change the subject so she can focus on the bath"
+        },
+        "rationale": {
+          "en": "Incorrect. This misses a chance to support her and may make her feel her stories do not matter."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Listen with interest and encourage her to share her memories"
+        },
+        "rationale": {
+          "en": "Correct. Reviewing her life and feeling it had meaning supports ego integrity, the task of late adulthood."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Gently tell her that dwelling on the past too much might make her feel sad"
+        },
+        "rationale": {
+          "en": "Incorrect. Reminiscing is a normal and healthy part of late adulthood."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask her to save her stories for the recreation staff"
+        },
+        "rationale": {
+          "en": "Incorrect. Personal care is a good time for meaningful conversation; brushing her off is not person-centred."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Erikson's final stage (65 years and older) is ego integrity versus despair. Older adults review their lives; reminiscing and a sense that life had meaning support integrity. PSWs can support this during routine care simply by listening."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/38-2-specific-developmental-theories",
+        "section": "38.2 Specific Developmental Theories",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-054",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW provides home care for Maya, a 2-year-old with a physical disability. Maya often says \"No!\" and wants to do things herself during dressing. Which approach best fits her stage of development?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Dress her quickly while she is distracted with a toy"
+        },
+        "rationale": {
+          "en": "Incorrect. This avoids the struggle but gives her no chance to build independence."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell her she is being naughty when she refuses"
+        },
+        "rationale": {
+          "en": "Incorrect. Shaming a toddler can lead to doubt and does not support development."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Offer simple choices, such as which of two shirts to wear"
+        },
+        "rationale": {
+          "en": "Correct. Toddlers are building autonomy; limited, safe choices let her feel in control."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Let her choose anything she wants, even going without clothes"
+        },
+        "rationale": {
+          "en": "Incorrect. Unlimited choice is not safe or practical; simple, limited choices work best."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Toddlers (about 1.5 to 3 years) are in Erikson's stage of autonomy versus shame and doubt. Offering simple choices and letting them help with care builds independence; shaming them or doing everything for them can lead to doubt."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/38-2-specific-developmental-theories",
+        "section": "38.2 Specific Developmental Theories",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Training Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 8, element C",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-055",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mr. Fraser, 86, rarely asks for anything to drink. Why should the PSW offer him fluids regularly?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Older adults need much less fluid than younger adults"
+        },
+        "rationale": {
+          "en": "Incorrect. Older adults still need adequate fluids; the problem is that they feel thirst less."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Offering fluids will reduce how often he needs the toilet"
+        },
+        "rationale": {
+          "en": "Incorrect. More fluid does not reduce toileting needs."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "His kidneys store extra water, so his thirst is not reliable"
+        },
+        "rationale": {
+          "en": "Incorrect. Aging kidneys do not store extra water; the change is a weaker thirst response."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Older adults often feel less thirst even when they need fluids"
+        },
+        "rationale": {
+          "en": "Correct. A decreased thirst response is a normal age-related change, so older adults can become dehydrated without feeling thirsty."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Normal aging brings a decreased thirst response, thinner and drier skin, decreased temperature sensitivity and changes in bladder function. PSWs offer fluids regularly as the care plan allows and report signs such as dark urine or reduced intake."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/41-1-growth-and-development-stages",
+        "section": "41.1 Growth and Development Stages (older adults)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-056",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "After a stroke, Mr. Martel is working with an occupational therapist to learn to dress with one hand. The care plan asks the PSW to support this goal. What should the PSW do in the morning?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Allow extra time and encourage the methods the therapist taught"
+        },
+        "rationale": {
+          "en": "Correct. Reinforcing the therapist's methods and allowing time helps him regain independence."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Dress him completely so that he is ready on time for breakfast"
+        },
+        "rationale": {
+          "en": "Incorrect. Doing it for him takes away practice and slows his recovery."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Teach him a different method that the PSW finds faster"
+        },
+        "rationale": {
+          "en": "Incorrect. Using a different method confuses him and goes against the team's plan."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Leave him to dress alone and come back when he calls"
+        },
+        "rationale": {
+          "en": "Incorrect. He still needs support and supervision while he learns, for safety and encouragement."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Restorative care helps clients regain and keep function. PSWs reinforce techniques taught by physiotherapists, occupational therapists and speech-language pathologists, allow extra time, and report to the supervisor if more time is needed or the client's ability changes."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Training Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 8, elements B and D",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

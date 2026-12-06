@@ -1,0 +1,1585 @@
+[
+  {
+    "id": "rex-pn-risk-reduction-051",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "Ravi, 67, has chronic kidney disease and reports that his muscles feel weak and his heart is \"fluttering.\" His morning results are shown in the exhibit. Which action should the RPN take?",
+      "fr": "Ravi, 67 ans, a une insuffisance rénale chronique et dit que ses muscles sont faibles et que son cœur « palpite ». Ses résultats du matin sont présentés dans la pièce jointe. Quelle action l'IAA doit-elle poser?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "Laboratory results (06:30)",
+        "fr": "Résultats de laboratoire (6 h 30)"
+      },
+      "table": [
+        [
+          {
+            "en": "Test",
+            "fr": "Analyse"
+          },
+          {
+            "en": "Result",
+            "fr": "Résultat"
+          }
+        ],
+        [
+          {
+            "en": "Potassium",
+            "fr": "Potassium"
+          },
+          {
+            "en": "6.3 mmol/L",
+            "fr": "6,3 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "Sodium",
+            "fr": "Sodium"
+          },
+          {
+            "en": "136 mmol/L",
+            "fr": "136 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "Creatinine",
+            "fr": "Créatinine"
+          },
+          {
+            "en": "410 µmol/L (known chronic elevation)",
+            "fr": "410 µmol/L (élévation chronique connue)"
+          }
+        ],
+        [
+          {
+            "en": "Glucose (random)",
+            "fr": "Glycémie (aléatoire)"
+          },
+          {
+            "en": "5.8 mmol/L",
+            "fr": "5,8 mmol/L"
+          }
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage foods such as bananas and oranges at lunch",
+          "fr": "Encourager la consommation d'aliments comme les bananes et les oranges au dîner"
+        },
+        "rationale": {
+          "en": "Incorrect. These foods are high in potassium and would worsen hyperkalemia.",
+          "fr": "Incorrect. Ces aliments sont riches en potassium et aggraveraient l'hyperkaliémie."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Report the potassium result immediately and anticipate cardiac monitoring",
+          "fr": "Signaler immédiatement le résultat du potassium et prévoir une surveillance cardiaque"
+        },
+        "rationale": {
+          "en": "Correct. A potassium of 6.3 mmol/L is well above the typical range and, with palpitations and weakness, can lead to life-threatening dysrhythmias; it needs urgent reporting.",
+          "fr": "Bonne réponse. Un potassium de 6,3 mmol/L dépasse largement la plage habituelle et, avec des palpitations et de la faiblesse, peut mener à des arythmies mortelles; il doit être signalé d'urgence."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give his scheduled oral potassium supplement with breakfast",
+          "fr": "Administrer son supplément de potassium oral prévu avec le déjeuner"
+        },
+        "rationale": {
+          "en": "Incorrect. A potassium supplement must be held and reported when the potassium is high.",
+          "fr": "Incorrect. Un supplément de potassium doit être suspendu et signalé lorsque le potassium est élevé."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Recheck the potassium with the next routine blood work tomorrow",
+          "fr": "Revérifier le potassium avec les prochaines analyses de routine demain"
+        },
+        "rationale": {
+          "en": "Incorrect. A dangerously high potassium with symptoms cannot wait until tomorrow.",
+          "fr": "Incorrect. Un potassium dangereusement élevé accompagné de symptômes ne peut attendre au lendemain."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Hyperkalemia is common in kidney disease and causes muscle weakness, cramping and ECG changes that can progress to dysrhythmias and cardiac arrest. Report a high potassium immediately, hold potassium supplements and potassium-sparing medications pending orders, and anticipate cardiac monitoring. A typical adult range is about 3.5 to 5.1 mmol/L. Reference ranges vary between laboratories and facilities, so always interpret results against the range printed on the client's own lab report.",
+      "fr": "L'hyperkaliémie est fréquente dans l'insuffisance rénale et cause faiblesse musculaire, crampes et changements à l'ECG pouvant évoluer vers des arythmies et un arrêt cardiaque. On signale immédiatement un potassium élevé, on suspend les suppléments de potassium et les médicaments d'épargne potassique en attendant les ordonnances, et on prévoit une surveillance cardiaque. La plage habituelle chez l'adulte est d'environ 3,5 à 5,1 mmol/L. Les valeurs de référence varient d'un laboratoire et d'un établissement à l'autre; il faut toujours interpréter les résultats selon les valeurs indiquées dans le rapport de laboratoire de la personne."
+    },
+    "references": [
+      {
+        "title": "Nursing Fundamentals (Open RN), 15.4 Electrolytes",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_(OpenRN)/15%3A_Fluids_and_Electrolytes/15.04%3A_Electrolytes",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Normal lab values",
+        "publisher": "Medical Council of Canada",
+        "url": "https://mcc.ca/examinations-assessments/resources-to-help-with-exam-prep/normal-lab-values/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Potassium (K) Blood Test",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/potassium-k-blood-test",
+        "section": "Results",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-052",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "Gabrielle, 59, has a nasogastric tube connected to low intermittent suction after bowel surgery. Which actions should the RPN include in her care? Select all that apply.",
+      "fr": "Gabrielle, 59 ans, a une sonde nasogastrique reliée à une aspiration intermittente faible après une chirurgie intestinale. Quelles actions l'IAA doit-elle inclure dans ses soins? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Measure and record the colour and amount of drainage",
+          "fr": "Mesurer et consigner la couleur et la quantité du drainage"
+        },
+        "rationale": {
+          "en": "Correct. Drainage is part of output and changes in colour (for example, bright red) must be reported.",
+          "fr": "Bonne réponse. Le drainage fait partie des excreta, et les changements de couleur (par exemple rouge vif) doivent être signalés."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Provide frequent mouth and nostril care",
+          "fr": "Prodiguer fréquemment des soins de la bouche et des narines"
+        },
+        "rationale": {
+          "en": "Correct. The tube and mouth breathing dry the mucosa, and the tube can cause pressure injury to the nostril.",
+          "fr": "Bonne réponse. La sonde et la respiration buccale assèchent les muqueuses, et la sonde peut causer une lésion de pression à la narine."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep the head of the bed elevated at least 30 degrees",
+          "fr": "Garder la tête du lit élevée d'au moins 30 degrés"
+        },
+        "rationale": {
+          "en": "Correct. Elevation reduces reflux and aspiration risk.",
+          "fr": "Bonne réponse. L'élévation réduit le reflux et le risque d'aspiration."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Let her drink clear fluids freely to keep her mouth moist",
+          "fr": "La laisser boire librement des liquides clairs pour garder sa bouche humide"
+        },
+        "rationale": {
+          "en": "Incorrect. Clients on gastric suction are usually NPO; fluids are suctioned out and can wash out electrolytes. Follow orders for ice chips or sips.",
+          "fr": "Incorrect. La personne sous aspiration gastrique est habituellement à jeun; les liquides sont aspirés et peuvent entraîner une perte d'électrolytes. On suit les ordonnances concernant les glaçons ou les petites gorgées."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Watch for signs of fluid and electrolyte imbalance",
+          "fr": "Surveiller les signes de déséquilibre hydroélectrolytique"
+        },
+        "rationale": {
+          "en": "Correct. Gastric suction removes fluid, potassium and other electrolytes.",
+          "fr": "Bonne réponse. L'aspiration gastrique retire du liquide, du potassium et d'autres électrolytes."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Switch to continuous high suction if drainage slows",
+          "fr": "Passer à une aspiration continue élevée si le drainage ralentit"
+        },
+        "rationale": {
+          "en": "Incorrect. Suction is set as ordered, usually low intermittent and not above about 80 mm Hg; high suction can injure the gastric mucosa.",
+          "fr": "Incorrect. L'aspiration est réglée selon l'ordonnance, habituellement intermittente faible et pas au-delà d'environ 80 mm Hg; une aspiration élevée peut léser la muqueuse gastrique."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Gastric decompression by NG suction requires safe settings (usually low intermittent, no more than about 80 mm Hg), regular checks of tube position and patency, accurate intake and output, oral and nasal care, elevation of the head of the bed and monitoring for fluid and electrolyte loss.",
+      "fr": "La décompression gastrique par aspiration nasogastrique exige des réglages sécuritaires (habituellement intermittente faible, au plus environ 80 mm Hg), des vérifications régulières de la position et de la perméabilité de la sonde, un relevé exact des ingesta et des excreta, des soins de la bouche et du nez, l'élévation de la tête du lit et la surveillance des pertes hydroélectrolytiques."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills (Open RN), 17.6 Checklist for NG Suction",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/17%3A_Enteral_Tube_Management/17.06%3A_Checklist_for_NG_Suction",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Skills (Open RN), 17.3 Assessments Related to Enteral Tubes",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/17%3A_Enteral_Tube_Management/17.03%3A_Assessments_Related_to_Enteral_Tubes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-053",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "The pulse oximeter of Esther, 75, suddenly shows an SpO2 of 84%. She was reading at 95% an hour ago on room air. Which action should the RPN take first?",
+      "fr": "L'oxymètre de pouls d'Esther, 75 ans, affiche soudainement une SpO2 de 84 %. Elle était à 95 % il y a une heure, à l'air ambiant. Quelle action l'IAA doit-elle poser en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Document the reading as probe artifact because she was stable earlier",
+          "fr": "Consigner la lecture comme un artéfact de capteur puisqu'elle était stable plus tôt"
+        },
+        "rationale": {
+          "en": "Incorrect. Assuming artifact without assessing the client could miss real deterioration.",
+          "fr": "Incorrect. Présumer un artéfact sans évaluer la cliente pourrait faire manquer une véritable détérioration."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Move the probe to her earlobe and wait 30 minutes before reassessing",
+          "fr": "Déplacer le capteur à son lobe d'oreille et attendre 30 minutes avant de réévaluer"
+        },
+        "rationale": {
+          "en": "Incorrect. Trying another site may help, but waiting 30 minutes without assessing the client is unsafe.",
+          "fr": "Incorrect. Essayer un autre site peut aider, mais attendre 30 minutes sans évaluer la cliente n'est pas sécuritaire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Turn off the oximeter alarm to let her rest",
+          "fr": "Désactiver l'alarme de l'oxymètre pour la laisser se reposer"
+        },
+        "rationale": {
+          "en": "Incorrect. Silencing an alarm without assessing the client is unsafe.",
+          "fr": "Incorrect. Désactiver une alarme sans évaluer la cliente n'est pas sécuritaire."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Assess the client's breathing, colour and level of consciousness while checking the probe and her finger perfusion",
+          "fr": "Évaluer la respiration, la couleur et l'état de conscience de la cliente tout en vérifiant le capteur et la perfusion de son doigt"
+        },
+        "rationale": {
+          "en": "Correct. The RPN looks at the client first: real hypoxemia needs urgent action, while a probe or perfusion problem can be corrected and the reading repeated.",
+          "fr": "Bonne réponse. L'IAA regarde d'abord la cliente : une véritable hypoxémie exige une action urgente, alors qu'un problème de capteur ou de perfusion peut être corrigé et la lecture répétée."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Treat the client, not the monitor. When SpO2 drops, quickly assess the client (respiratory rate and effort, colour, level of consciousness, heart rate) and, at the same time, check the probe, site and perfusion. If the client shows signs of hypoxemia, apply oxygen per protocol and escalate immediately.",
+      "fr": "Il faut soigner la personne, et non le moniteur. Lorsque la SpO2 baisse, on évalue rapidement la personne (fréquence et effort respiratoires, couleur, état de conscience, fréquence cardiaque) et, en même temps, on vérifie le capteur, le site et la perfusion. Si la personne présente des signes d'hypoxémie, on administre de l'oxygène selon le protocole et on fait appel immédiatement à l'aide."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills (Open RN), 11.2 Basic Concepts of Oxygenation",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/11%3A_Oxygen_Therapy/11.02%3A_Basic_Concepts_of_Oxygenation",
+        "section": "Pulse oximetry and SpO2 targets",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Skills (Open RN), 11.4 Nursing Process Related to Oxygen Therapy",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/11%3A_Oxygen_Therapy/11.04%3A_Nursing_Process_Related_to_Oxygen_Therapy",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-054",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "Kenji, 62, is scheduled for elective surgery under general anesthesia in one hour. While completing the checklist, the RPN learns he drank a coffee with cream 45 minutes ago. Which action is most appropriate?",
+      "fr": "Kenji, 62 ans, doit subir une chirurgie non urgente sous anesthésie générale dans une heure. En remplissant la liste de vérification, l'IAA apprend qu'il a bu un café avec de la crème il y a 45 minutes. Quelle action est la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Send him to the operating room since coffee is a clear fluid",
+          "fr": "L'envoyer au bloc opératoire puisque le café est un liquide clair"
+        },
+        "rationale": {
+          "en": "Incorrect. Coffee with cream is not a clear fluid, and the decision about proceeding is not the RPN's to make.",
+          "fr": "Incorrect. Le café avec de la crème n'est pas un liquide clair, et la décision de poursuivre ne revient pas à l'IAA."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask him to vomit to empty his stomach before transfer",
+          "fr": "Lui demander de vomir pour vider son estomac avant le transfert"
+        },
+        "rationale": {
+          "en": "Incorrect. Inducing vomiting is unsafe and is not an accepted intervention.",
+          "fr": "Incorrect. Provoquer le vomissement n'est pas sécuritaire et n'est pas une intervention reconnue."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Notify the RN and the surgical and anesthesia team before the client is transferred",
+          "fr": "Aviser l'IA et l'équipe de chirurgie et d'anesthésie avant le transfert du client"
+        },
+        "rationale": {
+          "en": "Correct. Not following fasting instructions raises the risk of aspiration during anesthesia; the anesthesia provider must decide whether surgery proceeds or is delayed.",
+          "fr": "Bonne réponse. Le non-respect des consignes de jeûne augmente le risque d'aspiration pendant l'anesthésie; l'anesthésiste doit décider si la chirurgie a lieu ou est retardée."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Document the intake on the checklist without telling anyone, since it was small",
+          "fr": "Consigner la prise sur la liste de vérification sans en parler, puisque la quantité était faible"
+        },
+        "rationale": {
+          "en": "Incorrect. Documentation alone is not enough; the team must be told before anesthesia.",
+          "fr": "Incorrect. La documentation seule ne suffit pas; l'équipe doit être informée avant l'anesthésie."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Fasting before anesthesia reduces the risk of aspiration. Any deviation from fasting instructions, or other safety concerns found on the preoperative checklist, must be communicated to the RN and the surgical and anesthesia team before the client leaves the unit.",
+      "fr": "Le jeûne avant l'anesthésie réduit le risque d'aspiration. Tout écart par rapport aux consignes de jeûne, ou toute autre préoccupation de sécurité relevée dans la liste de vérification préopératoire, doit être communiqué à l'IA et à l'équipe de chirurgie et d'anesthésie avant que la personne quitte l'unité."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing, 31.2 Preoperative Phase",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/31-2-preoperative-phase",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: current Canadian Anesthesiologists' Society fasting guidance distinguishes clear fluids from fluids with milk/cream; verify wording."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-055",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "The RPN has taught Oksana, 49, how to use an incentive spirometer after her surgery. Which statement shows she understands?",
+      "fr": "L'IAA a enseigné à Oksana, 49 ans, comment utiliser un spiromètre d'incitation après sa chirurgie. Quel énoncé montre qu'elle a bien compris?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"I'll blow into the mouthpiece as hard as I can.\"",
+          "fr": "« Je vais souffler dans l'embout aussi fort que possible. »"
+        },
+        "rationale": {
+          "en": "Incorrect. The incentive spirometer is used by breathing in, not blowing out.",
+          "fr": "Incorrect. Le spiromètre d'incitation s'utilise en inspirant, et non en expirant."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"I only need to use it once a day before bed.\"",
+          "fr": "« Je n'ai besoin de l'utiliser qu'une fois par jour, au coucher. »"
+        },
+        "rationale": {
+          "en": "Incorrect. It is used frequently, commonly about 10 breaths every hour while awake.",
+          "fr": "Incorrect. On l'utilise souvent, généralement environ 10 respirations toutes les heures à l'éveil."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"I'll breathe in as fast as I can to raise the indicator quickly.\"",
+          "fr": "« Je vais inspirer le plus vite possible pour faire monter l'indicateur rapidement. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Rapid breaths do not expand the alveoli as effectively as slow, sustained breaths.",
+          "fr": "Incorrect. Des inspirations rapides n'ouvrent pas les alvéoles aussi efficacement que des inspirations lentes et soutenues."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"I'll seal my lips around the mouthpiece, breathe in slowly and deeply, and hold my breath for a few seconds.\"",
+          "fr": "« Je vais serrer les lèvres autour de l'embout, inspirer lentement et profondément, puis retenir mon souffle quelques secondes. »"
+        },
+        "rationale": {
+          "en": "Correct. A slow, deep inspiration with a brief breath-hold keeps the alveoli open and helps prevent atelectasis.",
+          "fr": "Bonne réponse. Une inspiration lente et profonde suivie d'une brève apnée garde les alvéoles ouvertes et aide à prévenir l'atélectasie."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Incentive spirometry encourages slow, deep, sustained breaths that open the alveoli. Teach the client to sit upright, seal the lips on the mouthpiece, inhale slowly and deeply, hold briefly, then exhale and rest, repeating about 10 times an hour while awake, and to cough with splinting afterward.",
+      "fr": "La spirométrie d'incitation favorise des inspirations lentes, profondes et soutenues qui ouvrent les alvéoles. On enseigne à la personne à s'asseoir droite, à serrer les lèvres sur l'embout, à inspirer lentement et profondément, à retenir brièvement son souffle, puis à expirer et à se reposer, en répétant environ 10 fois par heure à l'éveil, et à tousser ensuite en soutenant l'incision."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing, 27.3 Hospitalized Postoperative Patient",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-3-hospitalized-postoperative-patient",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Fundamentals (Open RN), 8.3 Applying the Nursing Process (Oxygenation)",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_(OpenRN)/08%3A_Oxygenation/8.03%3A_Applying_the_Nursing_Process",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: frequency (about 10 breaths/hour while awake) is standard teaching; confirm against agency protocol."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-056",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "Darnell, 58, is on day 1 after a colectomy. Which actions by the RPN help reduce his risk of venous thromboembolism? Select all that apply.",
+      "fr": "Darnell, 58 ans, en est au jour 1 après une colectomie. Quelles actions de l'IAA aident à réduire son risque de thromboembolie veineuse? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Help him walk early and often, as ordered",
+          "fr": "L'aider à marcher tôt et souvent, selon l'ordonnance"
+        },
+        "rationale": {
+          "en": "Correct. Early mobilization improves venous return and is a key prevention strategy.",
+          "fr": "Bonne réponse. La mobilisation précoce améliore le retour veineux et constitue une stratégie de prévention clé."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Place a pillow under his knees for comfort",
+          "fr": "Placer un oreiller sous ses genoux pour son confort"
+        },
+        "rationale": {
+          "en": "Incorrect. Pressure behind the knees restricts venous flow and increases clot risk.",
+          "fr": "Incorrect. La pression derrière les genoux nuit à la circulation veineuse et augmente le risque de caillot."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Encourage ankle pumps and leg exercises while in bed",
+          "fr": "Encourager les flexions des chevilles et les exercices des jambes au lit"
+        },
+        "rationale": {
+          "en": "Correct. Muscle contraction helps move blood through the leg veins.",
+          "fr": "Bonne réponse. La contraction musculaire aide à faire circuler le sang dans les veines des jambes."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Check that sequential compression devices are applied and working while he is in bed",
+          "fr": "Vérifier que les dispositifs de compression séquentielle sont en place et fonctionnent lorsqu'il est au lit"
+        },
+        "rationale": {
+          "en": "Correct. Properly applied compression devices reduce the risk of deep vein thrombosis.",
+          "fr": "Bonne réponse. Des dispositifs de compression bien appliqués réduisent le risque de thrombose veineuse profonde."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Encourage him to sit with his legs crossed to support his back",
+          "fr": "L'encourager à s'asseoir les jambes croisées pour soutenir son dos"
+        },
+        "rationale": {
+          "en": "Incorrect. Crossing the legs compresses veins and slows blood flow.",
+          "fr": "Incorrect. Croiser les jambes comprime les veines et ralentit la circulation."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Give the prescribed prophylactic anticoagulant on time",
+          "fr": "Administrer à l'heure l'anticoagulant prophylactique prescrit"
+        },
+        "rationale": {
+          "en": "Correct. Pharmacological prophylaxis, when ordered, is an important part of prevention.",
+          "fr": "Bonne réponse. La prophylaxie pharmacologique, lorsqu'elle est prescrite, est un élément important de la prévention."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Venous thromboembolism (deep vein thrombosis and pulmonary embolism) is one of the most serious postoperative complications. Prevention combines early mobilization, leg exercises, hydration, properly applied compression devices and prescribed anticoagulant prophylaxis, and avoids positions that compress leg veins.",
+      "fr": "La thromboembolie veineuse (thrombose veineuse profonde et embolie pulmonaire) est l'une des complications postopératoires les plus graves. La prévention combine la mobilisation précoce, les exercices des jambes, l'hydratation, des dispositifs de compression bien appliqués et l'anticoagulothérapie prophylactique prescrite, et évite les positions qui compriment les veines des jambes."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing, 27.4 Postoperative Nursing Care Plan",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-4-postoperative-nursing-care-plan",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing, 27.3 Hospitalized Postoperative Patient",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-3-hospitalized-postoperative-patient",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-057",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which oxygen delivery device is best suited when a client with COPD needs a precise, prescribed concentration of oxygen?",
+      "fr": "Quel dispositif d'administration d'oxygène convient le mieux lorsqu'une personne atteinte de MPOC a besoin d'une concentration d'oxygène précise et prescrite?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Venturi mask",
+          "fr": "Masque Venturi"
+        },
+        "rationale": {
+          "en": "Correct. Venturi masks use colour-coded adaptors to deliver a specific oxygen concentration, which suits clients such as those with COPD.",
+          "fr": "Bonne réponse. Le masque Venturi utilise des adaptateurs codés par couleur pour fournir une concentration d'oxygène précise, ce qui convient notamment aux personnes atteintes de MPOC."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Non-rebreather mask",
+          "fr": "Masque sans réinspiration"
+        },
+        "rationale": {
+          "en": "Incorrect. A non-rebreather delivers a high, less precise concentration intended for clients needing a lot of oxygen.",
+          "fr": "Incorrect. Le masque sans réinspiration fournit une concentration élevée et moins précise, destinée aux personnes qui ont besoin de beaucoup d'oxygène."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Simple face mask",
+          "fr": "Masque facial simple"
+        },
+        "rationale": {
+          "en": "Incorrect. A simple mask's oxygen concentration varies with the client's breathing pattern.",
+          "fr": "Incorrect. La concentration d'oxygène d'un masque simple varie selon le mode respiratoire de la personne."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Bag-valve mask",
+          "fr": "Ballon-masque"
+        },
+        "rationale": {
+          "en": "Incorrect. A bag-valve mask is for assisting ventilation in an emergency, not for precise ongoing oxygen delivery.",
+          "fr": "Incorrect. Le ballon-masque sert à assister la ventilation en urgence, et non à fournir une concentration précise d'oxygène de façon continue."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Choose the oxygen device that matches the client's need. A Venturi mask delivers a precise, prescribed oxygen concentration and is often used for clients with COPD who are at risk from too much oxygen; nasal cannulas suit low-flow needs, and non-rebreather masks deliver high concentrations.",
+      "fr": "On choisit le dispositif d'oxygène qui correspond aux besoins de la personne. Le masque Venturi fournit une concentration d'oxygène précise et prescrite et est souvent utilisé chez les personnes atteintes de MPOC qui risquent de souffrir d'un excès d'oxygène; la lunette nasale convient aux besoins de faible débit, et le masque sans réinspiration fournit des concentrations élevées."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills (Open RN), 11.3 Oxygenation Equipment",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/11%3A_Oxygen_Therapy/11.03%3A_Oxygenation_Equipment",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Skills (Open RN), 11.4 Nursing Process Related to Oxygen Therapy",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/11%3A_Oxygen_Therapy/11.04%3A_Nursing_Process_Related_to_Oxygen_Therapy",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-058",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "Beatrice, 71, is scheduled for an elective hip replacement this morning. She takes warfarin and was instructed to stop it 5 days ago. The RPN reviews her preoperative results in the exhibit. Which result must be reported to the surgical team before she goes to the operating room?",
+      "fr": "Béatrice, 71 ans, doit subir une arthroplastie de la hanche non urgente ce matin. Elle prend de la warfarine et devait l'arrêter il y a 5 jours. L'IAA examine ses résultats préopératoires dans la pièce jointe. Quel résultat doit être signalé à l'équipe chirurgicale avant qu'elle aille au bloc opératoire?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "Preoperative results",
+        "fr": "Résultats préopératoires"
+      },
+      "table": [
+        [
+          {
+            "en": "Test",
+            "fr": "Analyse"
+          },
+          {
+            "en": "Result",
+            "fr": "Résultat"
+          }
+        ],
+        [
+          {
+            "en": "Hemoglobin",
+            "fr": "Hémoglobine"
+          },
+          {
+            "en": "132 g/L",
+            "fr": "132 g/L"
+          }
+        ],
+        [
+          {
+            "en": "Potassium",
+            "fr": "Potassium"
+          },
+          {
+            "en": "4.1 mmol/L",
+            "fr": "4,1 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "INR",
+            "fr": "RIN"
+          },
+          {
+            "en": "2.6",
+            "fr": "2,6"
+          }
+        ],
+        [
+          {
+            "en": "Fasting glucose",
+            "fr": "Glycémie à jeun"
+          },
+          {
+            "en": "5.9 mmol/L",
+            "fr": "5,9 mmol/L"
+          }
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Hemoglobin 132 g/L",
+          "fr": "Hémoglobine 132 g/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This hemoglobin is within the typical range for an adult female.",
+          "fr": "Incorrect. Cette hémoglobine se situe dans la plage habituelle chez une femme adulte."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Potassium 4.1 mmol/L",
+          "fr": "Potassium 4,1 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This potassium is within the typical adult range.",
+          "fr": "Incorrect. Ce potassium se situe dans la plage habituelle chez l'adulte."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "INR 2.6",
+          "fr": "RIN 2,6"
+        },
+        "rationale": {
+          "en": "Correct. An INR of 2.6 shows that her blood is still anticoagulated despite the plan to stop warfarin, which raises the risk of surgical bleeding.",
+          "fr": "Bonne réponse. Un RIN de 2,6 montre que son sang est encore anticoagulé malgré la consigne d'arrêter la warfarine, ce qui augmente le risque de saignement chirurgical."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Fasting glucose 5.9 mmol/L",
+          "fr": "Glycémie à jeun 5,9 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This fasting glucose is within the typical range.",
+          "fr": "Incorrect. Cette glycémie à jeun se situe dans la plage habituelle."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Anticoagulants such as warfarin are usually stopped for a set period before elective surgery to reduce bleeding risk. A non-anticoagulated INR is typically about 0.9 to 1.2; a higher result before surgery must be reported so the surgeon and anesthesia provider can decide whether to proceed. Also confirm whether the client actually stopped the medication. Reference ranges vary between laboratories and facilities, so always interpret results against the range printed on the client's own lab report.",
+      "fr": "Les anticoagulants comme la warfarine sont habituellement arrêtés pendant une période déterminée avant une chirurgie non urgente pour réduire le risque de saignement. Un RIN sans anticoagulant est habituellement d'environ 0,9 à 1,2; un résultat plus élevé avant la chirurgie doit être signalé afin que le chirurgien et l'anesthésiste décident s'il faut procéder. Il faut aussi confirmer si la personne a réellement cessé le médicament. Les valeurs de référence varient d'un laboratoire et d'un établissement à l'autre; il faut toujours interpréter les résultats selon les valeurs indiquées dans le rapport de laboratoire de la personne."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing, 31.2 Preoperative Phase",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/31-2-preoperative-phase",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Normal lab values",
+        "publisher": "Medical Council of Canada",
+        "url": "https://mcc.ca/examinations-assessments/resources-to-help-with-exam-prep/normal-lab-values/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills (OpenStax), Appendix A: Adult Lab Values",
+        "publisher": "OpenStax, via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Clinical_Nursing_Skills_(OpenStax)/29:_Appendix_A-_Adult_Lab_Values",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-059",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "The RPN is teaching Aisha, 31, how to collect a midstream (clean-catch) urine specimen. Which instruction is correct?",
+      "fr": "L'IAA enseigne à Aisha, 31 ans, comment recueillir un échantillon d'urine de mi-jet. Quelle consigne est correcte?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Collect the very first urine of the stream, which contains the most bacteria",
+          "fr": "Recueillir la toute première urine du jet, qui contient le plus de bactéries"
+        },
+        "rationale": {
+          "en": "Incorrect. The first part of the stream is discarded because it contains organisms from around the urethral opening.",
+          "fr": "Incorrect. On jette la première partie du jet parce qu'elle contient des microorganismes provenant du pourtour de l'orifice urétral."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Fill the container from urine collected in a bedpan",
+          "fr": "Remplir le contenant avec de l'urine recueillie dans un bassin hygiénique"
+        },
+        "rationale": {
+          "en": "Incorrect. A bedpan is not sterile and contaminates a culture specimen.",
+          "fr": "Incorrect. Un bassin hygiénique n'est pas stérile et contamine un échantillon pour culture."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Touch the inside of the lid to make sure it is dry before closing",
+          "fr": "Toucher l'intérieur du couvercle pour s'assurer qu'il est sec avant de le fermer"
+        },
+        "rationale": {
+          "en": "Incorrect. Touching the inside of the container or lid contaminates the specimen.",
+          "fr": "Incorrect. Toucher l'intérieur du contenant ou du couvercle contamine l'échantillon."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Clean the area, start urinating into the toilet, then collect the middle portion of the stream in the sterile container",
+          "fr": "Nettoyer la région, commencer à uriner dans la toilette, puis recueillir la partie du milieu du jet dans le contenant stérile"
+        },
+        "rationale": {
+          "en": "Correct. Letting the first part of the stream go into the toilet flushes bacteria from the urethral opening and reduces contamination.",
+          "fr": "Bonne réponse. Laisser la première partie du jet aller dans la toilette évacue les bactéries de l'orifice urétral et réduit la contamination."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "A clean-catch midstream specimen is the most common way to collect urine for urinalysis or culture. Clean the area, discard the first part of the stream, collect the midstream portion without touching the inside of the container, label it at the bedside and send it promptly.",
+      "fr": "L'échantillon d'urine de mi-jet est la méthode la plus courante pour recueillir l'urine en vue d'une analyse ou d'une culture. On nettoie la région, on jette la première partie du jet, on recueille la partie du milieu sans toucher l'intérieur du contenant, on étiquette au chevet et on envoie rapidement."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills (OpenStax), 10.1 Urine Specimen",
+        "publisher": "OpenStax, via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Clinical_Nursing_Skills_(OpenStax)/10%3A_Specimen_Collection_and_Lab_Testing/10.01%3A_Urine_Specimen",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-060",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "Paolo, 56, is being monitored after a head injury. His Glasgow Coma Scale score was 14 at 20:00 and is 10 at 22:00. How should the RPN interpret this change?",
+      "fr": "Paolo, 56 ans, est sous surveillance à la suite d'un traumatisme crânien. Son score à l'échelle de coma de Glasgow était de 14 à 20 h et il est de 10 à 22 h. Comment l'IAA doit-elle interpréter ce changement?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "His condition is improving because the score is closer to the minimum",
+          "fr": "Son état s'améliore parce que le score se rapproche du minimum"
+        },
+        "rationale": {
+          "en": "Incorrect. Higher scores (maximum 15) indicate better neurological function; a falling score is worse.",
+          "fr": "Incorrect. Des scores plus élevés (maximum 15) indiquent une meilleure fonction neurologique; un score qui baisse est pire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "His level of consciousness is declining and must be reported immediately",
+          "fr": "Son état de conscience se détériore et doit être signalé immédiatement"
+        },
+        "rationale": {
+          "en": "Correct. A lower Glasgow Coma Scale score means a reduced level of consciousness; a drop of this size signals neurological deterioration.",
+          "fr": "Bonne réponse. Un score plus bas à l'échelle de coma de Glasgow signifie une baisse de l'état de conscience; une baisse de cette ampleur signale une détérioration neurologique."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The change is expected at night when clients are sleepy",
+          "fr": "Le changement est attendu la nuit, lorsque les personnes sont somnolentes"
+        },
+        "rationale": {
+          "en": "Incorrect. Sleep should not lower the score once the client is roused; this drop cannot be attributed to normal sleep.",
+          "fr": "Incorrect. Le sommeil ne devrait pas abaisser le score une fois la personne réveillée; cette baisse ne peut être attribuée au sommeil normal."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The score is only meaningful if it falls below 8",
+          "fr": "Le score n'a de sens que s'il descend sous 8"
+        },
+        "rationale": {
+          "en": "Incorrect. Any decline from the client's baseline matters; waiting for a very low score delays care.",
+          "fr": "Incorrect. Toute baisse par rapport à la valeur de base de la personne est importante; attendre un score très bas retarde les soins."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "The Glasgow Coma Scale scores eye opening, verbal response and motor response, from 3 (deep unresponsiveness) to 15 (fully alert). It is used to monitor level of consciousness objectively after head injury or stroke. Any drop from baseline must be reported immediately.",
+      "fr": "L'échelle de coma de Glasgow évalue l'ouverture des yeux, la réponse verbale et la réponse motrice, de 3 (absence profonde de réaction) à 15 (pleinement alerte). Elle sert à surveiller objectivement l'état de conscience après un traumatisme crânien ou un AVC. Toute baisse par rapport à la valeur de base doit être signalée immédiatement."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills (Open RN), 6.3 Neurological Exam",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/06%3A_Neurological_Assessment/6.03%3A_Neurological_Exam",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-061",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "Gordon, 66, on a medical unit, tells the RPN he has new pressure in his chest that spreads to his left arm. Which actions are appropriate? Select all that apply.",
+      "fr": "Gordon, 66 ans, hospitalisé dans une unité de médecine, dit à l'IAA qu'il ressent une nouvelle pression thoracique qui irradie vers le bras gauche. Quelles actions sont appropriées? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stay with the client and have him rest in bed",
+          "fr": "Rester auprès du client et le faire se reposer au lit"
+        },
+        "rationale": {
+          "en": "Correct. Rest reduces the heart's oxygen demand, and the client should not be left alone.",
+          "fr": "Bonne réponse. Le repos réduit les besoins en oxygène du cœur, et le client ne doit pas être laissé seul."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Take his vital signs and SpO2",
+          "fr": "Prendre ses signes vitaux et sa SpO2"
+        },
+        "rationale": {
+          "en": "Correct. Vital signs and oxygen saturation guide urgency and treatment.",
+          "fr": "Bonne réponse. Les signes vitaux et la saturation en oxygène orientent l'urgence et le traitement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Notify the RN or prescriber immediately",
+          "fr": "Aviser immédiatement l'IA ou le prescripteur"
+        },
+        "rationale": {
+          "en": "Correct. New chest pain may be acute coronary syndrome and needs urgent assessment.",
+          "fr": "Bonne réponse. Une nouvelle douleur thoracique peut être un syndrome coronarien aigu et exige une évaluation urgente."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Walk him to the bathroom to see whether the pain eases with movement",
+          "fr": "L'accompagner à la salle de bain pour voir si la douleur diminue au mouvement"
+        },
+        "rationale": {
+          "en": "Incorrect. Activity increases cardiac workload and could worsen ischemia.",
+          "fr": "Incorrect. L'activité augmente la charge de travail du cœur et pourrait aggraver l'ischémie."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Obtain a 12-lead ECG as per the order or agency protocol",
+          "fr": "Obtenir un ECG à 12 dérivations selon l'ordonnance ou le protocole de l'établissement"
+        },
+        "rationale": {
+          "en": "Correct. A timely ECG helps identify ischemia or infarction.",
+          "fr": "Bonne réponse. Un ECG fait rapidement aide à déceler une ischémie ou un infarctus."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Wait 30 minutes to see whether the pain goes away on its own",
+          "fr": "Attendre 30 minutes pour voir si la douleur disparaît d'elle-même"
+        },
+        "rationale": {
+          "en": "Incorrect. Delay can increase heart muscle damage; chest pain needs immediate action.",
+          "fr": "Incorrect. Un délai peut augmenter les lésions du muscle cardiaque; la douleur thoracique exige une action immédiate."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "New chest pain is treated as cardiac until proven otherwise. Keep the client at rest, stay with them, check vital signs and SpO2, escalate immediately, and obtain an ECG and other tests (such as troponin) as ordered or per protocol.",
+      "fr": "Une nouvelle douleur thoracique est considérée comme d'origine cardiaque jusqu'à preuve du contraire. On garde la personne au repos, on reste auprès d'elle, on vérifie les signes vitaux et la SpO2, on fait appel immédiatement à l'aide et on obtient un ECG et d'autres examens (comme la troponine) selon l'ordonnance ou le protocole."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills (OpenStax), 24.3 Nursing Assessment (Cardiovascular and Peripheral Vascular System)",
+        "publisher": "OpenStax, via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Clinical_Nursing_Skills_(OpenStax)/24%3A_Assessment_of_the_Cardiovascular_and_Peripheral_Vascular_System/24.03%3A_Nursing_Assessment",
+        "section": "Diagnostic testing",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills (OpenStax), 18.2 Cardiovascular System",
+        "publisher": "OpenStax, via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Clinical_Nursing_Skills_(OpenStax)/18%3A_Oxygenation_and_Perfusion/18.02%3A_Cardiovascular_System",
+        "section": "Electrical conduction; ECG",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm RPN authority to obtain a 12-lead ECG under agency medical directive."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-062",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "Shortly after returning from surgery under general anesthesia, Liliane, 54, is drowsy and begins to vomit while lying on her back. Which action should the RPN take first?",
+      "fr": "Peu après son retour d'une chirurgie sous anesthésie générale, Liliane, 54 ans, est somnolente et commence à vomir alors qu'elle est couchée sur le dos. Quelle action l'IAA doit-elle poser en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Turn her onto her side and suction the mouth as needed",
+          "fr": "La tourner sur le côté et aspirer les sécrétions buccales au besoin"
+        },
+        "rationale": {
+          "en": "Correct. A drowsy client who vomits while supine is at high risk of aspiration; side-lying lets vomit drain and protects the airway.",
+          "fr": "Bonne réponse. Une cliente somnolente qui vomit en décubitus dorsal court un risque élevé d'aspiration; la position latérale permet au vomi de s'écouler et protège les voies respiratoires."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the prescribed antiemetic, then reposition her",
+          "fr": "Administrer l'antiémétique prescrit, puis la repositionner"
+        },
+        "rationale": {
+          "en": "Incorrect. An antiemetic is useful later, but the airway must be protected first.",
+          "fr": "Incorrect. Un antiémétique est utile ensuite, mais il faut d'abord protéger les voies respiratoires."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Offer sips of water to rinse her mouth",
+          "fr": "Lui offrir de petites gorgées d'eau pour se rincer la bouche"
+        },
+        "rationale": {
+          "en": "Incorrect. Fluids by mouth in a drowsy client increase aspiration risk.",
+          "fr": "Incorrect. Des liquides par la bouche chez une personne somnolente augmentent le risque d'aspiration."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Lower the head of the bed flat and check her vital signs",
+          "fr": "Abaisser la tête du lit à plat et vérifier ses signes vitaux"
+        },
+        "rationale": {
+          "en": "Incorrect. Lying flat on the back increases the risk of aspirating vomit.",
+          "fr": "Incorrect. Être couchée à plat sur le dos augmente le risque d'aspirer le vomi."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Postoperative nausea and vomiting is common, and drowsiness after anesthesia blunts protective airway reflexes, so vomiting can lead to aspiration pneumonia. Protect the airway first (side-lying, suction ready), then treat nausea as ordered and monitor respiratory status.",
+      "fr": "Les nausées et vomissements postopératoires sont fréquents, et la somnolence après l'anesthésie atténue les réflexes de protection des voies respiratoires; le vomissement peut donc mener à une pneumonie d'aspiration. On protège d'abord les voies respiratoires (position latérale, aspiration prête), puis on traite les nausées selon l'ordonnance et on surveille l'état respiratoire."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing, 31.4 Postoperative Phase",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/31-4-postoperative-phase",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-063",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ingrid, 63, is receiving chemotherapy. Her white blood cell count is 1.1 × 10⁹/L. Which actions should the RPN include in her care? Select all that apply.",
+      "fr": "Ingrid, 63 ans, reçoit une chimiothérapie. Sa numération leucocytaire est de 1,1 × 10⁹/L. Quelles actions l'IAA doit-elle inclure dans ses soins? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ensure strict hand hygiene by everyone entering the room",
+          "fr": "Veiller à une hygiène des mains rigoureuse de la part de toute personne qui entre dans la chambre"
+        },
+        "rationale": {
+          "en": "Correct. Hand hygiene is the most effective way to prevent infection in a client with low white cells.",
+          "fr": "Bonne réponse. L'hygiène des mains est le moyen le plus efficace de prévenir l'infection chez une personne dont les leucocytes sont bas."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Monitor her temperature and report any fever promptly",
+          "fr": "Surveiller sa température et signaler rapidement toute fièvre"
+        },
+        "rationale": {
+          "en": "Correct. Fever may be the only sign of serious infection in a client with very low white cells and needs urgent attention.",
+          "fr": "Bonne réponse. La fièvre peut être le seul signe d'une infection grave chez une personne dont les leucocytes sont très bas et exige une attention urgente."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask visitors with colds or other infections not to visit",
+          "fr": "Demander aux visiteurs qui ont un rhume ou une autre infection de ne pas venir"
+        },
+        "rationale": {
+          "en": "Correct. Limiting exposure to infectious people reduces her risk.",
+          "fr": "Bonne réponse. Limiter l'exposition aux personnes contagieuses réduit son risque."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Take her temperature rectally to detect fever earlier",
+          "fr": "Prendre sa température par voie rectale pour détecter la fièvre plus tôt"
+        },
+        "rationale": {
+          "en": "Incorrect. Rectal temperatures can injure the mucosa and introduce bacteria; another route is used.",
+          "fr": "Incorrect. La température rectale peut blesser la muqueuse et introduire des bactéries; on utilise une autre voie."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Watch for subtle signs of infection, since redness and pus may be absent",
+          "fr": "Surveiller les signes subtils d'infection, car la rougeur et le pus peuvent être absents"
+        },
+        "rationale": {
+          "en": "Correct. With few white cells, the usual signs of inflammation may not appear.",
+          "fr": "Bonne réponse. Lorsque les leucocytes sont peu nombreux, les signes habituels d'inflammation peuvent ne pas apparaître."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Wait until her temperature reaches 39.5 °C before reporting",
+          "fr": "Attendre que sa température atteigne 39,5 °C avant de la signaler"
+        },
+        "rationale": {
+          "en": "Incorrect. Any fever in a client with very low white cells is reported promptly; delay can be life-threatening.",
+          "fr": "Incorrect. Toute fièvre chez une personne dont les leucocytes sont très bas est signalée rapidement; un délai peut mettre sa vie en danger."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "A typical adult white blood cell count is about 3.5 to 10.5 × 10⁹/L. A very low count, common after chemotherapy, greatly increases infection risk and blunts the usual signs of infection. Use strict hand hygiene, limit exposure to illness, avoid rectal routes and report fever immediately. Reference ranges vary between laboratories and facilities, so always interpret results against the range printed on the client's own lab report.",
+      "fr": "La numération leucocytaire habituelle chez l'adulte est d'environ 3,5 à 10,5 × 10⁹/L. Une numération très basse, fréquente après une chimiothérapie, augmente beaucoup le risque d'infection et atténue les signes habituels d'infection. On applique une hygiène des mains rigoureuse, on limite l'exposition aux maladies, on évite la voie rectale et on signale immédiatement la fièvre. Les valeurs de référence varient d'un laboratoire et d'un établissement à l'autre; il faut toujours interpréter les résultats selon les valeurs indiquées dans le rapport de laboratoire de la personne."
+    },
+    "references": [
+      {
+        "title": "Normal lab values",
+        "publisher": "Medical Council of Canada",
+        "url": "https://mcc.ca/examinations-assessments/resources-to-help-with-exam-prep/normal-lab-values/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Complete Blood Count (CBC)",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/complete-blood-count-cbc",
+        "section": "Results",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: neutropenic precautions and febrile neutropenia reporting thresholds are standard oncology practice; confirm with a Canadian oncology nursing source."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-064",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "Florence, 79, who is on continuous oxygen by nasal cannula, is going by wheelchair to the imaging department. What should the RPN check before she leaves the unit?",
+      "fr": "Florence, 79 ans, qui reçoit de l'oxygène en continu par lunette nasale, se rend en fauteuil roulant au service d'imagerie. Que doit vérifier l'IAA avant qu'elle quitte l'unité?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "That her oxygen has been turned off to save the cylinder",
+          "fr": "Que son oxygène a été fermé pour économiser la bouteille"
+        },
+        "rationale": {
+          "en": "Incorrect. Prescribed continuous oxygen should not be stopped during transport.",
+          "fr": "Incorrect. L'oxygène continu prescrit ne doit pas être interrompu pendant le transport."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "That the cylinder is lying flat on her lap",
+          "fr": "Que la bouteille est posée à plat sur ses genoux"
+        },
+        "rationale": {
+          "en": "Incorrect. Cylinders must be secured in a holder, not placed loose on the client.",
+          "fr": "Incorrect. Les bouteilles doivent être fixées dans un support, et non posées librement sur la personne."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "That the portable oxygen cylinder has enough oxygen for the trip and the expected wait",
+          "fr": "Que la bouteille d'oxygène portative contient assez d'oxygène pour le trajet et l'attente prévue"
+        },
+        "rationale": {
+          "en": "Correct. Portable tank levels must be checked before transport so the client does not run out of oxygen.",
+          "fr": "Bonne réponse. Il faut vérifier le niveau de la bouteille portative avant le transport pour que la cliente ne manque pas d'oxygène."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "That the flow rate is doubled in case the trip takes longer",
+          "fr": "Que le débit est doublé au cas où le trajet serait plus long"
+        },
+        "rationale": {
+          "en": "Incorrect. The flow rate must remain as prescribed.",
+          "fr": "Incorrect. Le débit doit demeurer tel que prescrit."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Oxygen safety includes transport: check the level of portable cylinders before the client leaves, secure the cylinder in a holder, keep the prescribed flow rate, and make sure staff in the receiving department know the client needs oxygen.",
+      "fr": "La sécurité de l'oxygène comprend le transport : vérifier le niveau des bouteilles portatives avant le départ, fixer la bouteille dans un support, maintenir le débit prescrit et s'assurer que le personnel du service d'accueil sait que la personne a besoin d'oxygène."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills (Open RN), 11.3 Oxygenation Equipment",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/11%3A_Oxygen_Therapy/11.03%3A_Oxygenation_Equipment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-065",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "The RPN collects blood and urine specimens from Abdi, 45. Which actions support safe specimen handling? Select all that apply.",
+      "fr": "L'IAA prélève des échantillons de sang et d'urine chez Abdi, 45 ans. Quelles actions favorisent une manipulation sécuritaire des échantillons? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Confirm the client's identity with two identifiers before collecting",
+          "fr": "Confirmer l'identité du client avec deux identificateurs avant le prélèvement"
+        },
+        "rationale": {
+          "en": "Correct. Two identifiers prevent collecting from the wrong client.",
+          "fr": "Bonne réponse. Deux identificateurs évitent de faire le prélèvement chez la mauvaise personne."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Pre-label all tubes at the nursing station before going to the room",
+          "fr": "Étiqueter à l'avance tous les tubes au poste infirmier avant d'aller à la chambre"
+        },
+        "rationale": {
+          "en": "Incorrect. Pre-labelling increases the risk of mislabelled specimens.",
+          "fr": "Incorrect. L'étiquetage à l'avance augmente le risque d'erreurs d'étiquetage."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Label the specimens at the bedside in the client's presence",
+          "fr": "Étiqueter les échantillons au chevet, en présence du client"
+        },
+        "rationale": {
+          "en": "Correct. Labelling at the point of collection prevents mix-ups.",
+          "fr": "Bonne réponse. L'étiquetage au point de prélèvement évite les confusions."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Check that the requisition matches the tests ordered and the client",
+          "fr": "Vérifier que la réquisition correspond aux analyses prescrites et au client"
+        },
+        "rationale": {
+          "en": "Correct. Matching the requisition, order and client avoids missed or wrong tests.",
+          "fr": "Bonne réponse. Faire concorder la réquisition, l'ordonnance et la personne évite les analyses manquées ou erronées."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Leave unlabelled specimens at the station to label after the shift",
+          "fr": "Laisser les échantillons non étiquetés au poste pour les étiqueter après le quart"
+        },
+        "rationale": {
+          "en": "Incorrect. Unlabelled specimens can be confused and are usually rejected by the laboratory.",
+          "fr": "Incorrect. Les échantillons non étiquetés peuvent être confondus et sont habituellement refusés par le laboratoire."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Send the specimens to the laboratory promptly, following storage instructions",
+          "fr": "Envoyer rapidement les échantillons au laboratoire en respectant les consignes de conservation"
+        },
+        "rationale": {
+          "en": "Correct. Delays and wrong storage can alter results, especially for cultures and some blood tests.",
+          "fr": "Bonne réponse. Les délais et une mauvaise conservation peuvent fausser les résultats, surtout pour les cultures et certaines analyses sanguines."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Specimen errors lead to wrong results and wrong treatment. Identify the client with two identifiers, check the requisition against the order, use the correct container, label at the bedside in the client's presence and send promptly as the laboratory directs.",
+      "fr": "Les erreurs d'échantillon entraînent de mauvais résultats et de mauvais traitements. On identifie la personne avec deux identificateurs, on vérifie la réquisition par rapport à l'ordonnance, on utilise le bon contenant, on étiquette au chevet en présence de la personne et on envoie rapidement selon les directives du laboratoire."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills (OpenStax), 10.4 Blood Sampling",
+        "publisher": "OpenStax, via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Clinical_Nursing_Skills_(OpenStax)/10%3A_Specimen_Collection_and_Lab_Testing/10.04%3A_Blood_Sampling",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills (OpenStax), 10.1 Urine Specimen",
+        "publisher": "OpenStax, via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Clinical_Nursing_Skills_(OpenStax)/10%3A_Specimen_Collection_and_Lab_Testing/10.01%3A_Urine_Specimen",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Skills (Open RN), 21.5 Obtaining Urine Specimen for Culture",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/21%3A_Facilitation_of_Elimination/21.05%3A_Obtaining_Urine_Specimen_for_Culture",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: two-identifier and bedside-labelling rules are standard patient-safety practice; cited pages describe collection and prompt transport."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-066",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RPN is caring for Wilhelmina, 82, who was admitted as a stable client with a predictable course. Over the shift she develops new shortness of breath, irregular heart rate and fluctuating blood pressure, and her care needs are now complex and changing. Which action is most appropriate for the RPN?",
+      "fr": "Une IAA s'occupe de Wilhelmina, 82 ans, admise comme cliente stable dont l'évolution était prévisible. Au cours du quart, elle présente un nouvel essoufflement, une fréquence cardiaque irrégulière et une pression artérielle fluctuante, et ses besoins en soins sont maintenant complexes et changeants. Quelle action est la plus appropriée pour l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Continue providing all care independently because she was assigned the client",
+          "fr": "Continuer à fournir seule tous les soins parce que la cliente lui a été assignée"
+        },
+        "rationale": {
+          "en": "Incorrect. Continuing alone when the client's needs exceed the RPN's competence or role is unsafe.",
+          "fr": "Incorrect. Continuer seule lorsque les besoins de la personne dépassent la compétence ou le rôle de l'IAA n'est pas sécuritaire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wait until the next shift report to mention the changes",
+          "fr": "Attendre le rapport du prochain quart pour mentionner les changements"
+        },
+        "rationale": {
+          "en": "Incorrect. Changes in condition need timely communication, not delayed reporting.",
+          "fr": "Incorrect. Les changements d'état exigent une communication rapide, et non un rapport différé."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the PSW to take over the vital signs so she can focus on documentation",
+          "fr": "Demander à la PSSP de prendre les signes vitaux pour se concentrer sur la documentation"
+        },
+        "rationale": {
+          "en": "Incorrect. Assigning monitoring of an unstable client to unregulated staff is unsafe, and documentation is not the priority.",
+          "fr": "Incorrect. Confier la surveillance d'une personne instable à du personnel non réglementé n'est pas sécuritaire, et la documentation n'est pas la priorité."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Consult the RN promptly, share the assessment findings, and collaborate on who should provide ongoing care",
+          "fr": "Consulter rapidement l'IA, lui communiquer les résultats de l'évaluation et collaborer pour déterminer qui doit assurer les soins"
+        },
+        "rationale": {
+          "en": "Correct. When a client's condition becomes less stable and less predictable, the RPN consults and collaborates with the RN, which may lead to shared care or transfer of care.",
+          "fr": "Bonne réponse. Lorsque l'état d'une personne devient moins stable et moins prévisible, l'IAA consulte l'IA et collabore avec elle, ce qui peut mener à des soins partagés ou à un transfert des soins."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "RPN/LPN practice is guided by client complexity, predictability and risk of negative outcomes. When a client becomes less stable or less predictable, the RPN consults the RN or other team members early, communicates findings clearly with a structured format such as ISBARR, and collaborates on the plan, including transfer of care when needed.",
+      "fr": "La pratique de l'IAA est guidée par la complexité de l'état de la personne, la prévisibilité de son évolution et le risque de résultats négatifs. Lorsqu'une personne devient moins stable ou moins prévisible, l'IAA consulte tôt l'IA ou d'autres membres de l'équipe, communique clairement les résultats au moyen d'un format structuré comme ISBARR et collabore à l'élaboration du plan, y compris le transfert des soins au besoin."
+    },
+    "references": [
+      {
+        "title": "Nursing Fundamentals (Open RN), 2.4 Communicating with Health Care Team Members",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_(OpenRN)/02%3A_Communication/2.04%3A_Communicating_with_Health_Care_Team_Members",
+        "section": "ISBARR reports",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: verify against CNO practice standard on RN/RPN consultation and collaboration (cno.org was not reachable during drafting); add CNO/BCCNM reference."
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

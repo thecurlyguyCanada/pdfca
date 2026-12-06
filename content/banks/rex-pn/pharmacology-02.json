@@ -1,0 +1,2174 @@
+[
+  {
+    "id": "rex-pn-pharmacology-026",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client receives NPH insulin subcut at 0730. At which time is the client at greatest risk of hypoglycemia from this dose?",
+      "fr": "Une cliente reçoit de l'insuline NPH par voie sous-cutanée à 7 h 30. À quel moment risque-t-elle le plus une hypoglycémie liée à cette dose?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "0800",
+          "fr": "8 h"
+        },
+        "rationale": {
+          "en": "Incorrect. At 30 minutes, NPH has not yet begun to act (onset 2 to 4 hours).",
+          "fr": "Incorrect. Après 30 minutes, la NPH n'agit pas encore (début d'action en 2 à 4 heures)."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "0930",
+          "fr": "9 h 30"
+        },
+        "rationale": {
+          "en": "Incorrect. At 2 hours, NPH is only starting to act; the peak comes later.",
+          "fr": "Incorrect. Après 2 heures, la NPH commence à peine à agir; le pic survient plus tard."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "0300 the next morning",
+          "fr": "3 h le lendemain"
+        },
+        "rationale": {
+          "en": "Incorrect. Nearly 20 hours later, a morning NPH dose has largely worn off (duration 12 to 18 hours).",
+          "fr": "Incorrect. Près de 20 heures plus tard, l'effet d'une dose matinale de NPH est presque terminé (durée de 12 à 18 heures)."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "1530",
+          "fr": "15 h 30"
+        },
+        "rationale": {
+          "en": "Correct. At 8 hours, the dose is within the NPH peak of 4 to 12 hours, when hypoglycemia is most likely.",
+          "fr": "Bonne réponse. Après 8 heures, la dose est dans le pic de la NPH (4 à 12 heures), moment où l'hypoglycémie est la plus probable."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "NPH (intermediate-acting) insulin: onset 2 to 4 hours, peak 4 to 12 hours, duration 12 to 18 hours. Monitor closely during peak times, when the risk of hypoglycemia is highest, and make sure meals and snacks are not missed.",
+      "fr": "Insuline NPH (action intermédiaire) : début 2 à 4 heures, pic 4 à 12 heures, durée 12 à 18 heures. Surveiller de près pendant le pic, quand le risque d'hypoglycémie est le plus élevé, et s'assurer que repas et collations ne sont pas sautés."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+        "section": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-027",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "At 1100, a client with type 2 diabetes who takes insulin says they feel shaky and sweaty. The client is alert and can swallow. Capillary blood glucose is 3.4 mmol/L. Lunch arrives at 1200. What is the RPN's first action?",
+      "fr": "À 11 h, un client atteint de diabète de type 2 traité à l'insuline dit se sentir tremblant et en sueur. Il est alerte et peut avaler. La glycémie capillaire est de 3,4 mmol/L. Le dîner arrive à midi. Quelle est la première action de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give 15 g of fast-acting carbohydrate, such as 150 mL of juice, and recheck the glucose in 15 minutes",
+          "fr": "Donner 15 g de glucides à action rapide, par exemple 150 mL de jus, et revérifier la glycémie dans 15 minutes"
+        },
+        "rationale": {
+          "en": "Correct. Mild to moderate hypoglycemia in a conscious client is treated with 15 g of fast-acting carbohydrate, rechecked in 15 minutes and repeated if still below 4.0 mmol/L.",
+          "fr": "Bonne réponse. L'hypoglycémie légère à modérée chez une personne consciente se traite avec 15 g de glucides rapides, puis on revérifie dans 15 minutes et on répète si la glycémie reste sous 4,0 mmol/L."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give glucagon 1 mg IM",
+          "fr": "Administrer 1 mg de glucagon IM"
+        },
+        "rationale": {
+          "en": "Incorrect. Glucagon is for severe hypoglycemia when the client is unconscious or cannot take anything by mouth.",
+          "fr": "Incorrect. Le glucagon est réservé à l'hypoglycémie grave quand la personne est inconsciente ou ne peut rien prendre par la bouche."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give a sandwich and a glass of milk right away",
+          "fr": "Donner tout de suite un sandwich et un verre de lait"
+        },
+        "rationale": {
+          "en": "Incorrect. Protein and fat slow glucose absorption; fast-acting carbohydrate is needed first. A snack with protein follows only if the meal is more than an hour away.",
+          "fr": "Incorrect. Les protéines et les lipides ralentissent l'absorption du glucose; il faut d'abord des glucides rapides. Une collation avec protéines ne suit que si le repas est à plus d'une heure."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Call the prescriber and wait for orders before treating",
+          "fr": "Appeler le prescripteur et attendre ses directives avant de traiter"
+        },
+        "rationale": {
+          "en": "Incorrect. Treatment should not be delayed; most agencies have a hypoglycemia protocol, and the prescriber is notified after the client is treated.",
+          "fr": "Incorrect. Il ne faut pas retarder le traitement; la plupart des établissements ont un protocole d'hypoglycémie, et le prescripteur est avisé après le traitement."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Hypoglycemia is glucose below 4.0 mmol/L. For a conscious adult: 15 g fast-acting carbohydrate (20 g if severe), recheck in 15 minutes and repeat until above 4.0 mmol/L. If the next meal is more than an hour away, give a snack with 15 g carbohydrate and protein.",
+      "fr": "L'hypoglycémie correspond à une glycémie inférieure à 4,0 mmol/L. Chez l'adulte conscient : 15 g de glucides rapides (20 g si grave), revérifier dans 15 minutes et répéter jusqu'à plus de 4,0 mmol/L. Si le prochain repas est à plus d'une heure, donner une collation de 15 g de glucides avec une protéine."
+    },
+    "references": [
+      {
+        "title": "Diabetes Canada Clinical Practice Guidelines",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-14",
+        "section": "Chapter 14: Hypoglycemia",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+        "section": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-028",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN is preparing a client's scheduled subcut insulin dose from a vial. Which actions are appropriate? Select all that apply.",
+      "fr": "Une IAA prépare la dose d'insuline sous-cutanée prévue d'une cliente à partir d'un flacon. Quelles actions sont appropriées? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Check the capillary blood glucose before giving the insulin, per agency policy",
+          "fr": "Vérifier la glycémie capillaire avant de donner l'insuline, selon la politique de l'établissement"
+        },
+        "rationale": {
+          "en": "Correct. The glucose result is assessed before insulin is given.",
+          "fr": "Bonne réponse. On évalue la glycémie avant d'administrer l'insuline."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Have a second nurse verify the insulin type and dose, as required by agency policy",
+          "fr": "Faire vérifier le type et la dose d'insuline par une deuxième infirmière, selon la politique de l'établissement"
+        },
+        "rationale": {
+          "en": "Correct. Insulin is a high-alert medication, and many agencies require a second-nurse check of type and dose.",
+          "fr": "Bonne réponse. L'insuline est un médicament de niveau d'alerte élevé, et bien des établissements exigent une vérification du type et de la dose par une deuxième infirmière."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Rotate injection sites within the same anatomical area",
+          "fr": "Alterner les points d'injection dans une même région anatomique"
+        },
+        "rationale": {
+          "en": "Correct. Rotating within one area keeps absorption consistent and prevents lipohypertrophy.",
+          "fr": "Bonne réponse. Alterner dans une même région maintient une absorption constante et prévient la lipohypertrophie."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Use a vial that looks frosted or clumped if it is not expired",
+          "fr": "Utiliser un flacon d'aspect givré ou grumeleux s'il n'est pas périmé"
+        },
+        "rationale": {
+          "en": "Incorrect. Frosted, clumped or discoloured insulin is returned to pharmacy, whatever the expiry date.",
+          "fr": "Incorrect. Une insuline givrée, grumeleuse ou décolorée est retournée à la pharmacie, peu importe la date de péremption."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Use a 3 mL syringe if no insulin syringe is available",
+          "fr": "Utiliser une seringue de 3 mL s'il n'y a pas de seringue à insuline"
+        },
+        "rationale": {
+          "en": "Incorrect. Insulin is measured in units and must be drawn up in an insulin syringe to avoid dose errors.",
+          "fr": "Incorrect. L'insuline se mesure en unités et doit être prélevée avec une seringue à insuline pour éviter les erreurs de dose."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Inject the insulin IM so that it acts faster",
+          "fr": "Injecter l'insuline par voie IM pour qu'elle agisse plus vite"
+        },
+        "rationale": {
+          "en": "Incorrect. Subcut insulin must be given into subcutaneous tissue; an IM injection changes absorption unpredictably.",
+          "fr": "Incorrect. L'insuline sous-cutanée doit être injectée dans le tissu sous-cutané; une injection IM modifie l'absorption de façon imprévisible."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Safe insulin administration: check glucose first, use an insulin syringe, follow agency policy for second-nurse verification, inspect the vial, inject into subcutaneous tissue and rotate sites within one area.",
+      "fr": "Administration sécuritaire de l'insuline : vérifier d'abord la glycémie, utiliser une seringue à insuline, suivre la politique de vérification par une deuxième infirmière, inspecter le flacon, injecter dans le tissu sous-cutané et alterner les sites dans une même région."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/12-5-administering-subcutaneous-injections",
+        "section": "12.5 Administering Subcutaneous Injections",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Canadian High-Alert Medication List (ISMP Canada Safety Bulletin, Volume 24, Issue 1, February 2024)",
+        "publisher": "Institute for Safe Medication Practices Canada",
+        "url": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2024-i1-High-Alert-Medications.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-029",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client weighing 80 kg has an order for insulin glargine 0.2 units/kg subcut at bedtime. How many units should the RPN give? Round to the nearest whole unit if needed.",
+      "fr": "Un client de 80 kg a une ordonnance d'insuline glargine 0,2 unité/kg par voie sous-cutanée au coucher. Combien d'unités l'IAA doit-elle administrer? Arrondir à l'unité entière près au besoin."
+    },
+    "answer": {
+      "value": 16,
+      "tolerance": 0,
+      "unit": "units"
+    },
+    "rationale": {
+      "en": "80 kg × 0.2 units/kg = 16 units. Glargine is a long-acting basal insulin with no pronounced peak, lasting up to 24 hours; it is not mixed with other insulins.",
+      "fr": "80 kg × 0,2 unité/kg = 16 unités. La glargine est une insuline basale à action prolongée, sans pic marqué, qui dure jusqu'à 24 heures; elle ne se mélange pas avec d'autres insulines."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+        "section": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing",
+        "section": "11.2 Dosing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-030",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client's glucose readings have become unpredictable even though the client takes insulin as prescribed. The RPN notes a firm, raised, rubbery area on the abdomen where the client says they always inject 'because it hurts less there'. What is the RPN's best action?",
+      "fr": "Les glycémies d'une cliente sont devenues imprévisibles même si elle prend son insuline comme prescrit. L'IAA remarque, sur l'abdomen, une zone ferme, surélevée et caoutchouteuse où la cliente dit toujours s'injecter « parce que ça fait moins mal ». Quelle est la meilleure action de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Teach the client to massage the area after each injection",
+          "fr": "Enseigner à la cliente à masser la zone après chaque injection"
+        },
+        "rationale": {
+          "en": "Incorrect. Massage does not correct lipohypertrophy and can change absorption further.",
+          "fr": "Incorrect. Le massage ne corrige pas la lipohypertrophie et peut modifier encore l'absorption."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Suggest the client switch to IM injections to avoid the fatty tissue",
+          "fr": "Suggérer à la cliente de passer aux injections IM pour éviter le tissu adipeux"
+        },
+        "rationale": {
+          "en": "Incorrect. Insulin is given subcutaneously; IM injection is unpredictable and unsafe.",
+          "fr": "Incorrect. L'insuline se donne par voie sous-cutanée; l'injection IM est imprévisible et non sécuritaire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Teach the client to avoid that area and rotate sites, and report the findings to the health care team",
+          "fr": "Enseigner à la cliente à éviter cette zone et à alterner les sites, et signaler les constatations à l'équipe soignante"
+        },
+        "rationale": {
+          "en": "Correct. Injecting repeatedly into one spot causes lipohypertrophy, which absorbs insulin erratically; site rotation and team follow-up are needed.",
+          "fr": "Bonne réponse. Les injections répétées au même endroit causent une lipohypertrophie qui absorbe l'insuline de façon irrégulière; il faut alterner les sites et assurer un suivi par l'équipe."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Advise the client to increase each dose to make up for poor absorption",
+          "fr": "Conseiller à la cliente d'augmenter chaque dose pour compenser la mauvaise absorption"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse does not change doses, and moving to healthy tissue with a higher dose could cause severe hypoglycemia.",
+          "fr": "Incorrect. L'infirmière ne modifie pas les doses, et une dose plus élevée injectée ensuite en tissu sain pourrait causer une hypoglycémie grave."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Rotating insulin injection sites prevents lipohypertrophy and lipoatrophy. Injecting into hypertrophied tissue causes erratic absorption and unpredictable glucose; teach rotation and report so the team can review the dose when the client changes sites.",
+      "fr": "L'alternance des points d'injection prévient la lipohypertrophie et la lipoatrophie. Une injection dans un tissu hypertrophié cause une absorption irrégulière et des glycémies imprévisibles; enseigner l'alternance et signaler pour que l'équipe réévalue la dose lors du changement de site."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+        "section": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/12-5-administering-subcutaneous-injections",
+        "section": "12.5 Administering Subcutaneous Injections",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-031",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client starting warfarin asks the RPN whether they must stop eating spinach and broccoli. Which response is most accurate?",
+      "fr": "Une cliente qui commence la warfarine demande à l'IAA si elle doit cesser de manger des épinards et du brocoli. Quelle réponse est la plus juste?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "'Yes, avoid all green leafy vegetables while you take warfarin.'",
+          "fr": "« Oui, évitez tous les légumes verts feuillus pendant que vous prenez de la warfarine. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Vitamin K foods do not need to be avoided; avoiding them can also make the INR unstable when they are eaten again.",
+          "fr": "Incorrect. Il n'est pas nécessaire d'éviter les aliments riches en vitamine K; les éviter peut aussi rendre le RIN instable quand on en remange."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "'You can eat them, but keep the amount of vitamin K-rich foods about the same from day to day.'",
+          "fr": "« Vous pouvez en manger, mais gardez une quantité semblable d'aliments riches en vitamine K d'un jour à l'autre. »"
+        },
+        "rationale": {
+          "en": "Correct. Consistent vitamin K intake keeps the INR stable; large swings interfere with dosing.",
+          "fr": "Bonne réponse. Un apport constant en vitamine K garde le RIN stable; les grandes variations nuisent à l'ajustement de la dose."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "'Eat extra greens on days when you think your blood is too thin.'",
+          "fr": "« Mangez plus de légumes verts les jours où vous pensez que votre sang est trop clair. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Clients should not self-adjust their anticoagulation with food; INR changes are managed by the prescriber.",
+          "fr": "Incorrect. La personne ne doit pas ajuster elle-même son anticoagulation avec l'alimentation; c'est le prescripteur qui gère les variations du RIN."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "'Take a vitamin K supplement every day to protect yourself from bleeding.'",
+          "fr": "« Prenez un supplément de vitamine K tous les jours pour vous protéger des saignements. »"
+        },
+        "rationale": {
+          "en": "Incorrect. High supplemental vitamin K can block warfarin's effect; supplements need prescriber or pharmacist review.",
+          "fr": "Incorrect. Une forte dose de vitamine K en supplément peut bloquer l'effet de la warfarine; tout supplément doit être revu par le prescripteur ou le pharmacien."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Warfarin blocks vitamin K-dependent clotting factors. No foods are forbidden, but vitamin K intake should stay consistent; very high intake from supplements or nutrition drinks can reduce warfarin's effect.",
+      "fr": "La warfarine bloque les facteurs de coagulation dépendants de la vitamine K. Aucun aliment n'est interdit, mais l'apport en vitamine K doit rester constant; un apport très élevé par suppléments ou boissons nutritives peut réduire l'effet de la warfarine."
+    },
+    "references": [
+      {
+        "title": "BC Guidelines: Warfarin",
+        "publisher": "Government of British Columbia",
+        "url": "https://www2.gov.bc.ca/gov/content/health/practitioner-professional-resources/bc-guidelines/warfarin",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-032",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A long-term care resident takes warfarin with a target INR of 2.0 to 3.0. Today's INR is 6.2. The resident has no visible bleeding. The evening dose is due at 1700. What should the RPN do?",
+      "fr": "Un résident d'un foyer de soins de longue durée prend de la warfarine avec un RIN cible de 2,0 à 3,0. Le RIN d'aujourd'hui est de 6,2. Le résident ne présente aucun saignement visible. La dose du soir est prévue à 17 h. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the dose as scheduled and recheck the INR in one week",
+          "fr": "Donner la dose comme prévu et revérifier le RIN dans une semaine"
+        },
+        "rationale": {
+          "en": "Incorrect. An INR this high greatly increases bleeding risk; giving the dose without consulting the prescriber is unsafe.",
+          "fr": "Incorrect. Un RIN aussi élevé augmente beaucoup le risque de saignement; donner la dose sans consulter le prescripteur est dangereux."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give half the usual dose tonight",
+          "fr": "Donner la moitié de la dose habituelle ce soir"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the dose without an order is outside the nurse's authority.",
+          "fr": "Incorrect. Modifier la dose sans ordonnance dépasse l'autorité de l'infirmière."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give oral vitamin K from the ward stock",
+          "fr": "Donner de la vitamine K orale prise dans les réserves de l'unité"
+        },
+        "rationale": {
+          "en": "Incorrect. Vitamin K requires an order; the prescriber decides whether and how much to give.",
+          "fr": "Incorrect. La vitamine K exige une ordonnance; c'est le prescripteur qui décide s'il faut en donner et en quelle quantité."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hold the dose, assess for signs of bleeding and notify the prescriber promptly",
+          "fr": "Retenir la dose, rechercher des signes de saignement et aviser rapidement le prescripteur"
+        },
+        "rationale": {
+          "en": "Correct. A markedly high INR calls for withholding the dose, a bleeding assessment and prompt reporting so the prescriber can decide on management.",
+          "fr": "Bonne réponse. Un RIN nettement élevé exige de retenir la dose, d'évaluer les signes de saignement et d'aviser rapidement le prescripteur pour qu'il décide de la conduite à tenir."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "A supratherapeutic INR raises bleeding risk. Withhold the dose, assess for bleeding (gums, urine, stool, bruising, neurological change) and report promptly; the prescriber may adjust the dose or order oral vitamin K.",
+      "fr": "Un RIN supérieur à la cible augmente le risque de saignement. Retenir la dose, rechercher un saignement (gencives, urine, selles, ecchymoses, changement neurologique) et aviser rapidement; le prescripteur peut ajuster la dose ou prescrire de la vitamine K orale."
+    },
+    "references": [
+      {
+        "title": "BC Guidelines: Warfarin",
+        "publisher": "Government of British Columbia",
+        "url": "https://www2.gov.bc.ca/gov/content/health/practitioner-professional-resources/bc-guidelines/warfarin",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Medication",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41007_medication.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Agency warfarin protocols differ; confirm that holding the dose pending prescriber direction at INR > 5 without bleeding matches typical Canadian RPN practice."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-033",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN is reinforcing discharge teaching for a client going home on warfarin. Which statements by the client show correct understanding? Select all that apply.",
+      "fr": "Une IAA renforce l'enseignement au congé d'un client qui rentre à la maison sous warfarine. Quels énoncés du client montrent une bonne compréhension? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "'I will report black, tarry stools or blood in my urine right away.'",
+          "fr": "« Je signalerai tout de suite des selles noires et goudronneuses ou du sang dans mes urines. »"
+        },
+        "rationale": {
+          "en": "Correct. These are signs of gastrointestinal or genitourinary bleeding, the most common sites of major bleeding.",
+          "fr": "Bonne réponse. Ce sont des signes de saignement digestif ou génito-urinaire, les sites les plus fréquents d'hémorragie majeure."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "'I will check with my pharmacist before I start any new medicine or natural health product.'",
+          "fr": "« Je vérifierai auprès de mon pharmacien avant de commencer tout nouveau médicament ou produit de santé naturel. »"
+        },
+        "rationale": {
+          "en": "Correct. Warfarin has many drug and natural product interactions that can change the INR or bleeding risk.",
+          "fr": "Bonne réponse. La warfarine interagit avec de nombreux médicaments et produits naturels qui peuvent modifier le RIN ou le risque de saignement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "'I will keep all my INR blood test appointments.'",
+          "fr": "« Je me présenterai à tous mes rendez-vous de prise de sang pour le RIN. »"
+        },
+        "rationale": {
+          "en": "Correct. Warfarin doses are adjusted according to regular INR results.",
+          "fr": "Bonne réponse. La dose de warfarine s'ajuste selon les résultats réguliers du RIN."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "'I can take ibuprofen for my headaches.'",
+          "fr": "« Je peux prendre de l'ibuprofène pour mes maux de tête. »"
+        },
+        "rationale": {
+          "en": "Incorrect. NSAIDs increase bleeding risk with warfarin and should be avoided unless the prescriber approves.",
+          "fr": "Incorrect. Les AINS augmentent le risque de saignement avec la warfarine et doivent être évités sauf avis du prescripteur."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "'If I miss a dose, I will double the next one.'",
+          "fr": "« Si j'oublie une dose, je doublerai la suivante. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Doubling a dose can cause a dangerous rise in INR; missed doses are managed as directed by the prescriber or pharmacist.",
+          "fr": "Incorrect. Doubler une dose peut faire monter dangereusement le RIN; une dose oubliée se gère selon les directives du prescripteur ou du pharmacien."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "'If my gums bleed when I brush, I will stop the warfarin until it settles.'",
+          "fr": "« Si mes gencives saignent au brossage, j'arrêterai la warfarine jusqu'à ce que ça passe. »"
+        },
+        "rationale": {
+          "en": "Incorrect. The client should report bleeding, not stop the anticoagulant on their own, which raises clot risk.",
+          "fr": "Incorrect. Le client doit signaler le saignement et non cesser lui-même l'anticoagulant, ce qui augmente le risque de caillot."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Warfarin teaching: routine INR testing, consistent vitamin K intake, checking all new medications and natural health products, avoiding NSAIDs unless approved, and reporting signs of bleeding or clotting promptly.",
+      "fr": "Enseignement sur la warfarine : RIN réguliers, apport constant en vitamine K, vérification de tout nouveau médicament ou produit de santé naturel, éviter les AINS sauf avis contraire, et signaler rapidement tout signe de saignement ou de thrombose."
+    },
+    "references": [
+      {
+        "title": "BC Guidelines: Warfarin",
+        "publisher": "Government of British Columbia",
+        "url": "https://www2.gov.bc.ca/gov/content/health/practitioner-professional-resources/bc-guidelines/warfarin",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-034",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client receiving heparin develops signs of excessive anticoagulation. Which reversal agent should the RPN anticipate the prescriber ordering?",
+      "fr": "Un client qui reçoit de l'héparine présente des signes d'anticoagulation excessive. Quel antidote l'IAA doit-elle s'attendre à voir prescrit?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Protamine sulfate",
+          "fr": "Sulfate de protamine"
+        },
+        "rationale": {
+          "en": "Correct. Protamine neutralizes heparin; it is given by slow IV push to avoid hypotension.",
+          "fr": "Bonne réponse. La protamine neutralise l'héparine; elle s'administre en IV direct lent pour éviter l'hypotension."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Vitamin K (phytonadione)",
+          "fr": "Vitamine K (phytonadione)"
+        },
+        "rationale": {
+          "en": "Incorrect. Vitamin K reverses warfarin, not heparin.",
+          "fr": "Incorrect. La vitamine K renverse la warfarine, pas l'héparine."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Naloxone",
+          "fr": "Naloxone"
+        },
+        "rationale": {
+          "en": "Incorrect. Naloxone reverses opioids.",
+          "fr": "Incorrect. La naloxone renverse les opioïdes."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Idarucizumab",
+          "fr": "Idarucizumab"
+        },
+        "rationale": {
+          "en": "Incorrect. Idarucizumab reverses dabigatran.",
+          "fr": "Incorrect. L'idarucizumab renverse le dabigatran."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Know the reversal agents: protamine for heparin, vitamin K for warfarin, idarucizumab for dabigatran, andexanet alfa (or prothrombin complex concentrate) for factor Xa inhibitors such as apixaban and rivaroxaban.",
+      "fr": "Connaître les antidotes : protamine pour l'héparine, vitamine K pour la warfarine, idarucizumab pour le dabigatran, andexanet alfa (ou concentré de complexe prothrombique) pour les inhibiteurs du facteur Xa comme l'apixaban et le rivaroxaban."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-035",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client has received heparin 5000 units subcut q12h for 7 days. The platelet count has fallen from 210 × 10⁹/L at admission to 90 × 10⁹/L, and the client's left calf is newly swollen and painful. The next dose is due now. What is the RPN's priority action?",
+      "fr": "Une cliente reçoit de l'héparine 5000 unités par voie sous-cutanée q12h depuis 7 jours. Ses plaquettes sont passées de 210 × 10⁹/L à l'admission à 90 × 10⁹/L, et son mollet gauche est nouvellement enflé et douloureux. La prochaine dose est due maintenant. Quelle est l'action prioritaire de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the dose as scheduled, since heparin prevents clots",
+          "fr": "Donner la dose comme prévu, puisque l'héparine prévient les caillots"
+        },
+        "rationale": {
+          "en": "Incorrect. Continuing heparin when heparin-induced thrombocytopenia is suspected can worsen thrombosis.",
+          "fr": "Incorrect. Poursuivre l'héparine en cas de thrombocytopénie induite par l'héparine soupçonnée peut aggraver la thrombose."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the dose in the thigh instead of the abdomen",
+          "fr": "Donner la dose dans la cuisse plutôt que dans l'abdomen"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the site does not address a suspected immune reaction to heparin.",
+          "fr": "Incorrect. Changer de site ne règle pas une réaction immunitaire soupçonnée à l'héparine."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Withhold the dose and report the falling platelets and calf findings to the prescriber immediately",
+          "fr": "Retenir la dose et signaler immédiatement au prescripteur la baisse des plaquettes et les signes au mollet"
+        },
+        "rationale": {
+          "en": "Correct. A drop in platelets of about 50% after 5 or more days of heparin, with new thrombosis, suggests heparin-induced thrombocytopenia; heparin is stopped and a non-heparin anticoagulant considered.",
+          "fr": "Bonne réponse. Une baisse d'environ 50 % des plaquettes après 5 jours ou plus d'héparine, avec une nouvelle thrombose, évoque une thrombocytopénie induite par l'héparine; on cesse l'héparine et on envisage un anticoagulant non héparinique."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give acetylsalicylic acid to prevent further clotting",
+          "fr": "Donner de l'acide acétylsalicylique pour prévenir d'autres caillots"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving another antithrombotic without an order is outside scope and adds bleeding risk.",
+          "fr": "Incorrect. Donner un autre antithrombotique sans ordonnance dépasse le champ d'exercice et ajoute un risque de saignement."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Heparin-induced thrombocytopenia is rare but serious: platelets fall and paradoxical clots can form. When it is suspected, stop heparin (hold the dose), notify the prescriber immediately and expect a switch to a non-heparin anticoagulant.",
+      "fr": "La thrombocytopénie induite par l'héparine est rare mais grave : les plaquettes chutent et des caillots paradoxaux peuvent se former. Si on la soupçonne, il faut cesser l'héparine (retenir la dose), aviser immédiatement le prescripteur et prévoir le passage à un anticoagulant non héparinique."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Confirm the platelet-drop and timing criteria for suspected HIT against a current Canadian source (e.g., Thrombosis Canada)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-036",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN is reviewing direct oral anticoagulants (DOACs) such as apixaban, rivaroxaban and dabigatran with a client. Which statements are accurate? Select all that apply.",
+      "fr": "Une IAA passe en revue les anticoagulants oraux directs (AOD) comme l'apixaban, le rivaroxaban et le dabigatran avec une cliente. Quels énoncés sont exacts? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Routine INR monitoring is not needed",
+          "fr": "Un suivi régulier du RIN n'est pas nécessaire"
+        },
+        "rationale": {
+          "en": "Correct. DOACs have standardized dosing without routine INR monitoring.",
+          "fr": "Bonne réponse. Les AOD ont une posologie standardisée sans suivi régulier du RIN."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Dabigatran capsules must be swallowed whole, not opened",
+          "fr": "Les capsules de dabigatran doivent être avalées entières, sans être ouvertes"
+        },
+        "rationale": {
+          "en": "Correct. Opening the capsule increases absorption and bleeding risk.",
+          "fr": "Bonne réponse. Ouvrir la capsule augmente l'absorption et le risque de saignement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Stopping the medication early without direction increases the risk of clots and stroke",
+          "fr": "Cesser le médicament trop tôt sans directive augmente le risque de caillots et d'AVC"
+        },
+        "rationale": {
+          "en": "Correct. DOACs carry a warning that premature discontinuation increases thrombotic risk.",
+          "fr": "Bonne réponse. Les AOD comportent une mise en garde : un arrêt prématuré augmente le risque thrombotique."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Vitamin K-rich foods must be strictly avoided",
+          "fr": "Les aliments riches en vitamine K doivent être strictement évités"
+        },
+        "rationale": {
+          "en": "Incorrect. DOACs do not act through vitamin K; this dietary point applies to warfarin consistency, not DOACs.",
+          "fr": "Incorrect. Les AOD n'agissent pas par la vitamine K; cette consigne alimentaire concerne la constance avec la warfarine, pas les AOD."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Protamine sulfate reverses apixaban",
+          "fr": "Le sulfate de protamine renverse l'apixaban"
+        },
+        "rationale": {
+          "en": "Incorrect. Protamine reverses heparin; andexanet alfa or prothrombin complex concentrate is used for factor Xa inhibitors.",
+          "fr": "Incorrect. La protamine renverse l'héparine; l'andexanet alfa ou un concentré de complexe prothrombique sert pour les inhibiteurs du facteur Xa."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "The dose is adjusted every day according to the INR",
+          "fr": "La dose est ajustée chaque jour selon le RIN"
+        },
+        "rationale": {
+          "en": "Incorrect. INR-based dose adjustment applies to warfarin.",
+          "fr": "Incorrect. L'ajustement selon le RIN s'applique à la warfarine."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "DOACs (dabigatran, a direct thrombin inhibitor; apixaban, rivaroxaban and edoxaban, factor Xa inhibitors) need no routine INR monitoring and have fewer food interactions than warfarin, but adherence is critical and early discontinuation raises clot risk.",
+      "fr": "Les AOD (dabigatran, inhibiteur direct de la thrombine; apixaban, rivaroxaban et édoxaban, inhibiteurs du facteur Xa) ne demandent pas de suivi régulier du RIN et ont moins d'interactions alimentaires que la warfarine, mais l'observance est essentielle et un arrêt prématuré augmente le risque de caillot."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-037",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client is on day 1 after a knee replacement. The epidural catheter was removed this morning, and enoxaparin subcut was started this evening. Which new findings should the RPN report to the prescriber immediately? Select all that apply.",
+      "fr": "Un client en est au jour 1 après une arthroplastie du genou. Le cathéter péridural a été retiré ce matin et l'énoxaparine sous-cutanée a été commencée ce soir. Quels nouveaux signes l'IAA doit-elle signaler immédiatement au prescripteur? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Numbness or tingling in both legs",
+          "fr": "Engourdissement ou picotements dans les deux jambes"
+        },
+        "rationale": {
+          "en": "Correct. New sensory changes may signal a spinal or epidural hematoma compressing the cord.",
+          "fr": "Bonne réponse. De nouveaux troubles sensitifs peuvent signaler un hématome rachidien ou péridural qui comprime la moelle."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "New weakness in the legs",
+          "fr": "Nouvelle faiblesse dans les jambes"
+        },
+        "rationale": {
+          "en": "Correct. Motor weakness is a warning sign of cord compression and needs urgent assessment.",
+          "fr": "Bonne réponse. La faiblesse motrice est un signe d'alerte de compression médullaire et exige une évaluation urgente."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "New severe back pain",
+          "fr": "Nouvelle douleur dorsale intense"
+        },
+        "rationale": {
+          "en": "Correct. Back pain at or near the epidural site can indicate a hematoma.",
+          "fr": "Bonne réponse. Une douleur au dos près du site péridural peut indiquer un hématome."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "New loss of bladder or bowel control",
+          "fr": "Nouvelle perte de contrôle vésical ou intestinal"
+        },
+        "rationale": {
+          "en": "Correct. Bladder or bowel dysfunction can signal spinal cord compression.",
+          "fr": "Bonne réponse. Une dysfonction vésicale ou intestinale peut signaler une compression médullaire."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A small bruise at the abdominal injection site",
+          "fr": "Une petite ecchymose au point d'injection abdominal"
+        },
+        "rationale": {
+          "en": "Incorrect. Minor bruising at a LMWH injection site is common and is monitored, not an emergency.",
+          "fr": "Incorrect. Une petite ecchymose au point d'injection d'une HBPM est fréquente et se surveille; ce n'est pas une urgence."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Knee incision pain rated 3 out of 10 that is controlled with analgesics",
+          "fr": "Douleur à l'incision du genou cotée à 3 sur 10 et soulagée par les analgésiques"
+        },
+        "rationale": {
+          "en": "Incorrect. Controlled incisional pain is expected after knee surgery.",
+          "fr": "Incorrect. Une douleur incisionnelle contrôlée est attendue après une chirurgie du genou."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "LMWHs and DOACs carry a warning about spinal or epidural hematoma with neuraxial anesthesia or spinal puncture, which can cause permanent paralysis. New back pain, leg numbness or weakness, or bladder or bowel dysfunction must be reported immediately.",
+      "fr": "Les HBPM et les AOD comportent une mise en garde contre l'hématome rachidien ou péridural lors d'une anesthésie neuraxiale ou d'une ponction lombaire, qui peut causer une paralysie permanente. Toute nouvelle douleur dorsale, tout engourdissement ou toute faiblesse des jambes ou dysfonction vésicale ou intestinale doit être signalé immédiatement."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Neurological warning signs listed are not itemized in the cited OpenStax section; verify against the enoxaparin Canadian product monograph."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-038",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client weighing 60 kg has an order for enoxaparin 1 mg/kg subcut q12h. Available: enoxaparin multi-dose vial 300 mg/3 mL. How many mL should the RPN give per dose? Round to the nearest hundredth if needed.",
+      "fr": "Une cliente de 60 kg a une ordonnance d'énoxaparine 1 mg/kg par voie sous-cutanée q12h. Disponible : fiole multidose d'énoxaparine à 300 mg/3 mL. Combien de mL l'IAA doit-elle administrer par dose? Arrondir au centième près au besoin."
+    },
+    "answer": {
+      "value": 0.6,
+      "tolerance": 0.001,
+      "unit": "mL"
+    },
+    "rationale": {
+      "en": "Dose: 60 kg × 1 mg/kg = 60 mg. Concentration: 300 mg ÷ 3 mL = 100 mg/mL. Volume: 60 mg ÷ 100 mg/mL = 0.6 mL. Anticoagulants are high-alert medications; follow agency policy for an independent double check.",
+      "fr": "Dose : 60 kg × 1 mg/kg = 60 mg. Concentration : 300 mg ÷ 3 mL = 100 mg/mL. Volume : 60 mg ÷ 100 mg/mL = 0,6 mL. Les anticoagulants sont des médicaments de niveau d'alerte élevé; suivre la politique de l'établissement pour la double vérification indépendante."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing",
+        "section": "11.2 Dosing",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-039",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "At 0200, an RPN finds a postoperative client who received morphine 5 mg subcut at 2300 and lorazepam at bedtime. The client is difficult to rouse, respirations are 8/min and shallow, and SpO₂ is 88%. What is the RPN's first action?",
+      "fr": "À 2 h, une IAA trouve un client opéré qui a reçu de la morphine 5 mg par voie sous-cutanée à 23 h et du lorazépam au coucher. Le client est difficile à réveiller, sa respiration est à 8/min et superficielle, et sa SpO₂ est de 88 %. Quelle est la première action de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Document the findings and reassess in 30 minutes",
+          "fr": "Documenter les constatations et réévaluer dans 30 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Opioid-induced respiratory depression is a medical emergency; waiting delays treatment.",
+          "fr": "Incorrect. La dépression respiratoire induite par les opioïdes est une urgence; attendre retarde le traitement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Try to rouse the client, support the airway and breathing, and call for help to give naloxone per protocol",
+          "fr": "Tenter de réveiller le client, soutenir les voies respiratoires et la respiration, et demander de l'aide pour administrer la naloxone selon le protocole"
+        },
+        "rationale": {
+          "en": "Correct. Stimulation and airway support come first, with urgent help and naloxone according to the agency's protocol or order.",
+          "fr": "Bonne réponse. La stimulation et le soutien des voies respiratoires passent en premier, avec de l'aide urgente et la naloxone selon le protocole ou l'ordonnance de l'établissement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Apply oxygen and let the client sleep, because the pain is controlled",
+          "fr": "Appliquer de l'oxygène et laisser dormir le client, puisque la douleur est soulagée"
+        },
+        "rationale": {
+          "en": "Incorrect. Oxygen alone does not treat hypoventilation, and allowing a sedated client to sleep can be fatal.",
+          "fr": "Incorrect. L'oxygène seul ne traite pas l'hypoventilation, et laisser dormir un client sous sédation peut être fatal."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hold the next morphine dose and notify the prescriber in the morning",
+          "fr": "Retenir la prochaine dose de morphine et aviser le prescripteur le matin"
+        },
+        "rationale": {
+          "en": "Incorrect. Holding future doses does not treat the current emergency.",
+          "fr": "Incorrect. Retenir les doses suivantes ne traite pas l'urgence actuelle."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Sedation usually comes before opioid-induced respiratory depression. Risk rises with benzodiazepines and other CNS depressants. A client who is hard to rouse with slow, shallow breathing needs immediate stimulation, airway support, help and naloxone per protocol.",
+      "fr": "La sédation précède habituellement la dépression respiratoire liée aux opioïdes. Le risque augmente avec les benzodiazépines et les autres dépresseurs du SNC. Un client difficile à réveiller qui respire lentement et superficiellement a besoin immédiatement de stimulation, de soutien respiratoire, d'aide et de naloxone selon le protocole."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists",
+        "section": "14.3 Opioid Agonists and Antagonists",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-040",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client who received naloxone for opioid-induced respiratory depression is now alert with respirations of 16/min. The client had taken a long-acting opioid. Which action is the priority now?",
+      "fr": "Une cliente qui a reçu de la naloxone pour une dépression respiratoire liée aux opioïdes est maintenant alerte, avec une respiration à 16/min. Elle avait pris un opioïde à action prolongée. Quelle action est maintenant prioritaire?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stop monitoring, because the overdose has been reversed",
+          "fr": "Cesser la surveillance puisque la surdose a été renversée"
+        },
+        "rationale": {
+          "en": "Incorrect. Naloxone can wear off before the opioid does, so sedation can return.",
+          "fr": "Incorrect. L'effet de la naloxone peut cesser avant celui de l'opioïde, et la sédation peut revenir."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give a PRN opioid now because the client reports pain",
+          "fr": "Donner maintenant un opioïde PRN parce que la cliente a de la douleur"
+        },
+        "rationale": {
+          "en": "Incorrect. An opioid given now could cause respiratory depression again; pain management must be reviewed with the prescriber.",
+          "fr": "Incorrect. Un opioïde donné maintenant pourrait causer une nouvelle dépression respiratoire; la gestion de la douleur doit être revue avec le prescripteur."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Document that the event is resolved and return to routine checks",
+          "fr": "Documenter que l'événement est résolu et revenir aux vérifications habituelles"
+        },
+        "rationale": {
+          "en": "Incorrect. The event is not resolved until the opioid's effect has ended.",
+          "fr": "Incorrect. L'événement n'est pas résolu tant que l'effet de l'opioïde n'est pas terminé."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Continue frequent monitoring of sedation level and respirations, because naloxone may wear off before the opioid",
+          "fr": "Poursuivre une surveillance fréquente du niveau de sédation et de la respiration, car la naloxone peut cesser d'agir avant l'opioïde"
+        },
+        "rationale": {
+          "en": "Correct. Naloxone's short duration means re-sedation and recurrent respiratory depression are possible, especially with long-acting opioids.",
+          "fr": "Bonne réponse. Comme la naloxone agit peu longtemps, une nouvelle sédation et une dépression respiratoire récurrente sont possibles, surtout avec les opioïdes à action prolongée."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Naloxone acts quickly but often for a shorter time than the opioid it reverses. After a response, keep monitoring sedation and respirations closely, be ready to repeat the dose, and watch for withdrawal symptoms in clients on long-term opioids.",
+      "fr": "La naloxone agit vite mais souvent moins longtemps que l'opioïde qu'elle renverse. Après une réponse, poursuivre une surveillance étroite de la sédation et de la respiration, être prêt à répéter la dose et surveiller les signes de sevrage chez les personnes qui prennent des opioïdes à long terme."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists",
+        "section": "14.3 Opioid Agonists and Antagonists",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Naloxone",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/opioids/naloxone.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-041",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A community RPN visits a client who has started regular oxycodone-acetaminophen for chronic back pain. Which points should the RPN include in teaching? Select all that apply.",
+      "fr": "Une IAA en milieu communautaire visite un client qui a commencé à prendre régulièrement de l'oxycodone-acétaminophène pour une douleur dorsale chronique. Quels points l'IAA doit-elle inclure dans l'enseignement? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Start a bowel routine with fluids, fibre and a laxative as ordered",
+          "fr": "Commencer un programme intestinal avec liquides, fibres et laxatif selon l'ordonnance"
+        },
+        "rationale": {
+          "en": "Correct. Nearly all clients on ongoing opioids develop constipation, and many need a laxative such as senna.",
+          "fr": "Bonne réponse. Presque toutes les personnes sous opioïdes de façon continue deviennent constipées, et plusieurs ont besoin d'un laxatif comme le séné."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Avoid alcohol and other sedating medications unless the prescriber approves them",
+          "fr": "Éviter l'alcool et les autres médicaments sédatifs sauf avis du prescripteur"
+        },
+        "rationale": {
+          "en": "Correct. Alcohol, benzodiazepines and other CNS depressants add to opioid sedation and respiratory depression.",
+          "fr": "Bonne réponse. L'alcool, les benzodiazépines et d'autres dépresseurs du SNC s'ajoutent à la sédation et à la dépression respiratoire des opioïdes."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Report increasing drowsiness, confusion or slurred speech",
+          "fr": "Signaler une somnolence croissante, de la confusion ou une élocution pâteuse"
+        },
+        "rationale": {
+          "en": "Correct. Sedation and slurred speech can be early signs of opioid toxicity.",
+          "fr": "Bonne réponse. La sédation et l'élocution pâteuse peuvent être des signes précoces de toxicité aux opioïdes."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Count the acetaminophen in this product toward the total daily acetaminophen intake",
+          "fr": "Compter l'acétaminophène de ce produit dans l'apport quotidien total d'acétaminophène"
+        },
+        "rationale": {
+          "en": "Correct. Combination products add to acetaminophen from other sources and can lead to liver toxicity.",
+          "fr": "Bonne réponse. Les produits combinés s'ajoutent à l'acétaminophène d'autres sources et peuvent causer une toxicité hépatique."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Constipation will go away on its own as the body gets used to the medication",
+          "fr": "La constipation disparaîtra d'elle-même quand le corps s'habituera au médicament"
+        },
+        "rationale": {
+          "en": "Incorrect. Tolerance to opioid constipation usually does not develop, so prevention continues for as long as the opioid is taken.",
+          "fr": "Incorrect. La tolérance à la constipation causée par les opioïdes ne se développe généralement pas; la prévention se poursuit tant que l'opioïde est pris."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Take an extra tablet if the pain is not relieved within an hour",
+          "fr": "Prendre un comprimé supplémentaire si la douleur n'est pas soulagée en une heure"
+        },
+        "rationale": {
+          "en": "Incorrect. Taking extra doses increases the risk of overdose and acetaminophen toxicity; unrelieved pain is reported to the prescriber.",
+          "fr": "Incorrect. Prendre des doses supplémentaires augmente le risque de surdose et de toxicité à l'acétaminophène; une douleur non soulagée doit être signalée au prescripteur."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Opioid teaching covers preventing constipation, avoiding alcohol and other CNS depressants, recognizing early sedation, taking only the prescribed dose, and tracking acetaminophen in combination products.",
+      "fr": "L'enseignement sur les opioïdes porte sur la prévention de la constipation, l'évitement de l'alcool et des autres dépresseurs du SNC, la reconnaissance d'une sédation précoce, le respect de la dose prescrite et le suivi de l'acétaminophène des produits combinés."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists",
+        "section": "14.3 Opioid Agonists and Antagonists",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-042",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "Order: hydromorphone 1.5 mg subcut q4h PRN for pain. Available: hydromorphone injection 2 mg/mL. How many mL should the RPN give? Round to the nearest hundredth if needed.",
+      "fr": "Ordonnance : hydromorphone 1,5 mg par voie sous-cutanée q4h PRN pour la douleur. Disponible : hydromorphone injectable à 2 mg/mL. Combien de mL l'IAA doit-elle administrer? Arrondir au centième près au besoin."
+    },
+    "answer": {
+      "value": 0.75,
+      "tolerance": 0.001,
+      "unit": "mL"
+    },
+    "rationale": {
+      "en": "Desired ÷ have × quantity: 1.5 mg ÷ 2 mg × 1 mL = 0.75 mL. Hydromorphone is a high-alert opioid that comes in several concentrations; confirm the concentration and follow policy for witnessed wastage of the unused portion.",
+      "fr": "Dose prescrite ÷ dose disponible × quantité : 1,5 mg ÷ 2 mg × 1 mL = 0,75 mL. L'hydromorphone est un opioïde de niveau d'alerte élevé offert en plusieurs concentrations; confirmer la concentration et suivre la politique sur la destruction en présence d'un témoin de la portion inutilisée."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing",
+        "section": "11.2 Dosing",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists",
+        "section": "14.3 Opioid Agonists and Antagonists",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-043",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "After an insulin error, a unit leader proposes that an independent double check of every insulin dose will be the unit's only new safety measure. Which response by the RPN best reflects ISMP Canada guidance on high-alert medications?",
+      "fr": "Après une erreur liée à l'insuline, la responsable d'une unité propose qu'une double vérification indépendante de chaque dose d'insuline soit la seule nouvelle mesure de sécurité. Quelle réponse de l'IAA reflète le mieux les recommandations de l'ISMP Canada sur les médicaments de niveau d'alerte élevé?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "'Double checks help, but they work best combined with other layered safeguards, such as standardized order sets and separate storage.'",
+          "fr": "« Les doubles vérifications aident, mais elles fonctionnent mieux combinées à d'autres mesures en couches, comme des ordonnances préimprimées standardisées et un entreposage séparé. »"
+        },
+        "rationale": {
+          "en": "Correct. ISMP Canada advises multiple, layered strategies and states that independent double checks should not be the sole method of verification.",
+          "fr": "Bonne réponse. L'ISMP Canada recommande des stratégies multiples et superposées et précise que la double vérification indépendante ne doit pas être la seule méthode de vérification."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "'An independent double check alone is enough to prevent insulin errors.'",
+          "fr": "« Une double vérification indépendante suffit à elle seule à prévenir les erreurs d'insuline. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Double checks are a weaker strategy on the hierarchy of effectiveness and miss errors when used alone.",
+          "fr": "Incorrect. La double vérification est une stratégie plus faible dans la hiérarchie d'efficacité et laisse passer des erreurs si elle est utilisée seule."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "'We should require an independent double check for every medication on the unit.'",
+          "fr": "« Nous devrions exiger une double vérification indépendante pour tous les médicaments de l'unité. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Overusing double checks dilutes their value; they are placed where they will have the strongest impact.",
+          "fr": "Incorrect. Abuser des doubles vérifications en réduit la valeur; on les place là où elles ont le plus d'impact."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "'A double check means a second nurse watches the first nurse prepare the dose.'",
+          "fr": "« Une double vérification signifie qu'une deuxième infirmière regarde la première préparer la dose. »"
+        },
+        "rationale": {
+          "en": "Incorrect. An independent check means the second nurse verifies the order, product and dose separately, without being influenced by the first nurse.",
+          "fr": "Incorrect. Une vérification indépendante signifie que la deuxième infirmière vérifie séparément l'ordonnance, le produit et la dose, sans être influencée par la première."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "High-alert medications (such as insulin, opioids and anticoagulants) need multiple, layered safety strategies that follow the hierarchy of effectiveness. Independent double checks are used together with other strategies, not as the only safeguard.",
+      "fr": "Les médicaments de niveau d'alerte élevé (p. ex. insuline, opioïdes, anticoagulants) exigent des stratégies de sécurité multiples et superposées selon la hiérarchie d'efficacité. La double vérification indépendante s'ajoute à d'autres stratégies et n'est jamais la seule mesure."
+    },
+    "references": [
+      {
+        "title": "Canadian High-Alert Medication List (ISMP Canada Safety Bulletin, Volume 24, Issue 1, February 2024)",
+        "publisher": "Institute for Safe Medication Practices Canada",
+        "url": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2024-i1-High-Alert-Medications.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-044",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which of these medications are commonly treated as high-alert medications that need extra safeguards? Select all that apply.",
+      "fr": "Parmi ces médicaments, lesquels sont couramment considérés comme des médicaments de niveau d'alerte élevé qui exigent des mesures de sécurité supplémentaires? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Insulin",
+          "fr": "Insuline"
+        },
+        "rationale": {
+          "en": "Correct. Insulin errors can cause severe hypoglycemia; insulin is a high-alert medication.",
+          "fr": "Bonne réponse. Les erreurs d'insuline peuvent causer une hypoglycémie grave; c'est un médicament de niveau d'alerte élevé."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hydromorphone",
+          "fr": "Hydromorphone"
+        },
+        "rationale": {
+          "en": "Correct. Opioids such as hydromorphone can cause fatal respiratory depression when given in error.",
+          "fr": "Bonne réponse. Les opioïdes comme l'hydromorphone peuvent causer une dépression respiratoire mortelle en cas d'erreur."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Heparin",
+          "fr": "Héparine"
+        },
+        "rationale": {
+          "en": "Correct. Anticoagulants such as heparin can cause serious bleeding when given in error.",
+          "fr": "Bonne réponse. Les anticoagulants comme l'héparine peuvent causer des saignements graves en cas d'erreur."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Warfarin",
+          "fr": "Warfarine"
+        },
+        "rationale": {
+          "en": "Correct. Warfarin is an anticoagulant with a narrow therapeutic range and many interactions.",
+          "fr": "Bonne réponse. La warfarine est un anticoagulant à marge thérapeutique étroite et aux nombreuses interactions."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Docusate sodium",
+          "fr": "Docusate sodique"
+        },
+        "rationale": {
+          "en": "Incorrect. A stool softener is not usually considered high-alert; errors rarely cause significant harm.",
+          "fr": "Incorrect. Un émollient fécal n'est habituellement pas considéré comme un médicament de niveau d'alerte élevé; les erreurs causent rarement des préjudices importants."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Artificial tears (lubricating eye drops)",
+          "fr": "Larmes artificielles (gouttes lubrifiantes)"
+        },
+        "rationale": {
+          "en": "Incorrect. Lubricating eye drops are low-risk and are not high-alert medications.",
+          "fr": "Incorrect. Les gouttes lubrifiantes sont à faible risque et ne sont pas des médicaments de niveau d'alerte élevé."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "High-alert medications carry a heightened risk of significant harm when used in error. Insulin, opioids and anticoagulants are well-known examples; organizations adapt the Canadian list to their own setting and add safeguards such as tall man lettering and independent double checks.",
+      "fr": "Les médicaments de niveau d'alerte élevé présentent un risque accru de préjudice grave en cas d'erreur. L'insuline, les opioïdes et les anticoagulants en sont des exemples connus; les organisations adaptent la liste canadienne à leur milieu et ajoutent des mesures comme le lettrage mixte (« tall man ») et la double vérification indépendante."
+    },
+    "references": [
+      {
+        "title": "Canadian High-Alert Medication List (ISMP Canada Safety Bulletin, Volume 24, Issue 1, February 2024)",
+        "publisher": "Institute for Safe Medication Practices Canada",
+        "url": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2024-i1-High-Alert-Medications.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
+        "section": "11.2 Fundamental Principles of Medication Administration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Confirm that heparin and warfarin (anticoagulants) and hydromorphone (opioids) appear in the 2024 ISMP Canada Canadian High-Alert Medication List itself (the bulletin text names insulin and opioids as examples)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-045",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RPN realizes that metoprolol 50 mg, ordered for another resident, was given to Mrs. Okafor 10 minutes ago. Mrs. Okafor says she feels fine. What should the RPN do first?",
+      "fr": "Une IAA se rend compte qu'elle a donné il y a 10 minutes à Mme Okafor le métoprolol 50 mg prescrit à une autre résidente. Mme Okafor dit se sentir bien. Que doit faire l'IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Complete an incident report",
+          "fr": "Remplir un rapport d'incident"
+        },
+        "rationale": {
+          "en": "Incorrect. Reporting is required, but client safety comes first.",
+          "fr": "Incorrect. Le signalement est obligatoire, mais la sécurité de la cliente passe d'abord."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the intended resident her dose so her treatment is not delayed",
+          "fr": "Donner sa dose à la résidente visée pour ne pas retarder son traitement"
+        },
+        "rationale": {
+          "en": "Incorrect. The other resident needs her medication, but the client exposed to the error is the immediate priority.",
+          "fr": "Incorrect. L'autre résidente a besoin de son médicament, mais la cliente exposée à l'erreur est la priorité immédiate."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Assess Mrs. Okafor's heart rate and blood pressure and continue to monitor her",
+          "fr": "Évaluer la fréquence cardiaque et la pression artérielle de Mme Okafor et continuer de la surveiller"
+        },
+        "rationale": {
+          "en": "Correct. The nurse must first take action to prevent or minimize harm; a beta blocker can cause bradycardia and hypotension. The prescriber is then notified and the error reported.",
+          "fr": "Bonne réponse. L'infirmière doit d'abord prévenir ou réduire le préjudice; un bêtabloquant peut causer bradycardie et hypotension. On avise ensuite le prescripteur et on signale l'erreur."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Notify the manager so that they can decide what to do",
+          "fr": "Aviser la gestionnaire pour qu'elle décide de la conduite à tenir"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse is accountable for assessing the client and acting to minimize harm right away.",
+          "fr": "Incorrect. L'infirmière est responsable d'évaluer la cliente et d'agir tout de suite pour réduire le préjudice."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "After a medication error: assess and monitor the client to prevent or minimize harm, notify the prescriber, report the error through the agency system in a timely manner, document factually, and disclose to the client per policy.",
+      "fr": "Après une erreur de médicament : évaluer et surveiller la cliente pour prévenir ou réduire le préjudice, aviser le prescripteur, signaler l'erreur dans le système de l'établissement en temps opportun, documenter les faits et divulguer l'erreur à la cliente selon la politique."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Medication",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41007_medication.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
+        "section": "11.2 Fundamental Principles of Medication Administration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-046",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "While preparing medications, an RPN notices that pharmacy has supplied hydroxyzine in a client's drawer instead of the ordered hydralazine. The RPN catches the mix-up before anything is given. What should the RPN do?",
+      "fr": "En préparant les médicaments, une IAA remarque que la pharmacie a placé de l'hydroxyzine dans le tiroir d'un client au lieu de l'hydralazine prescrite. Elle s'en aperçoit avant toute administration. Que doit-elle faire?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Obtain the correct drug and give it; no report is needed because no harm occurred",
+          "fr": "Obtenir le bon médicament et le donner; aucun signalement n'est requis puisqu'il n'y a pas eu de préjudice"
+        },
+        "rationale": {
+          "en": "Incorrect. Near misses must be reported; they reveal system weaknesses before a client is harmed.",
+          "fr": "Incorrect. Les incidents évités de justesse doivent être signalés; ils révèlent les failles du système avant qu'un client soit lésé."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Withhold the wrong drug, obtain the correct one and report the near miss through the incident reporting system",
+          "fr": "Mettre de côté le mauvais médicament, obtenir le bon et signaler l'incident évité de justesse dans le système de déclaration"
+        },
+        "rationale": {
+          "en": "Correct. CNO requires nurses to report medication errors and near misses in a timely manner, which supports system learning.",
+          "fr": "Bonne réponse. L'Ordre exige que l'infirmière signale en temps opportun les erreurs de médicament et les incidents évités de justesse, ce qui favorise l'apprentissage du système."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell the pharmacy technician informally the next time they deliver",
+          "fr": "En parler de façon informelle au technicien de pharmacie à sa prochaine livraison"
+        },
+        "rationale": {
+          "en": "Incorrect. Informal comments are not tracked and do not lead to system changes.",
+          "fr": "Incorrect. Les remarques informelles ne sont pas consignées et n'entraînent pas de changements au système."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Document in the client's health record that a medication error occurred",
+          "fr": "Indiquer au dossier de santé du client qu'une erreur de médicament s'est produite"
+        },
+        "rationale": {
+          "en": "Incorrect. Incident reports are separate from the health record, and no error reached this client.",
+          "fr": "Incorrect. Le rapport d'incident est distinct du dossier de santé, et aucune erreur n'a atteint ce client."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Look-alike, sound-alike drug names are a common source of error. Near misses are reported through the agency's system, and can also be shared with national programs such as ISMP Canada's reporting system, so that safeguards like tall man lettering can be added.",
+      "fr": "Les noms de médicaments qui se ressemblent à l'écrit ou à l'oral sont une source fréquente d'erreurs. Les incidents évités de justesse se signalent dans le système de l'établissement, et peuvent aussi l'être à des programmes nationaux comme celui de l'ISMP Canada, pour que des mesures comme le lettrage mixte soient ajoutées."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Medication",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41007_medication.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Canadian High-Alert Medication List (ISMP Canada Safety Bulletin, Volume 24, Issue 1, February 2024)",
+        "publisher": "Institute for Safe Medication Practices Canada",
+        "url": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2024-i1-High-Alert-Medications.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
+        "section": "11.2 Fundamental Principles of Medication Administration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-047",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "At the end of the shift, the controlled substance count shows one hydromorphone 2 mg tablet missing. The outgoing nurse is in a hurry and asks the incoming RPN to sign the count so they can leave. What should the incoming RPN do?",
+      "fr": "À la fin du quart, le décompte des substances contrôlées révèle qu'il manque un comprimé d'hydromorphone 2 mg. L'infirmière sortante est pressée et demande à l'IAA entrante de signer le décompte pour pouvoir partir. Que doit faire l'IAA entrante?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Sign the count, since a single tablet is a minor difference",
+          "fr": "Signer le décompte puisqu'un seul comprimé représente un écart mineur"
+        },
+        "rationale": {
+          "en": "Incorrect. Any unexplained loss of a controlled substance must be investigated; signing would certify an inaccurate count.",
+          "fr": "Incorrect. Toute perte inexpliquée de substance contrôlée doit faire l'objet d'une enquête; signer attesterait un décompte inexact."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Correct the count sheet to match the number of tablets on hand",
+          "fr": "Corriger la feuille de décompte pour qu'elle corresponde au nombre de comprimés présents"
+        },
+        "rationale": {
+          "en": "Incorrect. Altering records to hide a discrepancy is falsification.",
+          "fr": "Incorrect. Modifier les registres pour masquer un écart constitue une falsification."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Accept the count and take responsibility for finding the tablet later",
+          "fr": "Accepter le décompte et se charger de retrouver le comprimé plus tard"
+        },
+        "rationale": {
+          "en": "Incorrect. Accepting an incorrect count transfers accountability for the missing drug to the incoming nurse.",
+          "fr": "Incorrect. Accepter un décompte inexact transfère la responsabilité du médicament manquant à l'infirmière entrante."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Not sign; recount with the outgoing nurse, review the records to reconcile the discrepancy and report it to the manager per policy if it cannot be resolved",
+          "fr": "Ne pas signer; refaire le décompte avec l'infirmière sortante, examiner les registres pour expliquer l'écart et, s'il ne peut être résolu, le signaler à la gestionnaire selon la politique"
+        },
+        "rationale": {
+          "en": "Correct. Both nurses stay to reconcile the count from records; an unexplained loss is reported so the organization can investigate and meet Health Canada reporting duties.",
+          "fr": "Bonne réponse. Les deux infirmières restent pour concilier le décompte à partir des registres; une perte inexpliquée est signalée pour que l'organisation enquête et respecte ses obligations de déclaration à Santé Canada."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Controlled substances are counted by two nurses at shift change. Discrepancies are reconciled immediately from records; an unexplained loss or suspected theft is reported per policy, and the organization reports it to Health Canada. Never sign an inaccurate count.",
+      "fr": "Les substances contrôlées sont comptées par deux infirmières au changement de quart. Les écarts se concilient immédiatement à partir des registres; une perte inexpliquée ou un vol soupçonné se signale selon la politique, et l'organisation le déclare à Santé Canada. Ne jamais signer un décompte inexact."
+    },
+    "references": [
+      {
+        "title": "Guidance on reporting loss or theft of controlled substances and precursors (CS-GD-005)",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/publications/healthy-living/loss-theft-controlled-substances-precursors/reporting-guideline-process.html",
+        "section": "Reporting guidelines and process",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
+        "section": "11.2 Fundamental Principles of Medication Administration",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Medication",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41007_medication.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-048",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "Which practices for handling controlled substances on a nursing unit are appropriate? Select all that apply.",
+      "fr": "Quelles pratiques de gestion des substances contrôlées dans une unité de soins sont appropriées? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Store them in a locked cabinet or automated dispensing cabinet with restricted access",
+          "fr": "Les ranger dans une armoire verrouillée ou un distributeur automatisé à accès restreint"
+        },
+        "rationale": {
+          "en": "Correct. Controlled substances are kept double-locked or in an automated cabinet with access limited to authorized staff.",
+          "fr": "Bonne réponse. Les substances contrôlées sont gardées sous double verrou ou dans un distributeur automatisé dont l'accès est limité au personnel autorisé."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Have two nurses count them together at shift change",
+          "fr": "Faire le décompte à deux infirmières au changement de quart"
+        },
+        "rationale": {
+          "en": "Correct. Counts are done at the start and end of shifts and whenever stock is accessed, per policy.",
+          "fr": "Bonne réponse. Les décomptes se font au début et à la fin des quarts et à chaque accès, selon la politique."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Have a second nurse witness and co-sign the wastage of an unused partial dose",
+          "fr": "Faire constater et cosigner par une deuxième infirmière la destruction d'une portion de dose inutilisée"
+        },
+        "rationale": {
+          "en": "Correct. Witnessed, documented wastage helps prevent diversion and is required by most agency policies.",
+          "fr": "Bonne réponse. Une destruction constatée par un témoin et documentée aide à prévenir le détournement et est exigée par la plupart des politiques."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep the rest of a partly used opioid ampoule for the client's next dose",
+          "fr": "Conserver le reste d'une ampoule d'opioïde entamée pour la prochaine dose du client"
+        },
+        "rationale": {
+          "en": "Incorrect. Single-use ampoules are not saved; the unused portion is wasted with a witness.",
+          "fr": "Incorrect. Les ampoules à usage unique ne se conservent pas; la portion inutilisée est détruite en présence d'un témoin."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Sign the count record before counting to save time at shift change",
+          "fr": "Signer le registre de décompte avant de compter pour gagner du temps au changement de quart"
+        },
+        "rationale": {
+          "en": "Incorrect. Signing before counting certifies a count that was not done.",
+          "fr": "Incorrect. Signer avant de compter atteste un décompte qui n'a pas été fait."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Lend your access code to a trusted colleague during a busy shift",
+          "fr": "Prêter son code d'accès à une collègue de confiance pendant un quart chargé"
+        },
+        "rationale": {
+          "en": "Incorrect. Sharing access codes defeats accountability and makes discrepancies impossible to trace.",
+          "fr": "Incorrect. Partager son code d'accès annule la traçabilité et rend les écarts impossibles à retracer."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Nurses must follow legislation and employer policy on the secure storage, documentation and waste of controlled substances and take steps to prevent misuse and diversion: secure storage, two-person counts, witnessed wastage and personal accountability for access.",
+      "fr": "L'infirmière doit respecter la législation et les politiques de l'employeur sur l'entreposage sécuritaire, la documentation et la destruction des substances contrôlées et prévenir le mauvais usage et le détournement : entreposage sécurisé, décompte à deux, destruction devant témoin et responsabilité personnelle des accès."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Medication",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41007_medication.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/11-2-fundamental-principles-of-medication-administration",
+        "section": "11.2 Fundamental Principles of Medication Administration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Witnessed co-signed wastage is agency policy rather than stated in the cited sources; confirm wording is consistent with typical Ontario hospital/LTC policy."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-049",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "An 86-year-old long-term care resident has taken lorazepam 1 mg at bedtime for 6 months for sleep. This month the resident has fallen twice and is drowsy in the mornings. What is the RPN's most appropriate action?",
+      "fr": "Une résidente de 86 ans d'un foyer de soins de longue durée prend du lorazépam 1 mg au coucher depuis 6 mois pour dormir. Ce mois-ci, elle a fait deux chutes et elle est somnolente le matin. Quelle est l'action la plus appropriée de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Report the falls and morning drowsiness to the prescriber and request a medication review",
+          "fr": "Signaler les chutes et la somnolence matinale au prescripteur et demander une révision de la médication"
+        },
+        "rationale": {
+          "en": "Correct. Benzodiazepines raise the risk of falls, fractures and confusion in older adults; a medication review can lead to a planned, gradual deprescribing.",
+          "fr": "Bonne réponse. Les benzodiazépines augmentent le risque de chutes, de fractures et de confusion chez les personnes âgées; une révision de la médication peut mener à une déprescription planifiée et graduelle."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stop the lorazepam tonight",
+          "fr": "Cesser le lorazépam ce soir"
+        },
+        "rationale": {
+          "en": "Incorrect. Stopping a benzodiazepine abruptly can cause dangerous withdrawal, and the nurse cannot discontinue an order.",
+          "fr": "Incorrect. Cesser brusquement une benzodiazépine peut causer un sevrage dangereux, et l'infirmière ne peut pas annuler une ordonnance."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the dose earlier in the evening so it wears off by morning",
+          "fr": "Donner la dose plus tôt en soirée pour que l'effet cesse au matin"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the time without an order does not remove the fall risk.",
+          "fr": "Incorrect. Changer l'heure sans ordonnance ne supprime pas le risque de chute."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Raise all bed rails at night to prevent further falls",
+          "fr": "Relever toutes les ridelles la nuit pour prévenir d'autres chutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Full bed rails are a restraint and can increase injury; they do not address the medication cause.",
+          "fr": "Incorrect. Relever toutes les ridelles est une forme de contention qui peut augmenter les blessures; cela ne règle pas la cause médicamenteuse."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Older adults are more sensitive to sedating medications. Benzodiazepines and Z-drugs increase drowsiness, confusion, falls and fractures, and should usually be avoided or tapered under supervision. The nurse identifies and reports possible medication-related harm and supports deprescribing.",
+      "fr": "Les personnes âgées sont plus sensibles aux médicaments sédatifs. Les benzodiazépines et les « médicaments Z » augmentent la somnolence, la confusion, les chutes et les fractures; on devrait habituellement les éviter ou les réduire graduellement sous supervision. L'infirmière repère et signale les préjudices possibles liés aux médicaments et soutient la déprescription."
+    },
+    "references": [
+      {
+        "title": "Benzodiazepine Use Among Older Adults",
+        "publisher": "Canadian Coalition for Seniors' Mental Health",
+        "url": "https://ccsmh.ca/wp-content/uploads/2020/09/CCSMH_BZRA_brochure_ENG.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/1-4-special-considerations",
+        "section": "1.4 Special Considerations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-050",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN is completing a medication history for an 82-year-old client who takes nine medications. Which statements about medication use in older adults are accurate? Select all that apply.",
+      "fr": "Une IAA établit le profil pharmacologique d'un client de 82 ans qui prend neuf médicaments. Quels énoncés sur l'usage des médicaments chez les personnes âgées sont exacts? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Reduced kidney function can slow drug excretion and prolong drug effects",
+          "fr": "Une fonction rénale réduite peut ralentir l'excrétion des médicaments et prolonger leurs effets"
+        },
+        "rationale": {
+          "en": "Correct. Declining renal function raises the risk of accumulation and toxicity.",
+          "fr": "Bonne réponse. La baisse de la fonction rénale augmente le risque d'accumulation et de toxicité."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Older adults usually eliminate drugs faster because of increased liver blood flow",
+          "fr": "Les personnes âgées éliminent habituellement les médicaments plus vite grâce à un débit sanguin hépatique accru"
+        },
+        "rationale": {
+          "en": "Incorrect. Liver function and metabolism usually decline with age, slowing elimination.",
+          "fr": "Incorrect. La fonction hépatique et le métabolisme diminuent habituellement avec l'âge, ce qui ralentit l'élimination."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The history should include over-the-counter drugs and natural health products",
+          "fr": "Le profil doit inclure les médicaments en vente libre et les produits de santé naturels"
+        },
+        "rationale": {
+          "en": "Correct. A complete history and reconciliation detect duplications and interactions, especially when several prescribers are involved.",
+          "fr": "Bonne réponse. Un profil complet et un bilan comparatif permettent de détecter les doublons et les interactions, surtout quand plusieurs prescripteurs sont en cause."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Sedating medications should be identified because they increase the risk of falls",
+          "fr": "Il faut repérer les médicaments sédatifs parce qu'ils augmentent le risque de chute"
+        },
+        "rationale": {
+          "en": "Correct. Identifying sedating drugs allows the team to review them for fall prevention.",
+          "fr": "Bonne réponse. Repérer les médicaments sédatifs permet à l'équipe de les réviser pour prévenir les chutes."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Older adults usually need higher doses because they absorb drugs less",
+          "fr": "Les personnes âgées ont habituellement besoin de doses plus élevées parce qu'elles absorbent moins les médicaments"
+        },
+        "rationale": {
+          "en": "Incorrect. Because of slower metabolism and excretion, older adults often need lower doses, not higher ones.",
+          "fr": "Incorrect. En raison d'un métabolisme et d'une excrétion plus lents, les personnes âgées ont souvent besoin de doses plus faibles, et non plus élevées."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Pill organizers should be discouraged because they cause confusion",
+          "fr": "Il faut déconseiller les piluliers parce qu'ils sèment la confusion"
+        },
+        "rationale": {
+          "en": "Incorrect. Pill organizers are encouraged to support safe self-administration.",
+          "fr": "Incorrect. Les piluliers sont encouragés pour favoriser une auto-administration sécuritaire."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Polypharmacy increases drug-related problems in older adults. Slower renal and hepatic clearance prolongs effects. A complete medication history (including OTC and natural products), reconciliation, review of sedating drugs and a simpler regimen reduce harm.",
+      "fr": "La polypharmacie augmente les problèmes liés aux médicaments chez les personnes âgées. La clairance rénale et hépatique plus lente prolonge les effets. Un profil complet (incluant les produits en vente libre et naturels), un bilan comparatif, la révision des sédatifs et un régime simplifié réduisent les préjudices."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/1-4-special-considerations",
+        "section": "1.4 Special Considerations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

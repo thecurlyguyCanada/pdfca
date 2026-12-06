@@ -1,0 +1,2187 @@
+[
+  {
+    "id": "nclex-rn-pharmacology-026",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nursing unit is reviewing its practices for IV potassium chloride, a high-alert medication. Which practices align with ISMP Canada recommendations? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use standardized, commercially premixed potassium chloride solutions"
+        },
+        "rationale": {
+          "en": "Correct. Premixed solutions remove the need to add concentrate on the unit, which prevents pooling and substitution errors."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Store premixed potassium solutions separately from plain IV solutions"
+        },
+        "rationale": {
+          "en": "Correct. Separate storage lowers the risk of selecting the wrong bag."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep concentrated potassium chloride vials in general unit stock for urgent use"
+        },
+        "rationale": {
+          "en": "Incorrect. Concentrate in patient care areas has contributed to fatal errors. It should be removed, or locked with a double sign-out where a critical care area truly needs it."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Always give IV potassium with an infusion pump"
+        },
+        "rationale": {
+          "en": "Correct. A pump controls the rate and prevents dangerous rapid infusion."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Accept IV potassium orders that leave out the rate, because the standard rate is well known"
+        },
+        "rationale": {
+          "en": "Incorrect. Orders without dilution and infusion rate are incomplete and must be clarified."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Give IV potassium by slow IV push if an infusion pump is not available"
+        },
+        "rationale": {
+          "en": "Incorrect. IV potassium is never given by IV push; inadvertent IV injection of concentrated potassium chloride has caused deaths. Wait for a pump."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": {
+      "en": "ISMP Canada's potassium chloride recommendations: remove concentrate from patient care areas, use premixed solutions stored apart from plain fluids, prefer oral potassium when clinically feasible, and require complete orders with dilution and rate. Always infuse by pump, and never give potassium by IV push."
+    },
+    "references": [
+      {
+        "title": "Potassium Chloride Safety Recommendations",
+        "publisher": "ISMP Canada",
+        "url": "https://www.ismp-canada.org/download/PotassiumChlorideSafetyRecommendations2005.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-3-considerations-for-fluid-and-electrolyte-imbalances",
+        "section": "19.3 Considerations for Fluid and Electrolyte Imbalances",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-027",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "Two hours after morphine 4 mg IV, a postoperative client is frequently drowsy and drifts off to sleep in the middle of conversation. Respiratory rate is 10 breaths/min and SpO2 is 93% on room air. What is the nurse's best action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the next PRN morphine dose early, because the client cannot rate pain while asleep"
+        },
+        "rationale": {
+          "en": "Incorrect. More opioid in a client with increasing sedation risks respiratory depression."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Document this as an acceptable level of sedation and reassess in 4 hours"
+        },
+        "rationale": {
+          "en": "Incorrect. Drifting off mid-conversation signals unacceptable opioid sedation that needs action and closer monitoring."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give naloxone 0.4 mg IV push immediately"
+        },
+        "rationale": {
+          "en": "Incorrect. The client can be roused and is breathing. A full rapid dose of naloxone reverses all analgesia and can cause severe pain and withdrawal; naloxone is for unresponsiveness or significant respiratory depression."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hold further opioid doses, keep the client awake and stimulated, increase monitoring and notify the prescriber"
+        },
+        "rationale": {
+          "en": "Correct. Increasing sedation comes before respiratory depression; withholding opioids, stimulating the client and monitoring closely prevents progression."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Sedation comes before opioid-induced respiratory depression. Use a sedation scale (such as POSS) with respiratory rate and SpO2; for frequent drowsiness, hold opioids, stimulate the client, monitor closely and notify the prescriber. Keep naloxone ready if the client worsens."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/7-3-pharmacological-pain-management",
+        "section": "7.3 Pharmacological Pain Management",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists",
+        "section": "14.3 Opioid Agonists and Antagonists",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Confirm the POSS level descriptions and the actions linked to each level in the agency's opioid monitoring policy."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-028",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client is receiving oxycodone every 4 hours for pain after a hip fracture repair. Which adverse effects should the nurse monitor for? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Respiratory depression"
+        },
+        "rationale": {
+          "en": "Correct. Respiratory depression is the most dangerous opioid adverse effect."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Constipation"
+        },
+        "rationale": {
+          "en": "Correct. Constipation is very common with opioids, so a bowel regimen (for example, a stool softener plus a stimulant laxative) is usually needed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Urinary retention"
+        },
+        "rationale": {
+          "en": "Correct. Opioids can cause urinary retention, especially in older adults after surgery."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Diarrhea"
+        },
+        "rationale": {
+          "en": "Incorrect. Opioids slow gut motility and cause constipation, not diarrhea."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Sedation"
+        },
+        "rationale": {
+          "en": "Correct. Sedation is common, and increasing sedation is an early warning of respiratory depression."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Nausea and vomiting"
+        },
+        "rationale": {
+          "en": "Correct. Nausea and vomiting are among the most common opioid adverse effects and may need an antiemetic."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Opioid adverse effects to monitor include nausea, respiratory depression, constipation, sedation and urinary retention. Assess pain and sedation before and after each dose and start a bowel regimen early."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists",
+        "section": "14.3 Opioid Agonists and Antagonists",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/7-3-pharmacological-pain-management",
+        "section": "7.3 Pharmacological Pain Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-029",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "Thirty minutes after IV HYDROmorphone, a client does not respond to voice or a firm shoulder shake. Respirations are 6 breaths/min and shallow, and SpO2 is 84%. The nurse has called for help. What should the nurse do next?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Recheck vital signs in 15 minutes to confirm the trend"
+        },
+        "rationale": {
+          "en": "Incorrect. The client has life-threatening respiratory depression now; waiting delays the antidote."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Obtain a capillary blood glucose before giving any medication"
+        },
+        "rationale": {
+          "en": "Incorrect. The timing after an opioid points to opioid toxicity; glucose can be checked after breathing is supported and naloxone is given."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Support ventilation with a bag-valve mask and give naloxone as ordered or per protocol"
+        },
+        "rationale": {
+          "en": "Correct. Support breathing and give the opioid antagonist to reverse life-threatening respiratory and CNS depression."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hold the next opioid dose and document the findings"
+        },
+        "rationale": {
+          "en": "Incorrect. Holding the next dose alone does not treat the current overdose."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Unresponsiveness with slow, shallow breathing after an opioid is a medical emergency. Call for help, support ventilation and give naloxone, then monitor closely, because naloxone wears off sooner than many opioids."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists",
+        "section": "14.3 Opioid Agonists and Antagonists",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/7-3-pharmacological-pain-management",
+        "section": "7.3 Pharmacological Pain Management",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Naloxone",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/opioids/naloxone.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-030",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "Complete the nurse's reasoning after naloxone is given."
+    },
+    "template": {
+      "en": "A client who was difficult to rouse after IV morphine receives naloxone and becomes alert, with respirations of 14 breaths/min. The nurse continues close monitoring because naloxone's duration of action is [[b1]] than that of many opioids, so [[b2]] can recur. The nurse also assesses for [[b3]], which is more likely in clients who take opioids long term."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "longer"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "about the same"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "shorter"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Naloxone acts for a limited time (minutes to about 2 hours, depending on route and source), while many opioids last longer."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "sedation and respiratory depression"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a hypertensive crisis"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "an allergic reaction"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "hyperglycemia"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "When naloxone wears off, any remaining opioid can cause re-sedation and respiratory depression again, so repeat doses may be needed."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "serotonin syndrome"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "acute opioid withdrawal, such as agitation, pain and diarrhea"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "heparin-induced thrombocytopenia"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "hypoglycemia"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Naloxone displaces opioids from receptors and can precipitate withdrawal in opioid-dependent clients; small doses titrated to breathing limit this."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "After naloxone, keep monitoring sedation and respirations, because naloxone often wears off before the opioid and re-sedation can occur. Titrate naloxone to adequate breathing to limit precipitated withdrawal and loss of analgesia."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists",
+        "section": "14.3 Opioid Agonists and Antagonists",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Naloxone",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/opioids/naloxone.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-031",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "Which clients are at highest risk for opioid-induced respiratory depression? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client receiving opioids for the first time after surgery"
+        },
+        "rationale": {
+          "en": "Correct. Clients who have not taken opioids before have no tolerance to their respiratory effects."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client whose opioid dose was increased this morning"
+        },
+        "rationale": {
+          "en": "Correct. Risk rises after a recent dose increase."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client who also takes lorazepam at bedtime"
+        },
+        "rationale": {
+          "en": "Correct. Benzodiazepines add to the CNS and respiratory depression caused by opioids."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client who has taken a stable opioid dose for chronic cancer pain for 6 months"
+        },
+        "rationale": {
+          "en": "Incorrect. With a stable long-term dose, tolerance to respiratory depression usually develops, so this client is at lower risk than the others."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A client who received ondansetron for postoperative nausea"
+        },
+        "rationale": {
+          "en": "Incorrect. Ondansetron does not depress the CNS or breathing, so it does not add to opioid respiratory risk."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "A client whose only analgesic is acetaminophen 650 mg every 6 hours"
+        },
+        "rationale": {
+          "en": "Incorrect. Acetaminophen does not cause respiratory depression."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Respiratory depression risk is highest in opioid-naive clients, after a recent dose increase, and when opioids are combined with benzodiazepines, other sedatives or alcohol. Monitor these clients more closely with a sedation scale, respiratory rate and SpO2."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/7-3-pharmacological-pain-management",
+        "section": "7.3 Pharmacological Pain Management",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists",
+        "section": "14.3 Opioid Agonists and Antagonists",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-032",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A healthy 45-year-old client has two orders: oxycodone 5 mg/acetaminophen 325 mg, 2 tablets PO every 4 hours PRN, and acetaminophen 1,000 mg PO every 6 hours. Which concern should the nurse raise with the prescriber?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "If every PRN dose is taken, total acetaminophen could reach 7,900 mg in 24 hours, well above the 4,000 mg maximum"
+        },
+        "rationale": {
+          "en": "Correct. PRN: 650 mg × 6 doses = 3,900 mg; scheduled: 1,000 mg × 4 = 4,000 mg; total 7,900 mg, which risks liver injury."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Oxycodone and acetaminophen should not be given within 24 hours of each other"
+        },
+        "rationale": {
+          "en": "Incorrect. They are commonly combined; the problem is the duplicate acetaminophen."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The scheduled acetaminophen will block the analgesic effect of oxycodone"
+        },
+        "rationale": {
+          "en": "Incorrect. Acetaminophen does not block opioid analgesia; nonopioids and opioids work together."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The combination tablet contains too little oxycodone to relieve pain"
+        },
+        "rationale": {
+          "en": "Incorrect. Oxycodone 5–15 mg is a usual immediate-release dose; the safety issue is the total acetaminophen."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Count acetaminophen from every source, including combination products. The usual 24-hour maximum is 4,000 mg for healthy adults, lower for older adults (3,200 mg) and for people with alcohol use disorder or liver disease."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/7-3-pharmacological-pain-management",
+        "section": "7.3 Pharmacological Pain Management",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists",
+        "section": "14.3 Opioid Agonists and Antagonists",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-033",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN gives morphine 2 mg IV for postoperative pain rated 7 out of 10. When should the nurse reassess the client's pain and sedation?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "In 4 hours, before the next dose is due"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting 4 hours would miss both peak effect and early respiratory depression."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "In 10 to 15 minutes"
+        },
+        "rationale": {
+          "en": "Correct. IV opioids act within minutes, so pain and sedation are reassessed 10 to 15 minutes after an IV dose."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "In 30 to 60 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. This timing fits oral analgesics, which take longer to act."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "At the end of the shift"
+        },
+        "rationale": {
+          "en": "Incorrect. This is far too late to evaluate the response or detect adverse effects."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Evaluate the expected outcome of every PRN analgesic based on its onset: about 10–15 minutes after IV and 30–60 minutes after oral doses. Document the response and report an inadequate effect."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/11-3-the-medication-administration-process",
+        "section": "11.3 The Medication Administration Process",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/7-3-pharmacological-pain-management",
+        "section": "7.3 Pharmacological Pain Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-034",
+    "exam": "nclex-rn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "1,000 mL of 0.9% sodium chloride is to infuse over 10 hours by gravity. The administration set's drop factor is 15 gtt/mL. At how many drops per minute should the nurse set the flow?"
+    },
+    "answer": {
+      "value": 25,
+      "tolerance": 0,
+      "unit": "gtt/min"
+    },
+    "rationale": {
+      "en": "Hourly rate: 1,000 mL ÷ 10 h = 100 mL/h. Drops per minute: (100 mL/h × 15 gtt/mL) ÷ 60 min = 25 gtt/min. Count drops for a full minute and recheck regularly, because gravity rates change with position and tubing movement."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion",
+        "section": "13.3 Intravenous Infusion",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations",
+        "section": "2.4 Dosage Calculations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-035",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is preparing to transfuse a unit of red blood cells. Which solution should the nurse use to prime the blood administration set?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Dextrose 5% in water"
+        },
+        "rationale": {
+          "en": "Incorrect. Dextrose solutions are incompatible with red cells and can cause clumping and hemolysis."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Lactated Ringer's"
+        },
+        "rationale": {
+          "en": "Incorrect. The calcium in lactated Ringer's can start clotting in the blood tubing."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "0.45% sodium chloride"
+        },
+        "rationale": {
+          "en": "Incorrect. Hypotonic saline can cause red cells to swell and hemolyze."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "0.9% sodium chloride"
+        },
+        "rationale": {
+          "en": "Correct. Normal saline is the only solution used to prime, flush and keep the vein open with blood products."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Prime blood tubing (Y-set with filter) with 0.9% sodium chloride only, and never add medications to blood. Start within 30 minutes of pickup and finish within 4 hours."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-4-blood-transfusions",
+        "section": "13.4 Blood Transfusions",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-7-blood-products-and-transfusion-principles",
+        "section": "16.7 Blood Products and Transfusion Principles",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Sources state normal saline is the only solution used; confirm the reasons given for D5W, lactated Ringer's and 0.45% NaCl against the agency's transfusion policy."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-036",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ten minutes after a unit of red blood cells is started, the client reports low back pain and chills. Temperature has risen from 36.9 °C to 37.8 °C, and BP has fallen from 128/76 to 98/60 mm Hg. What should the nurse do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stop the transfusion and keep the vein open with 0.9% sodium chloride through new tubing"
+        },
+        "rationale": {
+          "en": "Correct. These findings suggest an acute hemolytic reaction; stopping the transfusion limits the amount of incompatible blood received."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Slow the transfusion and recheck vital signs in 15 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Any further incompatible blood worsens hemolysis, shock and kidney injury."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give acetaminophen as ordered and continue the transfusion"
+        },
+        "rationale": {
+          "en": "Incorrect. Treating the fever hides a possible life-threatening reaction."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Notify the blood bank, then continue the transfusion until the prescriber calls back"
+        },
+        "rationale": {
+          "en": "Incorrect. The transfusion must be stopped before anything else."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "With a suspected transfusion reaction, first stop the transfusion and keep the line open with normal saline through new tubing. Then stay with the client, notify the prescriber and blood bank, monitor vital signs, check labels for clerical error, send the bag and tubing, and collect specimens as ordered."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-4-blood-transfusions",
+        "section": "13.4 Blood Transfusions",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-7-blood-products-and-transfusion-principles",
+        "section": "16.7 Blood Products and Transfusion Principles",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Guide to Transfusion, Chapter 10: Transfusion Reactions",
+        "publisher": "Canadian Blood Services",
+        "url": "https://profedu.blood.ca/en/node/991032224",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-037",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which findings during a red blood cell transfusion suggest an acute hemolytic transfusion reaction? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Low back or flank pain"
+        },
+        "rationale": {
+          "en": "Correct. Low back pain is often the first sign of acute hemolysis."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hypotension"
+        },
+        "rationale": {
+          "en": "Correct. Hemolysis can cause hypotension and shock."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Dark red or brown urine"
+        },
+        "rationale": {
+          "en": "Correct. Free hemoglobin from destroyed red cells appears in the urine (hemoglobinuria)."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Fever and chills"
+        },
+        "rationale": {
+          "en": "Correct. Fever and chills are common in acute hemolytic reactions."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Bradycardia"
+        },
+        "rationale": {
+          "en": "Incorrect. Hemolytic reactions typically cause tachycardia."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "A few hives with stable vital signs and no other symptoms"
+        },
+        "rationale": {
+          "en": "Incorrect. Isolated hives suggest a minor allergic reaction."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Acute hemolytic reactions, usually from ABO incompatibility after an identification error, cause fever, chills, back pain, hypotension, tachycardia, hemoglobinuria and possibly kidney failure or DIC. They occur most often in the first 15 minutes, which is why the nurse stays with the client then."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-4-blood-transfusions",
+        "section": "13.4 Blood Transfusions",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-7-blood-products-and-transfusion-principles",
+        "section": "16.7 Blood Products and Transfusion Principles",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Guide to Transfusion, Chapter 10: Transfusion Reactions",
+        "publisher": "Canadian Blood Services",
+        "url": "https://profedu.blood.ca/en/node/991032224",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-038",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "Thirty minutes into a plasma transfusion, a client develops a few itchy hives on the chest. Vital signs are unchanged, breath sounds are clear, and there is no swelling of the lips or tongue. Which response is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stop the transfusion permanently and send the bag and tubing for a hemolysis workup"
+        },
+        "rationale": {
+          "en": "Incorrect. Isolated hives without other signs fit a minor allergic reaction, not hemolysis. The transfusion may be able to continue after assessment."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Continue at the same rate, because hives are expected with plasma"
+        },
+        "rationale": {
+          "en": "Incorrect. Any new symptom during a transfusion needs assessment; it should not be dismissed as expected."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Pause the transfusion, assess and notify the prescriber; after an antihistamine as ordered, the transfusion may resume slowly if symptoms do not progress"
+        },
+        "rationale": {
+          "en": "Correct. Minor allergic reactions (hives, itching) are common with plasma and platelets, are treated with antihistamines, and often allow a slower restart if there is no severe reaction."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give epinephrine IM and call the rapid response team"
+        },
+        "rationale": {
+          "en": "Incorrect. There are no signs of anaphylaxis (hypotension, wheeze, airway swelling), so epinephrine is not indicated now."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Minor allergic transfusion reactions cause hives and itching with stable vital signs. Pause, assess and treat with an antihistamine as ordered, and resume slowly only if the reaction does not progress. Watch for airway, breathing or circulation signs of anaphylaxis."
+    },
+    "references": [
+      {
+        "title": "Clinical Guide to Transfusion, Chapter 10: Transfusion Reactions",
+        "publisher": "Canadian Blood Services",
+        "url": "https://profedu.blood.ca/en/node/991032224",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-7-blood-products-and-transfusion-principles",
+        "section": "16.7 Blood Products and Transfusion Principles",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Verify the agency's policy on restarting a unit after a minor allergic reaction (who decides and the time limit for the unit)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-039",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "An 82-year-old client with heart failure is receiving a second unit of red blood cells. In the third hour, the client becomes short of breath, with crackles at both lung bases, BP 172/94 mm Hg (baseline 138/80) and distended neck veins. Temperature is unchanged. What does the nurse anticipate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "An acute hemolytic reaction; collect blood and urine samples and continue monitoring"
+        },
+        "rationale": {
+          "en": "Incorrect. Hemolysis typically causes fever, back pain and hypotension, not hypertension with neck vein distension."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Transfusion-associated circulatory overload; stop the transfusion, sit the client upright, give oxygen and anticipate a diuretic"
+        },
+        "rationale": {
+          "en": "Correct. Dyspnea, crackles, high blood pressure and distended neck veins in an older adult with heart failure fit TACO."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Transfusion-related acute lung injury; expect hypotension and increase the transfusion rate"
+        },
+        "rationale": {
+          "en": "Incorrect. TRALI often causes hypotension and fever. The transfusion is stopped in either case, never sped up."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A febrile non-hemolytic reaction; give acetaminophen and continue"
+        },
+        "rationale": {
+          "en": "Incorrect. The temperature is unchanged, and the respiratory and circulatory signs need urgent action."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "TACO occurs when volume is given faster than the circulation can handle. Hypertension, distended neck veins and crackles separate it from TRALI, which usually causes hypotension. Older adults and clients with heart or kidney failure need slower rates and close monitoring."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-7-blood-products-and-transfusion-principles",
+        "section": "16.7 Blood Products and Transfusion Principles",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Guide to Transfusion, Chapter 10: Transfusion Reactions",
+        "publisher": "Canadian Blood Services",
+        "url": "https://profedu.blood.ca/en/node/991032224",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-4-blood-transfusions",
+        "section": "13.4 Blood Transfusions",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-040",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "For each scenario during a transfusion, choose the most likely type of transfusion reaction."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Ten minutes into red blood cells: low back pain, chills, BP 84/50 mm Hg, dark red urine"
+        },
+        "rationale": {
+          "en": "Acute hemolytic reaction: early onset with back pain, hypotension and hemoglobinuria, usually from ABO incompatibility."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Two hours into red blood cells: temperature up from 37.0 °C to 38.2 °C with chills; BP, pulse and breathing stable"
+        },
+        "rationale": {
+          "en": "Febrile non-hemolytic reaction: a rise of more than 1 °C to above 38 °C with chills and stable vital signs, managed with acetaminophen after hemolysis and sepsis are ruled out."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "During plasma: itchy raised hives on the chest; vital signs stable, no dyspnea"
+        },
+        "rationale": {
+          "en": "Minor allergic reaction: hives and itching without respiratory or circulatory signs; more common with plasma and platelets."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Client with heart failure, third hour of a second unit: dyspnea, crackles, BP 170/96 mm Hg, distended neck veins"
+        },
+        "rationale": {
+          "en": "TACO: volume overload with hypertension, crackles and neck vein distension in a client with reduced cardiac reserve."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Shortly after platelets start: temperature 39.6 °C, rigors, HR 128, BP 78/40 mm Hg, vomiting"
+        },
+        "rationale": {
+          "en": "Bacterial contamination (septic reaction): high fever, rigors and shock. Platelets are stored at room temperature, which makes bacterial growth more likely."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Acute hemolytic"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Febrile non-hemolytic"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Minor allergic"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Circulatory overload (TACO)"
+        }
+      },
+      {
+        "id": "c5",
+        "text": {
+          "en": "Bacterial contamination (septic)"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4",
+      "r5": "c5"
+    },
+    "rationale": {
+      "en": "Use the pattern of cues to tell reactions apart: back pain and hemoglobinuria (hemolytic), isolated fever (febrile non-hemolytic), hives alone (minor allergic), hypertension with crackles (TACO), and high fever with shock (septic). For any significant reaction, stop the transfusion first."
+    },
+    "references": [
+      {
+        "title": "Clinical Guide to Transfusion, Chapter 10: Transfusion Reactions",
+        "publisher": "Canadian Blood Services",
+        "url": "https://profedu.blood.ca/en/node/991032224",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-7-blood-products-and-transfusion-principles",
+        "section": "16.7 Blood Products and Transfusion Principles",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-4-blood-transfusions",
+        "section": "13.4 Blood Transfusions",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-041",
+    "exam": "nclex-rn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "Cefazolin 2 g in 100 mL 0.9% sodium chloride is to infuse over 30 minutes by infusion pump. At what rate in mL/h should the nurse program the pump?"
+    },
+    "answer": {
+      "value": 200,
+      "tolerance": 0,
+      "unit": "mL/h"
+    },
+    "rationale": {
+      "en": "Convert the time to hours: 30 minutes = 0.5 h. Rate: 100 mL ÷ 0.5 h = 200 mL/h. (Or: 100 mL ÷ 30 min × 60 min/h = 200 mL/h.)"
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion",
+        "section": "13.3 Intravenous Infusion",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations",
+        "section": "2.4 Dosage Calculations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-042",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is caring for clients with central venous access devices (CVADs). For each action, indicate whether it is indicated or contraindicated."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Use a 10 mL (or larger) syringe to flush a PICC"
+        },
+        "rationale": {
+          "en": "Indicated. Smaller syringes create higher pressure that can rupture the catheter."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Apply firm pressure to push past resistance during a flush"
+        },
+        "rationale": {
+          "en": "Contraindicated. Forcing a flush can rupture the catheter or dislodge a clot into the circulation."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Confirm the chest x-ray result before first use of a newly inserted internal jugular CVC"
+        },
+        "rationale": {
+          "en": "Indicated. The x-ray confirms tip placement in the superior vena cava and rules out pneumothorax."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Scrub the needleless connector before each access"
+        },
+        "rationale": {
+          "en": "Indicated. Scrubbing the hub is a key part of the bundle that prevents central line-associated bloodstream infection."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Let the PICC arm soak in the bath water during bathing"
+        },
+        "rationale": {
+          "en": "Contraindicated. The PICC site and dressing must be kept dry to prevent infection."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Access an implanted port with a standard hypodermic needle"
+        },
+        "rationale": {
+          "en": "Contraindicated. Ports are accessed with a non-coring (Huber) needle to protect the septum."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Indicated"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Contraindicated"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c1",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Safe CVAD care: confirm placement before first use, flush with 10 mL or larger syringes and never force against resistance, scrub the hub before every access, keep the site dry and intact, and use a non-coring needle for implanted ports."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-2-intravenous-device-insertion",
+        "section": "13.2 Intravenous Device Insertion",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion",
+        "section": "13.3 Intravenous Infusion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-043",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "While flushing a client's PICC with 10 mL of 0.9% sodium chloride before an IV antibiotic, the nurse feels resistance. What should the nurse do next?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Switch to a 3 mL syringe to generate more force"
+        },
+        "rationale": {
+          "en": "Incorrect. Smaller syringes generate higher pressure and can rupture the catheter."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Push harder to clear the blockage"
+        },
+        "rationale": {
+          "en": "Incorrect. Forcing a flush can rupture the catheter or push a clot into the bloodstream."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the antibiotic anyway, because the infusion will clear the line"
+        },
+        "rationale": {
+          "en": "Incorrect. A non-patent line should not be used; the medication may not reach the vein or may leak into tissue."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Stop, check for closed clamps or kinked tubing and, if resistance continues, do not use the line and notify the prescriber per policy"
+        },
+        "rationale": {
+          "en": "Correct. Look for simple mechanical causes first; a line that still will not flush needs assessment for occlusion before it is used."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Never force a CVAD flush. Check clamps, kinks and the client's position. If resistance continues, stop using the lumen and follow agency policy for occlusion (for example, notify the prescriber; a thrombolytic may be ordered)."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-2-intravenous-device-insertion",
+        "section": "13.2 Intravenous Device Insertion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-044",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "Which actions help prevent central line-associated bloodstream infection (CLABSI)? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Perform hand hygiene before handling the line"
+        },
+        "rationale": {
+          "en": "Correct. Hand hygiene is a core element of every central line maintenance bundle."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Scrub the needleless connector before each access"
+        },
+        "rationale": {
+          "en": "Correct. Scrubbing the hub removes organisms that would otherwise enter the catheter."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Clean the site with chlorhexidine in alcohol (more than 0.5%) and let it dry completely"
+        },
+        "rationale": {
+          "en": "Correct. Chlorhexidine scrubbed for about 30 seconds and left to dry is the recommended skin antisepsis."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Review the need for the central line daily with the team"
+        },
+        "rationale": {
+          "en": "Correct. Removing lines as soon as they are no longer needed is one of the most effective ways to prevent CLABSI."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Change the transparent dressing every 24 hours, even when it is clean and intact"
+        },
+        "rationale": {
+          "en": "Incorrect. Transparent CVC dressings are changed about every 7 days or when damp, loose or soiled; extra changes disturb the site."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Use clean rather than sterile gloves for the dressing change"
+        },
+        "rationale": {
+          "en": "Incorrect. CVC dressing changes use sterile gloves and aseptic technique."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "CLABSI is largely preventable with bundles: hand hygiene, chlorhexidine skin antisepsis, aseptic dressing changes on schedule, scrubbing hubs before access, and daily review so lines are removed as soon as possible."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion",
+        "section": "13.3 Intravenous Infusion",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-2-intravenous-device-insertion",
+        "section": "13.2 Intravenous Device Insertion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-045",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "Complete the nurse's actions for a suspected air embolism."
+    },
+    "template": {
+      "en": "While the IV tubing on a client's non-tunneled subclavian central line is being changed, the client suddenly becomes short of breath, coughs, reports chest pain and a sense of impending doom, and the BP falls. The nurse first [[b1]], then places the client [[b2]] and gives [[b3]] while notifying the provider."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "flushes the catheter with 10 mL of saline"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "removes the central line"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "clamps the catheter to stop air from entering"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "sends the client for a chest x-ray"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Stopping more air from entering comes first; flushing could push more air in, and removing the line could let air in through the open tract."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "in high Fowler's position"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "on the left side with the head lowered (Trendelenburg)"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "prone"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "on the right side with the head raised"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Left-side Trendelenburg is meant to trap air in the right atrium and away from the pulmonary outflow tract."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "IV furosemide"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "naloxone"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a normal saline bolus"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "100% oxygen"
+            }
+          }
+        ],
+        "answer": "d",
+        "rationale": {
+          "en": "High-flow oxygen supports oxygenation and helps the body absorb the air faster."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Air embolism is an emergency that can follow an open or disconnected central line. Clamp the line, position the client on the left side with the head down, give 100% oxygen, monitor vital signs and notify the provider. Prevent it by keeping connections tight, priming tubing fully and clamping before opening the line."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-1-principles-of-intravenous-therapy",
+        "section": "13.1 Principles of Intravenous Therapy",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-2-intravenous-device-insertion",
+        "section": "13.2 Intravenous Device Insertion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Left-side Trendelenburg is the position in the cited source; confirm it matches the agency's current CVAD air embolism procedure."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-046",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RN is assessing clients who have IV therapy. For each set of findings, choose the most likely complication."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Skin around the site is cool, pale and swollen; the infusion has slowed"
+        },
+        "rationale": {
+          "en": "Infiltration: a non-vesicant fluid has leaked into the surrounding tissue. Stop the infusion and remove the catheter."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Red, tender, warm line along the vein above the site; no drainage"
+        },
+        "rationale": {
+          "en": "Phlebitis: inflammation of the vein from chemical, mechanical or bacterial causes. Remove the catheter and restart at another site."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Pus at the insertion site with redness; temperature 38.4 °C"
+        },
+        "rationale": {
+          "en": "Infection: purulent drainage and fever point to a local infection that may spread systemically. Remove the IV and notify the provider."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Sudden dyspnea, shoulder pain, hypotension and distended neck veins after a gravity bag ran dry and air entered the tubing"
+        },
+        "rationale": {
+          "en": "Air embolism: air in the circulation causes acute cardiopulmonary symptoms. Clamp the line, position the client and give oxygen."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Older adult after 2 L of 0.9% sodium chloride: crackles at the bases, rising BP and new ankle edema"
+        },
+        "rationale": {
+          "en": "Fluid overload: excess intravascular volume, especially with heart or kidney disease. Slow the infusion and notify the provider."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Infiltration"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Phlebitis"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Local infection"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Air embolism"
+        }
+      },
+      {
+        "id": "c5",
+        "text": {
+          "en": "Fluid overload"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4",
+      "r5": "c5"
+    },
+    "rationale": {
+      "en": "Assess IV sites at the start and end of each shift, before and after medications, and whenever the pump alarms or the client reports pain. Cool, pale swelling suggests infiltration; a red, warm cord suggests phlebitis; pus and fever suggest infection; acute dyspnea with hypotension suggests air embolism; crackles and edema suggest fluid overload."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-1-principles-of-intravenous-therapy",
+        "section": "13.1 Principles of Intravenous Therapy",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion",
+        "section": "13.3 Intravenous Infusion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-047",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client is receiving a vesicant chemotherapy drug through a peripheral IV. The client reports burning at the site, and the nurse sees swelling and blanching around the catheter. What should the nurse do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stop the infusion and follow the agency's extravasation protocol"
+        },
+        "rationale": {
+          "en": "Correct. Stopping the infusion limits tissue exposure to the vesicant; the protocol guides the next steps, such as aspiration, removal, antidotes and compresses."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Flush the catheter with saline to check patency"
+        },
+        "rationale": {
+          "en": "Incorrect. Flushing pushes more vesicant into the tissue."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Slow the infusion and apply a warm compress"
+        },
+        "rationale": {
+          "en": "Incorrect. The infusion must be stopped, not slowed, and the type of compress depends on the drug and the protocol."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Elevate the arm and continue the infusion while monitoring"
+        },
+        "rationale": {
+          "en": "Incorrect. Continuing the infusion increases the risk of blistering and tissue necrosis."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Extravasation of a vesicant can cause blistering and necrosis. Stop the infusion at once, follow the agency protocol, avoid using the limb, and document. Vesicants are preferably given through a central venous catheter."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-1-principles-of-intravenous-therapy",
+        "section": "13.1 Principles of Intravenous Therapy",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-048",
+    "exam": "nclex-rn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An intermittent IV antibiotic of 100 mL is to infuse over 45 minutes by gravity. The secondary administration set's drop factor is 20 gtt/mL. At how many drops per minute should the nurse set the flow? (Round to the nearest whole drop.)"
+    },
+    "answer": {
+      "value": 44,
+      "tolerance": 0,
+      "unit": "gtt/min"
+    },
+    "rationale": {
+      "en": "Drops per minute = (volume × drop factor) ÷ time in minutes = (100 mL × 20 gtt/mL) ÷ 45 min = 44.4, which rounds to 44 gtt/min. Drops cannot be divided, so round to a whole number. Hang the secondary bag higher than the primary bag."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion",
+        "section": "13.3 Intravenous Infusion",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations",
+        "section": "2.4 Dosage Calculations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-049",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client admitted with a traumatic brain injury has increased intracranial pressure. Which IV fluid order should the nurse question?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "3% sodium chloride per the neurocritical care protocol"
+        },
+        "rationale": {
+          "en": "Incorrect. Hypertonic saline pulls water out of brain tissue and is used to lower ICP; it needs close sodium monitoring."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "0.9% sodium chloride at 10 mL/h to keep the vein open"
+        },
+        "rationale": {
+          "en": "Incorrect. Isotonic saline at a keep-vein-open rate does not shift water into brain cells."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "0.45% sodium chloride at 125 mL/h"
+        },
+        "rationale": {
+          "en": "Correct. Hypotonic fluids move water into cells and can worsen cerebral edema and raise ICP."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "0.9% sodium chloride 10 mL flush before and after IV medications"
+        },
+        "rationale": {
+          "en": "Incorrect. Small isotonic flushes are appropriate and do not affect ICP."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Hypotonic solutions (for example, 0.45% sodium chloride) move water into cells and are avoided in clients at risk of increased ICP. Hypertonic solutions draw water out of cells and are used for cerebral edema."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion",
+        "section": "13.3 Intravenous Infusion",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/5-3-intravenous-fluid-therapy-total-parenteral-nutrition-and-blood-products",
+        "section": "5.3 Intravenous Fluid Therapy, Total Parenteral Nutrition, and Blood Products",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-050",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client's parenteral nutrition (PN) is prescribed at 90 mL/h. At 1400, the nurse finds that the pump was paused for 2 hours during a diagnostic test. What should the nurse do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Increase the rate to 135 mL/h for 4 hours to make up the missed volume"
+        },
+        "rationale": {
+          "en": "Incorrect. Speeding up PN risks hyperglycemia and fluid overload."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Resume at the prescribed 90 mL/h, check capillary blood glucose and inform the prescriber per policy"
+        },
+        "rationale": {
+          "en": "Correct. PN runs at the prescribed rate; a gap risks hypoglycemia, so glucose is checked and the interruption is reported."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Discard the bag and wait for a new one from pharmacy"
+        },
+        "rationale": {
+          "en": "Incorrect. A bag within its hang time can be resumed; waiting extends the interruption and the risk of hypoglycemia."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Stop PN for the rest of the day because the schedule is disrupted"
+        },
+        "rationale": {
+          "en": "Incorrect. Stopping PN abruptly risks rebound hypoglycemia and interrupts the client's nutrition."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "PN rates are followed strictly: too fast causes hyperglycemia and fluid overload, and too slow or interrupted causes hypoglycemia. Never catch up on missed volume; resume as ordered, monitor glucose and notify the prescriber."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-3-parenteral-and-enteral-nutrition",
+        "section": "19.3 Parenteral and Enteral Nutrition",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/5-3-intravenous-fluid-therapy-total-parenteral-nutrition-and-blood-products",
+        "section": "5.3 Intravenous Fluid Therapy, Total Parenteral Nutrition, and Blood Products",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

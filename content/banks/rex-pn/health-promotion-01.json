@@ -1,0 +1,2251 @@
+[
+  {
+    "id": "rex-pn-health-promotion-001",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "At a well-baby clinic, a parent reports that their infant weighed 3.4 kg at birth. The infant is now 12 months old. Based on typical infant growth, which weight would the RPN expect?",
+      "fr": "Lors d'une clinique de santé infantile, un parent indique que son bébé pesait 3,4 kg à la naissance. L'enfant a maintenant 12 mois. Selon la croissance habituelle du nourrisson, quel poids l'IAA s'attend-elle à observer?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "About 10.2 kg",
+          "fr": "Environ 10,2 kg"
+        },
+        "rationale": {
+          "en": "Correct. Infants are expected to triple their birth weight by 1 year (3.4 kg × 3 = 10.2 kg).",
+          "fr": "Bonne réponse. Le nourrisson triple habituellement son poids de naissance vers 1 an (3,4 kg × 3 = 10,2 kg)."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "About 6.8 kg",
+          "fr": "Environ 6,8 kg"
+        },
+        "rationale": {
+          "en": "Incorrect. Doubling the birth weight is the milestone expected at about 6 months, not 12 months.",
+          "fr": "Incorrect. Le doublement du poids de naissance est attendu vers 6 mois, et non à 12 mois."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "About 13.6 kg",
+          "fr": "Environ 13,6 kg"
+        },
+        "rationale": {
+          "en": "Incorrect. Quadrupling the birth weight is expected at about 2 years of age.",
+          "fr": "Incorrect. Le poids de naissance est habituellement quadruplé vers l'âge de 2 ans."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "About 8.5 kg",
+          "fr": "Environ 8,5 kg"
+        },
+        "rationale": {
+          "en": "Incorrect. 8.5 kg is only 2.5 times the birth weight, which is below the expected gain at 1 year.",
+          "fr": "Incorrect. 8,5 kg ne représente que 2,5 fois le poids de naissance, ce qui est inférieur au gain attendu à 1 an."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Rapid growth is the hallmark of infancy: birth weight doubles by about 6 months, triples by 1 year and quadruples by about 2 years. Comparing a child's weight with these benchmarks helps the nurse recognize growth that needs follow-up.",
+      "fr": "La croissance rapide caractérise la petite enfance : le poids de naissance double vers 6 mois, triple vers 1 an et quadruple vers 2 ans. Comparer le poids de l'enfant à ces repères aide l'infirmière à reconnaître une croissance qui nécessite un suivi."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/39-1-growth-and-development-stages",
+        "section": "39.1 Growth and Development Stages",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-002",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "The parent of a 2-year-old who attends child care is worried because the child plays beside other children with similar toys but rarely plays with them. Which response by the RPN is most accurate?",
+      "fr": "Le parent d'un enfant de 2 ans qui fréquente un service de garde s'inquiète parce que son enfant joue à côté des autres enfants avec des jouets semblables, mais joue rarement avec eux. Quelle réponse de l'IAA est la plus juste?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"This suggests a social delay, so your child should be referred for assessment.\"",
+          "fr": "« Cela laisse croire à un retard social; votre enfant devrait être orienté vers une évaluation. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Playing beside, rather than with, peers is typical at this age and is not by itself a sign of delay.",
+          "fr": "Incorrect. Jouer à côté des autres plutôt qu'avec eux est typique à cet âge et n'indique pas à lui seul un retard."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Playing side by side is expected at this age; it is called parallel play.\"",
+          "fr": "« Jouer côte à côte est attendu à cet âge; on appelle cela le jeu parallèle. »"
+        },
+        "rationale": {
+          "en": "Correct. Parallel play, in which children play near each other with similar objects but without cooperative involvement, is characteristic of toddlers.",
+          "fr": "Bonne réponse. Le jeu parallèle, où les enfants jouent près les uns des autres avec des objets semblables sans interagir réellement, est caractéristique des tout-petits."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"By this age, your child should already be playing cooperative group games.\"",
+          "fr": "« À cet âge, votre enfant devrait déjà participer à des jeux de groupe coopératifs. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Cooperative, rule-based group play develops later, in the preschool and school-age years.",
+          "fr": "Incorrect. Le jeu coopératif et les jeux à règles se développent plus tard, à l'âge préscolaire et scolaire."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Limit your child's time with other children until they learn to share.\"",
+          "fr": "« Limitez le temps que votre enfant passe avec d'autres enfants jusqu'à ce qu'il apprenne à partager. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Toddlers learn social skills through play near peers; limiting contact would remove these learning opportunities.",
+          "fr": "Incorrect. Les tout-petits apprennent les habiletés sociales en jouant près de leurs pairs; limiter les contacts leur enlèverait ces occasions d'apprentissage."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Parallel play is the expected form of play in toddlers: children play side by side with similar toys but do not yet cooperate. Teaching parents about normal developmental stages reduces unnecessary worry and supports healthy development.",
+      "fr": "Le jeu parallèle est la forme de jeu attendue chez le tout-petit : les enfants jouent côte à côte avec des jouets semblables, sans encore coopérer. Renseigner les parents sur les étapes normales du développement réduit les inquiétudes inutiles et favorise un développement sain."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/38-1-stages-of-growth-and-development",
+        "section": "38.1 Stages of Growth and Development",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/39-1-growth-and-development-stages",
+        "section": "39.1 Growth and Development Stages",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-003",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "A 52-year-old client tells the RPN that they have started mentoring younger colleagues and coaching a youth soccer team because \"I want to leave something behind.\" According to Erikson's theory, which developmental stage does this reflect?",
+      "fr": "Une personne de 52 ans confie à l'IAA qu'elle a commencé à encadrer de jeunes collègues et à entraîner une équipe de soccer jeunesse parce qu'elle « veut laisser quelque chose derrière elle ». Selon la théorie d'Erikson, à quel stade de développement cela correspond-il?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Integrity versus despair",
+          "fr": "Intégrité ou désespoir"
+        },
+        "rationale": {
+          "en": "Incorrect. Integrity versus despair is the final stage, in later adulthood, when people review and find meaning in the life they have lived.",
+          "fr": "Incorrect. Le stade intégrité ou désespoir est le dernier stade, à la fin de la vie adulte, lorsque la personne fait le bilan de sa vie et y trouve un sens."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Intimacy versus isolation",
+          "fr": "Intimité ou isolement"
+        },
+        "rationale": {
+          "en": "Incorrect. Intimacy versus isolation belongs to young adulthood and focuses on forming close, committed relationships.",
+          "fr": "Incorrect. Le stade intimité ou isolement correspond au jeune adulte et porte sur l'établissement de relations proches et engagées."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Identity versus role confusion",
+          "fr": "Identité ou confusion des rôles"
+        },
+        "rationale": {
+          "en": "Incorrect. Identity versus role confusion is the adolescent stage, focused on developing a sense of self.",
+          "fr": "Incorrect. Le stade identité ou confusion des rôles correspond à l'adolescence et porte sur la construction de l'identité."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Generativity versus stagnation",
+          "fr": "Générativité ou stagnation"
+        },
+        "rationale": {
+          "en": "Correct. In middle adulthood (about 40 to 65 years), generativity means contributing something that will outlast oneself, such as guiding the next generation.",
+          "fr": "Bonne réponse. À l'âge adulte moyen (environ 40 à 65 ans), la générativité consiste à contribuer à quelque chose qui nous survivra, par exemple en guidant la génération suivante."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Erikson's generativity versus stagnation stage (about 40 to 65 years) is met through activities that benefit future generations, such as parenting, mentoring and volunteering. Recognizing the client's developmental stage helps the nurse tailor health promotion.",
+      "fr": "Le stade générativité ou stagnation d'Erikson (environ 40 à 65 ans) se réalise par des activités qui profitent aux générations futures, comme être parent, encadrer ou faire du bénévolat. Reconnaître le stade de développement aide l'infirmière à adapter la promotion de la santé."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/38-2-specific-developmental-theories",
+        "section": "38.2 Specific Developmental Theories",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-004",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN is leading a health session at a seniors' centre. Which changes should the RPN describe as expected with normal aging? Select all that apply.",
+      "fr": "Une IAA anime une séance de santé dans un centre pour aînés. Quels changements l'IAA devrait-elle présenter comme attendus avec le vieillissement normal? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Decreased bladder capacity",
+          "fr": "Diminution de la capacité de la vessie"
+        },
+        "rationale": {
+          "en": "Correct. Bladder capacity decreases with age, which can lead to more frequent urination.",
+          "fr": "Bonne réponse. La capacité de la vessie diminue avec l'âge, ce qui peut entraîner des mictions plus fréquentes."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A weaker thirst response",
+          "fr": "Une sensation de soif moins marquée"
+        },
+        "rationale": {
+          "en": "Correct. The thirst response decreases with aging, which raises the risk of dehydration.",
+          "fr": "Bonne réponse. La sensation de soif diminue avec l'âge, ce qui augmente le risque de déshydratation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Difficulty focusing on close objects",
+          "fr": "Difficulté à voir de près"
+        },
+        "rationale": {
+          "en": "Correct. Presbyopia, a gradual loss of the eye's ability to focus on near objects, is an expected age-related change.",
+          "fr": "Bonne réponse. La presbytie, une perte graduelle de la capacité de l'œil à faire la mise au point de près, est un changement attendu avec l'âge."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Confusion that starts suddenly over a few hours",
+          "fr": "Une confusion qui apparaît soudainement en quelques heures"
+        },
+        "rationale": {
+          "en": "Incorrect. Sudden-onset confusion suggests delirium, which is not part of normal aging and must be reported.",
+          "fr": "Incorrect. Une confusion d'apparition soudaine évoque un délirium, qui ne fait pas partie du vieillissement normal et doit être signalé."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Fewer and smaller taste buds",
+          "fr": "Des papilles gustatives moins nombreuses et plus petites"
+        },
+        "rationale": {
+          "en": "Correct. Taste buds decrease in number and size with age, which reduces taste sensation and can affect appetite.",
+          "fr": "Bonne réponse. Les papilles gustatives diminuent en nombre et en taille avec l'âge, ce qui réduit le goût et peut nuire à l'appétit."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Memory loss that prevents managing daily tasks",
+          "fr": "Des pertes de mémoire qui empêchent d'accomplir les tâches quotidiennes"
+        },
+        "rationale": {
+          "en": "Incorrect. Mild forgetfulness can occur, but memory loss that interferes with daily function is not normal aging and needs assessment.",
+          "fr": "Incorrect. Des oublis légers peuvent survenir, mais des pertes de mémoire qui nuisent au fonctionnement quotidien ne relèvent pas du vieillissement normal et doivent être évaluées."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Normal aging includes gradual changes such as reduced bladder capacity, a weaker thirst response, presbyopia and reduced taste. Acute confusion and memory loss that impairs daily function are not normal aging; teaching older adults to tell the difference supports early reporting.",
+      "fr": "Le vieillissement normal comprend des changements graduels comme la diminution de la capacité vésicale, une soif moins marquée, la presbytie et un goût réduit. La confusion aiguë et les pertes de mémoire qui nuisent au fonctionnement ne sont pas normales; enseigner la différence aux aînés favorise un signalement rapide."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/41-1-growth-and-development-stages",
+        "section": "41.1 Growth and Development Stages",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/41-3-health-risks-for-older-adults",
+        "section": "41.3 Health Risks for Older Adults",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-005",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "A resident of a long-term care home, aged 84, was oriented and independent with meals yesterday. Today the resident is restless, cannot follow a conversation and is picking at the bedsheets. A family member says, \"This is just old age.\" What is the RPN's best action?",
+      "fr": "Une personne de 84 ans qui réside dans un foyer de soins de longue durée était orientée et autonome pour ses repas hier. Aujourd'hui, elle est agitée, ne peut suivre une conversation et tire sur ses draps. Un membre de la famille dit : « C'est seulement la vieillesse. » Quelle est la meilleure action de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Agree that fluctuating confusion is common at this age and continue to observe",
+          "fr": "Convenir qu'une confusion fluctuante est fréquente à cet âge et continuer d'observer"
+        },
+        "rationale": {
+          "en": "Incorrect. A sudden change in cognition is not normal aging; waiting delays the search for a treatable cause.",
+          "fr": "Incorrect. Un changement soudain de l'état cognitif ne relève pas du vieillissement normal; attendre retarde la recherche d'une cause traitable."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Reorient the resident to time and place and plan to reassess cognition on tomorrow's shift",
+          "fr": "Réorienter la personne dans le temps et l'espace et prévoir de réévaluer son état cognitif au quart de travail de demain"
+        },
+        "rationale": {
+          "en": "Incorrect. Reorientation may help comfort, but deferring reassessment to tomorrow does not address a possible acute problem.",
+          "fr": "Incorrect. La réorientation peut rassurer, mais reporter la réévaluation au lendemain ne règle pas un problème possiblement aigu."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Collect vital signs and promptly report the acute change in cognition to the RN or primary care provider",
+          "fr": "Prendre les signes vitaux et signaler rapidement le changement aigu de l'état cognitif à l'IA ou au prestataire de soins primaires"
+        },
+        "rationale": {
+          "en": "Correct. New, sudden-onset confusion suggests delirium, which often has a treatable cause such as infection; it needs prompt assessment and reporting.",
+          "fr": "Bonne réponse. Une confusion nouvelle et soudaine évoque un délirium, qui a souvent une cause traitable comme une infection; elle exige une évaluation et un signalement rapides."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Raise all four bed rails to prevent the resident from getting up and falling during the night",
+          "fr": "Remonter les quatre ridelles du lit pour empêcher la personne de se lever et de tomber pendant la nuit"
+        },
+        "rationale": {
+          "en": "Incorrect. Bed rails can act as a restraint and increase injury risk in a confused person, and they do not address the cause.",
+          "fr": "Incorrect. Les ridelles peuvent constituer une contention et augmenter le risque de blessure chez une personne confuse, sans traiter la cause."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Delirium is a sudden-onset confusion and is never a normal part of aging. The nurse distinguishes it from mild age-related forgetfulness, gathers data such as vital signs and reports promptly so the cause can be found and treated.",
+      "fr": "Le délirium est une confusion d'apparition soudaine et ne fait jamais partie du vieillissement normal. L'infirmière le distingue des oublis légers liés à l'âge, recueille des données comme les signes vitaux et signale rapidement afin qu'on trouve et traite la cause."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/41-3-health-risks-for-older-adults",
+        "section": "41.3 Health Risks for Older Adults",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-006",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN at a community clinic is screening a 78-year-old client who lives alone for fall risk. Which information is most relevant to collect? Select all that apply.",
+      "fr": "Une IAA d'une clinique communautaire évalue le risque de chute d'une personne de 78 ans qui vit seule. Quels renseignements est-il le plus pertinent de recueillir? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The number and types of medications the client takes",
+          "fr": "Le nombre et le type de médicaments que la personne prend"
+        },
+        "rationale": {
+          "en": "Correct. Polypharmacy is a key fall risk factor and is part of a comprehensive geriatric assessment.",
+          "fr": "Bonne réponse. La polypharmacie est un facteur de risque de chute important et fait partie de l'évaluation gériatrique globale."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Any falls in the past year",
+          "fr": "Les chutes survenues au cours de la dernière année"
+        },
+        "rationale": {
+          "en": "Correct. A history of falls is one of the strongest predictors of future falls.",
+          "fr": "Bonne réponse. Des antécédents de chutes sont l'un des meilleurs prédicteurs de chutes futures."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Recent changes in vision or hearing",
+          "fr": "Les changements récents de la vue ou de l'ouïe"
+        },
+        "rationale": {
+          "en": "Correct. Sensory changes affect balance and hazard detection and are part of fall-risk assessment.",
+          "fr": "Bonne réponse. Les changements sensoriels nuisent à l'équilibre et à la détection des dangers et font partie de l'évaluation du risque de chute."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The date of the client's last colon cancer screening",
+          "fr": "La date du dernier dépistage du cancer du côlon"
+        },
+        "rationale": {
+          "en": "Incorrect. Screening history matters for health promotion, but it does not help estimate fall risk.",
+          "fr": "Incorrect. L'historique de dépistage est utile pour la promotion de la santé, mais il n'aide pas à estimer le risque de chute."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Ability to perform daily activities such as bathing and cooking",
+          "fr": "La capacité d'accomplir les activités quotidiennes comme se laver et cuisiner"
+        },
+        "rationale": {
+          "en": "Correct. ADL and IADL function gives clues to independence, safety and fall risk.",
+          "fr": "Bonne réponse. Le niveau d'autonomie dans les AVQ et les AVD renseigne sur l'indépendance, la sécurité et le risque de chute."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "The client's childhood immunization history",
+          "fr": "Les vaccins reçus pendant l'enfance"
+        },
+        "rationale": {
+          "en": "Incorrect. Childhood immunization history is not related to fall risk.",
+          "fr": "Incorrect. Les vaccins reçus pendant l'enfance n'ont pas de lien avec le risque de chute."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Falls are a leading cause of injury in older adults. A fall-risk screen focuses on previous falls, medications (polypharmacy), sensory changes and functional ability, so that prevention can be planned with the client.",
+      "fr": "Les chutes sont une cause majeure de blessures chez les aînés. Le dépistage du risque de chute porte sur les chutes antérieures, les médicaments (polypharmacie), les changements sensoriels et l'autonomie fonctionnelle, afin de planifier la prévention avec la personne."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/41-4-the-nurses-role-in-preventing-illness",
+        "section": "41.4 The Nurse's Role in Preventing Illness",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/41-3-health-risks-for-older-adults",
+        "section": "41.3 Health Risks for Older Adults",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-007",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "A 29-year-old client tells the RPN that she and her partner plan to try to conceive in about 6 months. Which advice about folic acid is consistent with Public Health Agency of Canada guidance?",
+      "fr": "Une cliente de 29 ans indique à l'IAA qu'elle et son partenaire prévoient essayer de concevoir dans environ 6 mois. Quel conseil sur l'acide folique est conforme aux recommandations de l'Agence de la santé publique du Canada?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Start taking folic acid as soon as your home pregnancy test comes back positive.\"",
+          "fr": "« Commencez à prendre de l'acide folique dès que votre test de grossesse maison est positif. »"
+        },
+        "rationale": {
+          "en": "Incorrect. The neural tube closes in the first weeks of pregnancy, often before pregnancy is known, so starting after a positive test may be too late.",
+          "fr": "Incorrect. Le tube neural se ferme dans les premières semaines de grossesse, souvent avant que la grossesse soit connue; commencer après un test positif peut être trop tard."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Folic acid is only needed in the third trimester, when the baby is growing fastest.\"",
+          "fr": "« L'acide folique n'est nécessaire qu'au troisième trimestre, quand le bébé grandit le plus vite. »"
+        },
+        "rationale": {
+          "en": "Incorrect. The main benefit is preventing neural tube defects very early in pregnancy.",
+          "fr": "Incorrect. Le principal bienfait est la prévention des anomalies du tube neural très tôt en grossesse."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Start a daily multivitamin with 0.4 mg of folic acid now, ideally at least 3 months before conception.\"",
+          "fr": "« Commencez dès maintenant une multivitamine quotidienne contenant 0,4 mg d'acide folique, idéalement au moins 3 mois avant la conception. »"
+        },
+        "rationale": {
+          "en": "Correct. A daily multivitamin with 0.4 mg (400 mcg) folic acid, started at least 3 months before conception, reduces the risk of neural tube defects.",
+          "fr": "Bonne réponse. Une multivitamine quotidienne contenant 0,4 mg (400 µg) d'acide folique, commencée au moins 3 mois avant la conception, réduit le risque d'anomalies du tube neural."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Take several multivitamins a day to be sure you get enough folic acid.\"",
+          "fr": "« Prenez plusieurs multivitamines par jour pour être certaine d'avoir assez d'acide folique. »"
+        },
+        "rationale": {
+          "en": "Incorrect. People should take only one daily dose and not exceed 1 mg of folic acid per day without advice from a health care provider.",
+          "fr": "Incorrect. Il faut prendre une seule dose quotidienne et ne pas dépasser 1 mg d'acide folique par jour sans l'avis d'un prestataire de soins."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Anyone who could become pregnant should take a daily multivitamin with 0.4 mg of folic acid, ideally starting at least 3 months before conception and continuing through pregnancy and breastfeeding, to reduce the risk of neural tube defects such as spina bifida.",
+      "fr": "Toute personne pouvant devenir enceinte devrait prendre une multivitamine quotidienne contenant 0,4 mg d'acide folique, idéalement au moins 3 mois avant la conception et pendant la grossesse et l'allaitement, afin de réduire le risque d'anomalies du tube neural comme le spina-bifida."
+    },
+    "references": [
+      {
+        "title": "Folic acid and pregnancy",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/pregnancy/folic-acid.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-008",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client at 34 weeks' gestation asks the RPN how to check her baby's movements at home. Which instruction should the RPN reinforce?",
+      "fr": "Une cliente enceinte de 34 semaines demande à l'IAA comment surveiller les mouvements de son bébé à la maison. Quelle consigne l'IAA devrait-elle renforcer?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Count movements every day; if you feel fewer than 10 movements in 2 hours, call your health care provider.\"",
+          "fr": "« Comptez les mouvements chaque jour; si vous sentez moins de 10 mouvements en 2 heures, appelez votre prestataire de soins. »"
+        },
+        "rationale": {
+          "en": "Correct. Daily fetal movement counts are taught in the third trimester; fewer than 10 movements in 2 hours needs prompt follow-up.",
+          "fr": "Bonne réponse. Le décompte quotidien des mouvements fœtaux est enseigné au troisième trimestre; moins de 10 mouvements en 2 heures exige un suivi rapide."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"You only need to count your baby's movements on days when you have abdominal pain.\"",
+          "fr": "« Vous devez compter les mouvements du bébé seulement les jours où vous avez des douleurs abdominales. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Counts are a daily screen of fetal well-being, not only a response to pain.",
+          "fr": "Incorrect. Le décompte est un dépistage quotidien du bien-être fœtal, et non seulement une réaction à la douleur."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"It is normal for movements to stop in the last month because the baby runs out of room.\"",
+          "fr": "« Il est normal que les mouvements cessent le dernier mois parce que le bébé manque d'espace. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Movements may change in character, but they should not stop; decreased movement must be reported.",
+          "fr": "Incorrect. Les mouvements peuvent changer, mais ne devraient pas cesser; une diminution doit être signalée."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Count your baby's movements once a week, first thing in the morning before you eat.\"",
+          "fr": "« Comptez les mouvements du bébé une fois par semaine, le matin au réveil, avant de manger. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Weekly counts could miss a change in fetal well-being; counts are done daily.",
+          "fr": "Incorrect. Un décompte hebdomadaire pourrait manquer un changement du bien-être fœtal; le décompte se fait chaque jour."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Daily fetal movement counts, started at the end of the second trimester, are a simple self-screen of fetal well-being. The fetus should move at least 10 times within 2 hours; fewer movements should be reported right away.",
+      "fr": "Le décompte quotidien des mouvements fœtaux, commencé à la fin du deuxième trimestre, est un moyen simple de surveiller le bien-être du fœtus. Le fœtus devrait bouger au moins 10 fois en 2 heures; une diminution doit être signalée immédiatement."
+    },
+    "references": [
+      {
+        "title": "Maternal Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/11-4-care-in-the-third-trimester-of-pregnancy",
+        "section": "11.4 Care in the Third Trimester of Pregnancy",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-009",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client at 32 weeks' gestation calls the prenatal clinic. Which symptoms, if reported, should the RPN treat as warning signs that need prompt follow-up? Select all that apply.",
+      "fr": "Une cliente enceinte de 32 semaines appelle la clinique prénatale. Quels symptômes, s'ils sont signalés, l'IAA devrait-elle considérer comme des signes d'alerte nécessitant un suivi rapide? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A severe headache that does not go away",
+          "fr": "Un mal de tête intense qui ne disparaît pas"
+        },
+        "rationale": {
+          "en": "Correct. A persistent severe headache can signal a hypertensive disorder of pregnancy and needs prompt assessment.",
+          "fr": "Bonne réponse. Un mal de tête intense et persistant peut signaler un trouble hypertensif de la grossesse et exige une évaluation rapide."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Blurred vision or seeing spots",
+          "fr": "Une vision trouble ou des taches devant les yeux"
+        },
+        "rationale": {
+          "en": "Correct. Visual disturbances are a warning sign of a possible hypertensive disorder.",
+          "fr": "Bonne réponse. Les troubles visuels sont un signe d'alerte d'un possible trouble hypertensif."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Fewer fetal movements than usual",
+          "fr": "Moins de mouvements fœtaux que d'habitude"
+        },
+        "rationale": {
+          "en": "Correct. Decreased fetal movement can indicate fetal compromise and must be reported right away.",
+          "fr": "Bonne réponse. Une diminution des mouvements fœtaux peut indiquer une souffrance fœtale et doit être signalée immédiatement."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Regular tightening of the abdomen every 10 minutes for the past hour",
+          "fr": "Des durcissements réguliers de l'abdomen aux 10 minutes depuis une heure"
+        },
+        "rationale": {
+          "en": "Correct. Regular contractions before 37 weeks may be preterm labour and need assessment.",
+          "fr": "Bonne réponse. Des contractions régulières avant 37 semaines peuvent indiquer un travail prématuré et exigent une évaluation."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Heartburn after large meals",
+          "fr": "Des brûlures d'estomac après les gros repas"
+        },
+        "rationale": {
+          "en": "Incorrect. Heartburn is a common discomfort of later pregnancy, relieved by smaller meals and staying upright after eating.",
+          "fr": "Incorrect. Les brûlures d'estomac sont un malaise fréquent en fin de grossesse, soulagé par des repas plus petits et en restant debout après avoir mangé."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Mild ankle swelling at the end of the day that goes away overnight",
+          "fr": "Un léger œdème des chevilles en fin de journée qui disparaît pendant la nuit"
+        },
+        "rationale": {
+          "en": "Incorrect. Dependent edema is common in late pregnancy; swelling of the face or hands, or with headache, would be more concerning.",
+          "fr": "Incorrect. L'œdème déclive est fréquent en fin de grossesse; un œdème du visage ou des mains, ou accompagné de céphalées, serait plus inquiétant."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Prenatal teaching separates common discomforts (heartburn, dependent edema) from warning signs that need prompt care: severe headache, visual disturbances, decreased fetal movement and signs of preterm labour.",
+      "fr": "L'enseignement prénatal distingue les malaises courants (brûlures d'estomac, œdème déclive) des signes d'alerte qui exigent des soins rapides : céphalée intense, troubles visuels, diminution des mouvements fœtaux et signes de travail prématuré."
+    },
+    "references": [
+      {
+        "title": "Maternal Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/11-4-care-in-the-third-trimester-of-pregnancy",
+        "section": "11.4 Care in the Third Trimester of Pregnancy",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Maternal Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/10-3-common-discomforts-of-pregnancy",
+        "section": "10.3 Common Discomforts of Pregnancy",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-010",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client in the early phase of the first stage of labour has a cervix dilated to 3 cm, intact membranes and a reassuring fetal heart rate. She asks whether she has to stay in bed. What is the RPN's best response?",
+      "fr": "Une cliente en phase de latence du premier stade du travail a un col dilaté à 3 cm, des membranes intactes et une fréquence cardiaque fœtale rassurante. Elle demande si elle doit rester au lit. Quelle est la meilleure réponse de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"You need to stay on your back in bed so we can monitor the baby.\"",
+          "fr": "« Vous devez rester couchée sur le dos pour que nous puissions surveiller le bébé. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Lying flat on the back can compress major blood vessels and is not required for a low-risk client in early labour.",
+          "fr": "Incorrect. Être couchée à plat sur le dos peut comprimer les gros vaisseaux et n'est pas requis chez une cliente à faible risque en début de travail."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Lying flat will help slow the contractions until you are ready.\"",
+          "fr": "« Rester couchée à plat aidera à ralentir les contractions jusqu'à ce que vous soyez prête. »"
+        },
+        "rationale": {
+          "en": "Incorrect. The goal in early labour is to support progress, not to slow contractions.",
+          "fr": "Incorrect. En début de travail, le but est de favoriser la progression, et non de ralentir les contractions."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Walking is not allowed once contractions have started.\"",
+          "fr": "« Il est interdit de marcher une fois les contractions commencées. »"
+        },
+        "rationale": {
+          "en": "Incorrect. There is no such restriction for a low-risk client with intact membranes and a reassuring fetal heart rate.",
+          "fr": "Incorrect. Il n'existe pas de telle restriction pour une cliente à faible risque dont les membranes sont intactes et la fréquence cardiaque fœtale rassurante."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Walking and changing positions can help your labour progress.\"",
+          "fr": "« Marcher et changer de position peuvent aider le travail à progresser. »"
+        },
+        "rationale": {
+          "en": "Correct. Mobility and position changes are encouraged in early labour to promote progress and comfort.",
+          "fr": "Bonne réponse. La mobilité et les changements de position sont encouragés en début de travail pour favoriser la progression et le confort."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "In the early phase of the first stage of labour (until about 6 cm), mobility and frequent position changes are encouraged for low-risk clients to promote labour progress and comfort.",
+      "fr": "Pendant la phase de latence du premier stade du travail (jusqu'à environ 6 cm), la mobilité et les changements fréquents de position sont encouragés chez les clientes à faible risque pour favoriser la progression du travail et le confort."
+    },
+    "references": [
+      {
+        "title": "Maternal Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/15-2-stages-of-labor",
+        "section": "15.2 Stages of Labor",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-011",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "Four hours after a vaginal birth, the RPN finds the client's fundus firm, 2 cm above the umbilicus and deviated to the right. Lochia rubra is moderate. The client has not voided since the birth. What is the RPN's priority action?",
+      "fr": "Quatre heures après un accouchement vaginal, l'IAA constate que le fond utérin de la cliente est ferme, à 2 cm au-dessus de l'ombilic et dévié vers la droite. Les lochies rouges sont modérées. La cliente n'a pas uriné depuis l'accouchement. Quelle est l'action prioritaire de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Massage the fundus firmly for several minutes",
+          "fr": "Masser fermement le fond utérin pendant plusieurs minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. The fundus is already firm; massage treats a boggy uterus and does not remove the cause of the displacement.",
+          "fr": "Incorrect. Le fond utérin est déjà ferme; le massage traite un utérus mou et ne corrige pas la cause du déplacement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Help the client empty her bladder, then reassess the fundus",
+          "fr": "Aider la cliente à vider sa vessie, puis réévaluer le fond utérin"
+        },
+        "rationale": {
+          "en": "Correct. A full bladder pushes the uterus up and to one side and interferes with contraction, raising the risk of hemorrhage.",
+          "fr": "Bonne réponse. Une vessie pleine repousse l'utérus vers le haut et sur le côté et nuit à sa contraction, ce qui augmente le risque d'hémorragie."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Document these as expected findings at 4 hours",
+          "fr": "Consigner ces données comme des constatations attendues après 4 heures"
+        },
+        "rationale": {
+          "en": "Incorrect. A displaced uterus above the umbilicus is not expected and needs action.",
+          "fr": "Incorrect. Un utérus dévié au-dessus de l'ombilic n'est pas attendu et exige une intervention."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Lay the client flat and raise her legs",
+          "fr": "Coucher la cliente à plat et lui surélever les jambes"
+        },
+        "rationale": {
+          "en": "Incorrect. This position is for hypotension; it does not correct a uterus displaced by a full bladder.",
+          "fr": "Incorrect. Cette position sert en cas d'hypotension; elle ne corrige pas un utérus déplacé par une vessie pleine."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "After birth the fundus should be firm, midline and at or near the umbilicus. A uterus that is high and deviated to one side usually means a full bladder, which can lead to uterine atony and hemorrhage; the nurse helps the client void and then reassesses.",
+      "fr": "Après l'accouchement, le fond utérin doit être ferme, médian et au niveau de l'ombilic ou près de celui-ci. Un utérus haut et dévié indique habituellement une vessie pleine, qui peut causer une atonie utérine et une hémorragie; l'infirmière aide la cliente à uriner puis réévalue."
+    },
+    "references": [
+      {
+        "title": "Maternal Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/20-1-physiologic-changes-during-the-postpartum-period",
+        "section": "20.1 Physiologic Changes during the Postpartum Period",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-012",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN is teaching a postpartum client what to expect about vaginal bleeding (lochia) after discharge. Which statements should the RPN include? Select all that apply.",
+      "fr": "Une IAA explique à une cliente en post-partum à quoi s'attendre concernant les saignements vaginaux (lochies) après son congé. Quels énoncés l'IAA devrait-elle inclure? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Bright to dark red bleeding is expected for the first few days.\"",
+          "fr": "« Des saignements rouge vif à rouge foncé sont attendus les premiers jours. »"
+        },
+        "rationale": {
+          "en": "Correct. Lochia rubra is red and lasts about the first 3 to 4 days.",
+          "fr": "Bonne réponse. Les lochies rouges durent environ les 3 à 4 premiers jours."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"The discharge will turn pinkish-brown and later yellowish-white.\"",
+          "fr": "« L'écoulement deviendra brun rosé, puis blanc jaunâtre. »"
+        },
+        "rationale": {
+          "en": "Correct. Lochia progresses from rubra to serosa (pinkish-brown) to alba (yellow-white).",
+          "fr": "Bonne réponse. Les lochies passent de rouges à séreuses (brun rosé), puis à blanches (blanc jaunâtre)."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Small clots about the size of a quarter can be normal.\"",
+          "fr": "« De petits caillots de la taille d'une pièce de 25 cents peuvent être normaux. »"
+        },
+        "rationale": {
+          "en": "Correct. Small clots are expected; larger clots need evaluation.",
+          "fr": "Bonne réponse. De petits caillots sont attendus; des caillots plus gros doivent être évalués."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Soaking a pad in less than an hour is normal in the first week.\"",
+          "fr": "« Imbiber une serviette en moins d'une heure est normal la première semaine. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Saturating a pad in less than an hour suggests excessive bleeding and must be reported.",
+          "fr": "Incorrect. Imbiber une serviette en moins d'une heure évoque un saignement excessif et doit être signalé."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "\"Report any clots larger than a golf ball.\"",
+          "fr": "« Signalez tout caillot plus gros qu'une balle de golf. »"
+        },
+        "rationale": {
+          "en": "Correct. Large clots may indicate hemorrhage or retained placental fragments.",
+          "fr": "Bonne réponse. De gros caillots peuvent indiquer une hémorragie ou des fragments placentaires retenus."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "\"A foul odour means the uterus is healing well.\"",
+          "fr": "« Une odeur nauséabonde signifie que l'utérus guérit bien. »"
+        },
+        "rationale": {
+          "en": "Incorrect. A foul odour can indicate infection and should be reported.",
+          "fr": "Incorrect. Une odeur nauséabonde peut indiquer une infection et doit être signalée."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Lochia changes from rubra (red) to serosa (pinkish-brown) to alba (yellow-white). Teach clients to report saturating a pad in less than an hour, clots larger than a golf ball or a foul odour, which can signal hemorrhage or infection.",
+      "fr": "Les lochies passent de rouges à séreuses (brun rosé), puis à blanches (blanc jaunâtre). Il faut enseigner à signaler une serviette imbibée en moins d'une heure, des caillots plus gros qu'une balle de golf ou une odeur nauséabonde, qui peuvent signaler une hémorragie ou une infection."
+    },
+    "references": [
+      {
+        "title": "Maternal Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/20-1-physiologic-changes-during-the-postpartum-period",
+        "section": "20.1 Physiologic Changes during the Postpartum Period",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-013",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "At a home visit 3 weeks after birth, a client tells the RPN that she cries most of the day, feels hopeless and cannot manage simple tasks such as showering. Which interpretation and action are most appropriate?",
+      "fr": "Lors d'une visite à domicile 3 semaines après l'accouchement, une cliente dit à l'IAA qu'elle pleure presque toute la journée, se sent désespérée et n'arrive pas à accomplir des tâches simples comme prendre sa douche. Quelle interprétation et quelle action sont les plus appropriées?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Baby blues; reassure her that these feelings are common and will resolve on their own",
+          "fr": "Un « baby blues »; la rassurer en lui disant que ces émotions sont fréquentes et passeront d'elles-mêmes"
+        },
+        "rationale": {
+          "en": "Incorrect. Baby blues begin around day 2 or 3 and are mild and short-lived; these symptoms are longer and more severe.",
+          "fr": "Incorrect. Le « baby blues » commence vers le 2e ou 3e jour et est léger et bref; ces symptômes sont plus longs et plus graves."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Probable postpartum depression, as symptoms have lasted over 2 weeks; report promptly and arrange follow-up",
+          "fr": "Une dépression post-partum probable, car les symptômes durent depuis plus de 2 semaines; signaler rapidement et organiser un suivi"
+        },
+        "rationale": {
+          "en": "Correct. Postpartum depression lasts at least 14 days and causes hopelessness and inability to do simple tasks; it needs prompt reporting, a safety check and follow-up.",
+          "fr": "Bonne réponse. La dépression post-partum dure au moins 14 jours et cause du désespoir et une incapacité à accomplir des tâches simples; elle exige un signalement rapide, une vérification de la sécurité et un suivi."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Expected fatigue of new parenthood; advise her to sleep whenever the baby sleeps",
+          "fr": "Une fatigue attendue chez un nouveau parent; lui conseiller de dormir chaque fois que le bébé dort"
+        },
+        "rationale": {
+          "en": "Incorrect. Rest advice alone misses a mood disorder that needs assessment.",
+          "fr": "Incorrect. Un simple conseil de repos passe à côté d'un trouble de l'humeur qui doit être évalué."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hormonal imbalance; advise her to stop breastfeeding so her hormone levels can settle",
+          "fr": "Un déséquilibre hormonal; lui conseiller de cesser l'allaitement pour que ses hormones se stabilisent"
+        },
+        "rationale": {
+          "en": "Incorrect. Stopping breastfeeding is not a treatment for depression, and breastfeeding problems can add to distress.",
+          "fr": "Incorrect. Cesser l'allaitement n'est pas un traitement de la dépression, et les difficultés d'allaitement peuvent augmenter la détresse."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Baby blues start around day 2 or 3 and resolve within about 2 weeks. Symptoms lasting at least 14 days, with hopelessness or inability to function, suggest postpartum depression, which must be reported promptly, with screening for safety and follow-up.",
+      "fr": "Le « baby blues » commence vers le 2e ou 3e jour et disparaît en environ 2 semaines. Des symptômes qui durent au moins 14 jours, avec du désespoir ou une incapacité à fonctionner, évoquent une dépression post-partum, qui doit être signalée rapidement, avec une vérification de la sécurité et un suivi."
+    },
+    "references": [
+      {
+        "title": "Maternal Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/21-5-postpartum-mood-disorders-and-psychiatric-disorders",
+        "section": "21.5 Postpartum Mood Disorders and Psychiatric Disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-014",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "At 5 minutes of age, a term newborn has a pink trunk, bluish hands and feet, a heart rate of 140 beats/min, a strong cry and flexed arms and legs. How should the RPN interpret the bluish hands and feet?",
+      "fr": "À 5 minutes de vie, un nouveau-né à terme a le tronc rose, les mains et les pieds bleutés, une fréquence cardiaque de 140 battements/min, un cri vigoureux et les bras et les jambes fléchis. Comment l'IAA devrait-elle interpréter la coloration bleutée des mains et des pieds?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Central cyanosis that requires immediate oxygen",
+          "fr": "Une cyanose centrale qui exige de l'oxygène immédiatement"
+        },
+        "rationale": {
+          "en": "Incorrect. Central cyanosis involves the trunk and mucous membranes; this newborn's trunk is pink.",
+          "fr": "Incorrect. La cyanose centrale touche le tronc et les muqueuses; le tronc de ce nouveau-né est rose."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A sign of severe hypothermia requiring a radiant warmer",
+          "fr": "Un signe d'hypothermie grave exigeant une table chauffante"
+        },
+        "rationale": {
+          "en": "Incorrect. Keeping the newborn warm is always important, but bluish extremities alone do not indicate severe hypothermia.",
+          "fr": "Incorrect. Garder le nouveau-né au chaud est toujours important, mais des extrémités bleutées ne signifient pas à elles seules une hypothermie grave."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "An Apgar score below 7 that requires resuscitation",
+          "fr": "Un indice d'Apgar inférieur à 7 qui exige une réanimation"
+        },
+        "rationale": {
+          "en": "Incorrect. With a strong cry, good tone and a normal heart rate, this newborn's Apgar score is high.",
+          "fr": "Incorrect. Avec un cri vigoureux, un bon tonus et une fréquence cardiaque normale, l'indice d'Apgar de ce nouveau-né est élevé."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Acrocyanosis, an expected finding in the newborn period",
+          "fr": "Une acrocyanose, une constatation attendue chez le nouveau-né"
+        },
+        "rationale": {
+          "en": "Correct. Bluish hands and feet with a pink trunk is acrocyanosis, which is expected and can last up to a week.",
+          "fr": "Bonne réponse. Des mains et des pieds bleutés avec un tronc rose correspondent à l'acrocyanose, attendue et pouvant durer jusqu'à une semaine."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "The Apgar score is assessed at 1 and 5 minutes. Acrocyanosis (bluish hands and feet with a pink trunk) is expected in newborns and usually scores 1 for colour; cyanosis of the trunk is not expected. A normal newborn heart rate is 110 to 160 beats/min.",
+      "fr": "L'indice d'Apgar est évalué à 1 et à 5 minutes. L'acrocyanose (mains et pieds bleutés avec tronc rose) est attendue chez le nouveau-né et vaut habituellement 1 pour la coloration; une cyanose du tronc n'est pas attendue. La fréquence cardiaque normale du nouveau-né est de 110 à 160 battements/min."
+    },
+    "references": [
+      {
+        "title": "Maternal Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/22-1-apgar-scoring",
+        "section": "22.1 Apgar Scoring",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-015",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN is teaching new parents how to care for their newborn's umbilical cord stump at home. Which instructions should the RPN include? Select all that apply.",
+      "fr": "Une IAA enseigne à de nouveaux parents comment prendre soin du moignon ombilical de leur nouveau-né à la maison. Quelles consignes l'IAA devrait-elle inclure? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep the stump clean and dry, and let air reach it",
+          "fr": "Garder le moignon propre et sec, et l'exposer à l'air"
+        },
+        "rationale": {
+          "en": "Correct. A dry stump exposed to air separates more easily and is less likely to become infected.",
+          "fr": "Bonne réponse. Un moignon sec exposé à l'air se détache plus facilement et risque moins de s'infecter."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give sponge baths until the stump falls off",
+          "fr": "Donner des bains à l'éponge jusqu'à ce que le moignon tombe"
+        },
+        "rationale": {
+          "en": "Correct. Tub baths are avoided until the cord falls off, usually between 10 days and 2 weeks.",
+          "fr": "Bonne réponse. On évite les bains en baignoire jusqu'à la chute du cordon, habituellement entre 10 jours et 2 semaines."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Gently pull the stump off if it is hanging by a thread",
+          "fr": "Tirer doucement sur le moignon s'il ne tient plus qu'à un fil"
+        },
+        "rationale": {
+          "en": "Incorrect. Parents should let the cord fall off on its own; pulling can cause bleeding.",
+          "fr": "Incorrect. Les parents doivent laisser le cordon tomber de lui-même; tirer dessus peut causer un saignement."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Report foul-smelling yellowish discharge or redness around the stump",
+          "fr": "Signaler un écoulement jaunâtre malodorant ou une rougeur autour du moignon"
+        },
+        "rationale": {
+          "en": "Correct. These are signs of infection that need assessment by a health care provider.",
+          "fr": "Bonne réponse. Ce sont des signes d'infection qui doivent être évalués par un prestataire de soins."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Report any continuous oozing of blood from the stump",
+          "fr": "Signaler tout suintement continu de sang au niveau du moignon"
+        },
+        "rationale": {
+          "en": "Correct. A few drops of blood when the cord separates are normal, but continuous oozing is not.",
+          "fr": "Bonne réponse. Quelques gouttes de sang au moment de la chute du cordon sont normales, mais un suintement continu ne l'est pas."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Cover the stump with a snug bandage to protect it",
+          "fr": "Recouvrir le moignon d'un pansement serré pour le protéger"
+        },
+        "rationale": {
+          "en": "Incorrect. Covering the stump keeps it moist and delays drying and separation.",
+          "fr": "Incorrect. Couvrir le moignon le garde humide et retarde son assèchement et sa chute."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Umbilical cord care at home means keeping the stump clean, dry and open to air, sponge bathing until it falls off on its own, and reporting signs of infection or continuous bleeding.",
+      "fr": "Les soins du cordon à la maison consistent à garder le moignon propre, sec et à l'air, à donner des bains à l'éponge jusqu'à sa chute naturelle et à signaler les signes d'infection ou un saignement continu."
+    },
+    "references": [
+      {
+        "title": "Maternal Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/24-1-basic-newborn-care",
+        "section": "24.1 Basic Newborn Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-016",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN is reviewing safe sleep with the parents of a 3-week-old infant before discharge. Which practices should the RPN recommend? Select all that apply.",
+      "fr": "Avant le congé, une IAA revoit les pratiques de sommeil sécuritaire avec les parents d'un nourrisson de 3 semaines. Quelles pratiques l'IAA devrait-elle recommander? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Place the baby on their back for every sleep, including naps",
+          "fr": "Coucher le bébé sur le dos pour chaque sommeil, y compris les siestes"
+        },
+        "rationale": {
+          "en": "Correct. Back sleeping for every sleep is one of the most important ways to lower the risk of SIDS.",
+          "fr": "Bonne réponse. Coucher le bébé sur le dos pour chaque sommeil est l'un des moyens les plus importants de réduire le risque de SMSN."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Use a crib, cradle or bassinet with a firm, flat mattress and a fitted sheet",
+          "fr": "Utiliser un lit d'enfant, un berceau ou un moïse avec un matelas ferme et plat et un drap ajusté"
+        },
+        "rationale": {
+          "en": "Correct. A firm, flat surface without gaps reduces the risk of suffocation.",
+          "fr": "Bonne réponse. Une surface ferme et plate, sans espace, réduit le risque de suffocation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep the baby's crib in the parents' room for at least the first 6 months",
+          "fr": "Garder le lit du bébé dans la chambre des parents au moins pendant les 6 premiers mois"
+        },
+        "rationale": {
+          "en": "Correct. Room sharing (not bed sharing) is recommended for the first 6 months, when SIDS risk is highest.",
+          "fr": "Bonne réponse. Le partage de la chambre (et non du lit) est recommandé pendant les 6 premiers mois, lorsque le risque de SMSN est le plus élevé."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Add bumper pads so the baby does not bump their head",
+          "fr": "Ajouter des bordures de protection pour que le bébé ne se cogne pas la tête"
+        },
+        "rationale": {
+          "en": "Incorrect. Bumper pads and other soft items increase the risk of suffocation and should not be used.",
+          "fr": "Incorrect. Les bordures de protection et autres objets mous augmentent le risque de suffocation et ne doivent pas être utilisés."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Let the baby finish a nap in the car seat after arriving home",
+          "fr": "Laisser le bébé terminer sa sieste dans le siège d'auto une fois à la maison"
+        },
+        "rationale": {
+          "en": "Incorrect. Sleeping in a sitting position can let the head fall forward and block breathing; move the baby to a crib.",
+          "fr": "Incorrect. Dormir en position assise peut faire tomber la tête vers l'avant et bloquer la respiration; il faut déplacer le bébé dans un lit."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Keep the home free of smoke and vaping",
+          "fr": "Garder la maison sans fumée et sans vapotage"
+        },
+        "rationale": {
+          "en": "Correct. Exposure to smoke (tobacco or cannabis) increases SIDS risk, and vaping exposes babies to nicotine.",
+          "fr": "Bonne réponse. L'exposition à la fumée (tabac ou cannabis) augmente le risque de SMSN, et le vapotage expose le bébé à la nicotine."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "Safe sleep means back to sleep for every sleep, a firm flat surface free of soft items, room sharing without bed sharing for the first 6 months, a smoke-free home and moving babies out of car seats or swings to sleep.",
+      "fr": "Le sommeil sécuritaire consiste à coucher le bébé sur le dos pour chaque sommeil, sur une surface ferme et plate sans objets mous, à partager la chambre sans partager le lit pendant les 6 premiers mois, à garder la maison sans fumée et à ne pas laisser le bébé dormir dans un siège d'auto ou une balançoire."
+    },
+    "references": [
+      {
+        "title": "Safe sleep for babies",
+        "publisher": "Canadian Paediatric Society (Caring for Kids)",
+        "url": "https://caringforkids.cps.ca/handouts/pregnancy-and-babies/safe_sleep_for_babies",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-017",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "A parent who is exclusively breastfeeding her healthy term newborn asks the RPN whether the baby needs any vitamins. Which recommendation is correct?",
+      "fr": "Une mère qui allaite exclusivement son nouveau-né à terme en bonne santé demande à l'IAA si le bébé a besoin de vitamines. Quelle recommandation est juste?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give a daily vitamin D supplement of 400 IU, starting at birth",
+          "fr": "Donner chaque jour un supplément de vitamine D de 400 UI, dès la naissance"
+        },
+        "rationale": {
+          "en": "Correct. Breast milk contains only small amounts of vitamin D, so breastfed babies need 400 IU daily from birth.",
+          "fr": "Bonne réponse. Le lait maternel contient peu de vitamine D; les bébés allaités ont donc besoin de 400 UI par jour dès la naissance."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "No supplement is needed because breast milk meets all vitamin needs",
+          "fr": "Aucun supplément n'est nécessaire, car le lait maternel comble tous les besoins en vitamines"
+        },
+        "rationale": {
+          "en": "Incorrect. Breast milk is the best food for babies, but it does not provide enough vitamin D.",
+          "fr": "Incorrect. Le lait maternel est le meilleur aliment pour le bébé, mais il ne fournit pas assez de vitamine D."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Start vitamin D only when solid foods are introduced",
+          "fr": "Commencer la vitamine D seulement à l'introduction des aliments solides"
+        },
+        "rationale": {
+          "en": "Incorrect. Supplementation starts at birth, not at 6 months.",
+          "fr": "Incorrect. La supplémentation commence dès la naissance, et non à 6 mois."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give the baby 2000 IU of vitamin D daily",
+          "fr": "Donner au bébé 2000 UI de vitamine D par jour"
+        },
+        "rationale": {
+          "en": "Incorrect. Up to 2000 IU per day is a dose the breastfeeding parent may discuss for herself, not the infant dose.",
+          "fr": "Incorrect. Jusqu'à 2000 UI par jour est une dose dont la mère qui allaite peut discuter pour elle-même; ce n'est pas la dose du nourrisson."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Breastfed infants should receive 400 IU of vitamin D daily from birth to prevent deficiency and rickets. Infants in northern communities or with other risk factors may need 800 IU daily, as advised by their health care provider.",
+      "fr": "Les nourrissons allaités devraient recevoir 400 UI de vitamine D par jour dès la naissance pour prévenir la carence et le rachitisme. Ceux qui vivent dans les communautés nordiques ou qui ont d'autres facteurs de risque peuvent avoir besoin de 800 UI par jour, selon les conseils de leur prestataire de soins."
+    },
+    "references": [
+      {
+        "title": "Vitamin D",
+        "publisher": "Canadian Paediatric Society (Caring for Kids)",
+        "url": "https://caringforkids.cps.ca/handouts/pregnancy-and-babies/vitamin_d",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-018",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN is observing a parent breastfeed her 2-day-old newborn. Which findings indicate an effective latch? Select all that apply.",
+      "fr": "Une IAA observe une mère qui allaite son nouveau-né de 2 jours. Quelles observations indiquent une prise du sein efficace? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The baby's mouth opens wide before latching",
+          "fr": "Le bébé ouvre grand la bouche avant de prendre le sein"
+        },
+        "rationale": {
+          "en": "Correct. A wide-open mouth allows the baby to take in the areola as well as the nipple.",
+          "fr": "Bonne réponse. Une bouche grande ouverte permet au bébé de prendre l'aréole autant que le mamelon."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The baby's chest is against the parent's chest with the head straight",
+          "fr": "La poitrine du bébé est contre celle de la mère et sa tête est droite"
+        },
+        "rationale": {
+          "en": "Correct. Good alignment, with the head not turned to the side, supports effective sucking and swallowing.",
+          "fr": "Bonne réponse. Un bon alignement, la tête non tournée sur le côté, favorise une succion et une déglutition efficaces."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Much of the areola, not just the nipple, is in the baby's mouth",
+          "fr": "Une bonne partie de l'aréole, et pas seulement le mamelon, est dans la bouche du bébé"
+        },
+        "rationale": {
+          "en": "Correct. Taking in the areola prevents nipple trauma and helps empty the breast.",
+          "fr": "Bonne réponse. Prendre l'aréole prévient les lésions du mamelon et aide à vider le sein."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Lips are flanged outward, with rhythmic sucking and audible swallowing",
+          "fr": "Les lèvres sont retroussées vers l'extérieur, avec une succion rythmique et une déglutition audible"
+        },
+        "rationale": {
+          "en": "Correct. These are signs of good latch and milk transfer on the LATCH screen.",
+          "fr": "Bonne réponse. Ce sont des signes d'une bonne prise et d'un bon transfert de lait selon l'outil LATCH."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "The nipple looks pinched or creased after the feeding",
+          "fr": "Le mamelon semble pincé ou plissé après la tétée"
+        },
+        "rationale": {
+          "en": "Incorrect. An irregularly shaped nipple after feeding suggests a shallow latch.",
+          "fr": "Incorrect. Un mamelon déformé après la tétée suggère une prise superficielle."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "The parent has sharp nipple pain throughout the feeding",
+          "fr": "La mère ressent une douleur vive au mamelon pendant toute la tétée"
+        },
+        "rationale": {
+          "en": "Incorrect. A good latch should feel comfortable; ongoing pain suggests an ineffective latch that needs correction.",
+          "fr": "Incorrect. Une bonne prise devrait être confortable; une douleur persistante suggère une prise inefficace à corriger."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "An effective latch is comfortable: the baby's mouth opens wide, the areola is in the mouth, lips are flanged, the body is aligned chest to chest and swallowing is audible. Pain and misshapen nipples signal a latch that needs correction.",
+      "fr": "Une prise efficace est confortable : le bébé ouvre grand la bouche, l'aréole est dans la bouche, les lèvres sont retroussées, le corps est aligné poitrine contre poitrine et la déglutition est audible. La douleur et des mamelons déformés signalent une prise à corriger."
+    },
+    "references": [
+      {
+        "title": "Maternal Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/21-3-breasts-and-breast-feeding",
+        "section": "21.3 Breasts and Breast-Feeding",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-019",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "On day 5 after birth, a breastfeeding parent asks the RPN how she can tell whether her baby is getting enough milk. Which sign should the RPN teach?",
+      "fr": "Au 5e jour après l'accouchement, une mère qui allaite demande à l'IAA comment savoir si son bébé reçoit assez de lait. Quel signe l'IAA devrait-elle enseigner?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The baby sleeps more than 5 hours between feedings",
+          "fr": "Le bébé dort plus de 5 heures entre les tétées"
+        },
+        "rationale": {
+          "en": "Incorrect. Newborns usually feed 8 to 12 times a day; long stretches without feeding can mean poor intake.",
+          "fr": "Incorrect. Les nouveau-nés tètent habituellement 8 à 12 fois par jour; de longues périodes sans boire peuvent indiquer un apport insuffisant."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The baby breastfeeds no more than 6 times a day",
+          "fr": "Le bébé ne tète pas plus de 6 fois par jour"
+        },
+        "rationale": {
+          "en": "Incorrect. Fewer than 8 feedings a day may not be enough for a newborn.",
+          "fr": "Incorrect. Moins de 8 tétées par jour peut être insuffisant pour un nouveau-né."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The baby has 6 to 8 wet diapers a day and is gaining weight",
+          "fr": "Le bébé mouille 6 à 8 couches par jour et prend du poids"
+        },
+        "rationale": {
+          "en": "Correct. Enough wet and dirty diapers and appropriate weight gain show adequate milk intake.",
+          "fr": "Bonne réponse. Un nombre suffisant de couches mouillées et souillées et un gain de poids adéquat montrent un apport de lait suffisant."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The breasts still feel full and firm after the feeding",
+          "fr": "Les seins restent pleins et fermes après la tétée"
+        },
+        "rationale": {
+          "en": "Incorrect. Breasts should feel softer as the baby nurses; staying firm can mean poor milk transfer.",
+          "fr": "Incorrect. Les seins devraient s'assouplir pendant la tétée; s'ils restent fermes, le transfert de lait est peut-être insuffisant."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Because breast milk cannot be measured at the breast, parents watch for 6 to 8 wet diapers a day, regular stools, audible swallowing, softer breasts after feeding and appropriate weight gain. Newborns usually feed 8 to 12 times in 24 hours.",
+      "fr": "Comme on ne peut mesurer le lait pris au sein, les parents surveillent 6 à 8 couches mouillées par jour, des selles régulières, une déglutition audible, des seins plus souples après la tétée et un gain de poids adéquat. Les nouveau-nés tètent habituellement 8 à 12 fois par 24 heures."
+    },
+    "references": [
+      {
+        "title": "Maternal Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/24-1-basic-newborn-care",
+        "section": "24.1 Basic Newborn Care",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Maternal Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/21-3-breasts-and-breast-feeding",
+        "section": "21.3 Breasts and Breast-Feeding",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-020",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client who is breastfeeding her 2-month-old asks the RPN whether it is safe to have a glass of wine with dinner. Which response is consistent with Canada's Guidance on Alcohol and Health?",
+      "fr": "Une cliente qui allaite son bébé de 2 mois demande à l'IAA s'il est sécuritaire de boire un verre de vin au souper. Quelle réponse est conforme au Repère canadien sur l'alcool et la santé?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Alcohol does not pass into breast milk, so a glass of wine is fine.\"",
+          "fr": "« L'alcool ne passe pas dans le lait maternel, alors un verre de vin ne pose pas de problème. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Alcohol does pass into breast milk.",
+          "fr": "Incorrect. L'alcool passe bel et bien dans le lait maternel."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"One drink a day is considered low risk while breastfeeding.\"",
+          "fr": "« Un verre par jour est considéré comme à faible risque pendant l'allaitement. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Seven drinks a week is an increasingly high-risk level for anyone, and the guidance says not drinking is safest while breastfeeding.",
+          "fr": "Incorrect. Sept verres par semaine est un niveau de risque de plus en plus élevé pour tout le monde, et le repère indique que ne pas boire est le plus sûr pendant l'allaitement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Beer is a better choice than wine because it helps increase milk supply.\"",
+          "fr": "« La bière est un meilleur choix que le vin, car elle aide à augmenter la production de lait. »"
+        },
+        "rationale": {
+          "en": "Incorrect. This is a myth; alcohol of any type passes into breast milk.",
+          "fr": "Incorrect. C'est un mythe; l'alcool, peu importe sa forme, passe dans le lait maternel."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Not drinking is the safest choice while breastfeeding, because alcohol passes into breast milk.\"",
+          "fr": "« Ne pas boire est le choix le plus sûr pendant l'allaitement, car l'alcool passe dans le lait maternel. »"
+        },
+        "rationale": {
+          "en": "Correct. Alcohol passes into breast milk and infants are less able to metabolize it, so not drinking is safest.",
+          "fr": "Bonne réponse. L'alcool passe dans le lait maternel et le nourrisson le métabolise moins bien; ne pas boire est donc le plus sûr."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Canada's Guidance on Alcohol and Health states that there is no known safe amount of alcohol when pregnant or trying to become pregnant, and that not drinking is the safest choice while breastfeeding.",
+      "fr": "Le Repère canadien sur l'alcool et la santé indique qu'il n'existe aucune quantité d'alcool sans risque connue pendant la grossesse ou lorsqu'on essaie de devenir enceinte, et que ne pas boire est le choix le plus sûr pendant l'allaitement."
+    },
+    "references": [
+      {
+        "title": "Canada's Guidance on Alcohol and Health",
+        "publisher": "Canadian Centre on Substance Use and Addiction",
+        "url": "https://www.ccsa.ca/canadas-guidance-alcohol-and-health",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-021",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN in an Ontario primary care office is preparing for a healthy infant's 2-month visit. According to Ontario's routine immunization schedule, which vaccines are due at this visit? Select all that apply.",
+      "fr": "Une IAA d'un cabinet de soins primaires de l'Ontario prépare la visite de 2 mois d'un nourrisson en bonne santé. Selon le calendrier de vaccination systématique de l'Ontario, quels vaccins sont prévus à cette visite? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "DTaP-IPV-Hib",
+          "fr": "DCaT-VPI-Hib"
+        },
+        "rationale": {
+          "en": "Correct. The 5-in-1 vaccine (diphtheria, tetanus, pertussis, polio, Hib) is given at 2, 4, 6 and 18 months.",
+          "fr": "Bonne réponse. Le vaccin 5 en 1 (diphtérie, tétanos, coqueluche, polio, Hib) est donné à 2, 4, 6 et 18 mois."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Pneumococcal conjugate",
+          "fr": "Pneumococcique conjugué"
+        },
+        "rationale": {
+          "en": "Correct. Pneumococcal conjugate vaccine is given at 2 and 4 months, with a dose at 1 year.",
+          "fr": "Bonne réponse. Le vaccin pneumococcique conjugué est donné à 2 et 4 mois, avec une dose à 1 an."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Rotavirus",
+          "fr": "Rotavirus"
+        },
+        "rationale": {
+          "en": "Correct. Oral rotavirus vaccine is given at 2 and 4 months.",
+          "fr": "Bonne réponse. Le vaccin oral contre le rotavirus est donné à 2 et 4 mois."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Measles, mumps and rubella (MMR)",
+          "fr": "Rougeole, oreillons et rubéole (RRO)"
+        },
+        "rationale": {
+          "en": "Incorrect. MMR is given at 1 year of age.",
+          "fr": "Incorrect. Le RRO est donné à 1 an."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Varicella",
+          "fr": "Varicelle"
+        },
+        "rationale": {
+          "en": "Incorrect. Varicella vaccine is given at 15 months.",
+          "fr": "Incorrect. Le vaccin contre la varicelle est donné à 15 mois."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Human papillomavirus (HPV)",
+          "fr": "Virus du papillome humain (VPH)"
+        },
+        "rationale": {
+          "en": "Incorrect. HPV vaccine is offered in Grade 7 through the school program.",
+          "fr": "Incorrect. Le vaccin contre le VPH est offert en 7e année dans le cadre du programme scolaire."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "In Ontario, infants receive DTaP-IPV-Hib, pneumococcal conjugate and rotavirus vaccines at 2 and 4 months. MMR and meningococcal conjugate follow at 1 year, varicella at 15 months, and HPV in Grade 7.",
+      "fr": "En Ontario, les nourrissons reçoivent les vaccins DCaT-VPI-Hib, pneumococcique conjugué et contre le rotavirus à 2 et 4 mois. Le RRO et le vaccin méningococcique conjugué suivent à 1 an, la varicelle à 15 mois et le VPH en 7e année."
+    },
+    "references": [
+      {
+        "title": "Ontario's routine immunization schedule",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/ontarios-routine-immunization-schedule",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Ontario schedule current as of the 2026 ontario.ca page; confirm no changes before publication."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-022",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN is preparing to give an intramuscular vaccine to a 4-month-old infant. Which site does the Canadian Immunization Guide recommend?",
+      "fr": "Une IAA s'apprête à administrer un vaccin intramusculaire à un nourrisson de 4 mois. Quel site le Guide canadien d'immunisation recommande-t-il?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Deltoid muscle (upper arm)",
+          "fr": "Muscle deltoïde (haut du bras)"
+        },
+        "rationale": {
+          "en": "Incorrect. The deltoid is preferred for older children, adolescents and adults; infants have too little deltoid muscle mass.",
+          "fr": "Incorrect. Le deltoïde est privilégié chez les enfants plus âgés, les adolescents et les adultes; le nourrisson a trop peu de masse musculaire à cet endroit."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Dorsogluteal site (upper outer buttock)",
+          "fr": "Région dorsofessière (quadrant supéro-externe de la fesse)"
+        },
+        "rationale": {
+          "en": "Incorrect. The dorsogluteal site is not recommended for vaccines because of the risk of nerve injury and poor absorption.",
+          "fr": "Incorrect. La région dorsofessière n'est pas recommandée pour les vaccins en raison du risque de lésion nerveuse et d'une absorption moins bonne."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Vastus lateralis (anterolateral thigh)",
+          "fr": "Vaste externe (face antérolatérale de la cuisse)"
+        },
+        "rationale": {
+          "en": "Correct. The anterolateral thigh is the recommended IM site for infants under 12 months.",
+          "fr": "Bonne réponse. La face antérolatérale de la cuisse est le site IM recommandé chez les nourrissons de moins de 12 mois."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ventrogluteal site (side of the hip)",
+          "fr": "Région ventrofessière (côté de la hanche)"
+        },
+        "rationale": {
+          "en": "Incorrect. The ventrogluteal site is not the recommended site for routine infant immunization.",
+          "fr": "Incorrect. La région ventrofessière n'est pas le site recommandé pour la vaccination systématique des nourrissons."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "For infants under 12 months, intramuscular vaccines are given in the vastus lateralis (anterolateral thigh) at a 90° angle. The deltoid is preferred from toddlerhood onward when muscle mass is adequate.",
+      "fr": "Chez le nourrisson de moins de 12 mois, les vaccins intramusculaires sont administrés dans le vaste externe (face antérolatérale de la cuisse) à un angle de 90°. Le deltoïde est privilégié à partir de l'âge de trottiner lorsque la masse musculaire est suffisante."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide, Part 1: Vaccine administration practices",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-1-key-immunization-information/page-8-vaccine-administration-practices.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-023",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RPN is giving a 2-month-old two injectable vaccines and an oral rotavirus vaccine. Which actions reduce pain and are consistent with the Canadian Immunization Guide? Select all that apply.",
+      "fr": "Une IAA administre à un nourrisson de 2 mois deux vaccins injectables et un vaccin oral contre le rotavirus. Quelles actions réduisent la douleur et sont conformes au Guide canadien d'immunisation? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage the parent to breastfeed during the injections",
+          "fr": "Encourager la mère à allaiter pendant les injections"
+        },
+        "rationale": {
+          "en": "Correct. Breastfeeding during injection is a recommended pain-reduction strategy up to 2 years of age.",
+          "fr": "Bonne réponse. L'allaitement pendant l'injection est une stratégie recommandée pour réduire la douleur jusqu'à l'âge de 2 ans."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the oral rotavirus vaccine first",
+          "fr": "Administrer d'abord le vaccin oral contre le rotavirus"
+        },
+        "rationale": {
+          "en": "Correct. The sweet-tasting rotavirus vaccine given first can act as a sweet solution before the injections.",
+          "fr": "Bonne réponse. Le vaccin contre le rotavirus, au goût sucré, donné en premier peut agir comme solution sucrée avant les injections."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the most painful vaccine, such as pneumococcal conjugate, last",
+          "fr": "Administrer en dernier le vaccin le plus douloureux, comme le pneumococcique conjugué"
+        },
+        "rationale": {
+          "en": "Correct. Giving the most painful vaccine last reduces overall pain.",
+          "fr": "Bonne réponse. Administrer le vaccin le plus douloureux en dernier réduit la douleur globale."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Aspirate for 5 to 10 seconds before injecting each vaccine",
+          "fr": "Aspirer pendant 5 à 10 secondes avant d'injecter chaque vaccin"
+        },
+        "rationale": {
+          "en": "Incorrect. Aspiration is not recommended; recommended sites have no large blood vessels and skipping aspiration reduces pain.",
+          "fr": "Incorrect. L'aspiration n'est pas recommandée; les sites recommandés n'ont pas de gros vaisseaux et ne pas aspirer réduit la douleur."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Give oral acetaminophen beforehand to prevent injection pain",
+          "fr": "Donner de l'acétaminophène oral avant pour prévenir la douleur de l'injection"
+        },
+        "rationale": {
+          "en": "Incorrect. Oral analgesics given before vaccination to reduce injection pain are not recommended.",
+          "fr": "Incorrect. Les analgésiques oraux donnés avant la vaccination pour réduire la douleur de l'injection ne sont pas recommandés."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Have the parent hold the infant during the injections",
+          "fr": "Demander au parent de tenir le nourrisson pendant les injections"
+        },
+        "rationale": {
+          "en": "Correct. Holding is recommended during injection for children up to 3 years.",
+          "fr": "Bonne réponse. Il est recommandé de tenir l'enfant pendant l'injection jusqu'à l'âge de 3 ans."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "Evidence-based infant vaccination pain management includes parental presence and holding, breastfeeding or sweet solutions, giving rotavirus vaccine first and the most painful vaccine last, and injecting without aspiration. Pre-emptive oral analgesics are not recommended.",
+      "fr": "La gestion de la douleur fondée sur les données probantes lors de la vaccination du nourrisson comprend la présence du parent qui tient l'enfant, l'allaitement ou une solution sucrée, le vaccin contre le rotavirus en premier et le plus douloureux en dernier, et l'injection sans aspiration. Les analgésiques oraux préventifs ne sont pas recommandés."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide, Part 1: Vaccine administration practices",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-1-key-immunization-information/page-8-vaccine-administration-practices.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-024",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 12-month-old is at the clinic for routine vaccines. The parent reports a runny nose since yesterday. The child's temperature is 37.8 °C, and the child is playful and eating well. What is the RPN's most appropriate action?",
+      "fr": "Un enfant de 12 mois est à la clinique pour ses vaccins de routine. Le parent signale un écoulement nasal depuis la veille. La température de l'enfant est de 37,8 °C; l'enfant est enjoué et mange bien. Quelle est l'action la plus appropriée de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Defer all vaccines until the runny nose and fever have fully resolved",
+          "fr": "Reporter tous les vaccins jusqu'à la disparition complète de l'écoulement nasal et de la fièvre"
+        },
+        "rationale": {
+          "en": "Incorrect. Deferring for a minor illness leaves the child unprotected longer and is not recommended.",
+          "fr": "Incorrect. Reporter la vaccination pour une maladie bénigne laisse l'enfant sans protection plus longtemps et n'est pas recommandé."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Proceed with the scheduled vaccines, as a minor illness is not a contraindication",
+          "fr": "Administrer les vaccins prévus, car une maladie bénigne n'est pas une contre-indication"
+        },
+        "rationale": {
+          "en": "Correct. Minor acute illness does not increase adverse events or reduce vaccine response, so it should not delay immunization.",
+          "fr": "Bonne réponse. Une maladie aiguë bénigne n'augmente pas les effets indésirables et ne diminue pas la réponse au vaccin; elle ne doit donc pas retarder la vaccination."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give half of the vaccines today and the rest when the child is well",
+          "fr": "Administrer la moitié des vaccins aujourd'hui et le reste quand l'enfant sera rétabli"
+        },
+        "rationale": {
+          "en": "Incorrect. Splitting the visit is unnecessary and creates an extra visit and a risk of missed doses.",
+          "fr": "Incorrect. Fractionner la visite est inutile et entraîne une visite de plus et un risque de doses manquées."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give acetaminophen now and wait one hour before deciding whether to vaccinate",
+          "fr": "Donner de l'acétaminophène maintenant et attendre une heure avant de décider de vacciner"
+        },
+        "rationale": {
+          "en": "Incorrect. A low-grade temperature with a mild illness does not require treatment before vaccination.",
+          "fr": "Incorrect. Une légère hausse de température lors d'une maladie bénigne n'exige pas de traitement avant la vaccination."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "According to the Canadian Immunization Guide, a minor acute illness with or without fever is not a contraindication or precaution to vaccination. Avoiding false contraindications prevents missed opportunities to immunize.",
+      "fr": "Selon le Guide canadien d'immunisation, une maladie aiguë bénigne, avec ou sans fièvre, n'est ni une contre-indication ni une précaution à la vaccination. Éviter les fausses contre-indications prévient les occasions manquées de vacciner."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide, Part 2: Contraindications, precautions and concerns",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-2-vaccine-safety/page-3-contraindications-precautions-concerns.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-025",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "An adult with a history of anaphylaxis to eggs asks for the influenza vaccine at a community clinic. What is the RPN's most appropriate action?",
+      "fr": "Un adulte ayant des antécédents d'anaphylaxie aux œufs demande le vaccin contre la grippe dans une clinique communautaire. Quelle est l'action la plus appropriée de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the full dose of influenza vaccine as ordered and observe for the usual post-vaccination period",
+          "fr": "Administrer la dose complète du vaccin contre la grippe selon l'ordonnance et observer pendant la période habituelle après la vaccination"
+        },
+        "rationale": {
+          "en": "Correct. Egg allergy, even anaphylaxis, is not a contraindication; the full dose can be given in any routine vaccination setting.",
+          "fr": "Bonne réponse. L'allergie aux œufs, même anaphylactique, n'est pas une contre-indication; la dose complète peut être donnée dans tout milieu de vaccination habituel."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Decline to vaccinate today and refer the client for allergy skin testing first",
+          "fr": "Refuser de vacciner aujourd'hui et orienter d'abord la personne vers des tests cutanés d'allergie"
+        },
+        "rationale": {
+          "en": "Incorrect. A skin test before influenza vaccination is not needed for people with egg allergy.",
+          "fr": "Incorrect. Un test cutané avant le vaccin contre la grippe n'est pas nécessaire chez les personnes allergiques aux œufs."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give half the dose, wait 30 minutes, then give the remaining half",
+          "fr": "Donner la moitié de la dose, attendre 30 minutes, puis donner l'autre moitié"
+        },
+        "rationale": {
+          "en": "Incorrect. A split or graded dose is not required; the full dose is given at once.",
+          "fr": "Incorrect. Une dose fractionnée ou graduelle n'est pas nécessaire; la dose complète est donnée en une fois."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Explain that people with egg allergy cannot receive any influenza vaccine",
+          "fr": "Expliquer que les personnes allergiques aux œufs ne peuvent recevoir aucun vaccin contre la grippe"
+        },
+        "rationale": {
+          "en": "Incorrect. All authorized influenza vaccines may be used in people with egg allergy.",
+          "fr": "Incorrect. Tous les vaccins antigrippaux autorisés peuvent être utilisés chez les personnes allergiques aux œufs."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Egg allergy, including anaphylaxis, is not a contraindication to influenza vaccine. The full dose can be given without prior skin testing in any setting where vaccines are routinely given, followed by the standard observation period of at least 15 minutes.",
+      "fr": "L'allergie aux œufs, y compris l'anaphylaxie, n'est pas une contre-indication au vaccin antigrippal. La dose complète peut être donnée sans test cutané préalable dans tout milieu de vaccination habituel, suivie de la période d'observation standard d'au moins 15 minutes."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide, Part 2: Contraindications, precautions and concerns",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-2-vaccine-safety/page-3-contraindications-precautions-concerns.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Canadian Immunization Guide, Part 1: Vaccine administration practices",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-1-key-immunization-information/page-8-vaccine-administration-practices.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

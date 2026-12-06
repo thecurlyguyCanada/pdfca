@@ -1,0 +1,2019 @@
+[
+  {
+    "id": "nclex-rn-pharmacology-081",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client with type 2 diabetes who takes empagliflozin is admitted with 2 days of nausea, vomiting and abdominal pain after eating very little. Respirations are 28/min and deep. The capillary glucose is 11.2 mmol/L. Which action should the nurse anticipate first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give a 15 g carbohydrate snack and recheck the glucose"
+        },
+        "rationale": {
+          "en": "Incorrect. The client is not hypoglycemic; this treatment does not address possible ketoacidosis."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Reassure the client that the glucose is close to target, so DKA is unlikely"
+        },
+        "rationale": {
+          "en": "Incorrect. With SGLT2 inhibitors, DKA can occur with only mildly raised glucose, so a near-normal reading does not rule it out."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Obtain blood ketones and a venous blood gas, and hold the empagliflozin"
+        },
+        "rationale": {
+          "en": "Correct. Kussmaul respirations, vomiting and abdominal pain in a client taking an SGLT2 inhibitor suggest ketoacidosis even when glucose is only modestly raised (euglycemic DKA). Ketones and acid-base status confirm it, and the drug is held."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage the client to keep taking empagliflozin to protect the kidneys"
+        },
+        "rationale": {
+          "en": "Incorrect. SGLT2 inhibitors are held during acute illness with poor intake (sick-day rule) and are stopped if DKA is suspected."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "SGLT2 inhibitors (empagliflozin, dapagliflozin, canagliflozin) can cause ketoacidosis with only modest hyperglycemia, especially during illness, fasting or surgery. Check ketones and acid-base status when symptoms suggest DKA, and follow sick-day rules (SADMANS)."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/19-4-sodium-glucose-cotransporter-2-inhibitors-sglt2is",
+        "section": "19.4 Sodium-Glucose Cotransporter 2 Inhibitors (SGLT2Is)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Practice Guidelines, Appendix 8: Sick-Day Medication List",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/appendices/appendix-8",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: verify the euglycemic DKA wording against the current Diabetes Canada guidance on SGLT2 inhibitors."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-082",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is teaching a client who is starting dapagliflozin for type 2 diabetes and heart failure. Which instructions are appropriate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Seek care right away for pain, swelling or redness in the area between the genitals and anus with fever"
+        },
+        "rationale": {
+          "en": "Correct. Necrotizing fasciitis of the perineum (Fournier gangrene) is rare but serious with SGLT2 inhibitors."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Expect to gain weight during the first few weeks"
+        },
+        "rationale": {
+          "en": "Incorrect. SGLT2 inhibitors usually cause modest weight loss from glucose (calorie) loss in the urine; sudden weight gain in heart failure suggests fluid retention."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hold this drug and call your provider if you are vomiting or cannot drink fluids"
+        },
+        "rationale": {
+          "en": "Correct. SGLT2 inhibitors are on the sick-day list (SADMANS) because of the risk of dehydration, acute kidney injury and ketoacidosis."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Limit your fluid intake to reduce how often you urinate"
+        },
+        "rationale": {
+          "en": "Incorrect. Restricting fluids increases the risk of dehydration and kidney injury; usual fluid intake should continue unless a fluid restriction is prescribed."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Keep the genital area clean and dry, and report itching, discharge or burning"
+        },
+        "rationale": {
+          "en": "Correct. Glucose in the urine increases the risk of genital yeast infections and urinary tract infections."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Get up slowly, and report dizziness or light-headedness"
+        },
+        "rationale": {
+          "en": "Correct. The osmotic diuresis can cause volume depletion and hypotension."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "SGLT2 inhibitor teaching: genital hygiene and infection signs, volume depletion, sick-day holding (SADMANS), signs of ketoacidosis and the rare risk of Fournier gangrene."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/19-4-sodium-glucose-cotransporter-2-inhibitors-sglt2is",
+        "section": "19.4 Sodium-Glucose Cotransporter 2 Inhibitors (SGLT2Is)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/28-3-oral-antidiabetic-drugs",
+        "section": "28.3 Oral Antidiabetic Drugs",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Practice Guidelines, Appendix 8: Sick-Day Medication List",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/appendices/appendix-8",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-083",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client who started weekly semaglutide 3 weeks ago calls the clinic with severe, constant upper abdominal pain that goes through to the back, and vomiting. What should the nurse advise?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Do not take your next dose, and go to the emergency department now to be assessed.\""
+        },
+        "rationale": {
+          "en": "Correct. Severe persistent abdominal pain radiating to the back with vomiting suggests acute pancreatitis, a serious adverse effect of GLP-1 receptor agonists. The drug is held and the client needs urgent assessment."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"This is expected nausea; eat smaller meals and it will settle.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Mild nausea is common, but severe constant pain radiating to the back is a red flag for pancreatitis."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Take your next dose early to settle your stomach.\""
+        },
+        "rationale": {
+          "en": "Incorrect. More drug could worsen pancreatitis and GI effects."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Take an antacid and call back if the pain lasts more than a week.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Delaying assessment of possible pancreatitis is unsafe."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "GLP-1 receptor agonists (semaglutide, dulaglutide, liraglutide) commonly cause nausea, but severe persistent abdominal pain suggests pancreatitis, so stop the drug and get urgent assessment. They are contraindicated with a personal or family history of medullary thyroid carcinoma or MEN 2."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+        "section": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-084",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client is being discharged on levothyroxine. Which statement by the client indicates a need for more teaching?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"I'll take it on an empty stomach, 30 to 60 minutes before breakfast.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This is correct practice; food reduces levothyroxine absorption."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"I'll take it with my calcium and iron pills so I don't forget them.\""
+        },
+        "rationale": {
+          "en": "Correct. This statement needs correction. Calcium and iron bind levothyroxine and reduce absorption, so they should be taken about 4 hours apart."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"I'll report a racing heart, chest pain or trouble sleeping.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This is correct; these are signs of excessive thyroid hormone."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"It may take several weeks before I feel the full effect.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This is correct; TSH is usually rechecked after about 6 weeks, and symptoms improve gradually."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Levothyroxine is taken at the same time each day on an empty stomach, separated from calcium, iron and antacids. It is usually lifelong. Teach the signs of over-replacement (palpitations, chest pain, insomnia, heat intolerance) and keep TSH monitoring appointments."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/27-2-thyroid-and-antithyroid-drugs",
+        "section": "27.2 Thyroid and Antithyroid Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-085",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An 81-year-old client with coronary artery disease started levothyroxine 2 weeks ago for hypothyroidism. The client now reports palpitations and chest tightness when walking. Which explanation is most likely?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The dose is too low and the client is still hypothyroid"
+        },
+        "rationale": {
+          "en": "Incorrect. Palpitations and angina are signs of too much, not too little, thyroid hormone."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The client is having an allergic reaction to the tablet"
+        },
+        "rationale": {
+          "en": "Incorrect. Allergy would cause rash, itching or swelling, not angina."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "These are expected effects that will resolve without action"
+        },
+        "rationale": {
+          "en": "Incorrect. New chest symptoms in a client with coronary disease must be reported and assessed."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Thyroid hormone is increasing myocardial oxygen demand, so the dose may be too high for this client"
+        },
+        "rationale": {
+          "en": "Correct. Levothyroxine raises heart rate and metabolic demand. Older adults and people with heart disease are started on low doses and titrated slowly because angina and dysrhythmias can occur."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "In older adults and clients with cardiovascular disease, levothyroxine is started at a low dose and increased slowly (\"start low, go slow\"). Report palpitations, chest pain or dyspnea, which suggest excessive cardiac stimulation."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/27-2-thyroid-and-antithyroid-drugs",
+        "section": "27.2 Thyroid and Antithyroid Drugs",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/1-4-special-considerations",
+        "section": "1.4 Special Considerations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-086",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client has been taking prednisone 20 mg daily for 4 months for an autoimmune condition. Which adverse effects should the nurse monitor for? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Loss of bone density"
+        },
+        "rationale": {
+          "en": "Correct. Long-term glucocorticoids cause osteoporosis and increase fracture risk."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Low blood glucose"
+        },
+        "rationale": {
+          "en": "Incorrect. Glucocorticoids raise, not lower, blood glucose."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Signs of infection that may be masked"
+        },
+        "rationale": {
+          "en": "Correct. Corticosteroids suppress the immune and inflammatory responses, so infections are more likely and may show fewer signs, such as fever."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Elevated blood glucose"
+        },
+        "rationale": {
+          "en": "Correct. Glucocorticoids raise glucose by increasing gluconeogenesis and insulin resistance."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Increased serum potassium"
+        },
+        "rationale": {
+          "en": "Incorrect. Corticosteroids with mineralocorticoid activity tend to cause potassium loss (hypokalemia), along with sodium and fluid retention."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Mood changes or difficulty sleeping"
+        },
+        "rationale": {
+          "en": "Correct. Insomnia, mood swings and, rarely, psychosis can occur."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Long-term systemic corticosteroids cause hyperglycemia, infection risk (with masked signs), osteoporosis, mood and sleep changes, fluid retention, hypokalemia, weight gain and HPA-axis suppression. Monitor glucose, weight, electrolytes and signs of infection."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/26-4-glucocorticoids-and-mineralocorticoids",
+        "section": "26.4 Glucocorticoids and Mineralocorticoids",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/25-2-corticosteroids",
+        "section": "25.2 Corticosteroids",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-087",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client who has taken prednisone daily for 6 months says, \"I hate the weight gain, so I'm going to stop the prednisone today.\" Which response by the nurse is best?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"That's reasonable if you feel better; your body will adjust within a day.\""
+        },
+        "rationale": {
+          "en": "Incorrect. After months of use, the adrenal glands cannot resume normal cortisol output right away."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Cut the dose in half tomorrow, then stop.\""
+        },
+        "rationale": {
+          "en": "Incorrect. The client should not design their own taper; tapering is prescribed and gradual."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Stopping suddenly could cause a dangerous drop in your body's own steroid levels; let's talk with your prescriber about a safe plan.\""
+        },
+        "rationale": {
+          "en": "Correct. Long-term glucocorticoids suppress the HPA axis. Stopping abruptly can cause acute adrenal insufficiency (weakness, hypotension, hypoglycemia, shock), so any reduction must be a prescribed taper."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"The weight gain is permanent, so stopping now will not help.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This dismisses the concern and is inaccurate; it also misses the safety risk of abrupt withdrawal."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Never stop long-term systemic corticosteroids abruptly, because HPA-axis suppression can lead to adrenal crisis. Doses are tapered as prescribed, clients may need extra coverage during stress or illness, and a medical alert ID is advised."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/26-4-glucocorticoids-and-mineralocorticoids",
+        "section": "26.4 Glucocorticoids and Mineralocorticoids",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/25-2-corticosteroids",
+        "section": "25.2 Corticosteroids",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-088",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is teaching a client with asthma how to use a fluticasone inhaler. Which instructions should the nurse include? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use a spacer if you have trouble coordinating the puffs"
+        },
+        "rationale": {
+          "en": "Correct. A spacer improves delivery to the lungs and reduces deposits in the mouth."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Use it every day, even when you have no symptoms"
+        },
+        "rationale": {
+          "en": "Correct. Inhaled corticosteroids are controller medicines that reduce airway inflammation over time."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Swallow the rinse water to get the full dose"
+        },
+        "rationale": {
+          "en": "Incorrect. The rinse water should be spit out; swallowing it adds to systemic absorption and defeats the purpose."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Do not use it to relieve a sudden asthma attack"
+        },
+        "rationale": {
+          "en": "Correct. Inhaled corticosteroids do not give quick bronchodilation; the client needs their prescribed reliever."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Rinse your mouth with water and spit after each use"
+        },
+        "rationale": {
+          "en": "Correct. Rinsing removes drug from the mouth and throat and reduces the risk of oral candidiasis (thrush) and hoarseness."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Stop using it if you feel no improvement after the first puff"
+        },
+        "rationale": {
+          "en": "Incorrect. Inhaled corticosteroids take days to weeks to show their full effect."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Inhaled corticosteroids are daily controller medicines. Teach correct technique, use of a spacer, mouth rinsing (rinse and spit) to prevent thrush, and that they are not rescue medicines."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/25-2-corticosteroids",
+        "section": "25.2 Corticosteroids",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-089",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with asthma has prescriptions for salbutamol and fluticasone-salmeterol. Which statement by the client shows a need for further teaching?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"When I start wheezing, I'll take an extra puff of my salmeterol combination inhaler.\""
+        },
+        "rationale": {
+          "en": "Correct. This statement needs correction. Salmeterol is a long-acting beta-2 agonist with a slow onset and is not used for acute symptoms; extra doses add cardiac effects without quick relief."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Salbutamol is my rescue inhaler for sudden symptoms.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This is accurate; salbutamol is a short-acting beta-2 agonist used for quick relief."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"My heart may beat faster and my hands may shake after salbutamol.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This is accurate; tachycardia and tremor are common beta-2 agonist effects."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"I'll rinse my mouth after using the combination inhaler.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This is accurate because the combination inhaler contains a corticosteroid."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Salmeterol is a long-acting beta-2 agonist for maintenance only, given with an inhaled corticosteroid. A short-acting reliever is used for acute symptoms. Increasing reliever use signals poor control and should be reported."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/25-1-adrenergics-and-anticholinergics",
+        "section": "25.1 Adrenergics and Anticholinergics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-090",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "The parent of a 9-year-old taking montelukast for asthma tells the nurse the child has had nightmares and angry outbursts since starting the drug. Which response by the nurse is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"These are normal behaviour changes for a child this age.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This dismisses a known, potentially serious drug effect."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"These can be side effects of montelukast; please report them to the prescriber today.\""
+        },
+        "rationale": {
+          "en": "Correct. Montelukast carries a warning for neuropsychiatric events, including sleep disturbance, agitation, aggression, depression and suicidal thoughts. These must be reported so the prescriber can reassess therapy."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Give the dose in the morning instead, and the dreams will stop.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Changing timing does not address a neuropsychiatric reaction, and the dose is normally given in the evening."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Stop the montelukast and use the reliever inhaler every 4 hours instead.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Scheduled reliever use is not a substitute for controller therapy, and the plan should be decided with the prescriber."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Leukotriene receptor antagonists such as montelukast can cause neuropsychiatric effects (agitation, aggression, sleep disturbances, depression, suicidality). Teach families to watch for and promptly report behaviour or mood changes."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/25-3-xanthines-leukotriene-modifiers-and-mast-cell-stabilizers",
+        "section": "25.3 Xanthines, Leukotriene Modifiers, and Mast Cell Stabilizers",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-091",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "Fifteen minutes into an IV vancomycin infusion, a client develops flushing and itching of the face, neck and upper chest. Vital signs are stable and there is no wheezing. What should the nurse do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stop the infusion permanently and document a vancomycin allergy"
+        },
+        "rationale": {
+          "en": "Incorrect. Flushing from a rapid infusion is a rate-related reaction, not a true allergy; labelling it as an allergy could unnecessarily restrict future treatment."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Increase the infusion rate so the dose finishes sooner"
+        },
+        "rationale": {
+          "en": "Incorrect. Speeding up the infusion worsens the reaction."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the remainder as an IV push"
+        },
+        "rationale": {
+          "en": "Incorrect. IV push vancomycin causes severe flushing and hypotension."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Stop or slow the infusion, notify the prescriber, and plan to infuse over at least 60 minutes"
+        },
+        "rationale": {
+          "en": "Correct. This is vancomycin infusion-related flushing (vancomycin flushing syndrome), caused by infusing too fast. Slowing the rate (at least 60 minutes per dose) usually prevents it."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Vancomycin flushing syndrome is a rate-related histamine release, not a true allergy. Infuse vancomycin over at least 60 minutes, and stop and assess if flushing occurs. Distinguish it from anaphylaxis, which causes wheeze, hypotension or swelling."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+        "section": "7.2 Antibiotic, Antiviral/Anti-COVID-19, and Antifungal Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-092",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client receives IV vancomycin every 12 hours, with the next dose due at 1000. A trough level is ordered. When should the nurse arrange for the blood sample to be drawn?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Immediately after the 1000 dose finishes infusing"
+        },
+        "rationale": {
+          "en": "Incorrect. A level drawn right after an infusion reflects a peak, not a trough."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "At 1600, halfway between doses"
+        },
+        "rationale": {
+          "en": "Incorrect. A mid-interval level does not represent the lowest concentration."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Within about 30 minutes before the 1000 dose"
+        },
+        "rationale": {
+          "en": "Correct. A trough is the lowest concentration and is drawn shortly before the next dose, usually once the client has reached steady state."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "At any time, because vancomycin levels stay constant"
+        },
+        "rationale": {
+          "en": "Incorrect. Levels rise and fall over the dosing interval, so timing determines how the result is interpreted."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Accurate timing of drug levels is essential: troughs are drawn just before the next dose. Coordinate the draw and the dose with the laboratory, and report results along with kidney function, because vancomycin is nephrotoxic and ototoxic."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+        "section": "7.2 Antibiotic, Antiviral/Anti-COVID-19, and Antifungal Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: many Canadian hospitals now use AUC-guided vancomycin dosing; confirm the item is consistent with current local monitoring protocols."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-093",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client is receiving IV gentamicin for a gram-negative infection. Which assessments are essential? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Serum creatinine and urine output"
+        },
+        "rationale": {
+          "en": "Correct. Aminoglycosides are nephrotoxic, so kidney function is monitored throughout therapy."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Signs of hypoglycemia"
+        },
+        "rationale": {
+          "en": "Incorrect. Hypoglycemia is not a characteristic adverse effect of gentamicin."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tooth discolouration"
+        },
+        "rationale": {
+          "en": "Incorrect. Tooth discolouration is linked to tetracyclines in children, not aminoglycosides."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Gentamicin drug levels timed as ordered"
+        },
+        "rationale": {
+          "en": "Correct. Levels guide dosing to keep the drug effective and reduce toxicity."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Reports of ringing in the ears or reduced hearing"
+        },
+        "rationale": {
+          "en": "Correct. Ototoxicity (auditory damage) is a serious and often irreversible effect of aminoglycosides."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Dizziness, unsteadiness or vertigo"
+        },
+        "rationale": {
+          "en": "Correct. Vestibular toxicity is also part of aminoglycoside ototoxicity and increases fall risk."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "d",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Aminoglycosides need monitoring of kidney function, hearing and balance, and timed drug levels. The risk is higher in older adults, with pre-existing kidney disease, with long courses and with other nephrotoxic or ototoxic drugs such as loop diuretics or vancomycin."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+        "section": "7.2 Antibiotic, Antiviral/Anti-COVID-19, and Antifungal Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-094",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 74-year-old client on day 6 of IV ceftriaxone for pneumonia has had four loose, watery stools since morning, with cramping and a temperature of 38.2 °C. Which action should the nurse take first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Place the client on contact precautions and obtain a stool sample for C. difficile testing"
+        },
+        "rationale": {
+          "en": "Correct. Antibiotic use, older age and new watery diarrhea suggest Clostridioides difficile infection. Prompt isolation (contact precautions, hand washing with soap and water) prevents spread, and testing confirms the diagnosis. The prescriber is then notified."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give loperamide as needed to slow the diarrhea"
+        },
+        "rationale": {
+          "en": "Incorrect. Antimotility drugs are avoided in suspected C. difficile because they can worsen colitis and toxin retention."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Encourage yogurt and continue to monitor stools for 48 hours"
+        },
+        "rationale": {
+          "en": "Incorrect. Delaying isolation and testing risks transmission and progression of the disease."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Clean the room with alcohol-based wipes"
+        },
+        "rationale": {
+          "en": "Incorrect. C. difficile spores resist alcohol; a sporicidal agent and soap-and-water hand washing are needed."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Broad-spectrum antibiotics, including cephalosporins and clindamycin, disrupt gut flora and increase the risk of C. difficile infection. With new diarrhea, start contact precautions, test the stool, notify the prescriber, avoid antimotility drugs and wash hands with soap and water."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+        "section": "7.2 Antibiotic, Antiviral/Anti-COVID-19, and Antifungal Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-095",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "For each antimicrobial, select the adverse effect the nurse should monitor for most closely."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Gentamicin"
+        },
+        "rationale": {
+          "en": "Ototoxicity and nephrotoxicity. Aminoglycosides damage the cochlea, vestibular system and kidneys."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Ciprofloxacin"
+        },
+        "rationale": {
+          "en": "Tendon pain or rupture. Fluoroquinolones increase the risk of tendinitis and tendon rupture, especially in older adults and with corticosteroids."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Doxycycline"
+        },
+        "rationale": {
+          "en": "Photosensitivity. Tetracyclines cause photosensitivity; clients should use sun protection (and these drugs can stain developing teeth in young children)."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Vancomycin (rapid infusion)"
+        },
+        "rationale": {
+          "en": "Flushing syndrome. Infusing too fast causes flushing of the face, neck and chest; infuse over at least 60 minutes."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Clindamycin"
+        },
+        "rationale": {
+          "en": "C. difficile diarrhea. Clindamycin is strongly associated with C. difficile infection; report new watery diarrhea."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Ototoxicity and nephrotoxicity"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Tendon pain or rupture"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Photosensitivity"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Flushing of face and neck"
+        }
+      },
+      {
+        "id": "c5",
+        "text": {
+          "en": "Watery diarrhea from C. difficile"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4",
+      "r5": "c5"
+    },
+    "rationale": {
+      "en": "Each antimicrobial class has hallmark toxicities that guide monitoring and teaching: aminoglycosides (ears and kidneys), fluoroquinolones (tendons, QT), tetracyclines (sun, teeth), vancomycin (infusion rate, kidneys) and clindamycin (C. difficile)."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+        "section": "7.2 Antibiotic, Antiviral/Anti-COVID-19, and Antifungal Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-096",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "An 82-year-old client has taken pantoprazole daily for 6 years, and no one remembers why it was started. Which risks of long-term proton pump inhibitor use should the nurse raise during a medication review? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Low serum magnesium"
+        },
+        "rationale": {
+          "en": "Correct. Hypomagnesemia is a recognized risk of long-term PPI use."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Fractures"
+        },
+        "rationale": {
+          "en": "Correct. Long-term PPI use is associated with a higher risk of fractures."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Rebound high blood pressure"
+        },
+        "rationale": {
+          "en": "Incorrect. PPIs do not affect blood pressure in this way."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "C. difficile infection and diarrhea"
+        },
+        "rationale": {
+          "en": "Correct. Reduced gastric acid is associated with a higher risk of C. difficile infection."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Low vitamin B12"
+        },
+        "rationale": {
+          "en": "Correct. Gastric acid is needed to release vitamin B12 from food, so long-term use can lead to deficiency."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "High serum potassium"
+        },
+        "rationale": {
+          "en": "Incorrect. Hyperkalemia is not a recognized effect of PPIs."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Long-term PPI use is linked to fractures, C. difficile infection, pneumonia, vitamin B12 deficiency and hypomagnesemia. When the indication is unclear, the Canadian deprescribing algorithm suggests reducing the dose or stopping, with on-demand use and monitoring for returning symptoms."
+    },
+    "references": [
+      {
+        "title": "Proton Pump Inhibitor (PPI) Deprescribing Algorithm (2018)",
+        "publisher": "deprescribing.org (Bruyère Research Institute)",
+        "url": "https://deprescribing.org/wp-content/uploads/2018/08/ppi-deprescribing-algorithm_2018_En.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/31-2-histamine-blockers-and-proton-pump-inhibitors",
+        "section": "31.2 Histamine Blockers and Proton-Pump Inhibitors",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-097",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "Thirty minutes after receiving IV prochlorperazine (a phenothiazine antiemetic), a 19-year-old client has neck twisting to one side and eyes fixed upward and cannot speak clearly. The airway is clear. What should the nurse do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Reassure the client that this is anxiety and dim the lights"
+        },
+        "rationale": {
+          "en": "Incorrect. These are signs of a drug-induced movement disorder, not anxiety."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Recognize an acute dystonic reaction, notify the prescriber and anticipate an anticholinergic such as diphenhydramine or benztropine"
+        },
+        "rationale": {
+          "en": "Correct. Phenothiazine antiemetics block dopamine and can cause extrapyramidal effects, including acute dystonia, which is treated with an anticholinergic. The airway must be monitored."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give a second dose of prochlorperazine for the ongoing nausea"
+        },
+        "rationale": {
+          "en": "Incorrect. More dopamine blockade would worsen the reaction."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Restrain the client's head to stop the movement"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraint does not treat dystonia and may cause injury."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Dopamine-blocking antiemetics (phenothiazines such as prochlorperazine and chlorpromazine) can cause extrapyramidal symptoms. Acute dystonia appears within hours to days and responds to anticholinergics, while tardive dyskinesia develops with long-term use. Young people and older adults are at higher risk."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/30-1-antiemetics",
+        "section": "30.1 Antiemetics",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/13-2-antipsychotics",
+        "section": "13.2 Antipsychotics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-098",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An older adult with chronic constipation is prescribed psyllium powder daily. Which instruction is most important for the nurse to give?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Take it at the same time as your other medications"
+        },
+        "rationale": {
+          "en": "Incorrect. Bulk-forming laxatives can bind or delay the absorption of other drugs, so they are usually separated by a few hours."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Expect a bowel movement within 1 hour"
+        },
+        "rationale": {
+          "en": "Incorrect. Bulk-forming laxatives take about 12 to 72 hours to work."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Take it dry and then drink a small sip of water"
+        },
+        "rationale": {
+          "en": "Incorrect. Taking it dry or with little water can cause it to swell and block the esophagus."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Mix it in a full glass of water or juice and drink it right away, followed by more fluid"
+        },
+        "rationale": {
+          "en": "Correct. Bulk-forming laxatives absorb water. Without enough fluid they can worsen constipation or cause esophageal or bowel obstruction."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Bulk-forming laxatives such as psyllium are a first-line option for constipation but must be taken with plenty of fluid. They are avoided in suspected bowel obstruction, ileus or esophageal stricture."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/30-3-laxatives-and-stool-softeners",
+        "section": "30.3 Laxatives and Stool Softeners",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-099",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client taking lithium for bipolar disorder has had diarrhea and vomiting for 2 days. The client has a coarse hand tremor and is drowsy and unsteady. The serum lithium level is 1.8 mmol/L. Which action should the nurse take?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the scheduled lithium dose with extra fluids"
+        },
+        "rationale": {
+          "en": "Incorrect. More lithium adds to toxicity; the level is already above the therapeutic range."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Encourage a low-sodium diet to lower the level"
+        },
+        "rationale": {
+          "en": "Incorrect. Low sodium makes the kidneys retain lithium and raises the level further."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hold the lithium, notify the prescriber and anticipate IV fluids and monitoring"
+        },
+        "rationale": {
+          "en": "Correct. A level of 1.8 mmol/L with coarse tremor, GI symptoms, drowsiness and ataxia indicates lithium toxicity, which dehydration likely triggered. Hold the drug, report it and anticipate rehydration and close neurological and cardiac monitoring."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Reassure the client that the tremor is an expected effect"
+        },
+        "rationale": {
+          "en": "Incorrect. A fine tremor can be expected, but a coarse tremor with drowsiness and ataxia signals toxicity."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Lithium has a narrow therapeutic range (about 0.6 to 1.2 mmol/L). Dehydration, sodium loss, NSAIDs, ACE inhibitors and diuretics raise levels. Above about 1.5 mmol/L, expect coarse tremor, GI upset, drowsiness and ataxia; hold the drug and report."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/13-3-mood-stabilizers",
+        "section": "13.3 Mood Stabilizers",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-100",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is teaching a client who is starting lithium. Which instructions should the nurse include? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Start a low-salt diet to protect your heart"
+        },
+        "rationale": {
+          "en": "Incorrect. Reducing sodium raises lithium levels and risks toxicity; dietary changes should be discussed with the prescriber first."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep your salt intake about the same from day to day"
+        },
+        "rationale": {
+          "en": "Correct. Lithium is handled like sodium; a drop in sodium intake raises lithium levels."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Call your provider if you have vomiting, diarrhea, unsteadiness or a coarse tremor"
+        },
+        "rationale": {
+          "en": "Correct. These can be early signs of toxicity or of fluid loss that may lead to toxicity."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Take your morning dose before the blood test so the level is accurate"
+        },
+        "rationale": {
+          "en": "Incorrect. Lithium levels are drawn about 12 hours after the last dose, so the morning dose is taken after the blood sample."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Check with your prescriber or pharmacist before taking ibuprofen or naproxen"
+        },
+        "rationale": {
+          "en": "Correct. NSAIDs reduce lithium clearance and can cause toxicity."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Drink about 2 to 3 litres of fluid a day, and more in hot weather or with exercise"
+        },
+        "rationale": {
+          "en": "Correct. Dehydration raises lithium levels; adequate fluids help prevent toxicity."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "c",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Lithium safety depends on steady fluid and sodium intake, avoiding interacting drugs (NSAIDs, diuretics, ACE inhibitors), recognizing early toxicity, and correctly timed levels (about 12 hours after the last dose). Kidney and thyroid function are also monitored."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/13-3-mood-stabilizers",
+        "section": "13.3 Mood Stabilizers",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-101",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client who takes sertraline daily was prescribed tramadol for back pain 2 days ago. The client is now agitated and sweating, with temperature 38.7 °C, heart rate 118 beats/min, hyperreflexia and muscle twitching in both legs. Which condition should the nurse suspect?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Serotonin syndrome"
+        },
+        "rationale": {
+          "en": "Correct. Adding tramadol (which has serotonergic activity) to an SSRI can cause serotonin syndrome. Rapid onset, altered mental status, autonomic instability, hyperthermia, hyperreflexia and clonus or myoclonus are characteristic."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Neuroleptic malignant syndrome"
+        },
+        "rationale": {
+          "en": "Incorrect. NMS is linked to dopamine antagonists, develops over days, and causes \"lead-pipe\" rigidity with slowed reflexes rather than hyperreflexia and clonus."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hypertensive crisis from tyramine"
+        },
+        "rationale": {
+          "en": "Incorrect. Tyramine reactions occur with MAOIs and cause a severe headache and very high blood pressure."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Opioid withdrawal"
+        },
+        "rationale": {
+          "en": "Incorrect. Withdrawal causes yawning, rhinorrhea and piloerection, not hyperthermia with hyperreflexia, and the client has just started tramadol."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Serotonin syndrome develops within hours of starting or increasing serotonergic drugs (SSRIs, SNRIs, MAOIs, tramadol, linezolid, triptans, St. John's wort). Stop the serotonergic drugs, notify the prescriber and provide supportive care. Always screen for serotonergic combinations."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/13-1-antidepressants",
+        "section": "13.1 Antidepressants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-102",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A nurse is comparing neuroleptic malignant syndrome (NMS) with serotonin syndrome. For each finding, indicate whether it is typical of NMS, serotonin syndrome, or both."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Hyperthermia"
+        },
+        "rationale": {
+          "en": "Both. High fever is a feature of both syndromes and both can be fatal."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Severe \"lead-pipe\" muscle rigidity"
+        },
+        "rationale": {
+          "en": "NMS. Generalized rigidity results from dopamine blockade."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Hyperreflexia with clonus"
+        },
+        "rationale": {
+          "en": "Serotonin syndrome. Neuromuscular hyperactivity (clonus, hyperreflexia, myoclonus) is characteristic."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Develops over days after an antipsychotic is started or increased"
+        },
+        "rationale": {
+          "en": "NMS. It usually evolves over days and is linked to dopamine antagonists."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Starts within hours after a serotonergic drug is added"
+        },
+        "rationale": {
+          "en": "Serotonin syndrome. Onset is typically rapid after a new or increased serotonergic drug."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Unstable blood pressure, tachycardia and sweating"
+        },
+        "rationale": {
+          "en": "Both. Autonomic instability occurs in both conditions."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "NMS"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Serotonin syndrome"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Both"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c3",
+      "r2": "c1",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c3"
+    },
+    "rationale": {
+      "en": "Both NMS and serotonin syndrome cause fever and autonomic instability. NMS (dopamine blockade) develops over days with lead-pipe rigidity. Serotonin syndrome (serotonergic excess) starts within hours, with hyperreflexia and clonus. In either case, stop the causative drug and give urgent supportive care."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/13-2-antipsychotics",
+        "section": "13.2 Antipsychotics",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/13-1-antidepressants",
+        "section": "13.1 Antidepressants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-103",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client started on haloperidol 4 days ago now has temperature 39.6 °C, rigid limbs, profuse sweating, BP fluctuating between 168/98 and 102/60 mm Hg, and new confusion. Which action is the priority?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the next scheduled dose of haloperidol to manage the confusion"
+        },
+        "rationale": {
+          "en": "Incorrect. More antipsychotic worsens NMS; the drug must be stopped."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hold the haloperidol and notify the prescriber immediately for emergency treatment"
+        },
+        "rationale": {
+          "en": "Correct. These findings suggest neuroleptic malignant syndrome, which is life-threatening. Stop the antipsychotic and get urgent medical care (cooling, fluids, monitoring and possibly dantrolene)."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give acetaminophen and recheck the temperature in 4 hours"
+        },
+        "rationale": {
+          "en": "Incorrect. Antipyretics alone are inadequate, and waiting delays emergency care."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage oral fluids and ambulation to relieve the stiffness"
+        },
+        "rationale": {
+          "en": "Incorrect. The client needs emergency treatment, not activity, and is at risk of falls and rhabdomyolysis."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Neuroleptic malignant syndrome is a rare, potentially fatal reaction to antipsychotics: high fever, severe rigidity, autonomic instability and altered mental status, often with an elevated CK. Stop the drug, notify the prescriber urgently and provide supportive care (cooling, hydration, possibly dantrolene)."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/13-2-antipsychotics",
+        "section": "13.2 Antipsychotics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-104",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client taking clozapine for treatment-resistant schizophrenia reports a sore throat and fever. Which laboratory result should the nurse check first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Serum sodium"
+        },
+        "rationale": {
+          "en": "Incorrect. Sodium is not the priority for these symptoms on clozapine."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Fasting lipid profile"
+        },
+        "rationale": {
+          "en": "Incorrect. Lipids are monitored for metabolic effects but do not explain an acute fever and sore throat."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Serum lithium level"
+        },
+        "rationale": {
+          "en": "Incorrect. The client is not described as taking lithium."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Absolute neutrophil count (ANC) from a complete blood count"
+        },
+        "rationale": {
+          "en": "Correct. Clozapine can cause severe neutropenia or agranulocytosis. Fever and sore throat may be the first signs of infection, so the ANC is checked urgently."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Clozapine requires regular ANC monitoring through a registry because of the risk of severe neutropenia. Teach clients to report fever, sore throat or other signs of infection immediately. Also monitor for metabolic effects, seizures, myocarditis and constipation."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/13-2-antipsychotics",
+        "section": "13.2 Antipsychotics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-105",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client taking phenelzine (an MAOI) is choosing lunch from a hospital menu. Which selection is safest?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Aged cheddar on crackers with a dill pickle"
+        },
+        "rationale": {
+          "en": "Incorrect. Aged cheese and pickled or fermented foods are high in tyramine and can trigger a hypertensive crisis."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Salami sandwich with sauerkraut"
+        },
+        "rationale": {
+          "en": "Incorrect. Cured or fermented meats and sauerkraut are high in tyramine."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Fresh roast chicken with steamed rice and green beans"
+        },
+        "rationale": {
+          "en": "Correct. Fresh, unprocessed meats and fresh vegetables are low in tyramine and safe with MAOIs."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Stir-fried tofu with soy sauce and miso soup"
+        },
+        "rationale": {
+          "en": "Incorrect. Soy sauce, miso and other fermented soy products are high in tyramine."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "MAOIs block the breakdown of dietary tyramine, which can cause a hypertensive crisis (severe occipital headache, very high BP, palpitations). Avoid aged, cured, fermented, pickled or spoiled foods and tap beer, and separate MAOIs from serotonergic drugs to prevent serotonin syndrome."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/13-1-antidepressants",
+        "section": "13.1 Antidepressants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: the OpenStax tyramine food list differs from standard references; verify the food examples against a current Canadian drug or food guide."
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

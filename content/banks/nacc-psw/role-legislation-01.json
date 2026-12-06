@@ -1,0 +1,1724 @@
+[
+  {
+    "id": "nacc-psw-role-legislation-001",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which statement best describes the status of personal support workers (PSWs) in Ontario?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "PSWs are unregulated care providers: they are not members of a regulatory college under the Regulated Health Professions Act, 1991"
+        },
+        "rationale": {
+          "en": "Correct. PSWs are unregulated care providers. Oversight by the Health and Supportive Care Providers Oversight Authority is separate from the RHPA college model."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "PSWs are a regulated health profession with their own college under the Regulated Health Professions Act, 1991"
+        },
+        "rationale": {
+          "en": "Incorrect. There is no PSW college under the RHPA; the Oversight Authority is a separate model and is not a college."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "PSWs are registered with and regulated by the College of Nurses of Ontario as nursing staff"
+        },
+        "rationale": {
+          "en": "Incorrect. The College of Nurses of Ontario regulates RNs, RPNs and NPs, not PSWs."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "PSWs may perform any controlled act on their own once they have one year of work experience"
+        },
+        "rationale": {
+          "en": "Incorrect. Experience does not authorize controlled acts; the RHPA restricts them to authorized members or as delegated or excepted."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "PSWs are unregulated care providers who work under the direction of the plan of care and regulated health professionals. The PSW Program Standard asks PSWs to compare the roles of unregulated care providers and regulated health professionals. Since 2024, the Health and Supportive Care Providers Oversight Authority registers and oversees PSWs through a model that is separate from the RHPA colleges."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 1, element B",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Health and Supportive Care Providers Oversight Authority (agency profile)",
+        "publisher": "Ontario Public Appointments Secretariat",
+        "url": "https://www.pas.gov.on.ca/Home/Agency/673",
+        "section": "Function",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-002",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A home care client shows the PSW a red, blistered rash on one side of his back and asks, \"Is this shingles?\" What is the most appropriate response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell him it looks like shingles and suggest a cream from the pharmacy"
+        },
+        "rationale": {
+          "en": "Incorrect. Naming a disease as the cause of symptoms is a diagnosis, which is a controlled act, and advising treatment is outside the PSW role."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain that a PSW cannot diagnose, then observe, document and report the rash promptly to the supervisor or nurse"
+        },
+        "rationale": {
+          "en": "Correct. The PSW stays within the role: they describe and report what they see so a regulated professional can assess it."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Reassure him that it is probably just a heat rash and nothing to worry about"
+        },
+        "rationale": {
+          "en": "Incorrect. False reassurance is also a form of diagnosis and may delay needed care."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Apply a leftover prescription cream found in the client's bathroom cupboard"
+        },
+        "rationale": {
+          "en": "Incorrect. Using a medication that was not ordered for this problem could harm the client and is outside the care plan."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Communicating a diagnosis that identifies a disease as the cause of a person's symptoms is a controlled act under the Regulated Health Professions Act, 1991. PSWs observe, document and report changes; they do not diagnose or recommend treatment."
+    },
+    "references": [
+      {
+        "title": "Regulated Health Professions Act, 1991, S.O. 1991, c. 18",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/91r18",
+        "section": "s. 27 (2), para. 1",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 1, element D",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-003",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which of the following is a controlled act listed in s. 27 (2) of the Regulated Health Professions Act, 1991?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Helping a client brush their teeth"
+        },
+        "rationale": {
+          "en": "Incorrect. Routine mouth care is personal care, not a controlled act."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Applying a non-prescription lotion to intact skin"
+        },
+        "rationale": {
+          "en": "Incorrect. Applying lotion to intact skin is not on the list of controlled acts."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Administering a substance by injection"
+        },
+        "rationale": {
+          "en": "Correct. Administering a substance by injection or inhalation is a controlled act."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Helping a client walk to the dining room"
+        },
+        "rationale": {
+          "en": "Incorrect. Assisting with walking is a routine activity of living, not a controlled act."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "The RHPA lists 14 controlled acts, such as communicating a diagnosis, administering a substance by injection or inhalation, and putting an instrument, hand or finger beyond certain body openings. No one may perform them in the course of providing health care unless authorized, delegated or covered by an exception."
+    },
+    "references": [
+      {
+        "title": "Regulated Health Professions Act, 1991, S.O. 1991, c. 18",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/91r18",
+        "section": "s. 27 (1) and (2)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-004",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Osei, a home care client with diabetes, injected her own insulin until she hurt her hand. The agency's policy allows a PSW to give a specific client's insulin injection only after a nurse has taught the PSW for that client and confirmed competence. The PSW has not yet been taught. Mrs. Osei asks the PSW to give today's dose. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the injection, because it is now part of her routine activities of living"
+        },
+        "rationale": {
+          "en": "Incorrect. The RHPA exception for routine activities of living does not replace the agency's policy or the PSW's need for training and competence."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the injection only if Mrs. Osei's daughter stays in the room to supervise"
+        },
+        "rationale": {
+          "en": "Incorrect. A family member cannot authorize the PSW or replace the required teaching by a nurse."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Draw up the dose and help Mrs. Osei inject it herself with her injured hand"
+        },
+        "rationale": {
+          "en": "Incorrect. Preparing the dose is also outside what the PSW has been taught, and her injury may prevent a safe injection."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Not give the injection, and contact the supervisor or nurse right away so the dose is not missed"
+        },
+        "rationale": {
+          "en": "Correct. The PSW must not perform a task they have not been taught; calling right away makes sure a qualified person gives the dose on time."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Injection is a controlled act. The RHPA has an exception for assisting a person with routine activities of living when the act is an injection or inhalation, or an instrument or hand beyond a body opening, but the PSW Program Standard says PSWs perform such acts only where legislation, employer policy and the worker's competence allow, with guidance and supervision from regulated health professionals. If those conditions are not met, the PSW reports right away."
+    },
+    "references": [
+      {
+        "title": "Regulated Health Professions Act, 1991, S.O. 1991, c. 18",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/91r18",
+        "section": "s. 27 (2), para. 5; s. 29 (1) (e)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 1, element D",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm current CNO guidance on teaching vs. delegation of controlled acts to unregulated care providers in home care."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-005",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 2,
+    "stem": {
+      "en": "In a long-term care home, a nurse asks a newly hired PSW to change a resident's ostomy pouch. The PSW has never been trained in this task. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell the nurse they have not been trained, and ask for teaching or help before doing it"
+        },
+        "rationale": {
+          "en": "Correct. PSWs perform only tasks they are trained and competent to do under employer policy; saying so openly keeps the resident safe."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Change the pouch by following the instructions printed on the product package"
+        },
+        "rationale": {
+          "en": "Incorrect. Package instructions do not replace training and supervision, and an error could injure the skin or stoma."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Refuse the task and leave the room without telling anyone else"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW must explain the reason so the nurse can arrange care; walking away leaves the resident's need unmet."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the resident to explain the steps and do the change as instructed"
+        },
+        "rationale": {
+          "en": "Incorrect. The resident's knowledge does not replace the PSW's own training and competence."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "The PSW Program Standard says PSWs perform tasks according to their job description, employer policies, applicable legislation and their own competence, and identify the risks of working outside these. When asked to do something they have not been trained to do, PSWs say so and seek teaching or help."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 1, elements C and D",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-006",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A home care PSW is not sure whether she may accept a $50 gift card from a grateful client. What should she do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Accept the gift card, because refusing it would be rude to the client"
+        },
+        "rationale": {
+          "en": "Incorrect. Accepting before checking policy may break the employer's rules and create a conflict of interest."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Check the agency's policy on gifts and ask her supervisor if she is unsure"
+        },
+        "rationale": {
+          "en": "Correct. Employer policies guide this decision; the supervisor can clarify them."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Accept the gift card and give it to a coworker so she does not benefit"
+        },
+        "rationale": {
+          "en": "Incorrect. This still accepts the gift and does not follow policy."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the client's family whether accepting gifts is allowed"
+        },
+        "rationale": {
+          "en": "Incorrect. The family cannot decide the agency's policy for its staff."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "The PSW Program Standard requires PSWs to locate, identify and follow the employer's policies and procedures, including the job description. Accepting gifts is a common area covered by policy, and when unsure, the PSW asks the supervisor."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 1, element F",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-007",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 1,
+    "stem": {
+      "en": "According to the fundamental principle in section 1 of the Fixing Long-Term Care Act, 2021, a long-term care home is primarily:"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A health care facility organized around staff routines and efficiency"
+        },
+        "rationale": {
+          "en": "Incorrect. The Act puts residents, not staff routines, at the centre."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A temporary placement for people waiting for a hospital bed"
+        },
+        "rationale": {
+          "en": "Incorrect. Long-term care is where residents live; it is not mainly a waiting area for hospital."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The home of its residents, where they live with dignity, security, safety and comfort"
+        },
+        "rationale": {
+          "en": "Correct. This is the fundamental principle used to interpret the whole Act."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A place where the licensee sets residents' daily routines and choices"
+        },
+        "rationale": {
+          "en": "Incorrect. Residents have the right to have their lifestyle and choices respected."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "The Fixing Long-Term Care Act, 2021, which replaced the Long-Term Care Homes Act, 2007, states that a long-term care home is primarily the home of its residents and is to be run so they may live with dignity and in security, safety and comfort and have their physical, psychological, social, spiritual and cultural needs adequately met."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 1, Home: the fundamental principle",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-008",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW in a long-term care home sees a coworker shove a resident roughly into a chair, and the resident cries out in pain. Under the Fixing Long-Term Care Act, 2021, what must the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Speak to the coworker privately and give them a second chance before telling anyone"
+        },
+        "rationale": {
+          "en": "Incorrect. The duty to report is immediate and does not allow the PSW to handle suspected abuse informally."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wait until the end of the shift to see whether the resident has any injury"
+        },
+        "rationale": {
+          "en": "Incorrect. The Act requires an immediate report when there is harm or a risk of harm; waiting is not allowed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Report the incident only if the resident asks the PSW to report it"
+        },
+        "rationale": {
+          "en": "Incorrect. Staff must report suspected abuse whether or not the resident asks."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Make sure the resident is safe, then immediately report the suspicion to the Director and follow the home's reporting policy"
+        },
+        "rationale": {
+          "en": "Correct. Anyone with reasonable grounds to suspect abuse that caused harm or risk of harm must immediately report it to the Director; staff who fail to report commit an offence."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Under s. 28 of the Fixing Long-Term Care Act, 2021, a person who has reasonable grounds to suspect abuse of a resident that resulted in harm or risk of harm must immediately report the suspicion and the information it is based on to the Director (Ministry of Long-Term Care). Staff members who fail to report are guilty of an offence. The home's policy will also require the PSW to tell the charge nurse or supervisor."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 28 (1) and (5)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-009",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 2,
+    "stem": {
+      "en": "After a PSW reports suspected neglect of a resident to the Ministry of Long-Term Care, the manager tells her she will lose her preferred shifts. What does the Fixing Long-Term Care Act, 2021 say about this?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Retaliating against a staff member, such as disciplining or penalizing them for reporting to the Ministry, is prohibited"
+        },
+        "rationale": {
+          "en": "Correct. The whistle-blowing protection section forbids retaliation, including discipline, penalties, intimidation or coercion."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The manager may change her shifts because she did not report inside the home first"
+        },
+        "rationale": {
+          "en": "Incorrect. A disclosure may be made to the Ministry by any method; the Act does not require an internal report first."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "She is protected only if the inspection later proves that neglect occurred"
+        },
+        "rationale": {
+          "en": "Incorrect. Protection does not depend on the outcome; only knowingly false reports are an offence."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Only residents are protected from retaliation; staff members are not"
+        },
+        "rationale": {
+          "en": "Incorrect. The Act protects any person, and lists dismissing, disciplining or suspending a staff member as examples of retaliation."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Section 30 of the Fixing Long-Term Care Act, 2021 forbids retaliation, or threats of it, against anyone who discloses information to an inspector, the Director or the Ministry. Retaliation includes dismissing, disciplining or suspending a staff member, imposing a penalty, and intimidating, coercing or harassing anyone."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 30, Whistle-blowing protection",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-010",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 1,
+    "stem": {
+      "en": "Under the Fixing Long-Term Care Act, 2021, before a new PSW starts their duties in a long-term care home (except in an emergency), they must receive training in which of the following?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Advanced wound assessment and treatment"
+        },
+        "rationale": {
+          "en": "Incorrect. Wound assessment is not a PSW duty and is not on the list of required orientation topics."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The Residents' Bill of Rights and the duty to make mandatory reports"
+        },
+        "rationale": {
+          "en": "Correct. Both are among the topics that staff must be trained in before they perform their responsibilities."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Recommending over-the-counter medicines to residents"
+        },
+        "rationale": {
+          "en": "Incorrect. Recommending medicines is outside the PSW role and is not an orientation topic."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Applying physical restraints without an order"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraints need an order and must be in the plan of care; orientation covers the home's policy to minimize restraint."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Section 82 of the Act requires orientation before staff perform their responsibilities, covering the Residents' Bill of Rights, the home's mission statement, the zero-tolerance policy on abuse and neglect, the duty to make mandatory reports, whistle-blowing protections, the policy to minimize restraint, fire safety, emergency and evacuation procedures, and infection prevention and control."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 82 (2), Orientation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-011",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A resident with dementia keeps trying to stand up from her wheelchair. Her son asks the PSW to tie a sheet around her waist to keep her seated. Restraint is not in her plan of care. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use the sheet loosely for a short time while watching her closely"
+        },
+        "rationale": {
+          "en": "Incorrect. A sheet used to keep her seated is a restraint, and it is not in her plan of care; it is also unsafe."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Fasten the wheelchair seat belt instead, since it is part of the chair"
+        },
+        "rationale": {
+          "en": "Incorrect. A seat belt she cannot release herself also limits her movement and is not ordered in her plan of care."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Not restrain her; stay with her, look for what she needs, and report to the nurse"
+        },
+        "rationale": {
+          "en": "Correct. Restraint is allowed only through the plan of care with set conditions; the PSW tries to meet her needs, keeps her safe and reports."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the son to sign a note accepting responsibility before using the sheet"
+        },
+        "rationale": {
+          "en": "Incorrect. A family note does not meet the legal requirements for restraint, such as an order and the plan of care."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Residents have the right not to be restrained except as the Act allows. A physical restraint may be used only if it is in the plan of care and there is a significant risk of serious bodily harm, alternatives have been tried, the method is the least restrictive, it has been ordered or approved by a physician or RN (extended class), and consent has been given. Responsive behaviours often signal an unmet need, such as toileting, pain or boredom."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 3 (1), para. 24; s. 35 (1) and (2)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-012",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 3,
+    "stem": {
+      "en": "In an Ontario long-term care home, when may a PSW administer a drug to a resident by a route that is not a controlled act, such as an oral tablet?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Whenever the nurse is busy, provided the resident agrees to take it"
+        },
+        "rationale": {
+          "en": "Incorrect. Resident agreement alone does not authorize a PSW to administer drugs."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "After reading the drug's package insert to learn its effects"
+        },
+        "rationale": {
+          "en": "Incorrect. Reading the insert is not the training and assignment the regulation requires."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Only when a family member is present to witness the administration"
+        },
+        "rationale": {
+          "en": "Incorrect. A family witness is not a requirement in the regulation and does not authorize the PSW."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "When trained in the home's medication policies, judged competent, assigned by registered nursing staff and supervised by them"
+        },
+        "rationale": {
+          "en": "Correct. O. Reg. 246/22 allows this only for a qualified PSW who is trained, judged competent by the licensee, assigned and supervised by a member of the registered nursing staff."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Under O. Reg. 246/22, s. 140 (3), a PSW in a long-term care home may administer a drug that does not involve a controlled act only if the PSW has been trained under the home's medication policies, the licensee considers them to have the skills, knowledge and experience, and a member of the registered nursing staff assigns and supervises the task. The PSW must also meet the PSW qualification rules in s. 52."
+    },
+    "references": [
+      {
+        "title": "O. Reg. 246/22: General (Fixing Long-Term Care Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/220246",
+        "section": "s. 140 (3) (b) (ii), Administration of drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-013",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Ito lives in a licensed retirement home in Ontario. Which right does the Residents' Bill of Rights in the Retirement Homes Act, 2010 give him?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "To take full part in decisions about his care and to give or refuse consent to care services"
+        },
+        "rationale": {
+          "en": "Correct. The Retirement Homes Act Bill of Rights includes participation in care decisions and the plan of care, and the right to give or refuse consent."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "To receive 24-hour registered nursing care in the home at no extra charge"
+        },
+        "rationale": {
+          "en": "Incorrect. Retirement homes are not required to provide 24-hour nursing; care services and their costs vary."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "To be admitted to a long-term care home of his choice within 30 days"
+        },
+        "rationale": {
+          "en": "Incorrect. Long-term care admission is handled under different legislation and has no set 30-day timeline."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "To have the licensee choose all of his care services on his behalf"
+        },
+        "rationale": {
+          "en": "Incorrect. He has the right to choose his care services and to be told what they cost."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Retirement homes are regulated under the Retirement Homes Act, 2010 and overseen by the Retirement Homes Regulatory Authority (RHRA). Residents' rights include knowing what care services are offered and their cost, choosing care services, participating fully in decisions and the plan of care, giving or refusing consent, privacy in care, and not being restrained except in accordance with the common law."
+    },
+    "references": [
+      {
+        "title": "Retirement Homes Act, 2010, S.O. 2010, c. 11",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/10r11",
+        "section": "s. 51 (1), Residents' Bill of Rights",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Retirement Homes Regulatory Authority",
+        "publisher": "Retirement Homes Regulatory Authority",
+        "url": "https://www.rhra.ca/en/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-014",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW working in a retirement home suspects that a staff member is taking money from a resident. Under the Retirement Homes Act, 2010, to whom must this suspicion be reported immediately?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The resident's bank, so the account can be frozen"
+        },
+        "rationale": {
+          "en": "Incorrect. The bank is not the body named in the Act to receive mandatory reports."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The Registrar of the Retirement Homes Regulatory Authority"
+        },
+        "rationale": {
+          "en": "Correct. Under the Act, suspected misuse or misappropriation of a resident's money must be reported immediately to the Registrar."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The Director under the Fixing Long-Term Care Act, 2021"
+        },
+        "rationale": {
+          "en": "Incorrect. The Director under the long-term care law receives reports about long-term care homes, not retirement homes."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The Health and Supportive Care Providers Oversight Authority only"
+        },
+        "rationale": {
+          "en": "Incorrect. The Oversight Authority deals with complaints about registered PSWs; it is not the body named in the Retirement Homes Act."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Section 75 of the Retirement Homes Act, 2010 requires anyone with reasonable grounds to suspect improper care, abuse or neglect, unlawful conduct, or misuse or misappropriation of a resident's money that caused harm or risk of harm to report it immediately to the Registrar of the RHRA. The PSW also follows the home's internal reporting policy."
+    },
+    "references": [
+      {
+        "title": "Retirement Homes Act, 2010, S.O. 2010, c. 11",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/10r11",
+        "section": "s. 75 (1), Reporting certain matters to Registrar",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Retirement Homes Regulatory Authority",
+        "publisher": "Retirement Homes Regulatory Authority",
+        "url": "https://www.rhra.ca/en/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-015",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW moves from a hospital unit to a community agency that provides home care. Which change in her work is she most likely to notice?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "She can now change the care plan herself when the client asks for something different"
+        },
+        "rationale": {
+          "en": "Incorrect. Changes to the care plan still go through the supervisor or care coordinator, in any setting."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "She no longer needs to document the care she gives at each visit"
+        },
+        "rationale": {
+          "en": "Incorrect. Documentation is required in every care setting."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "She works more on her own, so she must follow the care plan closely and call her supervisor about changes"
+        },
+        "rationale": {
+          "en": "Correct. In home care, PSWs usually work alone in the client's home, so following the care plan and calling the supervisor are essential."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "She can accept extra tasks from the family that are not in the care plan"
+        },
+        "rationale": {
+          "en": "Incorrect. Tasks outside the care plan or job description must be referred to the supervisor."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "The PSW Program Standard asks PSWs to adapt to facility-based and community-based settings within the limits of their competence, employer policies and job description. In home care there is less on-site supervision, so the PSW relies on the written care plan and contacts the supervisor when something changes or is unclear."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 1, element E",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-016",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A home care client tells the PSW that she wants her daughter to help revise her care plan. Under the Patient Bill of Rights in O. Reg. 187/22 (Connecting Care Act, 2019), which statement is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Only the care coordinator can decide who takes part in revising a care plan"
+        },
+        "rationale": {
+          "en": "Incorrect. The client chooses who she wants to involve; the care coordinator works with that choice."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The daughter may take part only if she lives in the same home as the client"
+        },
+        "rationale": {
+          "en": "Incorrect. The regulation sets no living-arrangement condition."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Clients cannot name anyone to take part, because the agency writes the care plan"
+        },
+        "rationale": {
+          "en": "Incorrect. Patients have the right to take part in their care plan and to designate a person to take part."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The client has the right to designate a person to take part in developing and revising her care plan"
+        },
+        "rationale": {
+          "en": "Correct. This right is in the Patient Bill of Rights; the PSW passes the request to the supervisor or care coordinator."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Home and community care in Ontario is governed by the Connecting Care Act, 2019 and O. Reg. 187/22, with care coordinated by Ontario Health atHome. The Patient Bill of Rights includes the rights to take part in assessment and care planning, to designate a person to take part, to give or refuse consent to any service, and to raise concerns without reprisal."
+    },
+    "references": [
+      {
+        "title": "O. Reg. 187/22: Home and Community Care Services (Connecting Care Act, 2019)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/220187",
+        "section": "s. 9 (1), paras. 7 and 9 (Patient Bill of Rights)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Connecting Care Act, 2019, S.O. 2019, c. 5, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/19c05",
+        "section": "s. 27.2, Ontario Health atHome",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-017",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A home care PSW arrives for a visit. The client's adult son is shouting, holding a baseball bat and blocking the doorway. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Move to a safe place without entering, and report to the supervisor at once following the agency's workplace violence procedure"
+        },
+        "rationale": {
+          "en": "Correct. A worker may refuse work where workplace violence is likely to endanger them, and must promptly report the refusal to the employer or supervisor."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Go in quickly, give the care, and leave before the son becomes more upset"
+        },
+        "rationale": {
+          "en": "Incorrect. Entering exposes the PSW to a likely risk of violence."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Stay in the doorway and try to calm the son down on her own"
+        },
+        "rationale": {
+          "en": "Incorrect. Staying near a person with a weapon puts the PSW at risk; de-escalation should not replace leaving and reporting."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Skip the visit and mention what happened at the next team meeting"
+        },
+        "rationale": {
+          "en": "Incorrect. The refusal and hazard must be reported promptly, and the client's care still needs to be arranged."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Under s. 43 of the Occupational Health and Safety Act, a worker may refuse work where they have reason to believe workplace violence is likely to endanger them, and must promptly report the refusal to the employer or supervisor. Workers must also report hazards they know about. Home care agencies have workplace violence policies that PSWs follow."
+    },
+    "references": [
+      {
+        "title": "Occupational Health and Safety Act, R.S.O. 1990, c. O.1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/90o01",
+        "section": "s. 43 (3) (b.1) and (4); s. 28 (1) (d)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-018",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A PSW in a long-term care home is assigned to a resident who has hit staff in the past. The resident's plan of care includes safety strategies, and the PSW has been trained in them. What is true about this PSW's right to refuse work under s. 43 of the Occupational Health and Safety Act?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The PSW may refuse any assignment at any time without needing to report it"
+        },
+        "rationale": {
+          "en": "Incorrect. A refusal must always be reported promptly, and LTC workers' right to refuse is limited."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The right is limited when the danger is a normal part of the work or when refusing would directly endanger another person"
+        },
+        "rationale": {
+          "en": "Correct. For workers in long-term care homes and hospitals, s. 43 limits refusal in these two situations."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Workers in long-term care homes have no protection at all under the Act"
+        },
+        "rationale": {
+          "en": "Incorrect. They are covered by the Act; only the right to refuse is limited in certain situations."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The PSW must refuse whenever a resident has any responsive behaviours"
+        },
+        "rationale": {
+          "en": "Incorrect. Responsive behaviours are an expected part of the work and are managed through the plan of care and training."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Section 43 of the OHSA limits the right to refuse for workers in hospitals, long-term care homes and similar settings when the danger is inherent in the work or a normal condition of employment, or when the refusal would directly endanger another person's life, health or safety. The PSW still has the duty to report hazards and to use the safety measures provided."
+    },
+    "references": [
+      {
+        "title": "Occupational Health and Safety Act, R.S.O. 1990, c. O.1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/90o01",
+        "section": "s. 43 (1) and (2)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-019",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 1,
+    "stem": {
+      "en": "While setting up a mechanical lift, a PSW notices a small tear in the sling. What does the Occupational Health and Safety Act require of the PSW?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use the sling carefully this one time and report the tear at the end of the shift"
+        },
+        "rationale": {
+          "en": "Incorrect. Using defective equipment could injure the resident or the PSW."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Repair the tear with tape and continue the transfer"
+        },
+        "rationale": {
+          "en": "Incorrect. Workers must not make protective equipment ineffective or use equipment in a way that may endanger others."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Report the defect to the employer or supervisor and not use the sling"
+        },
+        "rationale": {
+          "en": "Correct. Workers must report missing or defective equipment that may endanger anyone."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the resident whether they feel comfortable using the sling"
+        },
+        "rationale": {
+          "en": "Incorrect. The resident cannot judge whether the equipment is safe; the defect must be reported."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Under s. 28 of the OHSA, workers must report to the employer or supervisor any missing or defective equipment or protective device that may endanger themselves or another worker, and must not use equipment in a way that may endanger anyone."
+    },
+    "references": [
+      {
+        "title": "Occupational Health and Safety Act, R.S.O. 1990, c. O.1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/90o01",
+        "section": "s. 28 (1) (c) and (2) (b)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-020",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A physician has proposed a new treatment for a long-term care resident. Under the Health Care Consent Act, 1996, who is responsible for obtaining informed consent for this treatment?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The PSW who provides most of the resident's daily care"
+        },
+        "rationale": {
+          "en": "Incorrect. PSWs do not obtain consent for treatment; they refer the resident's questions to the nurse."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The resident's roommate, who knows the resident well"
+        },
+        "rationale": {
+          "en": "Incorrect. A roommate has no role in consent and should not be given health information."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The family member who visits the resident most often"
+        },
+        "rationale": {
+          "en": "Incorrect. Family decide only if they are the substitute decision-maker for an incapable person."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The health practitioner who proposes the treatment"
+        },
+        "rationale": {
+          "en": "Correct. The health practitioner who proposes a treatment must make sure there is valid consent before it is given."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Under the Health Care Consent Act, 1996, the health practitioner who proposes a treatment must not give it unless the capable person, or the incapable person's SDM, has given consent. PSWs still ask for consent before each personal care task and report when a client has questions or refuses."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 10 (1), No treatment without consent",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-021",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW working in a hospital notices that her neighbour has been admitted to another unit. She is curious and wants to look up his diagnosis in the electronic record. What does PHIPA allow?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "She may not look, because an agent may use personal health information only when needed for her duties"
+        },
+        "rationale": {
+          "en": "Correct. Under PHIPA, agents of a health information custodian may use personal health information only as permitted and as necessary for their duties."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "She may look as long as she does not tell anyone what she reads"
+        },
+        "rationale": {
+          "en": "Incorrect. Viewing a record without a work-related need is itself an unauthorized use, even if nothing is disclosed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "She may look because she is employed by the same hospital"
+        },
+        "rationale": {
+          "en": "Incorrect. Working for the custodian does not give access to every record; access must be needed for her duties."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "She may look if she sends him a get-well card afterward"
+        },
+        "rationale": {
+          "en": "Incorrect. Good intentions do not make unauthorized access lawful."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "PSWs who work for a health information custodian, such as a hospital, LTC home or home care provider, are its agents under PHIPA. An agent may collect, use or disclose personal health information only as the custodian permits and only when necessary to carry out their duties. Looking at records out of curiosity is a privacy breach."
+    },
+    "references": [
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 2, definition of \"agent\"; s. 17 (2)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-022",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A home care PSW realizes she left her printed visit list, with clients' names, addresses and care needs, on a bus. What should she do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wait a day to see whether the list is turned in to the transit lost-and-found"
+        },
+        "rationale": {
+          "en": "Incorrect. Delay prevents the agency from acting quickly to limit harm and meet its legal duties."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Phone each client herself to apologize and explain what happened"
+        },
+        "rationale": {
+          "en": "Incorrect. Notifying clients is the custodian's responsibility and should be coordinated by the agency."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Report the loss to her supervisor right away so the agency can respond as PHIPA requires"
+        },
+        "rationale": {
+          "en": "Correct. An agent must notify the custodian at the first reasonable opportunity when personal health information is lost or stolen."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Print a new copy of the list and continue with her visits as planned"
+        },
+        "rationale": {
+          "en": "Incorrect. Carrying on without reporting leaves the breach unmanaged."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Under PHIPA, an agent must notify the health information custodian at the first reasonable opportunity if personal health information is stolen, lost, or used or disclosed without authority. The custodian must then notify the affected individuals and, in some cases, the Information and Privacy Commissioner."
+    },
+    "references": [
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 17 (4) (b); s. 12 (2)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-023",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 1,
+    "stem": {
+      "en": "Under the Ontario Human Rights Code, if a home care agency refused to provide services to a client because of the client's gender identity, this would be:"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Acceptable if the assigned PSW feels uncomfortable"
+        },
+        "rationale": {
+          "en": "Incorrect. A worker's discomfort does not justify denying services on a protected ground."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Acceptable if another agency is available in the area"
+        },
+        "rationale": {
+          "en": "Incorrect. The availability of other providers does not make discrimination lawful."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Allowed for personal care services but not for other services"
+        },
+        "rationale": {
+          "en": "Incorrect. The Code applies to all services, including personal care."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Discrimination based on a protected ground under the Code"
+        },
+        "rationale": {
+          "en": "Correct. Gender identity is a protected ground for equal treatment in services."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Section 1 of the Human Rights Code gives every person the right to equal treatment in services without discrimination because of race, ancestry, place of origin, colour, ethnic origin, citizenship, creed, sex, sexual orientation, gender identity, gender expression, age, marital status, family status or disability."
+    },
+    "references": [
+      {
+        "title": "Human Rights Code, R.S.O. 1990, c. H.19",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/90h19",
+        "section": "s. 1, Services",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Policy on preventing discrimination because of gender identity and gender expression",
+        "publisher": "Ontario Human Rights Commission",
+        "url": "https://www.ohrc.on.ca/en/policy-preventing-discrimination-because-gender-identity-and-gender-expression",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-role-legislation-024",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "role-legislation",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which statement about the Health and Supportive Care Providers Oversight Authority is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "It is a college under the Regulated Health Professions Act, 1991 that authorizes PSWs to perform controlled acts"
+        },
+        "rationale": {
+          "en": "Incorrect. It is not an RHPA college, and registration does not authorize controlled acts."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Since December 1, 2024, it has registered and overseen PSWs, kept a public register and set codes of ethics"
+        },
+        "rationale": {
+          "en": "Correct. Its legislation took effect on December 1, 2024, and its objects include registration, a public register and codes of ethics."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "It replaced the Ministry of Long-Term Care as the inspector of long-term care homes"
+        },
+        "rationale": {
+          "en": "Incorrect. Long-term care homes are still inspected under the Fixing Long-Term Care Act, 2021."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "It is the government agency that hires and schedules PSWs for home care"
+        },
+        "rationale": {
+          "en": "Incorrect. It does not employ PSWs; employers such as agencies and homes hire them."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "The Health and Supportive Care Providers Oversight Authority Act, 2021 came into force on December 1, 2024. The Authority registers PSWs, keeps a public register, establishes codes of ethics, handles complaints and discipline, and controls its registration mark; only registrants may use the mark or say they are registered. O. Reg. 246/22 now refers to this registration in the PSW hiring rules for long-term care homes."
+    },
+    "references": [
+      {
+        "title": "Health and Supportive Care Providers Oversight Authority Act, 2021, S.O. 2021, c. 27, Sched. 2",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21h27",
+        "section": "s. 12 (Objects), s. 32 (Register), s. 37 (Holding out)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "O. Reg. 217/24: Registration (Health and Supportive Care Providers Oversight Authority Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/240217",
+        "section": "s. 5",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "O. Reg. 246/22: General (Fixing Long-Term Care Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/220246",
+        "section": "s. 52",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Health and Supportive Care Providers Oversight Authority (agency profile)",
+        "publisher": "Ontario Public Appointments Secretariat",
+        "url": "https://www.pas.gov.on.ca/Home/Agency/673",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm current HSCPOA registration status (voluntary vs. employer-required) and transition dates in O. Reg. 246/22 s. 52 before publishing."
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

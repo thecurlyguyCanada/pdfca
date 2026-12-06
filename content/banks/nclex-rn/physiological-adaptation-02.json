@@ -1,0 +1,2492 @@
+[
+  {
+    "id": "nclex-rn-physiological-adaptation-026",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client admitted with septic shock develops worsening dyspnea on day 2. SpO2 is 84% on a non-rebreather mask at 15 L/min, and fine crackles are heard bilaterally. Which finding most strongly suggests acute respiratory distress syndrome (ARDS) rather than cardiogenic pulmonary edema?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "An S3 heart sound with a markedly elevated BNP"
+        },
+        "rationale": {
+          "en": "Incorrect. An S3 and high BNP point to heart failure and cardiogenic pulmonary edema."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Bilateral infiltrates with a PaO2/FiO2 ratio below 300 and a normal pulmonary artery wedge pressure"
+        },
+        "rationale": {
+          "en": "Correct. ARDS causes bilateral noncardiac infiltrates and hypoxemia that does not improve with oxygen (a PaO2/FiO2 ratio below 300); a normal wedge pressure argues against a cardiac cause."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Absent breath sounds and hyperresonance on one side"
+        },
+        "rationale": {
+          "en": "Incorrect. One-sided absent breath sounds suggest pneumothorax, not the diffuse process of ARDS."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wheezing that improves after an inhaled bronchodilator"
+        },
+        "rationale": {
+          "en": "Incorrect. Reversible bronchospasm suggests asthma or COPD, not ARDS."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "ARDS develops within a week of a direct or indirect lung insult such as sepsis, pneumonia or aspiration. Hallmarks are bilateral noncardiac infiltrates and hypoxemia that does not respond to oxygen (PaO2/FiO2 below 300). Treatment includes ventilatory support and prone positioning."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-3-respiratory-concerns",
+        "section": "35.3 Respiratory Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-2-cardiovascular-concerns",
+        "section": "35.2 Cardiovascular Concerns",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Source does not state that a normal wedge pressure helps exclude cardiogenic edema; confirm this teaching point."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-027",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with severe COPD has oxygen by nasal cannula increased from 2 to 5 L/min. Forty-five minutes later, the client is drowsy and hard to rouse, with RR 10 and SpO2 97%. What is the nurse's priority action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Assess for carbon dioxide retention and notify the provider for an arterial blood gas"
+        },
+        "rationale": {
+          "en": "Correct. Some clients with COPD retain CO2 when given more oxygen. New drowsiness and slow breathing 30 to 60 minutes after oxygen is increased suggest hypercapnia, which needs urgent assessment."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Increase the oxygen to 6 L/min because the client is tired"
+        },
+        "rationale": {
+          "en": "Incorrect. More oxygen may worsen CO2 retention and further depress ventilation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Let the client sleep because the oxygen saturation is now normal"
+        },
+        "rationale": {
+          "en": "Incorrect. A normal SpO2 does not measure ventilation; the client may have dangerous hypercapnia despite good oxygenation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Remove the oxygen completely to stimulate breathing"
+        },
+        "rationale": {
+          "en": "Incorrect. Abruptly stopping oxygen can cause severe hypoxemia; the oxygen should be adjusted to the prescribed target, not removed."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Clients with COPD risk CO2 retention and respiratory acidosis. After starting or increasing oxygen, assess for signs of rising CO2 (drowsiness, confusion, slow breathing) within 30 to 60 minutes, and titrate oxygen to the individualized SpO2 target set with respiratory therapy and the provider."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-5-disorders-of-the-lower-respiratory-system-chronic-obstructive-pulmonary-disease",
+        "section": "11.5 Disorders of the Lower Respiratory System: Chronic Obstructive Pulmonary Disease",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-4-acid-base-imbalance",
+        "section": "10.4 Acid-Base Imbalance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-028",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse reviews arterial blood gas results for four clients. For each result, select the acid-base imbalance it shows. (PaCO2 in mm Hg; HCO3⁻ in mmol/L.)"
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "pH 7.28, PaCO2 58, HCO3⁻ 25"
+        },
+        "rationale": {
+          "en": "Respiratory acidosis. The pH is low and PaCO2 is high, with a normal bicarbonate, so the cause is CO2 retention."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "pH 7.52, PaCO2 28, HCO3⁻ 24"
+        },
+        "rationale": {
+          "en": "Respiratory alkalosis. The pH is high and PaCO2 is low, with a normal bicarbonate, as seen in hyperventilation."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "pH 7.25, PaCO2 34, HCO3⁻ 14"
+        },
+        "rationale": {
+          "en": "Metabolic acidosis. The pH and bicarbonate are both low; the slightly low PaCO2 reflects respiratory compensation."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "pH 7.51, PaCO2 46, HCO3⁻ 34"
+        },
+        "rationale": {
+          "en": "Metabolic alkalosis. The pH and bicarbonate are both high; the slightly high PaCO2 reflects respiratory compensation."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Respiratory acidosis"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Respiratory alkalosis"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Metabolic acidosis"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Metabolic alkalosis"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4"
+    },
+    "rationale": {
+      "en": "Interpret ABGs stepwise: pH (normal 7.35 to 7.45), then PaCO2 (35 to 45 mm Hg; the respiratory part), then HCO3⁻ (22 to 26 mmol/L; the metabolic part). The value that moves in line with the pH change identifies the primary disorder."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-4-acid-base-imbalance",
+        "section": "10.4 Acid-Base Imbalance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-029",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which client should the nurse recognize as at greatest risk for metabolic alkalosis?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client with severe diarrhea for 3 days"
+        },
+        "rationale": {
+          "en": "Incorrect. Diarrhea causes loss of bicarbonate and leads to metabolic acidosis."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client with diabetic ketoacidosis"
+        },
+        "rationale": {
+          "en": "Incorrect. Ketoacid accumulation causes metabolic acidosis."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client with an opioid overdose and RR 6"
+        },
+        "rationale": {
+          "en": "Incorrect. Hypoventilation retains CO2 and causes respiratory acidosis."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client with continuous nasogastric suction for 4 days"
+        },
+        "rationale": {
+          "en": "Correct. Prolonged nasogastric suction removes hydrochloric acid from the stomach, which raises the pH and bicarbonate and causes metabolic alkalosis."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Metabolic alkalosis results from acid loss or bicarbonate gain: prolonged vomiting or nasogastric suction, diuretics, hypokalemia and excess sodium bicarbonate. Diarrhea and ketoacidosis cause metabolic acidosis."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-4-acid-base-imbalance",
+        "section": "10.4 Acid-Base Imbalance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-030",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client having a panic attack is breathing 34 times per minute and reports tingling in the fingers and light-headedness. Which arterial blood gas pattern should the nurse expect?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "pH low, PaCO2 high"
+        },
+        "rationale": {
+          "en": "Incorrect. This pattern is respiratory acidosis, caused by hypoventilation rather than hyperventilation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "pH low, HCO3⁻ low"
+        },
+        "rationale": {
+          "en": "Incorrect. This pattern is metabolic acidosis, as in ketoacidosis or severe diarrhea."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "pH high, PaCO2 low"
+        },
+        "rationale": {
+          "en": "Correct. Hyperventilation blows off CO2, so PaCO2 falls and pH rises: respiratory alkalosis. Paresthesia and light-headedness are typical symptoms."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "pH high, HCO3⁻ high"
+        },
+        "rationale": {
+          "en": "Incorrect. This pattern is metabolic alkalosis, as with vomiting or nasogastric suction."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Anxiety, pain, fear and early pulmonary embolism can cause hyperventilation and respiratory alkalosis (pH above 7.45, PaCO2 below 35 mm Hg), with dizziness, paresthesia and palpitations."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-4-acid-base-imbalance",
+        "section": "10.4 Acid-Base Imbalance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-031",
+    "exam": "nclex-rn",
+    "type": "bowtie",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 22-year-old client with type 1 diabetes has had vomiting for 2 days and stopped taking insulin because of poor intake. Review the exhibit. Complete the diagram: choose the condition the client is most likely experiencing, 2 actions the nurse should anticipate, and 2 parameters to monitor most closely during treatment."
+    },
+    "exhibit": {
+      "title": {
+        "en": "Laboratory results"
+      },
+      "table": [
+        [
+          {
+            "en": "Test"
+          },
+          {
+            "en": "Result"
+          }
+        ],
+        [
+          {
+            "en": "Plasma glucose"
+          },
+          {
+            "en": "28.4 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "Arterial pH"
+          },
+          {
+            "en": "7.18"
+          }
+        ],
+        [
+          {
+            "en": "PaCO2"
+          },
+          {
+            "en": "24 mm Hg"
+          }
+        ],
+        [
+          {
+            "en": "Bicarbonate"
+          },
+          {
+            "en": "10 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "Anion gap"
+          },
+          {
+            "en": "24 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "Potassium"
+          },
+          {
+            "en": "5.6 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "Serum ketones"
+          },
+          {
+            "en": "Positive"
+          }
+        ],
+        [
+          {
+            "en": "Respirations"
+          },
+          {
+            "en": "30/min, deep"
+          }
+        ]
+      ]
+    },
+    "bowtie": {
+      "conditions": [
+        {
+          "id": "c1",
+          "text": {
+            "en": "Hypoglycemia"
+          },
+          "rationale": {
+            "en": "Incorrect. The plasma glucose is high, not low."
+          }
+        },
+        {
+          "id": "c2",
+          "text": {
+            "en": "Diabetic ketoacidosis"
+          },
+          "rationale": {
+            "en": "Correct. Hyperglycemia, an arterial pH of 7.3 or less, bicarbonate of 15 mmol/L or less, an anion gap above 12 and positive ketones meet criteria for DKA."
+          }
+        },
+        {
+          "id": "c3",
+          "text": {
+            "en": "Primary respiratory acidosis"
+          },
+          "rationale": {
+            "en": "Incorrect. The PaCO2 is low (compensation by deep, rapid breathing); the primary problem is metabolic."
+          }
+        },
+        {
+          "id": "c4",
+          "text": {
+            "en": "Metabolic alkalosis from vomiting"
+          },
+          "rationale": {
+            "en": "Incorrect. Vomiting can cause alkalosis, but the low pH and bicarbonate with ketones show acidosis."
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "a1",
+          "text": {
+            "en": "Infuse IV 0.9% sodium chloride"
+          },
+          "rationale": {
+            "en": "Correct. Isotonic saline restores the volume lost through osmotic diuresis and vomiting."
+          }
+        },
+        {
+          "id": "a2",
+          "text": {
+            "en": "Start an IV regular insulin infusion at 0.1 units/kg/h as prescribed"
+          },
+          "rationale": {
+            "en": "Correct. Insulin stops ketone production. Potassium is 5.6 mmol/L (above 3.3), so insulin can start safely."
+          }
+        },
+        {
+          "id": "a3",
+          "text": {
+            "en": "Give sodium bicarbonate IV push"
+          },
+          "rationale": {
+            "en": "Incorrect. Bicarbonate is considered only in shock or when the pH is 7.0 or lower; this client's pH is 7.18."
+          }
+        },
+        {
+          "id": "a4",
+          "text": {
+            "en": "Give IV potassium chloride as a rapid bolus"
+          },
+          "rationale": {
+            "en": "Incorrect. Potassium is never given by IV push, and this client's potassium is currently high."
+          }
+        },
+        {
+          "id": "a5",
+          "text": {
+            "en": "Restrict all IV fluids until the glucose falls"
+          },
+          "rationale": {
+            "en": "Incorrect. The client is volume depleted; fluids are a first-line treatment."
+          }
+        }
+      ],
+      "parameters": [
+        {
+          "id": "p1",
+          "text": {
+            "en": "Serum potassium"
+          },
+          "rationale": {
+            "en": "Correct. Insulin drives potassium into cells, so a high initial level can fall quickly to dangerous lows; potassium is added once levels fall to about 5.0 to 5.5 mmol/L with adequate urine output."
+          }
+        },
+        {
+          "id": "p2",
+          "text": {
+            "en": "Anion gap"
+          },
+          "rationale": {
+            "en": "Correct. The insulin infusion continues until the anion gap normalizes, which shows that ketosis has resolved."
+          }
+        },
+        {
+          "id": "p3",
+          "text": {
+            "en": "Troponin"
+          },
+          "rationale": {
+            "en": "Incorrect. Troponin is not routinely used to guide DKA treatment."
+          }
+        },
+        {
+          "id": "p4",
+          "text": {
+            "en": "INR"
+          },
+          "rationale": {
+            "en": "Incorrect. Coagulation testing does not guide DKA treatment."
+          }
+        },
+        {
+          "id": "p5",
+          "text": {
+            "en": "Hemoglobin A1C"
+          },
+          "rationale": {
+            "en": "Incorrect. A1C reflects average glucose over about 3 months and does not change during acute treatment."
+          }
+        }
+      ]
+    },
+    "answer": {
+      "condition": "c2",
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    },
+    "rationale": {
+      "en": "DKA causes metabolic acidosis with an anion gap. Treat with IV 0.9% sodium chloride, an IV insulin infusion (withheld if potassium is below 3.3 mmol/L), and potassium replacement as levels fall. Add dextrose when glucose reaches about 14 mmol/L, and continue insulin until the anion gap closes."
+    },
+    "references": [
+      {
+        "title": "Diabetes Canada Clinical Practice Guidelines, Chapter 15: Hyperglycemic Emergencies in Adults",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-15",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-4-acid-base-imbalance",
+        "section": "10.4 Acid-Base Imbalance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-032",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client taking furosemide has a serum potassium of 2.9 mmol/L. Which findings should the nurse expect? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tall, peaked T waves"
+        },
+        "rationale": {
+          "en": "Incorrect. Peaked T waves are characteristic of hyperkalemia, not hypokalemia."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Generalized muscle weakness or cramps"
+        },
+        "rationale": {
+          "en": "Correct. Low potassium impairs neuromuscular function and causes weakness and cramps."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hyperactive deep tendon reflexes"
+        },
+        "rationale": {
+          "en": "Incorrect. Hypokalemia causes hypoactive reflexes; hyperactive reflexes suggest hypocalcemia or hypomagnesemia."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Flattened T waves with U waves on the ECG"
+        },
+        "rationale": {
+          "en": "Correct. Depressed or flattened T waves and U waves are typical ECG changes in hypokalemia."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Constipation"
+        },
+        "rationale": {
+          "en": "Correct. Reduced smooth muscle activity slows the bowel and causes constipation."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Diarrhea with hyperactive bowel sounds"
+        },
+        "rationale": {
+          "en": "Incorrect. Hyperactive bowel activity is not expected; hypokalemia slows gut motility."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Hypokalemia (below 3.5 mmol/L) causes muscle weakness and cramps, hypoactive reflexes, constipation, fatigue and ECG changes (flattened or inverted T waves, U waves) that can progress to dangerous dysrhythmias. Loop diuretics are a common cause."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-3-electrolyte-imbalance",
+        "section": "10.3 Electrolyte Imbalance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-033",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client's potassium is 3.0 mmol/L and potassium chloride 20 mmol IV is prescribed. Which action by a newly hired nurse requires the charge nurse to intervene?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Preparing to give the potassium chloride by IV push over 2 minutes"
+        },
+        "rationale": {
+          "en": "Correct (requires intervention). IV potassium is never given by push; a rapid bolus can cause fatal dysrhythmias."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Using a pre-mixed, diluted potassium chloride bag from pharmacy"
+        },
+        "rationale": {
+          "en": "Incorrect (appropriate). Using a diluted, pre-mixed product reduces the risk of a concentration error."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Programming an infusion pump to give the dose over several hours"
+        },
+        "rationale": {
+          "en": "Incorrect (appropriate). IV potassium must run slowly through an infusion pump."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Checking the IV site often for pain and signs of phlebitis"
+        },
+        "rationale": {
+          "en": "Incorrect (appropriate). IV potassium irritates veins; frequent site checks are expected."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "IV potassium must be diluted and given slowly by infusion pump, never by IV push or bolus. Rapid administration can cause lethal dysrhythmias. Monitor the IV site for irritation and use cardiac monitoring according to agency policy."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-3-electrolyte-imbalance",
+        "section": "10.3 Electrolyte Imbalance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-034",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with acute kidney injury has a serum potassium of 6.8 mmol/L and tall, peaked T waves on the monitor. Which interventions should the nurse anticipate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage potassium-rich foods such as bananas and orange juice"
+        },
+        "rationale": {
+          "en": "Incorrect. Dietary potassium should be restricted in hyperkalemia."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give calcium gluconate IV as prescribed"
+        },
+        "rationale": {
+          "en": "Correct. IV calcium stabilizes the myocardial cell membrane and protects against dysrhythmias; it does not lower the potassium."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give regular insulin IV with dextrose as prescribed"
+        },
+        "rationale": {
+          "en": "Correct. Insulin shifts potassium into cells; dextrose prevents hypoglycemia."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give the scheduled dose of spironolactone"
+        },
+        "rationale": {
+          "en": "Incorrect. Spironolactone is a potassium-sparing diuretic and would raise the potassium further."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Maintain continuous cardiac monitoring"
+        },
+        "rationale": {
+          "en": "Correct. Hyperkalemia can cause life-threatening dysrhythmias and requires continuous telemetry."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Prepare for a potassium binder or dialysis if levels stay high"
+        },
+        "rationale": {
+          "en": "Correct. Binders remove potassium through the gut, and emergency dialysis removes it quickly when other measures fail."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "c",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Severe hyperkalemia with ECG changes is an emergency. Stabilize the heart with IV calcium gluconate, shift potassium into cells with insulin and dextrose, remove it with binders, diuretics or dialysis, and keep the client on continuous telemetry."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-6-renal-concerns",
+        "section": "35.6 Renal Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-3-electrolyte-imbalance",
+        "section": "10.3 Electrolyte Imbalance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-035",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client is receiving IV dextrose 5% in water after surgery. Read the nurse's note and highlight the findings that suggest hyponatremia is developing."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Serum sodium "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "124 mmol/L this morning."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Selected. A sodium below 135 mmol/L is hyponatremia; continued hypotonic fluid can lower it further."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": " Client reports a "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "new headache"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Selected. Headache reflects water shifting into brain cells as serum sodium falls."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": " and "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "nausea."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Selected. Nausea and vomiting are early manifestations of hyponatremia."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": " Disoriented to date,"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Selected. Confusion signals cerebral swelling and can progress to seizures and coma."
+        }
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": " BP 126/78 mm Hg,"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Not selected. This blood pressure is within normal limits and does not suggest hyponatremia."
+        }
+      },
+      {
+        "id": "s9",
+        "text": {
+          "en": " incision edges well approximated."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Not selected. A healing incision is unrelated to sodium balance."
+        }
+      }
+    ],
+    "answer": [
+      "s2",
+      "s4",
+      "s6",
+      "s7"
+    ],
+    "rationale": {
+      "en": "Hyponatremia (sodium below 135 mmol/L) causes headache, nausea and vomiting, confusion, seizures and coma as water moves into brain cells. Hypotonic IV fluids are a common cause in hospital; stop them and notify the provider."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-3-electrolyte-imbalance",
+        "section": "10.3 Electrolyte Imbalance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-036",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client with severe hyponatremia is receiving 3% sodium chloride. The serum sodium has risen from 116 to 128 mmol/L over the past 8 hours. What complication should the nurse be most concerned about?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Cerebral edema from water moving into brain cells"
+        },
+        "rationale": {
+          "en": "Incorrect. Cerebral edema is the risk when hypernatremia is corrected too quickly, or with untreated hyponatremia; here the sodium is rising too fast."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Osmotic demyelination syndrome from correcting too rapidly"
+        },
+        "rationale": {
+          "en": "Correct. A rise of 12 mmol/L in 8 hours (1.5 mmol/L per hour) is much faster than the recommended maximum of about 0.5 mmol/L per hour and risks osmotic demyelination."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hypokalemia from the hypertonic saline"
+        },
+        "rationale": {
+          "en": "Incorrect. Hypertonic saline does not directly cause hypokalemia; the critical concern is the rate of sodium change."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Fluid volume deficit from excess diuresis"
+        },
+        "rationale": {
+          "en": "Incorrect. Hypertonic saline expands vascular volume; the risk is overload, not deficit."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Correct sodium slowly. Raising sodium faster than about 0.5 mmol/L per hour can cause osmotic demyelination syndrome. Lowering sodium too fast in hypernatremia can cause cerebral edema. Monitor sodium levels and neurologic status often during hypertonic saline."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-3-electrolyte-imbalance",
+        "section": "10.3 Electrolyte Imbalance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-037",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is assessing an older adult with a serum sodium of 152 mmol/L. Which finding is often the earliest sign of this imbalance?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Thirst"
+        },
+        "rationale": {
+          "en": "Correct. Thirst is often the earliest sign of hypernatremia, although older adults may have a blunted thirst response."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Seizures"
+        },
+        "rationale": {
+          "en": "Incorrect. Seizures are a late, severe manifestation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Bradycardia"
+        },
+        "rationale": {
+          "en": "Incorrect. Bradycardia is not a typical early sign of hypernatremia."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Peripheral edema"
+        },
+        "rationale": {
+          "en": "Incorrect. Hypernatremia usually reflects water deficit, not edema."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Hypernatremia (sodium above 145 mmol/L) usually reflects water loss. It causes thirst, then irritability, lethargy, confusion and seizures. Correct it slowly with water or hypotonic fluids and monitor intake and output."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-3-electrolyte-imbalance",
+        "section": "10.3 Electrolyte Imbalance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-038",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client had a total thyroidectomy yesterday. The serum total calcium is 1.85 mmol/L (normal about 2.10 to 2.55 mmol/L). Complete the nurse's assessment plan by choosing the best option for each blank."
+    },
+    "template": {
+      "en": "To check for Trousseau's sign, the nurse inflates a blood pressure cuff above systolic pressure for [[b1]] and watches for carpal spasm. To check for Chvostek's sign, the nurse taps over the facial nerve and watches for [[b2]]. The nurse also expects the ECG to show [[b3]] and puts [[b4]] in place."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3 minutes"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "15 seconds"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "10 minutes"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "30 minutes"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Trousseau's sign is tested by inflating the cuff above systolic pressure for 3 minutes; carpal spasm is a positive sign of hypocalcemia."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "twitching of the facial muscles"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "drooping of the eyelid"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "deviation of the tongue"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "tearing of the eye"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "A positive Chvostek's sign is twitching of the facial muscles on the same side, from neuromuscular irritability."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a prolonged QT interval"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "tall, peaked T waves"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "ST-segment elevation"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "a shortened PR interval"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Hypocalcemia may prolong the QT interval. Peaked T waves suggest hyperkalemia, and ST elevation suggests myocardial injury."
+        }
+      },
+      {
+        "id": "b4",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "seizure precautions"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a fluid restriction"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a high-sodium diet"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "fall-risk signage only"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Severe hypocalcemia can cause tetany and seizures, so seizure precautions (padded rails, suction at the bedside) are appropriate."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Hypocalcemia increases neuromuscular excitability: paresthesia, cramps, tetany, positive Trousseau's and Chvostek's signs, seizures and a prolonged QT. Accidental removal of or injury to the parathyroid glands during thyroidectomy is a common cause. Treatment is IV calcium."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-3-electrolyte-imbalance",
+        "section": "10.3 Electrolyte Imbalance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Source gives calcium in mg/dL (8.6-10.2); SI range of 2.10-2.55 mmol/L and the thyroidectomy link are added; confirm against the agency's reference ranges."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-039",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with chronic kidney disease has been taking a magnesium-containing antacid several times a day. The client is lethargic, with HR 52 and absent deep tendon reflexes. Serum magnesium is high. What should the nurse do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage the client to keep taking the antacid with meals"
+        },
+        "rationale": {
+          "en": "Incorrect. Continuing the magnesium source would worsen the toxicity."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the next scheduled dose of magnesium sulfate"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving more magnesium is dangerous in hypermagnesemia."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Apply a heating pad to relieve muscle weakness"
+        },
+        "rationale": {
+          "en": "Incorrect. Heat does not treat hypermagnesemia and could cause burns in a lethargic client."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hold magnesium-containing products and notify the provider"
+        },
+        "rationale": {
+          "en": "Correct. Stopping magnesium sources is the first step. Bradycardia and absent reflexes suggest significant toxicity that needs prompt medical management and cardiac monitoring."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Hypermagnesemia is common in kidney disease when magnesium-containing laxatives or antacids are used. It depresses neuromuscular and cardiac function (weakness, absent reflexes, bradycardia, heart block). Stop magnesium products, monitor the heart, and anticipate fluids or dialysis."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-3-electrolyte-imbalance",
+        "section": "10.3 Electrolyte Imbalance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-040",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is assessing fluid status in several clients. For each finding, indicate whether it is more consistent with fluid volume deficit or fluid volume excess."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Flat neck veins when supine"
+        },
+        "rationale": {
+          "en": "Deficit. Low intravascular volume leaves the jugular veins flat."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Bounding peripheral pulses"
+        },
+        "rationale": {
+          "en": "Excess. Increased circulating volume produces bounding pulses."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Increased hematocrit"
+        },
+        "rationale": {
+          "en": "Deficit. Loss of plasma water concentrates red blood cells."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Crackles in the lung bases"
+        },
+        "rationale": {
+          "en": "Excess. Fluid overload can leak into the alveoli and cause crackles."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "High urine specific gravity"
+        },
+        "rationale": {
+          "en": "Deficit. The kidneys conserve water, producing concentrated urine."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Decreased BUN"
+        },
+        "rationale": {
+          "en": "Excess. Extra fluid dilutes the blood, lowering BUN."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Fluid volume deficit"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Fluid volume excess"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c1",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Fluid volume deficit causes concentrated blood and urine (high hematocrit, BUN and specific gravity), flat neck veins, tachycardia and hypotension. Fluid volume excess causes dilution (low hematocrit and BUN), jugular venous distension, bounding pulses, edema and crackles."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-2-fluid-disturbances-and-replacement",
+        "section": "10.2 Fluid Disturbances and Replacement",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-041",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with fluid volume excess from heart failure has 2+ pitting edema of both ankles and crackles in the lung bases. Which interventions should the nurse include in the plan of care? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage salty broth to stimulate appetite"
+        },
+        "rationale": {
+          "en": "Incorrect. Sodium promotes fluid retention and should be restricted."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Weigh the client daily at the same time with the same scale"
+        },
+        "rationale": {
+          "en": "Correct. Daily weights are a sensitive indicator of fluid gain or loss."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Monitor strict intake and output"
+        },
+        "rationale": {
+          "en": "Correct. Intake and output records help evaluate fluid balance and response to diuretics."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Elevate the edematous legs when the client is resting"
+        },
+        "rationale": {
+          "en": "Correct. Elevating edematous limbs promotes venous return and reduces swelling."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Give a 500 mL bolus of 0.9% sodium chloride"
+        },
+        "rationale": {
+          "en": "Incorrect. An isotonic bolus would worsen fluid overload."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Monitor lung sounds and SpO2 for worsening congestion"
+        },
+        "rationale": {
+          "en": "Correct. Increasing crackles or falling SpO2 signal developing pulmonary edema."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Manage fluid volume excess with daily weights, strict intake and output, sodium and fluid restriction as ordered, diuretics with electrolyte monitoring, elevation of edematous limbs, and frequent respiratory assessment."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-2-fluid-disturbances-and-replacement",
+        "section": "10.2 Fluid Disturbances and Replacement",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-3-heart-failure",
+        "section": "12.3 Heart Failure",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-042",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with a traumatic brain injury has a new prescription for 0.45% sodium chloride at 100 mL/h. What is the nurse's best action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Start the infusion because it will reduce the risk of hypernatremia"
+        },
+        "rationale": {
+          "en": "Incorrect. Preventing hypernatremia does not outweigh the risk of worsening cerebral edema in this client."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Run the infusion faster to restore fluid volume quickly"
+        },
+        "rationale": {
+          "en": "Incorrect. Faster infusion of a hypotonic fluid would increase the shift of water into brain cells."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Clarify the prescription, because hypotonic fluid can worsen cerebral edema"
+        },
+        "rationale": {
+          "en": "Correct. Hypotonic solutions move water into cells; in a client with a brain injury this can increase cerebral edema and intracranial pressure."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Add potassium chloride to make the solution isotonic"
+        },
+        "rationale": {
+          "en": "Incorrect. Nurses do not add medications to change a prescribed fluid, and this would not address the concern."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Isotonic fluids (0.9% sodium chloride, Ringer's lactate) stay in the vascular space. Hypotonic fluids (0.45% sodium chloride) move water into cells and can cause cerebral edema. Hypertonic fluids (3% sodium chloride) pull water out of cells and can cause overload. Match the fluid to the client's condition and question unsafe orders."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-2-fluid-disturbances-and-replacement",
+        "section": "10.2 Fluid Disturbances and Replacement",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-043",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client with septic shock has received 3 L of crystalloid and a norepinephrine infusion over 6 hours. For each finding, indicate whether it shows that treatment is effective or that it needs follow-up."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "MAP 70 mm Hg"
+        },
+        "rationale": {
+          "en": "Effective. A MAP of 65 mm Hg or higher is the resuscitation target and suggests adequate organ perfusion pressure."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Urine output 18 mL/h for the last 2 hours"
+        },
+        "rationale": {
+          "en": "Needs follow-up. Output below 30 mL/h suggests ongoing kidney hypoperfusion and should be reported."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Lactate decreased from 4.6 to 1.8 mmol/L"
+        },
+        "rationale": {
+          "en": "Effective. A falling lactate below 2 mmol/L shows improved tissue oxygenation."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "New bibasilar crackles with SpO2 down from 95% to 89%"
+        },
+        "rationale": {
+          "en": "Needs follow-up. These signs suggest pulmonary edema from fluid resuscitation or developing ARDS."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Warm extremities with capillary refill under 3 seconds"
+        },
+        "rationale": {
+          "en": "Effective. Improved peripheral perfusion is a sign of a positive response."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Effective"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Needs follow-up"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c1"
+    },
+    "rationale": {
+      "en": "In septic shock, evaluate resuscitation by MAP (65 mm Hg or higher), urine output (30 mL/h or more), falling lactate and peripheral perfusion, while watching for pulmonary edema or ARDS during fluid therapy."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-3-septic-shock",
+        "section": "23.3 Septic Shock",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-1-shock-overview",
+        "section": "23.1 Shock Overview",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-044",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 64-year-old client presents with chest pressure that began 40 minutes ago. Complete the nurse's analysis by choosing the best option for each blank."
+    },
+    "template": {
+      "en": "The 12-lead ECG shows new ST-segment elevation in leads II, III and aVF. This finding is most consistent with [[b1]]. The nurse prepares the client for [[b2]]. Before giving the prescribed sublingual nitroglycerin, the nurse checks [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "ST-elevation myocardial infarction (STEMI)"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "stable angina"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "non-ST-elevation myocardial infarction (NSTEMI)"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "pericarditis without ischemia"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "New ST elevation in related leads with ischemic symptoms indicates STEMI. NSTEMI has no ST elevation; diagnosis relies on rising troponin."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "emergent coronary angiography and percutaneous coronary intervention"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "an outpatient exercise stress test next week"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "discharge home with a nitroglycerin prescription"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "a 24-hour Holter monitor"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "STEMI requires emergent angiography and reperfusion because the damage is more likely to extend through the full thickness of the heart muscle; delays increase injury."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "blood pressure and recent use of a PDE-5 inhibitor"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "serum potassium and magnesium"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a capillary blood glucose"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "the most recent hemoglobin A1C"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Nitroglycerin can cause significant hypotension and must not be combined with PDE-5 inhibitors such as sildenafil; check blood pressure and ask about these drugs first."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Acute coronary syndrome includes unstable angina, NSTEMI and STEMI. ST elevation calls for emergent reperfusion. Initial care includes ASA, nitroglycerin (if blood pressure allows and no PDE-5 inhibitor was taken), oxygen if SpO2 is low, telemetry and serial troponins."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-5-myocardial-infarction",
+        "section": "12.5 Myocardial Infarction",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/22-2-cardiac-emergency-drugs",
+        "section": "22.2 Cardiac Emergency Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-045",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse finds an adult visitor collapsed in a hallway. The person is unresponsive and not breathing normally. Help has been called and an AED requested. What compression rate should the nurse use?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "60 to 80 compressions per minute"
+        },
+        "rationale": {
+          "en": "Incorrect. This rate is too slow to generate adequate blood flow."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "80 to 90 compressions per minute"
+        },
+        "rationale": {
+          "en": "Incorrect. This is still below the recommended rate."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "140 to 160 compressions per minute"
+        },
+        "rationale": {
+          "en": "Incorrect. Compressing too fast limits chest recoil and cardiac filling and reduces compression quality."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "100 to 120 compressions per minute"
+        },
+        "rationale": {
+          "en": "Correct. Heart & Stroke guidance is to push hard and fast in the centre of the chest at 100 to 120 compressions per minute, giving 2 breaths after every 30 compressions if able."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "For an adult in cardiac arrest, call 9-1-1 or the code team, get an AED, and start CPR right away: push hard and fast in the centre of the chest at 100 to 120 per minute with full recoil, 30 compressions to 2 breaths, and use the AED as soon as it arrives."
+    },
+    "references": [
+      {
+        "title": "Signs of a heart attack",
+        "publisher": "Heart and Stroke Foundation of Canada",
+        "url": "https://www.heartandstroke.ca/heart-disease/emergency-signs",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+        "section": "12.2 Dysrhythmia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-046",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client in hemorrhagic shock is receiving rapid transfusion of several units of packed red blood cells and plasma. Which complications should the nurse monitor for? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Hypothermia"
+        },
+        "rationale": {
+          "en": "Correct. Rapid infusion of cold blood products can lower core temperature; use a blood warmer."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hypercalcemia"
+        },
+        "rationale": {
+          "en": "Incorrect. Citrate in stored blood binds calcium, so the risk is hypocalcemia, not hypercalcemia."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tetany and dysrhythmias from low calcium"
+        },
+        "rationale": {
+          "en": "Correct. Citrate toxicity lowers calcium and magnesium, causing tetany, hypotension and dysrhythmias."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Oozing and bleeding from dilutional coagulopathy"
+        },
+        "rationale": {
+          "en": "Correct. Large-volume replacement dilutes clotting factors and platelets; platelets or plasma may be needed."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Hypermagnesemia"
+        },
+        "rationale": {
+          "en": "Incorrect. Citrate binding lowers magnesium rather than raising it."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Pulmonary edema from rapid volume replacement"
+        },
+        "rationale": {
+          "en": "Correct. High-volume resuscitation can cause pulmonary edema, especially in clients with heart or kidney disease; assess breath sounds often."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Rapid, large-volume transfusion can cause hypothermia, citrate toxicity (low calcium and magnesium), dilutional coagulopathy and fluid overload. Use blood warmers, monitor electrolytes and coagulation, and assess breath sounds often."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-2-hypovolemic-shock",
+        "section": "23.2 Hypovolemic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-047",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Six hours after a large anterior myocardial infarction, a client has BP 80/52 mm Hg, HR 118, crackles in both lungs, an S3, and cool, clammy skin. Which medication should the nurse anticipate to improve cardiac output?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Dobutamine infusion"
+        },
+        "rationale": {
+          "en": "Correct. This is cardiogenic shock. Dobutamine is an inotrope that improves contractility and cardiac output."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A 2-litre rapid bolus of 0.9% sodium chloride"
+        },
+        "rationale": {
+          "en": "Incorrect. The client already has pulmonary congestion; large fluid boluses can worsen pulmonary edema in pump failure."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Metoprolol IV push"
+        },
+        "rationale": {
+          "en": "Incorrect. Beta-blockers reduce contractility and heart rate and are held when the client is hypotensive."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Nitroglycerin infusion titrated up rapidly"
+        },
+        "rationale": {
+          "en": "Incorrect. Nitrates lower blood pressure and would worsen hypotension in cardiogenic shock."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Cardiogenic shock is pump failure, usually after a large myocardial infarction. It presents like severe left-sided heart failure with hypotension. Treatment reduces cardiac workload and supports contractility (inotropes such as dobutamine, intra-aortic balloon pump) while the cause is treated."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-2-cardiovascular-concerns",
+        "section": "35.2 Cardiovascular Concerns",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-048",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A nurse on a cardiac step-down unit receives the shift report. Which client should the nurse assess first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client with heart failure who has 1+ ankle edema and a stable weight"
+        },
+        "rationale": {
+          "en": "Incorrect. Mild edema with a stable weight is not an acute change."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client with COPD whose SpO2 is 89% on 1 L/min oxygen, at the prescribed target"
+        },
+        "rationale": {
+          "en": "Incorrect. An SpO2 within the client's prescribed target range is expected and stable."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client with new atrial fibrillation, HR 148, BP 84/50 mm Hg, who reports dizziness"
+        },
+        "rationale": {
+          "en": "Correct. A rapid ventricular rate with hypotension and dizziness shows hemodynamic instability that needs immediate assessment and treatment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client 4 hours after coronary angiography with a soft femoral site and palpable pedal pulses"
+        },
+        "rationale": {
+          "en": "Incorrect. A soft site with intact distal pulses is an expected, stable finding after angiography."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "When prioritizing, look for acute, unexpected changes that threaten airway, breathing or circulation. Atrial fibrillation with a rapid rate, hypotension and symptoms means poor cardiac output and requires immediate attention."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-2-dysrhythmia",
+        "section": "12.2 Dysrhythmia",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-5-disorders-of-the-lower-respiratory-system-chronic-obstructive-pulmonary-disease",
+        "section": "11.5 Disorders of the Lower Respiratory System: Chronic Obstructive Pulmonary Disease",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-5-myocardial-infarction",
+        "section": "12.5 Myocardial Infarction",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Source does not give a numeric COPD SpO2 target; the 88-92% target implied here should be confirmed against Canadian Thoracic Society or agency guidance."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-049",
+    "exam": "nclex-rn",
+    "type": "bowtie",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 70-year-old client with a history of peptic ulcer disease has vomited bright red blood twice. Findings: HR 124, BP 86/58 mm Hg, RR 26, cool pale skin, capillary refill 4 seconds, anxious and restless, urine output 10 mL in the last hour. Complete the diagram: choose the condition the client is most likely experiencing, 2 actions the nurse should take, and 2 parameters to monitor."
+    },
+    "bowtie": {
+      "conditions": [
+        {
+          "id": "c1",
+          "text": {
+            "en": "Cardiogenic shock"
+          },
+          "rationale": {
+            "en": "Incorrect. Nothing suggests pump failure, such as crackles, an S3 or distended neck veins; the cause is blood loss."
+          }
+        },
+        {
+          "id": "c2",
+          "text": {
+            "en": "Septic shock"
+          },
+          "rationale": {
+            "en": "Incorrect. There is no sign of infection, and the cool skin with visible hemorrhage points to volume loss."
+          }
+        },
+        {
+          "id": "c3",
+          "text": {
+            "en": "Hypovolemic shock"
+          },
+          "rationale": {
+            "en": "Correct. Acute GI hemorrhage with tachycardia, hypotension, cool pale skin, delayed capillary refill, restlessness and low urine output is hypovolemic shock."
+          }
+        },
+        {
+          "id": "c4",
+          "text": {
+            "en": "Anaphylactic shock"
+          },
+          "rationale": {
+            "en": "Incorrect. There is no allergen exposure, hives or bronchospasm."
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "a1",
+          "text": {
+            "en": "Insert large-bore IV access and infuse isotonic crystalloid as prescribed"
+          },
+          "rationale": {
+            "en": "Correct. Rapid volume replacement through large-bore (14- to 16-gauge) catheters restores circulating volume."
+          }
+        },
+        {
+          "id": "a2",
+          "text": {
+            "en": "Send a type and crossmatch and prepare to give blood products"
+          },
+          "rationale": {
+            "en": "Correct. Blood loss is the cause, so packed red blood cells and other products are anticipated."
+          }
+        },
+        {
+          "id": "a3",
+          "text": {
+            "en": "Give IV furosemide to increase urine output"
+          },
+          "rationale": {
+            "en": "Incorrect. A diuretic would worsen volume depletion; low urine output here reflects hypoperfusion."
+          }
+        },
+        {
+          "id": "a4",
+          "text": {
+            "en": "Encourage the client to drink fluids"
+          },
+          "rationale": {
+            "en": "Incorrect. The client is vomiting blood and may need endoscopy or surgery; oral intake is inappropriate."
+          }
+        },
+        {
+          "id": "a5",
+          "text": {
+            "en": "Start dobutamine as the first treatment"
+          },
+          "rationale": {
+            "en": "Incorrect. Inotropes do not replace lost volume; fluids and blood come first."
+          }
+        }
+      ],
+      "parameters": [
+        {
+          "id": "p1",
+          "text": {
+            "en": "Hourly urine output"
+          },
+          "rationale": {
+            "en": "Correct. Urine output of 30 mL/h or more shows adequate kidney perfusion and response to treatment."
+          }
+        },
+        {
+          "id": "p2",
+          "text": {
+            "en": "Heart rate and blood pressure trends"
+          },
+          "rationale": {
+            "en": "Correct. A falling heart rate and rising blood pressure toward baseline show restored volume."
+          }
+        },
+        {
+          "id": "p3",
+          "text": {
+            "en": "Serum BNP"
+          },
+          "rationale": {
+            "en": "Incorrect. BNP reflects ventricular stretch in heart failure and does not guide hemorrhage resuscitation."
+          }
+        },
+        {
+          "id": "p4",
+          "text": {
+            "en": "Peak expiratory flow"
+          },
+          "rationale": {
+            "en": "Incorrect. Peak flow measures airway obstruction, not perfusion."
+          }
+        },
+        {
+          "id": "p5",
+          "text": {
+            "en": "Capillary blood ketones"
+          },
+          "rationale": {
+            "en": "Incorrect. Ketones are used in diabetic emergencies and are not relevant to this bleeding client."
+          }
+        }
+      ]
+    },
+    "answer": {
+      "condition": "c3",
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    },
+    "rationale": {
+      "en": "Treat hypovolemic shock by stopping the loss and restoring volume: large-bore IV access, isotonic crystalloids and blood products as prescribed. Evaluate response with heart rate, blood pressure and MAP (65 mm Hg or higher), urine output (30 mL/h or more), mental status and peripheral perfusion."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-2-hypovolemic-shock",
+        "section": "23.2 Hypovolemic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-050",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client has just been intubated for acute respiratory failure. Which finding best indicates that the endotracheal tube is in the trachea?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Gurgling heard over the epigastrium with each ventilation"
+        },
+        "rationale": {
+          "en": "Incorrect. Epigastric gurgling suggests the tube is in the esophagus."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Exhaled carbon dioxide detected with each breath on end-tidal CO2 monitoring"
+        },
+        "rationale": {
+          "en": "Correct. Detecting CO2 in exhaled gas confirms tracheal placement. Placement is also checked by auscultating all lung fields and is confirmed by chest X-ray."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The client can speak in short phrases"
+        },
+        "rationale": {
+          "en": "Incorrect. A correctly placed endotracheal tube passes through the vocal cords, so the client cannot speak."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Chest rise and breath sounds heard only on the right side"
+        },
+        "rationale": {
+          "en": "Incorrect. One-sided breath sounds suggest the tube has advanced into the right mainstem bronchus and must be repositioned."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "After intubation, confirm endotracheal tube placement with end-tidal CO2 detection, bilateral breath sounds and equal chest rise, then a chest X-ray. Secure the tube and document its depth at the teeth or lips."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-3-respiratory-concerns",
+        "section": "35.3 Respiratory Concerns",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

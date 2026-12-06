@@ -1,0 +1,2281 @@
+[
+  {
+    "id": "nclex-rn-risk-reduction-051",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client with type 2 diabetes who uses insulin has a capillary blood glucose of 3.4 mmol/L before lunch. The client is alert, sweaty and able to swallow. What should the nurse do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give 15 g of carbohydrate and recheck the glucose in 1 hour"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting an hour risks progression to severe hypoglycemia; the recheck is at 15 minutes."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give 15 g of fast-acting carbohydrate and recheck the glucose in 15 minutes"
+        },
+        "rationale": {
+          "en": "Correct. Mild to moderate hypoglycemia is treated with 15 g of fast-acting carbohydrate (preferably glucose or sucrose), then glucose is rechecked in 15 minutes and treatment repeated if still low."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the scheduled rapid-acting insulin with the lunch tray"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving insulin while the client is hypoglycemic would lower glucose further."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give a peanut butter sandwich and recheck at supper"
+        },
+        "rationale": {
+          "en": "Incorrect. Fat and protein slow glucose absorption; fast-acting carbohydrate is needed first, with a follow-up recheck at 15 minutes."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Diabetes Canada uses an alert value below 3.9 mmol/L for people treated with insulin or insulin secretagogues. Treat with 15 g of fast-acting carbohydrate, recheck in 15 minutes, retreat if still low, then give the next meal or a snack with carbohydrate and protein if the meal is more than an hour away."
+    },
+    "references": [
+      {
+        "title": "Diabetes Canada Clinical Practice Guidelines, Chapter 14 (2023 update): Hypoglycemia in Adults",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/chapter-14-2023-update",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-052",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is teaching about the A1C test. In which clients might an A1C result not accurately reflect average blood glucose? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client who ate breakfast before the blood draw"
+        },
+        "rationale": {
+          "en": "Incorrect. A1C reflects glucose over roughly the previous 3 months and does not require fasting."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client with iron deficiency anemia"
+        },
+        "rationale": {
+          "en": "Correct. Iron deficiency, with or without anemia, can make A1C misleading."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client with severe chronic kidney disease"
+        },
+        "rationale": {
+          "en": "Correct. Severe renal disease can make A1C misleading."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client with a hemoglobinopathy such as sickle cell trait"
+        },
+        "rationale": {
+          "en": "Correct. Hemoglobin variants can interfere with A1C measurement or red cell lifespan."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A client with hemolytic anemia"
+        },
+        "rationale": {
+          "en": "Correct. A shortened red cell lifespan lowers A1C regardless of glucose levels."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "A client with well-controlled hypertension"
+        },
+        "rationale": {
+          "en": "Incorrect. Hypertension does not affect the accuracy of A1C."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "A1C reflects average glucose over the life of red blood cells. Diabetes Canada notes it can be misleading with hemoglobinopathies, hemolytic or iron deficiency anemia, iron deficiency, and severe hepatic or renal disease; for most adults with diabetes the A1C target is 7.0% or less."
+    },
+    "references": [
+      {
+        "title": "Diabetes Canada Clinical Practice Guidelines, Chapter 3: Definition, Classification and Diagnosis of Diabetes, Prediabetes and Metabolic Syndrome",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-3",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Diabetes Canada Clinical Practice Guidelines, Chapter 8: Targets for Glycemic Control",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-8",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-053",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with cirrhosis has a rising serum ammonia, new confusion and a flapping tremor of the outstretched hands. Which medication order should the nurse anticipate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Lorazepam for agitation"
+        },
+        "rationale": {
+          "en": "Incorrect. Sedatives can worsen encephalopathy and mask changes in mental status in a client with liver failure."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "IV furosemide"
+        },
+        "rationale": {
+          "en": "Incorrect. Diuretics do not treat encephalopathy, and excessive diuresis with electrolyte loss can worsen it."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Lactulose"
+        },
+        "rationale": {
+          "en": "Correct. These findings suggest hepatic encephalopathy; lactulose reduces ammonia absorption from the gut and is a mainstay of treatment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Acetaminophen 1 g every 4 hours"
+        },
+        "rationale": {
+          "en": "Incorrect. Acetaminophen does not treat encephalopathy, and this dosing exceeds safe limits in liver disease."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "In liver disease, ammonia accumulates and can cause hepatic encephalopathy: confusion, irritability, asterixis and hyperreflexia. A decline in mental status with a rising ammonia should be reported; treatment includes lactulose and addressing precipitating causes. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-6-hepatic-and-biliary-disorders",
+        "section": "19.6 Hepatic and Biliary Disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Confirm the acetaminophen distractor wording (maximum daily dose in hepatic impairment) with the reviewer."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-054",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client has advanced cirrhosis. For each laboratory test, indicate the change the nurse expects."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Alanine aminotransferase (ALT)"
+        },
+        "rationale": {
+          "en": "Increased. ALT is released from damaged liver cells."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Total bilirubin"
+        },
+        "rationale": {
+          "en": "Increased. The damaged liver cannot process and excrete bilirubin, causing jaundice."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Serum albumin"
+        },
+        "rationale": {
+          "en": "Decreased. The liver makes albumin; low albumin contributes to edema and ascites."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "INR (prothrombin time)"
+        },
+        "rationale": {
+          "en": "Increased. The liver makes clotting factors, so impaired synthesis prolongs PT and INR and raises bleeding risk."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Serum ammonia"
+        },
+        "rationale": {
+          "en": "Increased. The liver cannot convert ammonia to urea, so ammonia rises and can cause encephalopathy."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Increased"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Decreased"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c1"
+    },
+    "rationale": {
+      "en": "Liver disease raises liver enzymes, bilirubin, PT/INR and ammonia, and lowers albumin. These changes explain jaundice, bleeding risk, edema or ascites, and encephalopathy. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-6-hepatic-and-biliary-disorders",
+        "section": "19.6 Hepatic and Biliary Disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-055",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with cirrhosis and ascites is assessed at the start of the shift. Click to highlight the findings the nurse should report promptly."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Morning assessment: "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Abdominal girth 102 cm, unchanged from yesterday. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A stable girth suggests ascites is not increasing."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "New confusion about the date and where the client is. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "New confusion may signal hepatic encephalopathy and must be reported."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Flapping tremor when the arms are held out. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Asterixis is a classic sign of hepatic encephalopathy."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Oozing blood from old venipuncture sites. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Bleeding from puncture sites suggests coagulopathy from impaired clotting-factor synthesis."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Sclera slightly yellow, unchanged since admission. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Jaundice that is unchanged is an expected, known finding for this client."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Ate 75% of breakfast."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Adequate intake is a positive finding."
+        }
+      }
+    ],
+    "answer": [
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "rationale": {
+      "en": "In cirrhosis, prioritize new changes over known, stable findings. New confusion or asterixis suggests hepatic encephalopathy, and new bleeding suggests coagulopathy; both need prompt reporting. Monitor daily weight, abdominal girth, intake and output, sodium and respiratory status."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-6-hepatic-and-biliary-disorders",
+        "section": "19.6 Hepatic and Biliary Disorders",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Management and Professional Concepts",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Management_and_Professional_Concepts_1e_(OpenRN)/02%3A_Prioritization/2.03%3A_Tools_for_Prioritizing",
+        "section": "2.3 Tools for Prioritizing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-056",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "A nurse reviews findings for several postoperative clients. For each finding, indicate whether it is consistent with acute kidney injury (AKI) or is better explained by another cause."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Serum creatinine doubled from baseline over 48 hours"
+        },
+        "rationale": {
+          "en": "Consistent with AKI. Creatinine rises when the kidneys cannot excrete it; a rapid rise reflects falling filtration."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Urine output 18 mL/h for 4 consecutive hours with a patent catheter"
+        },
+        "rationale": {
+          "en": "Consistent with AKI. Persistent oliguria (under about 30 mL/h) is often an early sign of kidney dysfunction."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Rising potassium with falling urine output"
+        },
+        "rationale": {
+          "en": "Consistent with AKI. Reduced excretion causes potassium to accumulate, which can cause dysrhythmias."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Urea rising after an upper GI bleed while creatinine stays normal"
+        },
+        "rationale": {
+          "en": "Better explained by another cause. Urea is less specific; digested blood (a protein load) and dehydration can raise urea without kidney injury."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Urine output 60 mL/h with a stable creatinine"
+        },
+        "rationale": {
+          "en": "Better explained by another cause. Adequate output with stable creatinine does not suggest AKI."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Consistent with AKI"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Better explained by another cause"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c2"
+    },
+    "rationale": {
+      "en": "Creatinine is a more specific marker of kidney function than urea, which also rises with dehydration and high protein loads. Falling urine output, a rising creatinine and rising potassium together suggest AKI and need prompt reporting. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/20-7-renal-function-and-chronic-kidney-disease",
+        "section": "20.7 Renal Function and Chronic Kidney Disease",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-057",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client received IV morphine 20 minutes ago for pain and has not yet signed the surgical consent. The surgeon asks the nurse to witness the client's signature now. What should the nurse do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Witness the signature because the surgeon has already explained the procedure"
+        },
+        "rationale": {
+          "en": "Incorrect. An explanation given earlier does not make consent valid if the client is now impaired."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask the client's adult child to sign the consent instead"
+        },
+        "rationale": {
+          "en": "Incorrect. A substitute decision-maker signs only if the client is found incapable of the decision, not because of a temporary, avoidable impairment."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Have the client sign and note the morphine dose on the form"
+        },
+        "rationale": {
+          "en": "Incorrect. Documenting the opioid does not make the consent valid."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell the surgeon the client cannot give valid consent while affected by the opioid"
+        },
+        "rationale": {
+          "en": "Correct. Consent must be obtained before medications that can impair decision-making; the client must have capacity when signing."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "The surgeon obtains informed consent; the nurse confirms the client understands, can describe the procedure, and signs before any medication that may impair judgment. In Canada, a substitute decision-maker is used only when the client is incapable, as defined by provincial law (for example Ontario's Health Care Consent Act, 1996)."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/25-2-preoperative-nursing-priorities",
+        "section": "25.2 Preoperative Nursing Priorities",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-058",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse reviews a client's preoperative checklist before transfer to the operating room. Which entries indicate safe preparation? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Surgical site marking verified against the signed consent"
+        },
+        "rationale": {
+          "en": "Correct. Site marking and verification prevent wrong-site surgery."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Consent signed before any sedating medication was given"
+        },
+        "rationale": {
+          "en": "Correct. Consent is valid only when signed by a client with capacity, before impairing medications."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Allergies documented and an allergy band applied"
+        },
+        "rationale": {
+          "en": "Correct. Allergies (medications, latex, foods, blood, contrast) must be known and visible to the surgical team."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Client shaved the operative site at home the night before"
+        },
+        "rationale": {
+          "en": "Incorrect. Shaving causes micro-cuts that increase infection risk; hair is clipped only if necessary, at the facility."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Abnormal preoperative lab results reported to the surgeon"
+        },
+        "rationale": {
+          "en": "Correct. Abnormal results must be investigated before surgery."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Client's spouse interpreted the consent discussion into Punjabi"
+        },
+        "rationale": {
+          "en": "Incorrect. A medically trained interpreter is needed; family members should not interpret consent discussions."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Preoperative safety includes valid informed consent (with a professional interpreter when needed), documented allergies, verified site marking, review of abnormal labs, and skin preparation that avoids shaving."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/25-2-preoperative-nursing-priorities",
+        "section": "25.2 Preoperative Nursing Priorities",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-059",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client is scheduled for elective hip surgery in 10 days. Which medications or supplements should the nurse flag so the surgeon can give instructions about stopping them before surgery? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Naproxen"
+        },
+        "rationale": {
+          "en": "Correct. NSAIDs affect platelet function and are commonly held before surgery."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Warfarin"
+        },
+        "rationale": {
+          "en": "Correct. Anticoagulants are commonly held before surgery; the prescriber decides the timing and any bridging."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Levothyroxine"
+        },
+        "rationale": {
+          "en": "Incorrect. Thyroid medication is usually continued to keep thyroid levels controlled."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "St. John's wort"
+        },
+        "rationale": {
+          "en": "Correct. St. John's wort interacts with many drugs and may need to stop before surgery."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Ginkgo biloba"
+        },
+        "rationale": {
+          "en": "Correct. Some herbal supplements, including ginkgo, increase bleeding risk and may need to stop 1–2 weeks before surgery."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Preoperative medication review includes anticoagulants, antiplatelets, NSAIDs, herbal supplements, hormones and corticosteroids. The prescriber decides which to stop and when; thyroid medications are generally continued."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/25-2-preoperative-nursing-priorities",
+        "section": "25.2 Preoperative Nursing Priorities",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-060",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "For each postoperative finding, select the complication it most likely indicates."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Day 1: diminished breath sounds at the bases and SpO2 91%"
+        },
+        "rationale": {
+          "en": "Atelectasis. Collapsed alveoli cause diminished breath sounds, low saturation and shortness of breath."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Day 3: one calf is swollen, warm, red and painful"
+        },
+        "rationale": {
+          "en": "Deep vein thrombosis. Unilateral swelling, warmth, redness and pain suggest a clot in a deep vein."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Day 4: sudden chest pain, dyspnea and a heart rate of 124/min"
+        },
+        "rationale": {
+          "en": "Pulmonary embolism. Sudden chest pain, tachypnea and tachycardia suggest a clot in the pulmonary circulation."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "No void for 8 hours with lower abdominal discomfort"
+        },
+        "rationale": {
+          "en": "Urinary retention. Anaesthesia and opioids can impair voiding; a bladder scan confirms retention."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Abdominal distension, absent bowel sounds and vomiting"
+        },
+        "rationale": {
+          "en": "Paralytic ileus. Reduced bowel motility causes distension, absent bowel sounds, nausea and vomiting."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Atelectasis"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Deep vein thrombosis"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Pulmonary embolism"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Urinary retention"
+        }
+      },
+      {
+        "id": "c5",
+        "text": {
+          "en": "Paralytic ileus"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4",
+      "r5": "c5"
+    },
+    "rationale": {
+      "en": "Recognizing postoperative complications early lets the nurse act quickly: incentive spirometry and ambulation for atelectasis, rapid response for suspected PE, bladder scanning for retention, and NG decompression as ordered for ileus."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-3-hospitalized-postoperative-patient",
+        "section": "27.3 Hospitalized Postoperative Patient",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-061",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "On postoperative day 3 after a hip replacement, a client suddenly reports sharp chest pain and shortness of breath. Heart rate is 124/min, respirations 30/min and SpO2 86%. What is the nurse's first action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Massage the client's calves to check for a clot"
+        },
+        "rationale": {
+          "en": "Incorrect. Massaging a leg with a suspected clot could dislodge more thrombus."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Raise the head of the bed, apply oxygen and activate the rapid response team"
+        },
+        "rationale": {
+          "en": "Correct. These findings suggest pulmonary embolism; supporting oxygenation and calling for urgent help are the priorities."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Obtain a 12-lead ECG before notifying anyone"
+        },
+        "rationale": {
+          "en": "Incorrect. Diagnostics should not delay oxygen and emergency help for a client in respiratory distress."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give an oral analgesic and reassess in 30 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Treating the pain as routine delays care for a life-threatening condition."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Suspected pulmonary embolism is an emergency: sit the client upright, give oxygen, activate the rapid response team and notify the provider, then monitor vital signs and saturation while anticoagulant or thrombolytic therapy is considered."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-3-hospitalized-postoperative-patient",
+        "section": "27.3 Hospitalized Postoperative Patient",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-062",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "Six days after abdominal surgery, a client coughs and says, \"Something just gave way.\" The incision edges have separated and loops of bowel are visible. What should the nurse do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Cover the wound with sterile dressings moistened with sterile saline"
+        },
+        "rationale": {
+          "en": "Correct. Moist sterile dressings protect exposed organs from drying and contamination while the surgeon is notified immediately."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Gently push the bowel back into the abdomen"
+        },
+        "rationale": {
+          "en": "Incorrect. Replacing organs risks injury and contamination; this is done only by the surgeon."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Apply a dry abdominal binder tightly over the wound"
+        },
+        "rationale": {
+          "en": "Incorrect. A tight dry binder can injure exposed tissue and allows the tissue to dry out."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Leave the wound open to air while calling the surgeon"
+        },
+        "rationale": {
+          "en": "Incorrect. Exposed tissue must be covered to prevent drying and infection."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Wound dehiscence (and evisceration when organs protrude) requires sterile coverage, immediate notification of the surgeon, keeping the client calm and still, and avoiding strain on the wound. Prepare for a return to surgery."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-3-hospitalized-postoperative-patient",
+        "section": "27.3 Hospitalized Postoperative Patient",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Source describes sterile dressings for dehiscence; confirm saline-moistened dressings for evisceration and any positioning advice (low Fowler's, knees flexed) the reviewer wants added."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-063",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client on postoperative day 1 after abdominal surgery has a temperature of 37.9 °C and an SpO2 of 91% on room air. Complete the statement."
+    },
+    "template": {
+      "en": "On auscultation the nurse hears [[b1]] at the lung bases and suspects atelectasis. The nurse encourages [[b2]] every hour while the client is awake, along with [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "diminished breath sounds"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a pleural friction rub"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "inspiratory stridor"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Atelectasis reduces air entry, so breath sounds are diminished over the affected bases."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "strict bed rest"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "incentive spirometry and deep breathing"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "limiting oral fluids"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Incentive spirometry and deep breathing re-expand alveoli and help prevent pneumonia."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "keeping the head of the bed flat"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a high-sodium diet"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "early ambulation"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Early ambulation and frequent repositioning improve lung expansion and mobilize secretions."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Atelectasis is a common early postoperative respiratory complication. Prevent and treat it with incentive spirometry, deep breathing and coughing, early ambulation and position changes, and monitor saturation and lung sounds."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-3-hospitalized-postoperative-patient",
+        "section": "27.3 Hospitalized Postoperative Patient",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-064",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "Eight hours after a hernia repair under spinal anaesthesia, a client has not voided and reports lower abdominal discomfort. What should the nurse do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Assess bladder volume with a portable bladder scanner"
+        },
+        "rationale": {
+          "en": "Correct. A bladder scan confirms whether urine is retained and guides the decision to catheterize as ordered."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Insert an indwelling catheter without waiting for an order"
+        },
+        "rationale": {
+          "en": "Incorrect. Catheterization needs assessment first and an order or medical directive; it carries infection risk."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Restrict oral fluids until the client is able to void"
+        },
+        "rationale": {
+          "en": "Incorrect. Restricting fluids does not relieve retention and can cause dehydration."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give a diuretic to stimulate urine production"
+        },
+        "rationale": {
+          "en": "Incorrect. Increasing urine production worsens bladder distension if the client cannot empty the bladder."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Postoperative urinary retention is common after anaesthesia and opioids. Assess for distension and discomfort, use a bladder scanner, help the client to a normal voiding position and catheterize if necessary and ordered."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-3-hospitalized-postoperative-patient",
+        "section": "27.3 Hospitalized Postoperative Patient",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-065",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client returned from an abdominal hysterectomy 3 hours ago. Which findings suggest postoperative hemorrhage? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Slow, bounding pulse of 54/min"
+        },
+        "rationale": {
+          "en": "Incorrect. Blood loss causes a rapid, weak pulse, not a slow, bounding one."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hemoglobin 92 g/L, down from 128 g/L before surgery"
+        },
+        "rationale": {
+          "en": "Correct. A significant drop in hemoglobin indicates blood loss."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "BP 88/54 mmHg, down from 124/76 mmHg"
+        },
+        "rationale": {
+          "en": "Correct. Falling blood pressure reflects loss of circulating volume."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Warm, flushed, dry skin"
+        },
+        "rationale": {
+          "en": "Incorrect. Hemorrhage typically causes cool, pale, clammy skin from vasoconstriction."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Abdominal dressing saturated with bright red blood"
+        },
+        "rationale": {
+          "en": "Correct. Excessive bleeding at the surgical site is a direct sign of hemorrhage."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Heart rate 122/min, up from 84/min"
+        },
+        "rationale": {
+          "en": "Correct. Tachycardia is a compensatory response to blood loss."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "c",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Postoperative hemorrhage presents with hypotension, tachycardia, falling hemoglobin and hematocrit, and excessive site bleeding. Apply pressure, notify the surgeon immediately, stay with the client, and prepare for fluids, blood products and possible return to surgery. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-3-hospitalized-postoperative-patient",
+        "section": "27.3 Hospitalized Postoperative Patient",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-066",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client arrives in the post-anaesthesia care unit (PACU) after general anaesthesia. Which assessment does the nurse perform first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Surgical dressing for drainage"
+        },
+        "rationale": {
+          "en": "Incorrect. The dressing is checked, but only after airway, breathing and circulation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Airway patency and breathing"
+        },
+        "rationale": {
+          "en": "Correct. Airway obstruction from secretions, swelling or residual anaesthesia is the most immediate threat, so airway and breathing are assessed first."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Pain using a 0–10 rating scale"
+        },
+        "rationale": {
+          "en": "Incorrect. Pain matters, but life-threatening airway and breathing problems take priority."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ability to void"
+        },
+        "rationale": {
+          "en": "Incorrect. Voiding is assessed later and is a discharge criterion, not the first priority."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "PACU care follows airway, breathing, circulation. Assess airway patency first, then respiratory rate, depth, saturation and breath sounds, then circulation. Vital signs are checked frequently (for example every 5 minutes for the first 15 minutes, then every 15 minutes if stable)."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-1-postanesthesia-recovery-and-care",
+        "section": "27.1 Postanesthesia Recovery and Care",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Management and Professional Concepts",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Management_and_Professional_Concepts_1e_(OpenRN)/02%3A_Prioritization/2.03%3A_Tools_for_Prioritizing",
+        "section": "2.3 Tools for Prioritizing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-067",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "During surgery under a volatile inhalation anaesthetic with succinylcholine, the circulating nurse notes the changes shown. Which medication should the nurse prepare?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "Intraoperative changes over 15 minutes"
+      },
+      "table": [
+        [
+          {
+            "en": "Parameter"
+          },
+          {
+            "en": "Start"
+          },
+          {
+            "en": "15 minutes later"
+          }
+        ],
+        [
+          {
+            "en": "Heart rate"
+          },
+          {
+            "en": "88/min"
+          },
+          {
+            "en": "142/min"
+          }
+        ],
+        [
+          {
+            "en": "Temperature"
+          },
+          {
+            "en": "37.0 °C"
+          },
+          {
+            "en": "39.2 °C"
+          }
+        ],
+        [
+          {
+            "en": "End-tidal CO2"
+          },
+          {
+            "en": "36 mmHg"
+          },
+          {
+            "en": "68 mmHg"
+          }
+        ],
+        [
+          {
+            "en": "Potassium"
+          },
+          {
+            "en": "4.1 mmol/L"
+          },
+          {
+            "en": "6.0 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "Muscle tone"
+          },
+          {
+            "en": "Relaxed"
+          },
+          {
+            "en": "Generalized rigidity"
+          }
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "An additional dose of succinylcholine"
+        },
+        "rationale": {
+          "en": "Incorrect. Succinylcholine is a trigger for malignant hyperthermia and must not be repeated."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "IV acetaminophen"
+        },
+        "rationale": {
+          "en": "Incorrect. An antipyretic does not reverse the hypermetabolic muscle reaction driving the temperature rise."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Naloxone"
+        },
+        "rationale": {
+          "en": "Incorrect. Naloxone reverses opioids and has no role in malignant hyperthermia."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Dantrolene"
+        },
+        "rationale": {
+          "en": "Correct. The findings suggest malignant hyperthermia; dantrolene is the specific treatment, given with stopping the triggering agents and active cooling."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Malignant hyperthermia is an inherited hypermetabolic reaction to volatile anaesthetics and succinylcholine. Signs include muscle rigidity, tachycardia, rising CO2, hyperkalemia, acidosis and a rapidly rising temperature. Stop triggers, give dantrolene and begin cooling."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/26-3-intraoperative-nursing-management",
+        "section": "26.3 Intraoperative Nursing Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-068",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse reviews the note for a client with a Hemovac drain on postoperative day 2 after a knee replacement. Click to highlight the findings the nurse should report."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Drain note, 10:00: "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Reservoir compressed and plug closed after emptying. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "This is correct drain management that maintains suction."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "Drainage changed from serosanguineous to bright red, 150 mL in the last hour. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A sudden increase and change to bright red drainage suggests active bleeding and must be reported."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Drainage is cloudy with a foul odour. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Cloudy, malodorous drainage suggests infection."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Skin around the drain site is red, warm and swollen. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Local redness, warmth and swelling are signs of infection."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Tubing pinned to the gown with slack. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "This is correct practice that prevents dislodgement."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Client rates incisional pain 3/10 after analgesia."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Pain controlled to a low level is an expected finding."
+        }
+      }
+    ],
+    "answer": [
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "rationale": {
+      "en": "Report an increase or change in the amount or character of drain output, and signs of infection at the site. Record each drain's colour, consistency, odour and amount, and keep the reservoir compressed, sealed and below the wound."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/20%3A_Wound_Care/20.13%3A_Checklist_for_Drain_Management",
+        "section": "20.13 Checklist for Drain Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-069",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client has a new cast for a tibial fracture. For each finding during neurovascular checks, indicate whether it is expected or must be reported immediately."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Toes warm and pink with capillary refill under 3 seconds"
+        },
+        "rationale": {
+          "en": "Expected. These findings show adequate distal perfusion."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "New numbness and tingling in the toes"
+        },
+        "rationale": {
+          "en": "Report immediately. Paresthesia is an early sign of nerve compression from compartment syndrome."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Weak pedal pulse compared with the other foot"
+        },
+        "rationale": {
+          "en": "Report immediately. Diminished pulses suggest impaired circulation."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Pain rated 3/10 that is controlled by the ordered analgesic"
+        },
+        "rationale": {
+          "en": "Expected. Fracture pain that responds to analgesia is usual."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Tight, shiny swelling of the foot with increasing pain"
+        },
+        "rationale": {
+          "en": "Report immediately. Rising pressure in a muscle compartment can cause tissue necrosis without urgent treatment."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Able to wiggle all toes on request"
+        },
+        "rationale": {
+          "en": "Expected. Intact movement shows the motor nerves are functioning."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Expected"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Report immediately"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "Neurovascular checks assess pain, pulse, pallor, paresthesia and paralysis. Increasing pain, new paresthesia, diminished pulses and tense swelling suggest compartment syndrome, which requires immediate notification and may need a fasciotomy."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/13-3-bone-fractures",
+        "section": "13.3 Bone Fractures",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/13%3A_Musculoskeletal_Assessment/13.04%3A_Musculoskeletal_Assessment",
+        "section": "13.4 Musculoskeletal Assessment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Source describes five Ps; reviewer may wish to add pain on passive stretch and positioning guidance (do not elevate above heart level)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-070",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "Forty-eight hours after a femoral shaft fracture, a client becomes restless and confused, with respirations of 32/min and SpO2 of 87%. What is the nurse's priority action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Reorient the client and recheck in 1 hour"
+        },
+        "rationale": {
+          "en": "Incorrect. Confusion with hypoxia is a sign of a serious complication, not simple disorientation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the as-needed lorazepam for restlessness"
+        },
+        "rationale": {
+          "en": "Incorrect. Sedation can worsen respiratory depression and mask neurological decline."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Apply oxygen and call the rapid response team"
+        },
+        "rationale": {
+          "en": "Correct. Sudden respiratory distress and neurological change 24–72 hours after a long-bone fracture suggest fat embolism; oxygenation and urgent help come first."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Elevate the fractured leg on two pillows"
+        },
+        "rationale": {
+          "en": "Incorrect. Positioning the leg does not address the hypoxemia."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Fat embolism most often occurs 24–72 hours after a long-bone fracture and presents with shortness of breath and neurological changes. Give oxygen, call the rapid response team as indicated, notify the provider and follow orders."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/13-3-bone-fractures",
+        "section": "13.3 Bone Fractures",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-071",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A ward client's National Early Warning Score 2 (NEWS2) aggregate score rises from 2 to 5. According to NEWS2 guidance, what is the registered nurse's expected response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Continue routine observations every 4–6 hours"
+        },
+        "rationale": {
+          "en": "Incorrect. A 4–6 hourly minimum applies to a total of 1–4."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Reassess the score at the next 12-hour observation"
+        },
+        "rationale": {
+          "en": "Incorrect. A 12-hourly minimum applies only to a score of 0."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Immediately inform the medical team, request urgent assessment and monitor at least hourly"
+        },
+        "rationale": {
+          "en": "Correct. A total of 5 or more is the urgent response threshold: the RN immediately informs the medical team, requests urgent assessment by a clinician skilled in acute illness and increases monitoring to at least hourly."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Inform the charge nurse at the end of the shift"
+        },
+        "rationale": {
+          "en": "Incorrect. A score of 5 requires immediate escalation, not delayed reporting."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Early warning scores turn vital signs into a total that drives escalation. In NEWS2, 0 = minimum 12-hourly observations; 1–4 = minimum 4–6 hourly and RN assessment; a single parameter of 3 or a total of 5–6 = at least hourly with medical review; 7 or more = emergency response with continuous monitoring. Follow the agency's own tool and escalation policy."
+    },
+    "references": [
+      {
+        "title": "National Early Warning Score (NEWS) 2, Chart 4: Clinical response to the NEWS trigger thresholds",
+        "publisher": "Royal College of Physicians (London)",
+        "url": "https://www.rcp.ac.uk/media/mrllczrj/news2-chart-4_clinical-response-to-news-trigger-thresholds_0.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-072",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is reviewing NEWS2 monitoring frequencies with a new graduate. Complete the statement."
+    },
+    "template": {
+      "en": "With a NEWS2 total of 0, observations are done at least every [[b1]]. A total of 1–4 requires observations at least every [[b2]], and a total of 7 or more is an emergency response threshold that requires [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "12 hours"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1 hour"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "24 hours"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "A score of 0 requires a minimum of 12-hourly observations with routine monitoring."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "15 minutes"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "24 hours"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "4–6 hours"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "A score of 1–4 requires a minimum of 4–6 hourly observations, and the RN assesses the client and decides whether to escalate."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "observations every 4 hours"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "continuous monitoring of vital signs"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "no change in monitoring"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "A score of 7 or more requires continuous monitoring and an emergency response by a team with critical care skills."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "NEWS2 links each score band to a minimum observation frequency and an escalation response, so deterioration is recognized and acted on consistently. Agencies may use different early warning tools; follow local policy."
+    },
+    "references": [
+      {
+        "title": "National Early Warning Score (NEWS) 2, Chart 4: Clinical response to the NEWS trigger thresholds",
+        "publisher": "Royal College of Physicians (London)",
+        "url": "https://www.rcp.ac.uk/media/mrllczrj/news2-chart-4_clinical-response-to-news-trigger-thresholds_0.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-073",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is calling the on-call physician about a client whose condition is deteriorating. Which actions reflect effective ISBARR communication? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the client's current vital signs and a focused assessment"
+        },
+        "rationale": {
+          "en": "Correct. Situation and Assessment give the information needed for a decision."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wait until the end of the shift to document the call"
+        },
+        "rationale": {
+          "en": "Incorrect. Document promptly who was called, when, what was reported and the response."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Repeat back any new orders to confirm them"
+        },
+        "rationale": {
+          "en": "Correct. Repeating back closes the communication loop and prevents errors."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "State own name, role and unit at the start of the call"
+        },
+        "rationale": {
+          "en": "Correct. The Introduction identifies who is calling and from where."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Begin with a detailed account of the client's full medical history"
+        },
+        "rationale": {
+          "en": "Incorrect. Background should be brief and relevant; a long history delays the key message."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "State a specific request, such as asking the physician to assess the client now"
+        },
+        "rationale": {
+          "en": "Correct. A clear Request or Recommendation makes the expected action explicit."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "ISBARR (Introduction, Situation, Background, Assessment, Request, Repeat back) structures escalation calls. Prepare before calling, include code status and relevant labs in the background, make a specific request, read back orders, and document the call promptly."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Management_and_Professional_Concepts_1e_(OpenRN)/07%3A_Collaboration_Within_the_Interprofessional_Team/7.05%3A_Interprofessional_Communication",
+        "section": "7.5 Interprofessional Communication",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-074",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "An older adult reports dizziness when getting out of bed. The nurse obtains the readings shown. What is the nurse's best action?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "Orthostatic vital signs"
+      },
+      "table": [
+        [
+          {
+            "en": "Position"
+          },
+          {
+            "en": "Blood pressure"
+          },
+          {
+            "en": "Heart rate"
+          }
+        ],
+        [
+          {
+            "en": "Lying (after 5 minutes)"
+          },
+          {
+            "en": "128/76 mmHg"
+          },
+          {
+            "en": "78/min"
+          }
+        ],
+        [
+          {
+            "en": "Standing (2 minutes)"
+          },
+          {
+            "en": "102/68 mmHg"
+          },
+          {
+            "en": "104/min"
+          }
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Walk the client to the bathroom to see whether the dizziness resolves"
+        },
+        "rationale": {
+          "en": "Incorrect. Ambulating a dizzy client with orthostatic hypotension greatly increases fall risk."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Document the readings as an expected response to standing"
+        },
+        "rationale": {
+          "en": "Incorrect. A 26 mmHg systolic drop with symptoms is abnormal and needs follow-up."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Repeat the standing reading using a smaller cuff"
+        },
+        "rationale": {
+          "en": "Incorrect. A smaller cuff gives a falsely high reading; cuff size should match the arm, and the finding is consistent."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Help the client sit or lie down, then report orthostatic hypotension"
+        },
+        "rationale": {
+          "en": "Correct. A systolic drop of 20 mmHg or more within 3 minutes of standing, with symptoms, is orthostatic hypotension; protect the client from falling first, then report."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Orthostatic hypotension is a drop of at least 20 mmHg systolic or 10 mmHg diastolic within 3 minutes of standing. It causes dizziness and fainting and raises fall risk, especially in older adults. Return the client to a safe position, implement fall precautions and report."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/03%3A_Blood_Pressure/3.02%3A_Blood_Pressure_Basics",
+        "section": "3.2 Blood Pressure Basics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-075",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse uses a blood pressure cuff that is too small for a client's upper arm. How will this affect the reading?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The reading will be falsely high"
+        },
+        "rationale": {
+          "en": "Correct. A cuff that is too narrow needs extra pressure to compress the artery, so the reading is falsely high."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The reading will be falsely low"
+        },
+        "rationale": {
+          "en": "Incorrect. A falsely low reading results from a cuff that is too large."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The reading will be accurate if the cuff is deflated slowly"
+        },
+        "rationale": {
+          "en": "Incorrect. Slow deflation does not correct an error caused by the wrong cuff size."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Only the diastolic reading will be affected"
+        },
+        "rationale": {
+          "en": "Incorrect. An undersized cuff overestimates the systolic and diastolic values."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Choose a cuff whose bladder width is about 40% of the arm circumference and whose length covers 80–100% of it. Too small a cuff gives falsely high readings; too large a cuff gives falsely low readings."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/03%3A_Blood_Pressure/3.02%3A_Blood_Pressure_Basics",
+        "section": "3.2 Blood Pressure Basics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

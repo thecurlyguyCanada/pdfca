@@ -1,0 +1,2280 @@
+[
+  {
+    "id": "rex-pn-safety-ipc-051",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN is reviewing hand and nail practices with a group of nursing students who will provide direct client care. Which practices are recommended? Select all that apply.",
+      "fr": "Une IAA révise les pratiques relatives aux mains et aux ongles avec un groupe d'étudiantes qui donneront des soins directs. Quelles pratiques sont recommandées? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep natural nails clean and short, not showing past the fingertip",
+          "fr": "Garder les ongles naturels propres et courts, sans dépasser le bout du doigt"
+        },
+        "rationale": {
+          "en": "Correct. Long nails are hard to clean, can pierce gloves and harbour more microorganisms.",
+          "fr": "Bonne réponse. Les ongles longs sont difficiles à nettoyer, peuvent percer les gants et abritent davantage de microorganismes."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Do not wear artificial nails or nail enhancements such as gel nails",
+          "fr": "Ne pas porter d'ongles artificiels ni de rallonges comme les ongles en gel"
+        },
+        "rationale": {
+          "en": "Correct. Artificial nails and enhancements have been linked to transmission of organisms and outbreaks and are not worn by those with direct client contact.",
+          "fr": "Bonne réponse. Les ongles artificiels et les rallonges ont été associés à la transmission de microorganismes et à des éclosions; les personnes en contact direct avec les clients ne doivent pas en porter."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "If nail polish is worn, keep it fresh and free of chips",
+          "fr": "Si du vernis est porté, s'assurer qu'il est frais et non écaillé"
+        },
+        "rationale": {
+          "en": "Correct. Chipped polish, or polish worn longer than about four days, can harbour microorganisms.",
+          "fr": "Bonne réponse. Le vernis écaillé, ou porté plus de quatre jours environ, peut abriter des microorganismes."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Long nails are acceptable as long as gloves are worn",
+          "fr": "Les ongles longs sont acceptables si l'on porte des gants"
+        },
+        "rationale": {
+          "en": "Incorrect. Long nails can puncture gloves, and hands still require hand hygiene before and after glove use.",
+          "fr": "Incorrect. Les ongles longs peuvent percer les gants, et l'hygiène des mains demeure nécessaire avant et après le port de gants."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Avoid wearing rings and bracelets during direct client care",
+          "fr": "Éviter de porter des bagues et des bracelets pendant les soins directs"
+        },
+        "rationale": {
+          "en": "Correct. Rings increase the number of microorganisms on hands and can tear gloves; PIDAC recommends against wearing rings and bracelets for direct care.",
+          "fr": "Bonne réponse. Les bagues augmentent le nombre de microorganismes sur les mains et peuvent déchirer les gants; le CCPMI recommande de ne pas porter de bagues ni de bracelets pour les soins directs."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Gel nails are acceptable if hands are washed for a longer time",
+          "fr": "Les ongles en gel sont acceptables si l'on se lave les mains plus longtemps"
+        },
+        "rationale": {
+          "en": "Incorrect. Longer washing does not make nail enhancements safe; they are not to be worn for direct care.",
+          "fr": "Incorrect. Un lavage plus long ne rend pas les rallonges d'ongles sécuritaires; elles ne doivent pas être portées pour les soins directs."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Effective hand hygiene depends on hand and nail condition: natural nails short and clean, no artificial nails or enhancements, fresh unchipped polish if worn, and no rings or bracelets during direct care. Healthy, intact skin also supports effective hand hygiene.",
+      "fr": "Une hygiène des mains efficace dépend de l'état des mains et des ongles : ongles naturels courts et propres, aucun ongle artificiel ni rallonge, vernis frais et non écaillé s'il est porté, et aucune bague ni aucun bracelet pendant les soins directs. Une peau saine et intacte favorise aussi une hygiène des mains efficace."
+    },
+    "references": [
+      {
+        "title": "Best Practices for Hand Hygiene in All Health Care Settings, 4th ed.",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2014/bp-hand-hygiene.pdf",
+        "section": "Section 7: Nails, Nail Polish, Artificial Nails; Jewellery",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-052",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "Only one single room with a private bathroom is available on a medical unit. Four clients currently in shared rooms are on precautions. Which client should the RPN recommend be moved into the single room?",
+      "fr": "Une seule chambre individuelle avec salle de bains privée est disponible dans une unité de médecine. Quatre clients actuellement en chambre partagée sont sous précautions. Quel client l'IAA devrait-elle recommander de transférer dans la chambre individuelle?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A continent, ambulatory client colonized with MRSA in the nares",
+          "fr": "Un client continent et autonome à la marche, colonisé par le SARM au niveau des narines"
+        },
+        "rationale": {
+          "en": "Incorrect. This client needs contact precautions, but a continent client with contained colonization is lower risk than a faecally incontinent client with CDI.",
+          "fr": "Incorrect. Ce client a besoin de précautions contre la transmission par contact, mais un client continent dont la colonisation est contenue présente un risque moindre qu'un client incontinent fécal atteint d'une ICD."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A continent client with VRE detected in a stool screening specimen",
+          "fr": "Un client continent chez qui des ERV ont été détectés dans un échantillon de selles de dépistage"
+        },
+        "rationale": {
+          "en": "Incorrect. VRE colonization in a continent client carries less environmental contamination than active C. difficile diarrhea with incontinence.",
+          "fr": "Incorrect. La colonisation par des ERV chez un client continent entraîne moins de contamination de l'environnement qu'une diarrhée à C. difficile active avec incontinence."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client with C. difficile diarrhea who is faecally incontinent",
+          "fr": "Un client atteint de diarrhée à C. difficile qui est incontinent fécal"
+        },
+        "rationale": {
+          "en": "Correct. C. difficile spores heavily contaminate the environment and survive a long time; when single rooms are limited, faecally incontinent clients with CDI are prioritized.",
+          "fr": "Bonne réponse. Les spores de C. difficile contaminent fortement l'environnement et survivent longtemps; lorsque les chambres individuelles sont limitées, les clients atteints d'ICD et incontinents fécaux sont prioritaires."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "An immunocompetent client with localized shingles covered by clothing",
+          "fr": "Un client immunocompétent atteint d'un zona localisé couvert par les vêtements"
+        },
+        "rationale": {
+          "en": "Incorrect. Localized shingles in an immunocompetent client that can be covered requires routine practices only.",
+          "fr": "Incorrect. Un zona localisé chez un client immunocompétent, qui peut être couvert, n'exige que les pratiques de base."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "When single rooms are scarce, they are given to clients whose condition poses the greatest risk of transmission. Clients with CDI who are faecally incontinent or soiling the environment have priority because spores contaminate surfaces and resist many disinfectants.",
+      "fr": "Lorsque les chambres individuelles sont rares, on les attribue aux clients dont l'état présente le plus grand risque de transmission. Les clients atteints d'ICD qui sont incontinents fécaux ou qui souillent l'environnement sont prioritaires, car les spores contaminent les surfaces et résistent à de nombreux désinfectants."
+    },
+    "references": [
+      {
+        "title": "Annex C: Testing, Surveillance and Management of Clostridioides difficile in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/C/2013/cdiff-testing-surveillance-management.pdf",
+        "section": "Accommodation: single room; if single rooms are limited",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd ed. (revised June 2025)",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Appendix N: Varicella zoster (shingles)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-053",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN enters a client's room only to silence an IV pump alarm and move the overbed table. The RPN does not touch the client. What should the RPN do on leaving the room?",
+      "fr": "Une IAA entre dans la chambre d'une cliente seulement pour arrêter l'alarme d'une pompe intraveineuse et déplacer la table de lit. Elle ne touche pas la cliente. Que doit-elle faire en quittant la chambre?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Perform hand hygiene, because the RPN touched the client's environment",
+          "fr": "Pratiquer l'hygiène des mains, puisqu'elle a touché l'environnement de la cliente"
+        },
+        "rationale": {
+          "en": "Correct. Moment 4 is after client or client environment contact; the pump and overbed table are part of the client environment.",
+          "fr": "Bonne réponse. Le moment 4 a lieu après un contact avec la cliente ou son environnement; la pompe et la table de lit font partie de l'environnement de la cliente."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Skip hand hygiene, because the client was not touched",
+          "fr": "Omettre l'hygiène des mains, puisque la cliente n'a pas été touchée"
+        },
+        "rationale": {
+          "en": "Incorrect. The client's environment is contaminated with the client's flora, so hand hygiene is still required.",
+          "fr": "Incorrect. L'environnement de la cliente est contaminé par sa flore; l'hygiène des mains est donc toujours requise."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Perform hand hygiene only if the RPN will care for another client next",
+          "fr": "Pratiquer l'hygiène des mains seulement si elle doit ensuite soigner un autre client"
+        },
+        "rationale": {
+          "en": "Incorrect. Hand hygiene after environment contact also protects the RPN and the health care environment, not just the next client.",
+          "fr": "Incorrect. L'hygiène des mains après un contact avec l'environnement protège aussi l'IAA et le milieu de soins, et pas seulement le client suivant."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Put on gloves before leaving so the door handle stays clean",
+          "fr": "Mettre des gants avant de sortir pour garder la poignée de porte propre"
+        },
+        "rationale": {
+          "en": "Incorrect. Gloves worn outside the room spread contamination; hand hygiene is the correct action.",
+          "fr": "Incorrect. Porter des gants à l'extérieur de la chambre propage la contamination; l'hygiène des mains est la mesure appropriée."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "The client environment includes the bed, rails, bedside table, IV pump and monitors. Hand hygiene is required after contact with the client environment even if the client was not touched (moment 4), to protect the worker and the health care environment.",
+      "fr": "L'environnement du client comprend le lit, les ridelles, la table de chevet, la pompe intraveineuse et les moniteurs. L'hygiène des mains est requise après un contact avec l'environnement du client, même sans avoir touché celui-ci (moment 4), afin de protéger le travailleur et le milieu de soins."
+    },
+    "references": [
+      {
+        "title": "Best Practices for Hand Hygiene in All Health Care Settings, 4th ed.",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2014/bp-hand-hygiene.pdf",
+        "section": "Section 3: The 4 Moments - after patient/patient environment contact",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-054",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN is preparing to care for a client on droplet and contact precautions. In which order should the RPN put on the PPE?",
+      "fr": "Une IAA se prépare à soigner une cliente sous précautions contre la transmission par gouttelettes et par contact. Dans quel ordre doit-elle mettre l'EPI?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Gloves, gown, mask, eye protection, then hand hygiene",
+          "fr": "Gants, blouse, masque, protection oculaire, puis hygiène des mains"
+        },
+        "rationale": {
+          "en": "Incorrect. Hand hygiene comes first, and gloves are put on last so they can be pulled over the gown cuffs.",
+          "fr": "Incorrect. L'hygiène des mains vient en premier, et les gants se mettent en dernier pour pouvoir les tirer par-dessus les poignets de la blouse."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hand hygiene, gown, mask, eye protection, gloves",
+          "fr": "Hygiène des mains, blouse, masque, protection oculaire, gants"
+        },
+        "rationale": {
+          "en": "Correct. Public Health Ontario's donning sequence is hand hygiene, gown, mask or N95, eye protection and then gloves pulled over the gown cuffs.",
+          "fr": "Bonne réponse. La séquence d'habillage de Santé publique Ontario est : hygiène des mains, blouse, masque ou N95, protection oculaire, puis gants tirés par-dessus les poignets de la blouse."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hand hygiene, mask, gloves, gown, eye protection",
+          "fr": "Hygiène des mains, masque, gants, blouse, protection oculaire"
+        },
+        "rationale": {
+          "en": "Incorrect. If gloves go on before the gown, they cannot cover the gown cuffs, leaving the wrists exposed.",
+          "fr": "Incorrect. Si les gants sont mis avant la blouse, ils ne peuvent couvrir les poignets de la blouse, ce qui laisse les poignets exposés."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Eye protection, mask, hand hygiene, gloves, gown",
+          "fr": "Protection oculaire, masque, hygiène des mains, gants, blouse"
+        },
+        "rationale": {
+          "en": "Incorrect. Hand hygiene must come before touching clean PPE, and the gown goes on before gloves.",
+          "fr": "Incorrect. L'hygiène des mains doit précéder la manipulation de l'EPI propre, et la blouse se met avant les gants."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Donning order (Public Health Ontario): hand hygiene, gown (tied at neck and waist), mask or N95 respirator (seal-check an N95), eye protection, then gloves pulled over the gown cuffs. Doffing goes in a different order: gloves, gown, hand hygiene, eye protection, mask, hand hygiene.",
+      "fr": "Ordre d'habillage (Santé publique Ontario) : hygiène des mains, blouse (attachée au cou et à la taille), masque ou respirateur N95 (vérifier l'étanchéité du N95), protection oculaire, puis gants tirés par-dessus les poignets de la blouse. Le retrait suit un ordre différent : gants, blouse, hygiène des mains, protection oculaire, masque, hygiène des mains."
+    },
+    "references": [
+      {
+        "title": "Recommended Steps: Putting On and Taking Off Personal Protective Equipment (PPE)",
+        "publisher": "Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/nCoV/ipac/ppe-recommended-steps.pdf",
+        "section": "How to: Put On PPE",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-055",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "Using a syndromic approach, an RPN reviews four newly admitted clients whose diagnoses are not yet confirmed. Which clients require contact precautions? Select all that apply.",
+      "fr": "Selon une approche syndromique, une IAA examine quatre clients nouvellement admis dont le diagnostic n'est pas encore confirmé. Quels clients exigent des précautions contre la transmission par contact? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client with a draining wound that the dressing cannot contain",
+          "fr": "Un client ayant une plaie qui draine et que le pansement ne peut contenir"
+        },
+        "rationale": {
+          "en": "Correct. An abscess or draining wound not contained by a dressing requires contact precautions.",
+          "fr": "Bonne réponse. Un abcès ou une plaie qui draine et n'est pas contenu par un pansement exige des précautions contre la transmission par contact."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client with an undiagnosed rash suggestive of measles",
+          "fr": "Une cliente ayant une éruption cutanée non diagnostiquée évoquant la rougeole"
+        },
+        "rationale": {
+          "en": "Incorrect. A rash suggestive of measles or varicella requires airborne precautions in a negative pressure room with only immune staff.",
+          "fr": "Incorrect. Une éruption évoquant la rougeole ou la varicelle exige des précautions contre la transmission aérienne dans une chambre à pression négative, avec du personnel immunisé seulement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client with acute diarrhea and vomiting of suspected infectious cause",
+          "fr": "Un client ayant une diarrhée et des vomissements aigus d'origine infectieuse soupçonnée"
+        },
+        "rationale": {
+          "en": "Correct. Acute diarrhea or vomiting of suspected infectious cause requires contact precautions.",
+          "fr": "Bonne réponse. Une diarrhée ou des vomissements aigus d'origine infectieuse soupçonnée exigent des précautions contre la transmission par contact."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "An immunocompetent client with localized shingles that can be covered",
+          "fr": "Une cliente immunocompétente atteinte d'un zona localisé pouvant être couvert"
+        },
+        "rationale": {
+          "en": "Incorrect. Localized shingles in an immunocompetent client is managed with routine practices.",
+          "fr": "Incorrect. Le zona localisé chez une cliente immunocompétente se gère avec les pratiques de base."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A client with a cough, weight loss and risk factors for active tuberculosis",
+          "fr": "Un client ayant une toux, une perte de poids et des facteurs de risque de tuberculose active"
+        },
+        "rationale": {
+          "en": "Incorrect. Suspected active tuberculosis requires airborne precautions with an N95 respirator.",
+          "fr": "Incorrect. Une tuberculose active soupçonnée exige des précautions contre la transmission aérienne avec un respirateur N95."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "A paediatric client with an acute respiratory infection, fever and cough",
+          "fr": "Un enfant atteint d'une infection respiratoire aiguë avec fièvre et toux"
+        },
+        "rationale": {
+          "en": "Correct. In paediatrics, acute respiratory infection is managed with droplet and contact precautions, because children contaminate hands and surfaces with secretions.",
+          "fr": "Bonne réponse. En pédiatrie, l'infection respiratoire aiguë se gère avec des précautions contre la transmission par gouttelettes et par contact, car les enfants contaminent les mains et les surfaces avec leurs sécrétions."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "Additional precautions are started based on the client's syndrome before a diagnosis is confirmed. Contact: uncontained draining wounds, acute infectious diarrhea or vomiting, and (with droplet) paediatric respiratory infections. Airborne: rash suggestive of measles or varicella, suspected active tuberculosis.",
+      "fr": "Les précautions supplémentaires sont amorcées selon le syndrome du client, avant la confirmation du diagnostic. Contact : plaies qui drainent et non contenues, diarrhée ou vomissements infectieux aigus et (avec gouttelettes) infections respiratoires pédiatriques. Aérienne : éruption évoquant la rougeole ou la varicelle, tuberculose active soupçonnée."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd ed. (revised June 2025)",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Section 2.B Initiation of Additional Precautions: clinical syndromes table",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Verify the paediatric acute respiratory infection entry (droplet + contact) against the current PIDAC syndromic table."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-056",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "A long-term care resident with confirmed influenza is placed on droplet and contact precautions in a shared room. Which measures are appropriate? Select all that apply.",
+      "fr": "Une résidente d'un foyer de soins de longue durée atteinte d'influenza confirmée est placée sous précautions contre la transmission par gouttelettes et par contact dans une chambre partagée. Quelles mesures sont appropriées? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep the resident in their room or bed space with the privacy curtain drawn, if feasible",
+          "fr": "Garder la résidente dans sa chambre ou son espace de lit, rideau tiré, si possible"
+        },
+        "rationale": {
+          "en": "Correct. In long-term care, residents on droplet precautions remain in their room or bed space with privacy curtains drawn when feasible.",
+          "fr": "Bonne réponse. En soins de longue durée, les résidents sous précautions contre la transmission par gouttelettes restent dans leur chambre ou leur espace de lit, rideau tiré, lorsque c'est possible."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Maintain at least two metres of separation between the resident and the roommate",
+          "fr": "Maintenir une séparation d'au moins deux mètres entre la résidente et sa voisine de chambre"
+        },
+        "rationale": {
+          "en": "Correct. Spatial separation of at least two metres reduces droplet exposure when a single room is not available.",
+          "fr": "Bonne réponse. Une séparation d'au moins deux mètres réduit l'exposition aux gouttelettes lorsqu'une chambre individuelle n'est pas disponible."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Wear a mask and eye protection when within two metres of the resident",
+          "fr": "Porter un masque et une protection oculaire à moins de deux mètres de la résidente"
+        },
+        "rationale": {
+          "en": "Correct. Facial protection is required within two metres for droplet precautions.",
+          "fr": "Bonne réponse. Une protection faciale est requise à moins de deux mètres pour les précautions contre la transmission par gouttelettes."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Require all staff entering the room to wear a fit-tested N95 respirator",
+          "fr": "Exiger que tout le personnel qui entre dans la chambre porte un respirateur N95 ajusté"
+        },
+        "rationale": {
+          "en": "Incorrect. Influenza is managed with droplet and contact precautions; an N95 is not routinely required.",
+          "fr": "Incorrect. L'influenza se gère avec des précautions contre la transmission par gouttelettes et par contact; le N95 n'est pas systématiquement requis."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Wear a gown and gloves for direct contact with the resident or their environment",
+          "fr": "Porter une blouse et des gants pour un contact direct avec la résidente ou son environnement"
+        },
+        "rationale": {
+          "en": "Correct. Influenza also spreads by contact, so contact precautions are added.",
+          "fr": "Bonne réponse. L'influenza se transmet aussi par contact; on ajoute donc des précautions contre la transmission par contact."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Bring the resident to the dining room for meals to prevent isolation",
+          "fr": "Amener la résidente à la salle à manger pour les repas afin d'éviter l'isolement"
+        },
+        "rationale": {
+          "en": "Incorrect. The resident should stay in the room while on precautions; social needs are met in other ways.",
+          "fr": "Incorrect. La résidente devrait rester dans sa chambre pendant les précautions; ses besoins sociaux sont comblés autrement."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "In long-term care, residents on droplet precautions stay in their room or bed space with curtains drawn, with at least two metres of separation from others. Staff wear a mask and eye protection within two metres, and contact precautions are added for viruses such as influenza that also spread by contact.",
+      "fr": "En soins de longue durée, les résidents sous précautions contre la transmission par gouttelettes restent dans leur chambre ou leur espace de lit, rideau tiré, à au moins deux mètres des autres. Le personnel porte un masque et une protection oculaire à moins de deux mètres, et on ajoute des précautions contre la transmission par contact pour des virus comme l'influenza, qui se transmettent aussi par contact."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd ed. (revised June 2025)",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Section 2.B Droplet Precautions: Accommodation; PPE",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-057",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "A young adult client with meningococcal meningitis was started on effective IV antibiotics at 0800 today and is on droplet precautions. When can the RPN expect droplet precautions to be discontinued?",
+      "fr": "Un jeune adulte atteint d'une méningite à méningocoque a commencé un traitement antibiotique intraveineux efficace à 8 h aujourd'hui et est sous précautions contre la transmission par gouttelettes. Quand l'IAA peut-elle s'attendre à ce que ces précautions soient levées?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "As soon as the client's fever resolves",
+          "fr": "Dès que la fièvre du client disparaît"
+        },
+        "rationale": {
+          "en": "Incorrect. Fever resolution is not the criterion; the period after starting effective therapy is used.",
+          "fr": "Incorrect. La disparition de la fièvre n'est pas le critère; on se fonde sur la période suivant le début d'un traitement efficace."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Only after the full course of antibiotics is finished",
+          "fr": "Seulement après la fin du traitement antibiotique complet"
+        },
+        "rationale": {
+          "en": "Incorrect. Communicability drops quickly with effective therapy, so precautions are not needed for the entire course.",
+          "fr": "Incorrect. La contagiosité diminue rapidement avec un traitement efficace; les précautions ne sont donc pas nécessaires pendant tout le traitement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "After a negative repeat cerebrospinal fluid culture",
+          "fr": "Après une culture de liquide céphalorachidien de contrôle négative"
+        },
+        "rationale": {
+          "en": "Incorrect. A repeat CSF culture is not required to discontinue precautions.",
+          "fr": "Incorrect. Une nouvelle culture du liquide céphalorachidien n'est pas requise pour lever les précautions."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "24 hours after the start of effective antibiotic therapy",
+          "fr": "24 heures après le début d'un traitement antibiotique efficace"
+        },
+        "rationale": {
+          "en": "Correct. For meningococcal disease, PIDAC recommends continuing droplet precautions for 24 hours after the start of effective therapy.",
+          "fr": "Bonne réponse. Pour l'infection à méningocoque, le CCPMI recommande de maintenir les précautions contre la transmission par gouttelettes pendant 24 heures après le début d'un traitement efficace."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Additional precautions remain in place until there is no longer a risk of transmission. When the period of communicability is known, as with meningococcal disease (24 hours after effective therapy begins), precautions can be discontinued at that time in consultation with IPAC. Meningococcal disease is also reported to public health.",
+      "fr": "Les précautions supplémentaires restent en place tant qu'un risque de transmission existe. Lorsque la période de contagiosité est connue, comme pour l'infection à méningocoque (24 heures après le début d'un traitement efficace), les précautions peuvent être levées à ce moment, en consultation avec l'équipe de PCI. L'infection à méningocoque doit aussi être déclarée à la santé publique."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd ed. (revised June 2025)",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Appendix N: Meningococcal disease; Duration and Discontinuation of Additional Precautions",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Confirm the Appendix N entry for meningococcal disease (droplet, 24 hours after start of effective therapy) in the current PIDAC table."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-058",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "A child with suspected measles is placed in an airborne infection isolation room in the emergency department. Which RPN should be assigned to provide care?",
+      "fr": "Un enfant chez qui on soupçonne la rougeole est placé dans une chambre d'isolement pour infections aéroportées à l'urgence. Quelle IAA devrait être affectée à ses soins?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "An RPN with documented immunity to measles",
+          "fr": "Une IAA dont l'immunité contre la rougeole est documentée"
+        },
+        "rationale": {
+          "en": "Correct. Only staff with immunity to measles should enter the room of a client with suspected or confirmed measles.",
+          "fr": "Bonne réponse. Seul le personnel immunisé contre la rougeole devrait entrer dans la chambre d'un client atteint ou soupçonné d'être atteint de la rougeole."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "An RPN who is pregnant and unsure of their measles immunity",
+          "fr": "Une IAA enceinte qui n'est pas certaine de son immunité contre la rougeole"
+        },
+        "rationale": {
+          "en": "Incorrect. A pregnant worker with uncertain immunity is at risk of serious complications and should not be assigned.",
+          "fr": "Incorrect. Une travailleuse enceinte dont l'immunité est incertaine risque des complications graves et ne devrait pas être affectée."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A newly hired RPN whose immunization records have not yet been reviewed",
+          "fr": "Une IAA nouvellement embauchée dont le dossier de vaccination n'a pas encore été vérifié"
+        },
+        "rationale": {
+          "en": "Incorrect. Immunity must be known before assignment; unknown status is treated as non-immune.",
+          "fr": "Incorrect. L'immunité doit être connue avant l'affectation; un statut inconnu est considéré comme non immun."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Any RPN, provided a surgical mask is worn",
+          "fr": "N'importe quelle IAA, pourvu qu'elle porte un masque chirurgical"
+        },
+        "rationale": {
+          "en": "Incorrect. A surgical mask does not protect against airborne measles virus, and immune staff should be assigned.",
+          "fr": "Incorrect. Un masque chirurgical ne protège pas contre le virus de la rougeole transmis par voie aérienne, et c'est du personnel immunisé qu'il faut affecter."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Measles and varicella are best prevented by immunization. When a client has suspected or confirmed measles or varicella, only immune staff provide care; an N95 is worn by non-immune staff only if no immune staff are available and entry is essential.",
+      "fr": "La rougeole et la varicelle se préviennent d'abord par la vaccination. Lorsqu'un client est atteint ou soupçonné d'être atteint de rougeole ou de varicelle, seul le personnel immunisé donne les soins; le personnel non immunisé porte un N95 seulement si aucun membre du personnel immunisé n'est disponible et que l'entrée est essentielle."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd ed. (revised June 2025)",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Section 2.B Airborne Precautions: Box 10 Appropriate Use of N95; immune staff",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-059",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "During a sterile dressing change, the RPN's sterile gloved hand accidentally drops below waist level. What should the RPN do?",
+      "fr": "Pendant un changement de pansement stérile, la main gantée stérile de l'IAA descend accidentellement sous la taille. Que doit-elle faire?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Continue, because the glove did not touch anything",
+          "fr": "Continuer, puisque le gant n'a rien touché"
+        },
+        "rationale": {
+          "en": "Incorrect. Sterile items below the waist are considered contaminated even without visible contact.",
+          "fr": "Incorrect. Les objets stériles sous la taille sont considérés comme contaminés, même sans contact visible."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wipe the glove with an alcohol swab and continue",
+          "fr": "Essuyer le gant avec un tampon d'alcool et continuer"
+        },
+        "rationale": {
+          "en": "Incorrect. Wiping does not restore sterility to a contaminated sterile glove.",
+          "fr": "Incorrect. Essuyer le gant ne lui redonne pas sa stérilité."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Consider the glove contaminated, remove it and put on a new sterile glove",
+          "fr": "Considérer le gant comme contaminé, le retirer et mettre un nouveau gant stérile"
+        },
+        "rationale": {
+          "en": "Correct. Anything held below the waist is no longer sterile, so the glove is replaced before continuing; having a spare pair ready prevents delays.",
+          "fr": "Bonne réponse. Tout ce qui est tenu sous la taille n'est plus stérile; le gant est donc remplacé avant de continuer, et avoir une paire de rechange à portée de main évite les retards."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Use the other hand for the rest of the procedure",
+          "fr": "Utiliser l'autre main pour le reste de l'intervention"
+        },
+        "rationale": {
+          "en": "Incorrect. A contaminated glove can still touch and contaminate the field or the other glove; it must be replaced.",
+          "fr": "Incorrect. Un gant contaminé peut encore toucher et contaminer le champ ou l'autre gant; il doit être remplacé."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Sterile items held below the waist or out of sight are considered contaminated. When sterility is in doubt, the item is treated as contaminated and replaced. Keeping a second pair of sterile gloves within reach allows a quick change.",
+      "fr": "Les objets stériles tenus sous la taille ou hors de vue sont considérés comme contaminés. En cas de doute sur la stérilité, l'objet est traité comme contaminé et remplacé. Garder une deuxième paire de gants stériles à portée de main permet de les changer rapidement."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing, 10.3 Sterile Technique",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/10-3-sterile-technique",
+        "section": "Sterile Gloves; Sterile Field",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-060",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which nursing task is appropriately performed using medical asepsis (clean technique) rather than surgical asepsis?",
+      "fr": "Quelle tâche infirmière s'effectue de façon appropriée selon l'asepsie médicale (technique propre) plutôt que l'asepsie chirurgicale?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Inserting an indwelling urinary catheter",
+          "fr": "Installer une sonde urinaire à demeure"
+        },
+        "rationale": {
+          "en": "Incorrect. Insertion of an indwelling urinary catheter enters a sterile body cavity and requires sterile technique.",
+          "fr": "Incorrect. L'installation d'une sonde urinaire à demeure pénètre dans une cavité stérile et exige une technique stérile."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Emptying a client's urinary drainage bag",
+          "fr": "Vider le sac de drainage urinaire d'un client"
+        },
+        "rationale": {
+          "en": "Correct. Emptying a drainage bag uses clean technique: hand hygiene, clean gloves and keeping the spout from touching the collection container.",
+          "fr": "Bonne réponse. Vider un sac de drainage se fait selon une technique propre : hygiène des mains, gants propres et robinet qui ne touche pas au contenant de collecte."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Assisting with insertion of a chest tube at the bedside",
+          "fr": "Aider à l'insertion d'un drain thoracique au chevet"
+        },
+        "rationale": {
+          "en": "Incorrect. Chest tube insertion is a sterile bedside procedure.",
+          "fr": "Incorrect. L'insertion d'un drain thoracique est une intervention stérile effectuée au chevet."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Setting up a sterile field for a central venous line insertion",
+          "fr": "Préparer un champ stérile pour l'insertion d'un cathéter veineux central"
+        },
+        "rationale": {
+          "en": "Incorrect. Central venous line insertion requires surgical asepsis.",
+          "fr": "Incorrect. L'insertion d'un cathéter veineux central exige l'asepsie chirurgicale."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Medical asepsis (clean technique) reduces the number and transfer of microorganisms and is used for routine care such as emptying drainage bags. Surgical asepsis (sterile technique) is used for procedures that enter sterile tissue or cavities, such as inserting urinary catheters, chest tubes and central lines.",
+      "fr": "L'asepsie médicale (technique propre) réduit le nombre et le transfert de microorganismes et s'utilise pour les soins courants comme vider un sac de drainage. L'asepsie chirurgicale (technique stérile) sert aux interventions qui pénètrent dans des tissus ou des cavités stériles, comme l'installation de sondes urinaires, de drains thoraciques et de cathéters centraux."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing, 10.3 Sterile Technique",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/10-3-sterile-technique",
+        "section": "When sterile technique is used",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-061",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which practices help prevent needlestick and sharps injuries? Select all that apply.",
+      "fr": "Quelles pratiques aident à prévenir les piqûres et les blessures causées par des objets pointus et tranchants? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Activate the safety feature of a safety-engineered needle immediately after use",
+          "fr": "Activer le dispositif de sécurité d'une aiguille sécurisée immédiatement après son utilisation"
+        },
+        "rationale": {
+          "en": "Correct. Safety-engineered devices reduce exposure risk and are required in Ontario health care settings.",
+          "fr": "Bonne réponse. Les dispositifs sécurisés réduisent le risque d'exposition et sont exigés dans les milieux de soins de l'Ontario."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Recap the used needle with two hands before disposal",
+          "fr": "Remettre le capuchon sur l'aiguille souillée à deux mains avant de la jeter"
+        },
+        "rationale": {
+          "en": "Incorrect. Recapping used needles is a major cause of needlestick injuries and must not be done.",
+          "fr": "Incorrect. Remettre le capuchon sur une aiguille souillée est une cause majeure de piqûres et ne doit pas être fait."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Place the sharp in a puncture-resistant container at the point of care right after use",
+          "fr": "Déposer l'objet pointu ou tranchant dans un contenant résistant aux perforations au point de service, juste après l'usage"
+        },
+        "rationale": {
+          "en": "Correct. Immediate disposal at the point of care avoids carrying exposed sharps.",
+          "fr": "Bonne réponse. L'élimination immédiate au point de service évite de transporter des objets pointus ou tranchants exposés."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Report needles found in bed linen or regular garbage",
+          "fr": "Signaler les aiguilles trouvées dans la literie ou les ordures ordinaires"
+        },
+        "rationale": {
+          "en": "Correct. Reporting improperly discarded sharps helps identify and correct unsafe practices.",
+          "fr": "Bonne réponse. Signaler les objets mal jetés aide à repérer et à corriger les pratiques dangereuses."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Bend or break the needle before discarding it",
+          "fr": "Plier ou casser l'aiguille avant de la jeter"
+        },
+        "rationale": {
+          "en": "Incorrect. Manipulating used needles increases the risk of injury.",
+          "fr": "Incorrect. Manipuler une aiguille souillée augmente le risque de blessure."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Replace sharps containers when they are about three-quarters full",
+          "fr": "Remplacer les contenants pour objets pointus et tranchants lorsqu'ils sont remplis aux trois quarts environ"
+        },
+        "rationale": {
+          "en": "Correct. Overfilled containers lead to injuries when sharps stick out or are pushed in.",
+          "fr": "Bonne réponse. Les contenants trop remplis causent des blessures lorsque des objets dépassent ou sont poussés à l'intérieur."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Sharps safety relies on safety-engineered devices, no recapping, immediate disposal in a puncture-resistant point-of-care container, replacing containers at about three-quarters full and reporting improperly discarded sharps. Ontario requires safety-engineered needles and point-of-care sharps containers.",
+      "fr": "La sécurité liée aux objets pointus et tranchants repose sur les dispositifs sécurisés, l'interdiction de remettre le capuchon, l'élimination immédiate dans un contenant résistant aux perforations au point de service, le remplacement des contenants aux trois quarts environ et le signalement des objets mal jetés. L'Ontario exige des aiguilles sécurisées et des contenants au point de service."
+    },
+    "references": [
+      {
+        "title": "Needlestick and Sharps Injuries",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/diseases/needlestick_injuries.html",
+        "section": "How can needlestick injuries be prevented?",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd ed. (revised June 2025)",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Section 2.A Handling of Sharps; Needle Safety Regulation (O. Reg. 474/07)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-062",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "In which situations must an RPN confirm a client's identity using two person-specific identifiers? Select all that apply.",
+      "fr": "Dans quelles situations l'IAA doit-elle confirmer l'identité d'un client au moyen de deux identificateurs propres à la personne? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Before administering medications",
+          "fr": "Avant d'administrer des médicaments"
+        },
+        "rationale": {
+          "en": "Correct. Two identifiers are used before every medication administration to prevent wrong-client errors.",
+          "fr": "Bonne réponse. On utilise deux identificateurs avant chaque administration de médicaments pour prévenir les erreurs de client."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Before collecting and labelling a blood or urine specimen",
+          "fr": "Avant de prélever et d'étiqueter un échantillon de sang ou d'urine"
+        },
+        "rationale": {
+          "en": "Correct. Specimen errors are prevented by confirming identity at collection and labelling.",
+          "fr": "Bonne réponse. On prévient les erreurs d'échantillons en confirmant l'identité au moment du prélèvement et de l'étiquetage."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Before performing a treatment or procedure",
+          "fr": "Avant d'effectuer un traitement ou une intervention"
+        },
+        "rationale": {
+          "en": "Correct. Identification ensures the right client receives the intended service or procedure.",
+          "fr": "Bonne réponse. L'identification garantit que le bon client reçoit le service ou l'intervention prévu."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Only on admission, since the armband confirms identity afterward",
+          "fr": "Seulement à l'admission, puisque le bracelet confirme ensuite l'identité"
+        },
+        "rationale": {
+          "en": "Incorrect. Identity is confirmed each time a service, medication or procedure is provided.",
+          "fr": "Incorrect. L'identité se confirme chaque fois qu'un service, un médicament ou une intervention est fourni."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Never, if the RPN has cared for the client for several days",
+          "fr": "Jamais, si l'IAA soigne le client depuis plusieurs jours"
+        },
+        "rationale": {
+          "en": "Incorrect. Familiarity does not replace identification; ISMP Canada advises checking even when the nurse knows the client.",
+          "fr": "Incorrect. La familiarité ne remplace pas l'identification; ISMP Canada recommande de vérifier même lorsque l'infirmière connaît le client."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Before giving blood or blood products",
+          "fr": "Avant d'administrer du sang ou des produits sanguins"
+        },
+        "rationale": {
+          "en": "Correct. Transfusion to the wrong client can be fatal, so identification with two identifiers is essential.",
+          "fr": "Bonne réponse. Une transfusion au mauvais client peut être mortelle; l'identification au moyen de deux identificateurs est donc essentielle."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "Client identification with at least two person-specific identifiers, done in partnership with the client, is required before medications, blood products, specimen collection and procedures. It prevents medication errors, specimen errors, allergic reactions, privacy breaches and wrong-person procedures.",
+      "fr": "L'identification du client au moyen d'au moins deux identificateurs propres à la personne, faite en partenariat avec le client, est requise avant l'administration de médicaments et de produits sanguins, le prélèvement d'échantillons et les interventions. Elle prévient les erreurs de médicaments et d'échantillons, les réactions allergiques, les atteintes à la vie privée et les interventions sur la mauvaise personne."
+    },
+    "references": [
+      {
+        "title": "Required Organizational Practice: Client Identification (Accreditation Canada ROP of the Week)",
+        "publisher": "Health PEI",
+        "url": "https://src.healthpei.ca/sites/src.healthpei.ca/files/Accreditation/ROP_What_is_client_identification.pdf",
+        "section": "What is client identification?",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Let People Know Who You Are - Patient Identification (SafeMedicationUse.ca newsletter, May 2010)",
+        "publisher": "ISMP Canada",
+        "url": "https://safemedicationuse.ca/newsletter/downloads/ISMPC_2010_05_Patient_Identification.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-063",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN is screening an older adult for fall risk at a community clinic. Which question is part of a brief fall risk screen?",
+      "fr": "Une IAA effectue un dépistage du risque de chute chez une personne âgée dans une clinique communautaire. Quelle question fait partie d'un bref dépistage du risque de chute?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Have you fallen in the past year?\"",
+          "fr": "« Êtes-vous tombé au cours de la dernière année? »"
+        },
+        "rationale": {
+          "en": "Correct. A fall in the past year is a key screening question, along with feeling unsteady and worrying about falling.",
+          "fr": "Bonne réponse. Une chute au cours de la dernière année est une question clé du dépistage, tout comme le sentiment d'instabilité et la peur de tomber."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"How many hours do you watch television each day?\"",
+          "fr": "« Combien d'heures par jour regardez-vous la télévision? »"
+        },
+        "rationale": {
+          "en": "Incorrect. Screen time is not one of the standard fall-screening questions.",
+          "fr": "Incorrect. Le temps d'écran ne fait pas partie des questions standards de dépistage des chutes."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Do you have a family doctor?\"",
+          "fr": "« Avez-vous un médecin de famille? »"
+        },
+        "rationale": {
+          "en": "Incorrect. Access to primary care matters for follow-up but does not screen for fall risk.",
+          "fr": "Incorrect. L'accès aux soins primaires est important pour le suivi, mais ne permet pas de dépister le risque de chute."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"What is your favourite type of exercise?\"",
+          "fr": "« Quel est votre type d'exercice préféré? »"
+        },
+        "rationale": {
+          "en": "Incorrect. Exercise preferences help plan interventions but do not identify fall risk.",
+          "fr": "Incorrect. Les préférences d'exercice aident à planifier les interventions, mais ne permettent pas de repérer le risque de chute."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Brief fall risk screening asks whether the person has fallen in the past year, feels unsteady when standing or walking, or worries about falling. A positive screen leads to a fuller assessment of risk factors such as balance, strength, vision, footwear and medications.",
+      "fr": "Le dépistage bref du risque de chute demande si la personne est tombée au cours de la dernière année, se sent instable en position debout ou à la marche, ou craint de tomber. Un dépistage positif mène à une évaluation plus complète des facteurs de risque comme l'équilibre, la force, la vision, les chaussures et les médicaments."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing, 9.1 Safety: Individual and Environmental",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "Environmental Safety: Risk for Falls - screening questions",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-064",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "While an RPN is walking with a client using a transfer belt, the client's knees suddenly buckle and the client begins to fall. What should the RPN do?",
+      "fr": "Pendant qu'une IAA aide un client à marcher avec une ceinture de transfert, les genoux du client fléchissent soudainement et il commence à tomber. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Hold the client upright using full strength until help arrives",
+          "fr": "Retenir le client debout de toutes ses forces jusqu'à l'arrivée de l'aide"
+        },
+        "rationale": {
+          "en": "Incorrect. Trying to hold a falling client upright often injures the worker's back and may not prevent the fall.",
+          "fr": "Incorrect. Essayer de retenir debout un client qui tombe blesse souvent le dos du travailleur et ne prévient pas nécessairement la chute."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Let go of the belt and step away to avoid being injured",
+          "fr": "Lâcher la ceinture et s'écarter pour éviter d'être blessée"
+        },
+        "rationale": {
+          "en": "Incorrect. Letting go leaves the client to fall uncontrolled, increasing the risk of head injury or fracture.",
+          "fr": "Incorrect. Lâcher la ceinture laisse le client tomber sans contrôle, ce qui augmente le risque de blessure à la tête ou de fracture."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Use the belt to guide the client gently to the floor while protecting the head",
+          "fr": "Utiliser la ceinture pour guider doucement le client jusqu'au sol en protégeant sa tête"
+        },
+        "rationale": {
+          "en": "Correct. If a person slips or falls during handling, the worker lowers them gently to the floor, keeping a wide stance, tightening the core and avoiding twisting.",
+          "fr": "Bonne réponse. Si une personne glisse ou tombe pendant une manutention, le travailleur la fait descendre doucement au sol, en gardant une base large, en contractant les abdominaux et en évitant les torsions."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Pull the client toward a nearby chair by the arms",
+          "fr": "Tirer le client par les bras vers une chaise à proximité"
+        },
+        "rationale": {
+          "en": "Incorrect. Pulling by the arms can dislocate the client's shoulders and strains the worker.",
+          "fr": "Incorrect. Tirer le client par les bras peut lui disloquer les épaules et sollicite le travailleur."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "A controlled descent is safer than trying to stop a fall. Using the transfer belt, the worker keeps the client close, bends the knees, keeps the back straight and lowers the client to the floor, protecting the head. The client is then assessed for injury before being moved, using equipment as needed.",
+      "fr": "Une descente contrôlée est plus sécuritaire que d'essayer d'arrêter une chute. À l'aide de la ceinture de transfert, le travailleur garde le client près de lui, plie les genoux, garde le dos droit et fait descendre le client au sol en protégeant sa tête. Le client est ensuite évalué pour déceler des blessures avant d'être déplacé, avec de l'équipement au besoin."
+    },
+    "references": [
+      {
+        "title": "Patient Handling for Healthcare Workers",
+        "publisher": "Occupational Health Clinics for Ontario Workers (OHCOW)",
+        "url": "https://ohcow.on.ca/edit/files/general_handouts/Healthcare%20Workers%20Patient%20Handling.pdf",
+        "section": "Some Other Things to Think About: if the person slips, lower them gently to the floor",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-065",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "An interprofessional team is discussing the use of a restraint for a client. Which statements reflect CNO guidance on restraints? Select all that apply.",
+      "fr": "Une équipe interprofessionnelle discute de l'utilisation d'une contention pour un client. Quels énoncés reflètent les lignes directrices de l'Ordre des infirmières et infirmiers de l'Ontario sur la contention? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Restraints are a last resort after prevention, de-escalation and alternatives have been tried",
+          "fr": "La contention est un dernier recours après l'essai de la prévention, de la désescalade et des solutions de rechange"
+        },
+        "rationale": {
+          "en": "Correct. Least restraint means exploring alternatives first.",
+          "fr": "Bonne réponse. La contention minimale consiste à explorer d'abord les solutions de rechange."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "In a non-emergency, consent from the client or substitute decision-maker is required",
+          "fr": "Hors situation d'urgence, le consentement du client ou du mandataire spécial est requis"
+        },
+        "rationale": {
+          "en": "Correct. Non-emergency restraint requires consent.",
+          "fr": "Bonne réponse. La contention hors urgence exige un consentement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A restraint may be used when staffing is short, to keep clients safe",
+          "fr": "Une contention peut être utilisée lorsque le personnel est insuffisant, pour assurer la sécurité des clients"
+        },
+        "rationale": {
+          "en": "Incorrect. Staffing levels or convenience never justify restraint.",
+          "fr": "Incorrect. Le manque de personnel ou la commodité ne justifient jamais une contention."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Restraint use is continually reassessed and reduced or stopped as soon as possible",
+          "fr": "L'utilisation de la contention est réévaluée de façon continue et réduite ou cessée dès que possible"
+        },
+        "rationale": {
+          "en": "Correct. Restraints are used for the shortest time possible with ongoing assessment.",
+          "fr": "Bonne réponse. La contention s'utilise pour la plus courte durée possible, avec une évaluation continue."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Documentation includes the assessment, application, monitoring and evaluation of the restraint",
+          "fr": "La documentation comprend l'évaluation, l'application, la surveillance et la réévaluation de la contention"
+        },
+        "rationale": {
+          "en": "Correct. Nurses document all aspects of restraint use.",
+          "fr": "Bonne réponse. Les infirmières documentent tous les aspects de l'utilisation d'une contention."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Once consent is given, the restraint can stay in place without further review",
+          "fr": "Une fois le consentement donné, la contention peut rester en place sans autre réévaluation"
+        },
+        "rationale": {
+          "en": "Incorrect. Consent does not remove the duty to monitor and reassess continually.",
+          "fr": "Incorrect. Le consentement n'élimine pas l'obligation de surveiller et de réévaluer de façon continue."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Restraints are a last resort and are used for the shortest time possible. Outside emergencies, consent from the client or SDM is required. The team monitors and reassesses continually, documents assessment, application, monitoring and evaluation, and debriefs with the client and family after emergency use.",
+      "fr": "La contention est un dernier recours et s'utilise pour la plus courte durée possible. Hors situation d'urgence, le consentement du client ou du mandataire spécial est requis. L'équipe surveille et réévalue de façon continue, documente l'évaluation, l'application, la surveillance et la réévaluation, et fait un compte rendu avec le client et la famille après une utilisation d'urgence."
+    },
+    "references": [
+      {
+        "title": "Understanding Restraints",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/en/learn-about-standards-guidelines/educational-tools/restraints/",
+        "section": "Least restraint; consent; monitoring; documentation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-066",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client can sit on the edge of the bed with minimal support, can bear some weight through the legs, follows instructions reliably and tolerates a harness under the arms. Which transfer method is most appropriate?",
+      "fr": "Une cliente peut s'asseoir au bord du lit avec un soutien minimal, peut porter une partie de son poids sur ses jambes, suit les consignes de façon fiable et tolère un harnais sous les bras. Quelle méthode de transfert est la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A total mechanical lift with a full-body sling",
+          "fr": "Un lève-personne mécanique complet avec une toile intégrale"
+        },
+        "rationale": {
+          "en": "Incorrect. A total lift is for clients who cannot bear weight; this client can bear some weight and should use that ability.",
+          "fr": "Incorrect. Le lève-personne complet est destiné aux clients qui ne peuvent porter de poids; cette cliente le peut en partie et devrait utiliser cette capacité."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "An independent transfer without staff present",
+          "fr": "Un transfert autonome, sans personnel présent"
+        },
+        "rationale": {
+          "en": "Incorrect. The client needs some support to bear weight, so an independent transfer is unsafe.",
+          "fr": "Incorrect. La cliente a besoin d'aide pour porter son poids; un transfert autonome n'est donc pas sécuritaire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A two-person manual lift under the arms",
+          "fr": "Un levage manuel à deux personnes sous les bras"
+        },
+        "rationale": {
+          "en": "Incorrect. Manual lifting under the arms risks injury to the client's shoulders and to staff.",
+          "fr": "Incorrect. Le levage manuel sous les bras risque de blesser les épaules de la cliente et le personnel."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A sit-stand mechanical lift",
+          "fr": "Un lève-personne mécanique de type verticalisateur"
+        },
+        "rationale": {
+          "en": "Correct. A sit-stand lift suits clients who can sit with minimal support, bear some weight, are cognitively reliable and tolerate a harness under the arms.",
+          "fr": "Bonne réponse. Le verticalisateur convient aux clients qui peuvent s'asseoir avec un soutien minimal, porter une partie de leur poids, sont fiables sur le plan cognitif et tolèrent un harnais sous les bras."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "The transfer method is matched to the client's assessed abilities: independent or supervised transfers for clients who can mobilize safely, a one-person transfer with a belt when little help is needed, a sit-stand lift for partial weight bearing with reliable cognition, and a total lift when the client cannot bear weight.",
+      "fr": "La méthode de transfert est adaptée aux capacités évaluées du client : transfert autonome ou supervisé pour les clients qui se mobilisent de façon sécuritaire, transfert par une personne avec ceinture lorsque peu d'aide est requise, verticalisateur pour une mise en charge partielle avec une cognition fiable, et lève-personne complet lorsque le client ne peut porter de poids."
+    },
+    "references": [
+      {
+        "title": "Patient Handling for Healthcare Workers",
+        "publisher": "Occupational Health Clinics for Ontario Workers (OHCOW)",
+        "url": "https://ohcow.on.ca/edit/files/general_handouts/Healthcare%20Workers%20Patient%20Handling.pdf",
+        "section": "Information about Transfers, Lifts and Repositioning: Sit-Stand Mechanical Lift",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-067",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "Ontario hospitals use standardized emergency colour codes. Which codes are correctly matched with their meaning? Select all that apply.",
+      "fr": "Les hôpitaux de l'Ontario utilisent des codes de couleur d'urgence normalisés. Quels codes sont correctement associés à leur signification? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Code Red: fire",
+          "fr": "Code rouge : incendie"
+        },
+        "rationale": {
+          "en": "Correct. Code Red signals a fire.",
+          "fr": "Bonne réponse. Le code rouge signale un incendie."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Code Blue: adult cardiac or respiratory arrest",
+          "fr": "Code bleu : arrêt cardiaque ou respiratoire chez l'adulte"
+        },
+        "rationale": {
+          "en": "Correct. Code Blue signals an adult cardiac or respiratory arrest.",
+          "fr": "Bonne réponse. Le code bleu signale un arrêt cardiaque ou respiratoire chez l'adulte."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Code White: violent or potentially violent person",
+          "fr": "Code blanc : personne violente ou potentiellement violente"
+        },
+        "rationale": {
+          "en": "Correct. Code White calls the response team for a violent or potentially violent person.",
+          "fr": "Bonne réponse. Le code blanc fait appel à l'équipe d'intervention pour une personne violente ou potentiellement violente."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Code Brown: missing person",
+          "fr": "Code brun : personne disparue"
+        },
+        "rationale": {
+          "en": "Incorrect. Code Brown is a hazardous chemical or biological spill; a missing person is Code Yellow.",
+          "fr": "Incorrect. Le code brun signale un déversement de matières chimiques ou biologiques dangereuses; une personne disparue correspond au code jaune."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Code Green: evacuation",
+          "fr": "Code vert : évacuation"
+        },
+        "rationale": {
+          "en": "Correct. Code Green signals an evacuation.",
+          "fr": "Bonne réponse. Le code vert signale une évacuation."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Code Yellow: bomb threat",
+          "fr": "Code jaune : alerte à la bombe"
+        },
+        "rationale": {
+          "en": "Incorrect. Code Yellow is a missing person; a bomb threat is Code Black.",
+          "fr": "Incorrect. Le code jaune signale une personne disparue; une alerte à la bombe correspond au code noir."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Standardized codes help staff respond quickly and consistently: Red (fire), Blue (adult cardiac or respiratory arrest), White (violent person), Green (evacuation), Brown (hazardous spill), Yellow (missing person), Black (bomb threat), Orange (mass casualty or external disaster). Staff learn their facility's emergency plan and codes.",
+      "fr": "Les codes normalisés aident le personnel à intervenir rapidement et de façon uniforme : rouge (incendie), bleu (arrêt cardiaque ou respiratoire chez l'adulte), blanc (personne violente), vert (évacuation), brun (déversement de matières dangereuses), jaune (personne disparue), noir (alerte à la bombe), orange (afflux massif de victimes ou sinistre externe). Le personnel doit connaître le plan d'urgence et les codes de son établissement."
+    },
+    "references": [
+      {
+        "title": "Emergency Codes",
+        "publisher": "Niagara Health (Ontario hospital using Ontario Hospital Association standardized colour codes)",
+        "url": "https://www.niagarahealth.on.ca/site/emergency-codes",
+        "section": "Urgent and clinical codes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Codes follow the Ontario Hospital Association standard but may vary by facility and province; confirm the reference is acceptable or replace with the OHA source."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-068",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RPN finds that a 4 L container of concentrated disinfectant has spilled on the floor of the soiled utility room. Which action is most appropriate?",
+      "fr": "Une IAA constate qu'un contenant de 4 L de désinfectant concentré s'est renversé sur le plancher de la salle utilitaire souillée. Quelle mesure est la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Mop it up right away with water so no one slips",
+          "fr": "L'éponger immédiatement à l'eau pour que personne ne glisse"
+        },
+        "rationale": {
+          "en": "Incorrect. Some products react with water or require specific PPE and clean-up methods; acting without the SDS can cause harm.",
+          "fr": "Incorrect. Certains produits réagissent avec l'eau ou exigent un EPI et des méthodes de nettoyage particuliers; agir sans consulter la FDS peut causer du tort."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep others away from the area and follow the SDS and facility spill procedure, calling the spill code if required",
+          "fr": "Tenir les autres à l'écart et suivre la FDS et la procédure de l'établissement en cas de déversement, en déclenchant le code approprié au besoin"
+        },
+        "rationale": {
+          "en": "Correct. Isolating the area protects others, and the SDS (accidental release measures) and facility procedure (for example, Code Brown) guide safe containment and clean-up.",
+          "fr": "Bonne réponse. Isoler la zone protège les autres, et la FDS (mesures en cas de déversement accidentel) ainsi que la procédure de l'établissement (p. ex., code brun) guident un confinement et un nettoyage sécuritaires."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Cover the spill with paper towels and leave it for housekeeping",
+          "fr": "Couvrir le déversement d'essuie-tout et le laisser au personnel d'entretien"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving an unsecured spill exposes others, and paper towels may not be a suitable absorbent.",
+          "fr": "Incorrect. Laisser un déversement non sécurisé expose les autres, et l'essuie-tout n'est pas nécessairement un absorbant approprié."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Open the container's label to find the product name, then pour the rest down the sink",
+          "fr": "Consulter l'étiquette pour connaître le nom du produit, puis verser le reste dans l'évier"
+        },
+        "rationale": {
+          "en": "Incorrect. Disposing of a hazardous product down the sink may be unsafe and is not a spill response.",
+          "fr": "Incorrect. Jeter un produit dangereux dans l'évier peut être dangereux et ne constitue pas une intervention en cas de déversement."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "For a hazardous product spill, protect people first by restricting access, then follow the SDS (section 6, accidental release measures; section 8, PPE) and the facility's spill procedure, activating the emergency code (Code Brown in many Ontario hospitals) when required.",
+      "fr": "En cas de déversement d'un produit dangereux, il faut d'abord protéger les personnes en restreignant l'accès, puis suivre la FDS (section 6, mesures en cas de déversement accidentel; section 8, EPI) et la procédure de l'établissement, en déclenchant le code d'urgence (code brun dans de nombreux hôpitaux de l'Ontario) au besoin."
+    },
+    "references": [
+      {
+        "title": "WHMIS - Safety Data Sheets (SDS)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/chemicals/whmis_ghs/sds.html",
+        "section": "Section 6: Accidental release measures; Section 8",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Emergency Codes",
+        "publisher": "Niagara Health (Ontario hospital using Ontario Hospital Association standardized colour codes)",
+        "url": "https://www.niagarahealth.on.ca/site/emergency-codes",
+        "section": "Code Brown: hazardous chemical or biological spill",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-069",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "A cleaning product in the utility room displays the WHMIS corrosion pictogram. What hazard does this pictogram indicate?",
+      "fr": "Un produit de nettoyage de la salle utilitaire porte le pictogramme de corrosion du SIMDUT. Quel danger ce pictogramme indique-t-il?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The product can cause skin corrosion or serious eye damage and may be corrosive to metals",
+          "fr": "Le produit peut causer une corrosion cutanée ou des lésions oculaires graves et peut être corrosif pour les métaux"
+        },
+        "rationale": {
+          "en": "Correct. The corrosion pictogram covers substances corrosive to metals, skin corrosion and serious eye damage.",
+          "fr": "Bonne réponse. Le pictogramme de corrosion vise les matières corrosives pour les métaux, la corrosion cutanée et les lésions oculaires graves."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The product is flammable and can ignite easily",
+          "fr": "Le produit est inflammable et peut s'enflammer facilement"
+        },
+        "rationale": {
+          "en": "Incorrect. Flammability is shown by the flame pictogram.",
+          "fr": "Incorrect. L'inflammabilité est indiquée par le pictogramme de la flamme."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The product is a biohazardous infectious material",
+          "fr": "Le produit est une matière infectieuse présentant un danger biologique"
+        },
+        "rationale": {
+          "en": "Incorrect. Biohazardous infectious materials have their own pictogram.",
+          "fr": "Incorrect. Les matières infectieuses présentant un danger biologique ont leur propre pictogramme."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The product is a gas stored under pressure",
+          "fr": "Le produit est un gaz stocké sous pression"
+        },
+        "rationale": {
+          "en": "Incorrect. Gases under pressure are shown by the gas cylinder pictogram.",
+          "fr": "Incorrect. Les gaz sous pression sont indiqués par le pictogramme de la bouteille à gaz."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "WHMIS pictograms communicate the type of hazard: flame (flammable), flame over circle (oxidizer), gas cylinder (gas under pressure), corrosion (corrosive to skin, eyes or metals), skull and crossbones (acute toxicity), exclamation mark (irritant, sensitizer, lower acute toxicity), health hazard (carcinogen, sensitizer, organ toxicity) and biohazardous infectious materials.",
+      "fr": "Les pictogrammes du SIMDUT indiquent le type de danger : flamme (inflammable), flamme au-dessus d'un cercle (comburant), bouteille à gaz (gaz sous pression), corrosion (corrosif pour la peau, les yeux ou les métaux), tête de mort sur deux tibias (toxicité aiguë), point d'exclamation (irritant, sensibilisant, toxicité aiguë moindre), danger pour la santé (cancérogène, sensibilisant, toxicité pour certains organes) et matières infectieuses présentant un danger biologique."
+    },
+    "references": [
+      {
+        "title": "WHMIS - Pictograms",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/chemicals/whmis_ghs/pictograms.html",
+        "section": "Corrosion pictogram",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-070",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client received a medication dose that caused harm. The team is preparing for the initial disclosure meeting with the client and the client's substitute decision-maker. Which actions are consistent with the Canadian Disclosure Guidelines? Select all that apply.",
+      "fr": "Un client a reçu une dose de médicament qui lui a causé un préjudice. L'équipe se prépare à la rencontre de divulgation initiale avec le client et son mandataire spécial. Quelles actions sont conformes aux Lignes directrices canadiennes sur la divulgation? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Hold the initial disclosure at the earliest practical opportunity, ideally within one to two days",
+          "fr": "Tenir la divulgation initiale le plus tôt possible, idéalement dans un délai d'un à deux jours"
+        },
+        "rationale": {
+          "en": "Correct. Initial disclosure should occur at the earliest practical opportunity, preferably within one to two days of discovering the event.",
+          "fr": "Bonne réponse. La divulgation initiale devrait avoir lieu le plus tôt possible, de préférence dans un délai d'un à deux jours après la découverte de l'événement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Include a sincere apology, such as saying \"I'm sorry\"",
+          "fr": "Présenter des excuses sincères, par exemple en disant « Je suis désolée »"
+        },
+        "rationale": {
+          "en": "Correct. An apology with the words I'm sorry is encouraged, and apology legislation in most provinces means it is not an admission of legal liability.",
+          "fr": "Bonne réponse. Des excuses comprenant les mots « je suis désolée » sont encouragées, et la législation sur les excuses dans la plupart des provinces fait en sorte qu'elles ne constituent pas un aveu de responsabilité juridique."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Share the facts known so far and commit to sharing more as they are learned",
+          "fr": "Communiquer les faits connus jusqu'à présent et s'engager à en communiquer davantage au fur et à mesure"
+        },
+        "rationale": {
+          "en": "Correct. Initial disclosure shares the known facts and a commitment to provide more information after analysis.",
+          "fr": "Bonne réponse. La divulgation initiale présente les faits connus et un engagement à fournir plus d'information après l'analyse."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wait until the full incident analysis is finished before telling the client anything",
+          "fr": "Attendre la fin de l'analyse complète de l'incident avant de dire quoi que ce soit au client"
+        },
+        "rationale": {
+          "en": "Incorrect. Delaying communication can create anxiety and a sense of abandonment; initial disclosure comes first, and post-analysis disclosure follows.",
+          "fr": "Incorrect. Retarder la communication peut créer de l'anxiété et un sentiment d'abandon; la divulgation initiale vient d'abord, et la divulgation post-analyse suit."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Speculate about which staff member was to blame",
+          "fr": "Émettre des hypothèses sur le membre du personnel responsable"
+        },
+        "rationale": {
+          "en": "Incorrect. Disclosure avoids speculation and blame; incidents usually result from several system factors.",
+          "fr": "Incorrect. La divulgation évite les hypothèses et les blâmes; les incidents découlent généralement de plusieurs facteurs systémiques."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Document the meeting's date, attendees, facts presented, questions and follow-up plan",
+          "fr": "Documenter la date de la rencontre, les participants, les faits présentés, les questions et le plan de suivi"
+        },
+        "rationale": {
+          "en": "Correct. Fact-based documentation of the disclosure meeting is recommended.",
+          "fr": "Bonne réponse. Une documentation factuelle de la rencontre de divulgation est recommandée."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "Harmful incidents are always disclosed to the client or SDM. Initial disclosure happens early, includes a sincere apology and the known facts, avoids speculation and blame, and is followed by post-analysis disclosure. Key elements of each meeting are documented.",
+      "fr": "Les incidents préjudiciables sont toujours divulgués au client ou à son mandataire spécial. La divulgation initiale a lieu rapidement, comprend des excuses sincères et les faits connus, évite les hypothèses et les blâmes, et est suivie d'une divulgation post-analyse. Les éléments clés de chaque rencontre sont documentés."
+    },
+    "references": [
+      {
+        "title": "Canadian Disclosure Guidelines: Being Open with Patients and Families",
+        "publisher": "Canadian Patient Safety Institute (now Healthcare Excellence Canada)",
+        "url": "https://www.healthcareexcellence.ca/media/v4zni14t/cpsi-canadian-disclosure-guidelines-final-ua.pdf",
+        "section": "Preparing for Initial Disclosure; A Word on Apology; Documentation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-071",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse manager explains why staff are encouraged to report near misses and no-harm incidents as well as harmful incidents. Which statement best explains the purpose of incident reporting?",
+      "fr": "Une gestionnaire explique pourquoi le personnel est encouragé à déclarer les incidents évités de justesse et les incidents sans préjudice, en plus des incidents préjudiciables. Quel énoncé explique le mieux le but de la déclaration des incidents?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "To identify which staff member should be disciplined",
+          "fr": "Déterminer quel membre du personnel devrait faire l'objet de mesures disciplinaires"
+        },
+        "rationale": {
+          "en": "Incorrect. A blame-focused approach discourages reporting; incident analysis focuses on systems.",
+          "fr": "Incorrect. Une approche centrée sur le blâme décourage la déclaration; l'analyse des incidents porte sur les systèmes."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "To meet a legal requirement that replaces documenting care in the client's record",
+          "fr": "Satisfaire à une exigence légale qui remplace la documentation des soins au dossier du client"
+        },
+        "rationale": {
+          "en": "Incorrect. Incident reports do not replace documentation of care and the client's condition in the health record.",
+          "fr": "Incorrect. Le rapport d'incident ne remplace pas la documentation des soins et de l'état du client au dossier de santé."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "To identify system factors so that similar incidents can be prevented",
+          "fr": "Cerner les facteurs systémiques afin de prévenir des incidents semblables"
+        },
+        "rationale": {
+          "en": "Correct. Most incidents result from a series of system failures, so reporting and analysis help organizations learn and make changes that improve safety.",
+          "fr": "Bonne réponse. La plupart des incidents découlent d'une série de défaillances du système; la déclaration et l'analyse aident donc les organisations à apprendre et à apporter des changements qui améliorent la sécurité."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "To determine the amount of compensation owed to the client",
+          "fr": "Déterminer le montant de l'indemnisation due au client"
+        },
+        "rationale": {
+          "en": "Incorrect. Reporting is for learning and prevention, not to calculate compensation.",
+          "fr": "Incorrect. La déclaration vise l'apprentissage et la prévention, et non le calcul d'une indemnisation."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Canadian patient safety work uses a systems approach: incidents usually arise from several cascading failures rather than one person's error. Reporting all patient safety incidents, including near misses, supports analysis, learning and system improvements in a fair, non-punitive culture.",
+      "fr": "Le travail canadien en sécurité des patients repose sur une approche systémique : les incidents découlent généralement de plusieurs défaillances en cascade plutôt que de l'erreur d'une seule personne. Déclarer tous les incidents liés à la sécurité des patients, y compris les incidents évités de justesse, soutient l'analyse, l'apprentissage et l'amélioration des systèmes dans une culture juste et non punitive."
+    },
+    "references": [
+      {
+        "title": "Canadian Disclosure Guidelines: Being Open with Patients and Families",
+        "publisher": "Canadian Patient Safety Institute (now Healthcare Excellence Canada)",
+        "url": "https://www.healthcareexcellence.ca/media/v4zni14t/cpsi-canadian-disclosure-guidelines-final-ua.pdf",
+        "section": "Avoiding the Use of Error; systems approach; organizational culture",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-072",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "During a home visit, an RPN notices that a grandparent who cares for a 2-year-old keeps a weekly pill organizer and a bottle of drain cleaner on a low coffee table. Which teaching is most appropriate?",
+      "fr": "Lors d'une visite à domicile, une IAA remarque qu'une grand-mère qui garde un enfant de 2 ans laisse un pilulier hebdomadaire et une bouteille de déboucheur sur une table basse. Quel enseignement est le plus approprié?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Move the items to the bathroom counter so they are out of the living room",
+          "fr": "Déplacer les articles sur le comptoir de la salle de bains pour qu'ils ne soient plus dans le salon"
+        },
+        "rationale": {
+          "en": "Incorrect. Toddlers can reach bathroom counters; the items must be stored out of reach and secured.",
+          "fr": "Incorrect. Les tout-petits peuvent atteindre les comptoirs de salle de bains; les articles doivent être rangés hors de portée et en lieu sûr."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Pour the drain cleaner into an empty water bottle so it is easier to use",
+          "fr": "Transvider le déboucheur dans une bouteille d'eau vide pour qu'il soit plus facile à utiliser"
+        },
+        "rationale": {
+          "en": "Incorrect. Storing chemicals in food or drink containers is a major cause of accidental poisoning.",
+          "fr": "Incorrect. Ranger des produits chimiques dans des contenants d'aliments ou de boissons est une cause majeure d'empoisonnement accidentel."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Watch the child closely while the items stay on the table",
+          "fr": "Surveiller l'enfant de près pendant que les articles restent sur la table"
+        },
+        "rationale": {
+          "en": "Incorrect. Supervision matters, but it is not enough on its own; toddlers can reach hazards in seconds.",
+          "fr": "Incorrect. La surveillance est importante, mais elle ne suffit pas à elle seule; un tout-petit peut atteindre un danger en quelques secondes."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Store medications and cleaning products out of reach, ideally locked, and keep the poison control number handy",
+          "fr": "Ranger les médicaments et les produits de nettoyage hors de portée, idéalement sous clé, et garder le numéro du centre antipoison à portée de main"
+        },
+        "rationale": {
+          "en": "Correct. Storing toxic products and medications out of reach (ideally locked) and keeping poison control information available are key poisoning prevention measures.",
+          "fr": "Bonne réponse. Ranger les produits toxiques et les médicaments hors de portée (idéalement sous clé) et garder le numéro du centre antipoison à portée de main sont des mesures clés de prévention des empoisonnements."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Poisoning prevention in homes with young children: store medications and household chemicals out of sight and reach, ideally locked, in their original labelled containers; supervise children; and keep the poison control centre number readily available. Education is the first step.",
+      "fr": "Prévention des empoisonnements dans les foyers avec de jeunes enfants : ranger les médicaments et les produits ménagers hors de vue et de portée, idéalement sous clé, dans leur contenant d'origine étiqueté; surveiller les enfants; garder le numéro du centre antipoison facilement accessible. L'éducation est la première étape."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing, 9.1 Safety: Individual and Environmental",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "Environmental Safety: Risk for Poisoning",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-073",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RPN in a mental health unit is about to speak with a client who is pacing, clenching their fists and raising their voice. Which actions promote staff and client safety? Select all that apply.",
+      "fr": "Une IAA d'une unité de santé mentale s'apprête à parler à un client qui fait les cent pas, serre les poings et hausse le ton. Quelles actions favorisent la sécurité du personnel et du client? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Position themselves so that a clear exit path is available",
+          "fr": "Se placer de façon à garder une voie de sortie dégagée"
+        },
+        "rationale": {
+          "en": "Correct. Staff should not be cornered; an unobstructed exit allows a quick retreat if needed.",
+          "fr": "Bonne réponse. Le personnel ne doit pas se retrouver coincé; une sortie dégagée permet de se retirer rapidement au besoin."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Let a coworker know where they are and that the client is escalating",
+          "fr": "Informer une collègue de l'endroit où elle se trouve et de l'agitation croissante du client"
+        },
+        "rationale": {
+          "en": "Correct. Working out of sight and earshot of others increases risk; colleagues should be aware and nearby.",
+          "fr": "Bonne réponse. Travailler hors de la vue et de la portée de voix des autres augmente le risque; les collègues doivent être au courant et à proximité."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Take the client into a closed office alone to calm them privately",
+          "fr": "Emmener le client seul dans un bureau fermé pour le calmer en privé"
+        },
+        "rationale": {
+          "en": "Incorrect. Isolation with an escalating person removes help and exits; it increases the risk of harm.",
+          "fr": "Incorrect. S'isoler avec une personne de plus en plus agitée élimine l'aide et les sorties; cela augmente le risque de préjudice."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Speak in a calm, low voice and keep a safe distance",
+          "fr": "Parler d'une voix calme et basse et garder une distance sécuritaire"
+        },
+        "rationale": {
+          "en": "Correct. Calm communication and respecting personal space are basic de-escalation measures.",
+          "fr": "Bonne réponse. Une communication calme et le respect de l'espace personnel sont des mesures de base de la désescalade."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Know how to use the personal alarm or call for the response team if needed",
+          "fr": "Savoir utiliser l'alarme personnelle ou appeler l'équipe d'intervention au besoin"
+        },
+        "rationale": {
+          "en": "Correct. Panic buttons, personal alarms and emergency codes are part of the workplace violence prevention plan.",
+          "fr": "Bonne réponse. Les boutons d'urgence, les alarmes personnelles et les codes d'urgence font partie du plan de prévention de la violence au travail."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Turn their back to the client to show trust",
+          "fr": "Tourner le dos au client pour lui montrer sa confiance"
+        },
+        "rationale": {
+          "en": "Incorrect. Turning away from an escalating person prevents the nurse from seeing warning signs and reacting.",
+          "fr": "Incorrect. Tourner le dos à une personne agitée empêche l'infirmière de voir les signes avant-coureurs et de réagir."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Workplace violence prevention combines environmental design (clear exits, alarms), safe work practices (not working isolated, informing colleagues), de-escalation skills (calm voice, safe distance) and an organizational response plan, followed by reporting of every incident.",
+      "fr": "La prévention de la violence au travail combine l'aménagement des lieux (sorties dégagées, alarmes), des pratiques de travail sécuritaires (ne pas travailler isolé, informer les collègues), des habiletés de désescalade (voix calme, distance sécuritaire) et un plan d'intervention organisationnel, suivis de la déclaration de chaque incident."
+    },
+    "references": [
+      {
+        "title": "Violence and Harassment in the Workplace",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/psychosocial/violence.html",
+        "section": "Preventive measures: workplace design, work practices",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing, 9.2 Safety: Violence",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-2-safety-violence",
+        "section": "Workplace Violence: prevention and security",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-074",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "A long-term care resident has confirmed Clostridioides difficile infection. Which measures should the RPN expect to be in place? Select all that apply.",
+      "fr": "Une résidente d'un foyer de soins de longue durée a une infection à Clostridioides difficile confirmée. Quelles mesures l'IAA doit-elle s'attendre à voir en place? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A commode chair and personal care items dedicated to the resident",
+          "fr": "Une chaise d'aisance et des articles de soins personnels réservés à la résidente"
+        },
+        "rationale": {
+          "en": "Correct. Dedicating the commode and personal care items prevents spores from being carried to other residents.",
+          "fr": "Bonne réponse. Réserver la chaise d'aisance et les articles de soins personnels empêche les spores d'être transportées vers d'autres résidents."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Cleaning and disinfecting the resident's bathroom twice daily with a sporicidal agent",
+          "fr": "Nettoyer et désinfecter la salle de bains de la résidente deux fois par jour avec un agent sporicide"
+        },
+        "rationale": {
+          "en": "Correct. Annex C recommends twice-daily bathroom cleaning with a sporicide during CDI.",
+          "fr": "Bonne réponse. L'annexe C recommande de nettoyer la salle de bains deux fois par jour avec un sporicide pendant l'ICD."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Sending a stool sample each week as a test of cure",
+          "fr": "Envoyer un échantillon de selles chaque semaine comme test de guérison"
+        },
+        "rationale": {
+          "en": "Incorrect. Test of cure is not indicated because toxin can persist for weeks after recovery.",
+          "fr": "Incorrect. Le test de guérison n'est pas indiqué, car la toxine peut persister des semaines après la guérison."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Gown and gloves for contact with the resident or the resident's environment",
+          "fr": "Une blouse et des gants pour tout contact avec la résidente ou son environnement"
+        },
+        "rationale": {
+          "en": "Correct. CDI is managed with contact precautions.",
+          "fr": "Bonne réponse. L'ICD se gère avec des précautions contre la transmission par contact."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Relying on alcohol-based hand rub as a sporicidal agent for the environment",
+          "fr": "Compter sur le désinfectant pour les mains à base d'alcool comme agent sporicide pour l'environnement"
+        },
+        "rationale": {
+          "en": "Incorrect. Alcohol is not sporicidal; environmental cleaning requires a sporicide.",
+          "fr": "Incorrect. L'alcool n'est pas sporicide; le nettoyage de l'environnement exige un sporicide."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Terminal cleaning of the room with a sporicide before precautions are discontinued or the resident is transferred",
+          "fr": "Un nettoyage terminal de la chambre avec un sporicide avant la levée des précautions ou le transfert de la résidente"
+        },
+        "rationale": {
+          "en": "Correct. Discharge, transfer and discontinuation cleaning with a sporicide removes spores from the environment.",
+          "fr": "Bonne réponse. Le nettoyage au départ, au transfert et à la levée des précautions avec un sporicide élimine les spores de l'environnement."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "C. difficile forms spores that survive on surfaces and resist many disinfectants, including alcohol. Control relies on contact precautions, dedicated toileting and equipment, meticulous hand hygiene, twice-daily sporicidal bathroom cleaning and sporicidal terminal cleaning. Testing is done only on unformed stool and never as a test of cure.",
+      "fr": "C. difficile forme des spores qui survivent sur les surfaces et résistent à de nombreux désinfectants, y compris l'alcool. Le contrôle repose sur les précautions contre la transmission par contact, des toilettes et de l'équipement réservés, une hygiène des mains rigoureuse, le nettoyage sporicide de la salle de bains deux fois par jour et un nettoyage terminal sporicide. Les tests se font seulement sur des selles non formées, jamais comme test de guérison."
+    },
+    "references": [
+      {
+        "title": "Annex C: Testing, Surveillance and Management of Clostridioides difficile in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/C/2013/cdiff-testing-surveillance-management.pdf",
+        "section": "Environmental cleaning; Box 1 Recommended Uses for Sporicides; Commodes and bedpans; Testing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-075",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "A respiratory outbreak has been declared on a unit of a long-term care home. The admissions coordinator asks the RPN whether a new resident can be admitted to that unit tomorrow. Which response is most appropriate?",
+      "fr": "Une éclosion d'infection respiratoire a été déclarée dans une unité d'un foyer de soins de longue durée. La coordonnatrice des admissions demande à l'IAA si une nouvelle résidente peut être admise dans cette unité demain. Quelle réponse est la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Yes, admissions continue as usual during an outbreak.\"",
+          "fr": "« Oui, les admissions se poursuivent normalement pendant une éclosion. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Admissions to an outbreak area are limited or paused to protect new residents.",
+          "fr": "Incorrect. Les admissions dans une zone en éclosion sont limitées ou suspendues afin de protéger les nouveaux résidents."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Yes, as long as the new resident is placed in a shared room with an ill resident.\"",
+          "fr": "« Oui, pourvu que la nouvelle résidente soit placée dans une chambre partagée avec une résidente malade. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Placing a new resident with an ill resident deliberately exposes them to infection.",
+          "fr": "Incorrect. Placer une nouvelle résidente avec une résidente malade l'expose délibérément à l'infection."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Admissions to the outbreak unit are usually limited or paused; any admission is decided with the outbreak team and public health.\"",
+          "fr": "« Les admissions dans l'unité en éclosion sont habituellement limitées ou suspendues; toute admission est décidée avec l'équipe de gestion de l'éclosion et la santé publique. »"
+        },
+        "rationale": {
+          "en": "Correct. New admissions to an outbreak area are limited or paused, and unavoidable admissions are made in consultation with public health, with informed consent and screening.",
+          "fr": "Bonne réponse. Les nouvelles admissions dans une zone en éclosion sont limitées ou suspendues, et les admissions inévitables se font en consultation avec la santé publique, avec un consentement éclairé et un dépistage."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"No, the home cannot admit anyone until next year's flu season ends.\"",
+          "fr": "« Non, le foyer ne peut admettre personne avant la fin de la prochaine saison de la grippe. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Restrictions are temporary and end when the outbreak is declared over.",
+          "fr": "Incorrect. Les restrictions sont temporaires et prennent fin lorsque l'éclosion est déclarée terminée."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "During an outbreak, new admissions and transfers to the outbreak area are limited or paused. If the risk of not admitting outweighs the risk of admission, the decision is made with the outbreak management team and public health, the person gives informed consent and is screened before and on arrival.",
+      "fr": "Pendant une éclosion, les nouvelles admissions et les transferts vers la zone touchée sont limités ou suspendus. Si le risque de ne pas admettre dépasse celui de l'admission, la décision est prise avec l'équipe de gestion de l'éclosion et la santé publique; la personne donne un consentement éclairé et fait l'objet d'un dépistage avant et à son arrivée."
+    },
+    "references": [
+      {
+        "title": "Outbreak Preparedness, Prevention and Management in Congregate Living Settings (checklist, 2nd revision March 2025)",
+        "publisher": "Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/O/2023/outbreak-preparedness-prevention-management-congregate-living.pdf",
+        "section": "Part B: 2.5 Admissions",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Source checklist is for congregate living settings (PHO notes a separate LTC checklist exists); confirm LTC-specific admission guidance is consistent."
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

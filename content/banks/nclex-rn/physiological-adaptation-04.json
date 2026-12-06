@@ -1,0 +1,2362 @@
+[
+  {
+    "id": "nclex-rn-physiological-adaptation-076",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "For each cause, indicate the type of acute kidney injury (AKI) it most likely produces."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Hemorrhage after major trauma"
+        },
+        "rationale": {
+          "en": "Prerenal. Blood loss reduces perfusion to otherwise healthy kidneys."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Treatment with an aminoglycoside antibiotic"
+        },
+        "rationale": {
+          "en": "Intrarenal. Aminoglycosides directly damage the renal tubules."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Benign prostatic hyperplasia blocking urine outflow"
+        },
+        "rationale": {
+          "en": "Postrenal. Obstruction below the kidneys causes back-pressure injury."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Several days of vomiting and diarrhea"
+        },
+        "rationale": {
+          "en": "Prerenal. Volume depletion lowers renal blood flow."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Iodinated contrast for a CT scan"
+        },
+        "rationale": {
+          "en": "Intrarenal. Contrast media are directly nephrotoxic."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Stones obstructing both ureters"
+        },
+        "rationale": {
+          "en": "Postrenal. Blocked urine flow from both kidneys causes postrenal injury."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Prerenal"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Intrarenal"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Postrenal"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c3"
+    },
+    "rationale": {
+      "en": "Prerenal AKI comes from reduced kidney perfusion and often reverses quickly with fluids. Intrarenal AKI is direct tissue damage (nephrotoxins, prolonged ischemia). Postrenal AKI is obstruction of urine outflow. Identifying the type guides treatment."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-6-renal-concerns",
+        "section": "35.6 Renal Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/26-3-factors-affecting-urinary-elimination",
+        "section": "26.3 Factors Affecting Urinary Elimination",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-077",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with end-stage kidney disease is scheduled for hemodialysis at 0900. At 0800 the medication record lists amlodipine 10 mg PO, sevelamer with breakfast and a multivitamin. The client's blood pressure is 112/68 mm Hg. What should the nurse do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give all the medications as scheduled with breakfast"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving the antihypertensive before dialysis increases the risk of hypotension during fluid removal."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Check with the prescriber or dialysis unit about holding the amlodipine until after dialysis"
+        },
+        "rationale": {
+          "en": "Correct. Antihypertensives are often held before dialysis because hypotension is one of the most common complications."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hold the sevelamer because the client is going to dialysis"
+        },
+        "rationale": {
+          "en": "Incorrect. Sevelamer is a phosphate binder that works on the phosphate in food, so it is given with the meal."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give the amlodipine and keep the client on bed rest during dialysis"
+        },
+        "rationale": {
+          "en": "Incorrect. Bed rest does not prevent the drop in blood pressure caused by combining an antihypertensive with fluid removal."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Hemodialysis can remove large volumes of fluid quickly, so hypotension is common. Nurses consider withholding antihypertensives before treatment, monitor for dysrhythmias, and give phosphate binders with meals to prevent hyperphosphatemia."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/20-7-renal-function-and-chronic-kidney-disease",
+        "section": "20.7 Renal Function and Chronic Kidney Disease",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-078",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "The parent of a 2-year-old who had a brief febrile seizure at home asks what to do if it happens again. Which instruction should the nurse include?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Lay your child on their side on a flat surface and don't hold them down.\""
+        },
+        "rationale": {
+          "en": "Correct. Side-lying protects the airway, and restraint can cause injury."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Put a spoon between their teeth so they don't bite their tongue.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Nothing should be put in the child's mouth; it can injure the child or block the airway."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Put your child in a lukewarm bath to stop the seizure.\""
+        },
+        "rationale": {
+          "en": "Incorrect. A bath during a seizure risks drowning and does not stop the seizure."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Give acetaminophen by mouth as soon as the shaking starts.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Nothing is given by mouth during a seizure because of the risk of choking and aspiration."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Febrile seizures affect 2–5% of children aged 6 months to 5 years. Teach parents to stay calm, place the child on their side on a flat surface, not restrain them, never put anything in the mouth, and seek emergency care for a long seizure or a baby under 6 months."
+    },
+    "references": [
+      {
+        "title": "Febrile seizures",
+        "publisher": "Canadian Paediatric Society (Caring for Kids)",
+        "url": "https://caringforkids.cps.ca/handouts/health-conditions-and-treatments/febrile_seizures",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-079",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is teaching a client who just had an arteriovenous (AV) fistula created in the left forearm for future hemodialysis. Which statements by the client show correct understanding? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"I'll feel for the buzzing over my fistula every day.\""
+        },
+        "rationale": {
+          "en": "Correct. A palpable thrill (and audible bruit) shows the fistula is patent."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"No one should take my blood pressure or draw blood from my left arm.\""
+        },
+        "rationale": {
+          "en": "Correct. Compression or needle punctures can damage the access or cause it to clot."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"I can start dialysis through this fistula tomorrow.\""
+        },
+        "rationale": {
+          "en": "Incorrect. A fistula takes several months to mature; a temporary catheter is often used until then."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"I'll avoid tight sleeves, watches and bracelets on my left arm.\""
+        },
+        "rationale": {
+          "en": "Correct. Constriction reduces flow and can lead to clotting."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "\"I'll sleep on my left side to keep the fistula warm.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Lying on the access arm compresses it and can cause it to clot."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "\"If I can't feel the buzzing, I'll call the dialysis unit right away.\""
+        },
+        "rationale": {
+          "en": "Correct. Loss of thrill may mean the fistula has clotted, which needs prompt treatment."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "An AV fistula is the client's lifeline for long-term hemodialysis and takes months to mature. Teaching focuses on checking the thrill daily, protecting the arm from blood pressure cuffs, needles and constriction, and reporting loss of thrill right away."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/20-7-renal-function-and-chronic-kidney-disease",
+        "section": "20.7 Renal Function and Chronic Kidney Disease",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Dialysis",
+        "publisher": "Kidney Foundation of Canada",
+        "url": "https://kidney.ca/en/kidney-health/treatment-options/dialysis",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: cited sources confirm fistula maturation time but do not detail thrill checks or arm restrictions; verify teaching points against a Canadian renal program fistula-care resource."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-080",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ten minutes after a unit of packed red blood cells is started, a 47-year-old client reports chills and low back pain. Temperature has risen from 36.8 °C to 38.5 °C, and blood pressure has fallen from 124/76 to 96/58 mm Hg. What is the nurse's first action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Slow the transfusion and give the prescribed acetaminophen"
+        },
+        "rationale": {
+          "en": "Incorrect. Slowing the infusion still gives more incompatible blood; this pattern suggests an acute hemolytic reaction."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Notify the blood bank and ask for a new unit"
+        },
+        "rationale": {
+          "en": "Incorrect. The blood bank is notified, but only after the transfusion is stopped and the client is stabilized."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Stop the transfusion and keep the IV open with normal saline through new tubing"
+        },
+        "rationale": {
+          "en": "Correct. Stopping the transfusion immediately limits exposure, and a new saline line keeps IV access without flushing more blood into the client."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give diphenhydramine and recheck vital signs in 15 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Antihistamines treat mild allergic reactions, not a hemolytic reaction with hypotension."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Most transfusion reactions occur in the first 15 minutes. For a suspected reaction: stop the transfusion, keep the vein open with normal saline through new tubing, stay with the client, notify the provider and blood bank, monitor vital signs, collect blood and urine samples, and return the bag and tubing."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-7-blood-products-and-transfusion-principles",
+        "section": "16.7 Blood Products and Transfusion Principles",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-081",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 51-year-old client is admitted with acute pancreatitis caused by gallstones. Highlight the findings in the nurse's note that suggest a serious complication and need immediate follow-up."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Day 2 note: "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Lipase elevated. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. An elevated lipase is expected and confirms the diagnosis; it does not by itself signal a complication."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "Epigastric pain radiating to the back. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. Pain radiating to the back is a typical feature of pancreatitis."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Bluish discoloration around the umbilicus. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. Cullen sign suggests hemorrhage into the peritoneum."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Bruising over both flanks. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. Grey Turner sign suggests retroperitoneal hemorrhage."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "BP 88/52 mm Hg, heart rate 126 beats/min. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. Hypotension and tachycardia indicate hypovolemia or shock."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Urine output 12 mL/h for the past 2 hours. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. Low urine output signals inadequate perfusion and possible kidney injury."
+        }
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "NPO with IV fluids infusing as ordered."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. This is part of the expected plan of care."
+        }
+      }
+    ],
+    "answer": [
+      "s4",
+      "s5",
+      "s6",
+      "s7"
+    ],
+    "rationale": {
+      "en": "Acute pancreatitis can cause massive fluid shifts and bleeding. Aggressive fluid resuscitation in the first 24 hours is a priority, with close monitoring of vital signs and intake and output. Cullen and Grey Turner signs, hypotension, tachycardia and falling urine output need urgent escalation."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-6-hepatic-and-biliary-disorders",
+        "section": "19.6 Hepatic and Biliary Disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-082",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client with alcohol-related cirrhosis is newly confused and drowsy. When the client holds the arms out with wrists extended, the hands flap. The serum ammonia is elevated. Which prescribed medication should the nurse expect to give?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Lactulose"
+        },
+        "rationale": {
+          "en": "Correct. Lactulose reduces ammonia absorption from the gut and is a mainstay of hepatic encephalopathy treatment."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Lorazepam"
+        },
+        "rationale": {
+          "en": "Incorrect. Sedatives can worsen encephalopathy and mask neurological changes."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Furosemide"
+        },
+        "rationale": {
+          "en": "Incorrect. Diuretics can worsen electrolyte imbalance and do not lower ammonia."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Spironolactone"
+        },
+        "rationale": {
+          "en": "Incorrect. Spironolactone treats ascites, not encephalopathy."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Hepatic encephalopathy results from ammonia and other toxins the failing liver cannot clear. Signs include confusion, asterixis (flapping tremor) and drowsiness. Treatment includes lactulose and antibiotics; keep the head of the bed raised to reduce aspiration risk."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-6-hepatic-and-biliary-disorders",
+        "section": "19.6 Hepatic and Biliary Disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-083",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "Complete the statement about nursing care for a client with cirrhosis."
+    },
+    "template": {
+      "en": "A client with cirrhosis has worsening ascites. The nurse monitors daily weight and [[b1]] and teaches a [[b2]] diet. The nurse notices oozing from old venipuncture sites, which reflects [[b3]] and should be reported."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "abdominal girth"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "bowel sounds"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "skin turgor"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Measuring abdominal girth at the same spot each day, along with weight, tracks fluid build-up in the peritoneal cavity."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "sodium-restricted"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "high-sodium"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "clear-fluid"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Restricting sodium limits fluid retention and ascites."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "impaired clotting with a prolonged prothrombin time"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a low serum ammonia level"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "normal healing of puncture sites"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "The damaged liver makes fewer clotting factors, so prothrombin time is prolonged; oozing may also signal disseminated intravascular coagulation."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Cirrhosis causes portal hypertension (ascites, varices) and loss of liver synthetic function (clotting factors). Nursing care includes daily weight and girth, sodium restriction, intake and output, and watching for bleeding and encephalopathy."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-6-hepatic-and-biliary-disorders",
+        "section": "19.6 Hepatic and Biliary Disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-084",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Complete the statement about a client with a postoperative paralytic ileus."
+    },
+    "template": {
+      "en": "On the second day after a bowel resection, a client has abdominal distension, vomiting and is not passing gas. For paralytic ileus, the nurse anticipates [[b1]] to relieve distension and vomiting. The diet is not advanced until the client [[b2]]. The nurse reports [[b3]] promptly, because it may signal tissue death or perforation."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a nasogastric tube connected to suction"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a soapsuds enema"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a high-fibre diet"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Nasogastric suction decompresses the stomach and bowel until peristalsis returns."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "passes flatus"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "asks for food"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "reports no pain"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Passing gas shows peristalsis has returned, so the diet can be advanced safely."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a rigid abdomen with rebound tenderness and fever"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "mild incisional pain controlled by analgesia"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "hypoactive bowel sounds on day 2"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Rigidity, rebound tenderness and fever suggest peritonitis from perforation or ischemic bowel and need urgent surgical review."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Paralytic ileus is common after abdominal surgery, anesthesia and opioids. Management is NPO, nasogastric decompression and IV fluids until flatus returns. Surgery may be needed if decompression fails or there are signs of ischemia or perforation."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-5-disorders-of-the-lower-gi-system",
+        "section": "19.5 Disorders of the Lower GI System",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-085",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 23-year-old client with suspected appendicitis has had right lower quadrant pain for 18 hours. The pain has now spread across the whole abdomen. Which findings suggest perforation with peritonitis? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Rigid, board-like abdomen"
+        },
+        "rationale": {
+          "en": "Correct. Rigidity reflects peritoneal inflammation from spilled bowel contents."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Rebound tenderness"
+        },
+        "rationale": {
+          "en": "Correct. Pain when pressure is released is a sign of peritoneal irritation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Temperature 39.0 °C and heart rate 124 beats/min"
+        },
+        "rationale": {
+          "en": "Correct. High fever and tachycardia suggest spreading infection and possible sepsis."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Positive Rovsing sign"
+        },
+        "rationale": {
+          "en": "Incorrect. Rovsing sign supports appendicitis but does not by itself indicate perforation."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Increasing abdominal distension"
+        },
+        "rationale": {
+          "en": "Correct. Distension is a sign of peritonitis and developing ileus."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Nausea and loss of appetite"
+        },
+        "rationale": {
+          "en": "Incorrect. Nausea and anorexia are common early features of appendicitis."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Perforation spills bacteria and bowel contents into the peritoneal cavity, which can lead to sepsis and septic shock. Guarding, rebound tenderness, a rigid abdomen, fever, tachycardia and distension require urgent surgical review, IV fluids and antibiotics."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-5-disorders-of-the-lower-gi-system",
+        "section": "19.5 Disorders of the Lower GI System",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-086",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 56-year-old client receiving chemotherapy for lymphoma has an absolute neutrophil count (ANC) of 0.3 × 10⁹/L. The temperature is 38.3 °C and heart rate is 104 beats/min. The client says they feel \"just a bit tired.\" What should the nurse do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Recheck the temperature in 1 hour before calling the provider"
+        },
+        "rationale": {
+          "en": "Incorrect. Delay can let infection progress to septic shock in a client who cannot mount a normal response."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Notify the provider, draw blood cultures and prepare to start IV antibiotics promptly"
+        },
+        "rationale": {
+          "en": "Correct. Neutropenic fever is an oncologic emergency; cultures are drawn before broad-spectrum antibiotics, which must not be delayed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give acetaminophen and encourage oral fluids"
+        },
+        "rationale": {
+          "en": "Incorrect. Treating the fever alone masks the main sign of infection and delays treatment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Place the client on airborne precautions"
+        },
+        "rationale": {
+          "en": "Incorrect. Airborne precautions do not treat the infection; the priority is cultures and antibiotics."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Neutropenic fever (ANC below 0.5 × 10⁹/L, or 500 cells/mm³, with a temperature of 38 °C or higher) is an emergency. Neutropenia blunts the usual signs of infection, so a slight fever or a subtle change in mentation may be the only clue. Obtain cultures, then start antibiotics without delay."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/31-3-care-of-the-patient-with-cancer",
+        "section": "31.3 Care of the Patient with Cancer",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-3-septic-shock",
+        "section": "23.3 Septic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-087",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which measures should the nurse include in the care plan for a client with severe neutropenia? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Private room"
+        },
+        "rationale": {
+          "en": "Correct. A private room (ideally positive pressure, if available) reduces exposure to pathogens."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Careful hand hygiene by everyone who enters the room"
+        },
+        "rationale": {
+          "en": "Correct. Hand hygiene is the most important way to prevent infection."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Masks for staff and visitors"
+        },
+        "rationale": {
+          "en": "Correct. Masks reduce the spread of respiratory organisms to the client."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Fresh-flower arrangements if the water is changed daily"
+        },
+        "rationale": {
+          "en": "Incorrect. Fresh flowers can carry Aspergillus and other organisms and are avoided."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Avoid uncooked meats"
+        },
+        "rationale": {
+          "en": "Correct. Raw or undercooked foods can carry foodborne pathogens."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Rectal temperatures to detect fever early"
+        },
+        "rationale": {
+          "en": "Incorrect. Rectal temperatures can damage the mucosa and introduce bacteria; use another route."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Neutropenic precautions reduce exposure to pathogens: private room, strict hand hygiene, masks, no fresh flowers, food safety, and avoiding invasive procedures that break the skin or mucosa. Monitor temperature routinely, and filgrastim may be ordered to stimulate neutrophil production."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-5-neutropenia",
+        "section": "16.5 Neutropenia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-088",
+    "exam": "nclex-rn",
+    "type": "bowtie",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 9-year-old with acute lymphoblastic leukemia started induction chemotherapy 36 hours ago. The child now has leg cramps and tingling fingers, and urine output has dropped to 0.3 mL/kg/h. Laboratory results: potassium 6.2 mmol/L, phosphate high, calcium low, uric acid high and creatinine rising. Complete the diagram: choose the condition the child is most likely experiencing, 2 actions to take, and 2 parameters to monitor."
+    },
+    "bowtie": {
+      "conditions": [
+        {
+          "id": "c1",
+          "text": {
+            "en": "Hypercalcemia of malignancy"
+          },
+          "rationale": {
+            "en": "Incorrect. The calcium is low, not high."
+          }
+        },
+        {
+          "id": "c2",
+          "text": {
+            "en": "Tumour lysis syndrome"
+          },
+          "rationale": {
+            "en": "Correct. Rapid breakdown of cancer cells after chemotherapy releases potassium, phosphate and uric acid; phosphate binds calcium, causing hypocalcemia, and the kidneys are injured."
+          }
+        },
+        {
+          "id": "c3",
+          "text": {
+            "en": "Superior vena cava syndrome"
+          },
+          "rationale": {
+            "en": "Incorrect. This causes facial and neck swelling and dyspnea, not this electrolyte pattern."
+          }
+        },
+        {
+          "id": "c4",
+          "text": {
+            "en": "Syndrome of inappropriate antidiuretic hormone"
+          },
+          "rationale": {
+            "en": "Incorrect. SIADH causes hyponatremia, not hyperkalemia and hyperphosphatemia."
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "a1",
+          "text": {
+            "en": "Give aggressive IV hydration as prescribed"
+          },
+          "rationale": {
+            "en": "Correct. Hydration flushes uric acid and phosphate through the kidneys and protects kidney function."
+          }
+        },
+        {
+          "id": "a2",
+          "text": {
+            "en": "Start continuous cardiac monitoring"
+          },
+          "rationale": {
+            "en": "Correct. Hyperkalemia and hypocalcemia can cause life-threatening dysrhythmias."
+          }
+        },
+        {
+          "id": "a3",
+          "text": {
+            "en": "Restrict fluids to ease the workload on the kidneys"
+          },
+          "rationale": {
+            "en": "Incorrect. Fluid restriction worsens crystal build-up and kidney injury."
+          }
+        },
+        {
+          "id": "a4",
+          "text": {
+            "en": "Give the scheduled oral potassium supplement"
+          },
+          "rationale": {
+            "en": "Incorrect. Potassium is already high; supplements must be held and the prescriber informed."
+          }
+        },
+        {
+          "id": "a5",
+          "text": {
+            "en": "Offer dairy snacks to raise the calcium level"
+          },
+          "rationale": {
+            "en": "Incorrect. Dairy is high in phosphate, which is already elevated; calcium is corrected only as ordered."
+          }
+        }
+      ],
+      "parameters": [
+        {
+          "id": "p1",
+          "text": {
+            "en": "Urine output"
+          },
+          "rationale": {
+            "en": "Correct. Output shows whether hydration is maintaining kidney function and clearing solutes."
+          }
+        },
+        {
+          "id": "p2",
+          "text": {
+            "en": "Serum electrolytes every 4 hours"
+          },
+          "rationale": {
+            "en": "Correct. Frequent potassium, phosphate, calcium, uric acid and creatinine checks guide treatment."
+          }
+        },
+        {
+          "id": "p3",
+          "text": {
+            "en": "Peak expiratory flow"
+          },
+          "rationale": {
+            "en": "Incorrect. This measures airway obstruction and is not relevant."
+          }
+        },
+        {
+          "id": "p4",
+          "text": {
+            "en": "Head circumference"
+          },
+          "rationale": {
+            "en": "Incorrect. This is not relevant for a 9-year-old with this problem."
+          }
+        },
+        {
+          "id": "p5",
+          "text": {
+            "en": "Serum lipase"
+          },
+          "rationale": {
+            "en": "Incorrect. Lipase is used to assess pancreatitis."
+          }
+        }
+      ]
+    },
+    "answer": {
+      "condition": "c2",
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    },
+    "rationale": {
+      "en": "Tumour lysis syndrome is most common in leukemia and lymphoma soon after treatment starts. It causes hyperkalemia, hyperphosphatemia, hypocalcemia and hyperuricemia, which can lead to kidney injury and dysrhythmias. Prevention and treatment centre on aggressive hydration, strict urine output, frequent labs and cardiac monitoring."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/31-3-care-of-the-patient-with-cancer",
+        "section": "31.3 Care of the Patient with Cancer",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-089",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "For each client finding, select the oncologic emergency it most likely indicates."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Facial and neck swelling with shortness of breath at rest in a client with lung cancer"
+        },
+        "rationale": {
+          "en": "Superior vena cava syndrome. Obstructed venous return causes swelling of the face and neck and dyspnea."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "New back pain, then trouble voiding and numbness in the legs"
+        },
+        "rationale": {
+          "en": "Spinal cord compression. Back pain comes first, then bladder, bowel and sensory changes; untreated, it leads to paralysis."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Confusion and muscle weakness in a client with multiple myeloma"
+        },
+        "rationale": {
+          "en": "Hypercalcemia. Multiple myeloma is commonly associated with high calcium, causing confusion and weakness."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "High potassium and phosphate 2 days after starting chemotherapy for leukemia"
+        },
+        "rationale": {
+          "en": "Tumour lysis syndrome. Rapid cell breakdown releases intracellular electrolytes."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "New cough with facial swelling in a client with a tumour in the mediastinum"
+        },
+        "rationale": {
+          "en": "Superior vena cava syndrome. A mediastinal mass can compress the superior vena cava, causing cough and swelling of the face and neck."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Superior vena cava syndrome"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Spinal cord compression"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Hypercalcemia"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Tumour lysis syndrome"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4",
+      "r5": "c1"
+    },
+    "rationale": {
+      "en": "Oncologic emergencies can develop over hours or months. Early recognition (swelling of the face and neck, new back pain, confusion, electrolyte changes after chemotherapy) and prompt reporting prevent death and permanent disability."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/31-3-care-of-the-patient-with-cancer",
+        "section": "31.3 Care of the Patient with Cancer",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-090",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse enters the room of a client with a sealed radioactive cervical implant and finds the radioactive source lying on the bed linen. What should the nurse do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Pick it up with gloved hands and reinsert it"
+        },
+        "rationale": {
+          "en": "Incorrect. The source is never touched with the hands, and nurses do not reinsert implants."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Leave the room and remove the linens at the end of the shift"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving the source exposed increases radiation exposure for the client and others."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Use long-handled tongs to put the source in the lead container in the room"
+        },
+        "rationale": {
+          "en": "Correct. Tongs increase distance from the source, and the lead container shields it until radiation safety staff arrive."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wrap the source in the linen and send it to the laundry"
+        },
+        "rationale": {
+          "en": "Incorrect. Linens and waste stay in the room until radiation safety clears them; sending them out spreads radiation."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "For sealed internal radiation (brachytherapy), apply time, distance and shielding. A lead container and long-handled tongs are kept in the room. A dislodged source is never touched by hand; it is placed in the container and radiation safety is notified."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/31-3-care-of-the-patient-with-cancer",
+        "section": "31.3 Care of the Patient with Cancer",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-091",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "For each nursing measure, indicate whether it applies to a client receiving external beam radiation or a client with a sealed internal radioactive implant (brachytherapy)."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Post a radiation precaution sign and keep the door closed"
+        },
+        "rationale": {
+          "en": "Sealed internal implant. The client emits radiation while the source is in place, so access is controlled."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Keep linens and trash in the room until radiation safety clears them"
+        },
+        "rationale": {
+          "en": "Sealed internal implant. Items may be contaminated if the source dislodges."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Use only skin products approved by the radiation oncologist on the treatment area"
+        },
+        "rationale": {
+          "en": "External beam radiation. The skin in the treatment field is fragile, and some products interfere with treatment."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Avoid tight clothing over the treatment area"
+        },
+        "rationale": {
+          "en": "External beam radiation. Constriction and friction damage irradiated skin."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Pregnant staff do not provide care"
+        },
+        "rationale": {
+          "en": "Sealed internal implant. This protects the fetus from radiation exposure."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Teach that treatments are usually given most weekdays for a set number of weeks"
+        },
+        "rationale": {
+          "en": "External beam radiation. A machine outside the body delivers the dose in repeated sessions."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "External beam radiation"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Sealed internal implant"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c2",
+      "r2": "c2",
+      "r3": "c1",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "External beam radiation comes from a machine outside the body; nursing care focuses on skin protection, fatigue and teaching. With a sealed internal source, the client emits radiation while it is in place, so the nurse applies time, distance and shielding, controls visitors and keeps items in the room."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/31-3-care-of-the-patient-with-cancer",
+        "section": "31.3 Care of the Patient with Cancer",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-092",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A 77-year-old client is admitted with influenza A. Symptoms started 24 hours ago. Which actions should the nurse take? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Start droplet and contact precautions"
+        },
+        "rationale": {
+          "en": "Correct. Influenza spreads by respiratory droplets and contaminated hands and surfaces."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the prescribed oseltamivir as soon as possible"
+        },
+        "rationale": {
+          "en": "Correct. Antivirals work best when started within 48 hours of symptom onset."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hold the antiviral until the bacterial cultures come back"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting for cultures loses the window when antivirals are most effective."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Assess breathing and oxygen saturation regularly"
+        },
+        "rationale": {
+          "en": "Correct. Older adults are at risk of respiratory complications such as pneumonia."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Place the client in a room with a client who has neutropenia"
+        },
+        "rationale": {
+          "en": "Incorrect. This exposes an immunocompromised client to influenza."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Have the client wear a mask when leaving the room for tests"
+        },
+        "rationale": {
+          "en": "Correct. Masking the client limits the spread of droplets."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Influenza care combines infection control (droplet precautions, masking, private room) with early antiviral therapy, ideally within 48 hours of symptom onset, and close respiratory monitoring, especially in older adults."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/22-2-viral-and-fungal-infections",
+        "section": "22.2 Viral and Fungal Infections",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: source specifies droplet precautions; confirm droplet and contact precautions against current PHAC/provincial IPAC guidance for acute respiratory infection."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-093",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "Complete the statement about initial fluid resuscitation for a client with a major burn."
+    },
+    "template": {
+      "en": "A 70 kg adult has partial- and full-thickness burns over 40% of total body surface area (TBSA). Using the Parkland formula (4 mL × kg × %TBSA), the 24-hour fluid requirement is [[b1]]. Half of this volume is given over the first 8 hours, counted from [[b2]]. The usual fluid is [[b3]], and the nurse adjusts the rate to keep urine output at least [[b4]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2 800 mL"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5 600 mL"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "11 200 mL"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "16 800 mL"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "4 mL × 70 kg × 40 = 11 200 mL over 24 hours."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "the time of the burn injury"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "arrival in the emergency department"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "insertion of the IV catheter"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Fluid loss starts at the time of injury, so the 8-hour period is counted from the burn, not from arrival or IV start."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "lactated Ringer's solution"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5% dextrose in water"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0.45% sodium chloride"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Lactated Ringer's, an isotonic crystalloid, is the standard fluid for burn resuscitation."
+        }
+      },
+      {
+        "id": "b4",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "15 mL/h"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "35 mL/h"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "100 mL/h"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "The goal is more than 0.5 mL/kg/h: 0.5 × 70 kg = 35 mL/h. Formulas are a starting point; the rate is titrated to urine output."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Burns of 20% TBSA or more need fluid resuscitation started as soon as possible to prevent burn shock. Only partial- and full-thickness burns count toward TBSA. The Parkland formula estimates lactated Ringer's volume, and urine output of more than 0.5 mL/kg/h in adults is the main guide to adequacy."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/8-4-burn-injuries-and-management",
+        "section": "8.4 Burn Injuries and Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: cited source names the Parkland formula and lactated Ringer's but does not state the 4 mL coefficient or the 8-hour timing; verify against a current Canadian burn-centre resuscitation protocol."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-094",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "Using the rule of nines, what is the estimated total body surface area (TBSA) burned for an adult with partial-thickness burns covering the entire left leg and the entire front of the chest and abdomen?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "18%"
+        },
+        "rationale": {
+          "en": "Incorrect. This counts only one of the two areas."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "27%"
+        },
+        "rationale": {
+          "en": "Incorrect. This adds 9% for the leg instead of 18%."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "45%"
+        },
+        "rationale": {
+          "en": "Incorrect. This overestimates the burned area."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "36%"
+        },
+        "rationale": {
+          "en": "Correct. Each leg is 18% and the anterior chest and abdomen together are 18%, for a total of 36%."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "In the adult rule of nines, the head and each arm are 9%; the front of the trunk, the back and each leg are 18%; and the perineum is 1%. Use the palm method for small or scattered burns, and count only partial- and full-thickness burns."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/8-4-burn-injuries-and-management",
+        "section": "8.4 Burn Injuries and Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-095",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 38-year-old firefighter is brought in after being trapped in a burning house. There are burns on the face and neck, singed nasal hair and soot in the mouth, and the voice is becoming hoarse. SpO2 is 96%. Which action is the priority?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Insert two large-bore IVs and start lactated Ringer's"
+        },
+        "rationale": {
+          "en": "Incorrect. Fluid resuscitation is essential, but airway threats come first."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Prepare for early intubation to protect the airway"
+        },
+        "rationale": {
+          "en": "Correct. Facial burns, soot and increasing hoarseness signal inhalation injury; airway swelling can close the airway quickly."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Cover the burns with clean, dry dressings"
+        },
+        "rationale": {
+          "en": "Incorrect. Wound care is important but does not address the airway threat."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give IV morphine for pain"
+        },
+        "rationale": {
+          "en": "Incorrect. Pain control matters, but it is not the first priority and may depress breathing."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "For burns, airway, breathing and circulation come first, followed by fluid resuscitation. Burns to the head, neck and chest are linked to inhalation injury; anticipate intubation. A normal SpO2 can be falsely reassuring when carbon monoxide is present."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/8-4-burn-injuries-and-management",
+        "section": "8.4 Burn Injuries and Management",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/14-2-burns",
+        "section": "14.2 Burns",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-096",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 27-year-old client has a fractured femur and tibia after a motorcycle crash. For each finding, indicate whether it suggests compartment syndrome or fat embolism."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Swollen, taut skin over the lower leg"
+        },
+        "rationale": {
+          "en": "Compartment syndrome. Rising pressure inside the muscle compartment makes the skin tight and shiny."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Sudden shortness of breath 48 hours after the injury"
+        },
+        "rationale": {
+          "en": "Fat embolism. Fat emboli most often appear 24–72 hours after a long-bone fracture and affect the lungs first."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Numbness and pins and needles in the foot"
+        },
+        "rationale": {
+          "en": "Compartment syndrome. Pressure on nerves in the compartment causes paresthesia."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "New confusion and restlessness on day 2 with a falling SpO2"
+        },
+        "rationale": {
+          "en": "Fat embolism. Neurological changes with hypoxemia are typical of fat embolism."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Weaker pedal pulse in the injured leg"
+        },
+        "rationale": {
+          "en": "Compartment syndrome. Reduced arterial flow is a sign of compartment syndrome, although pulses may stay present until late."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Chest pain with rapid breathing"
+        },
+        "rationale": {
+          "en": "Fat embolism. Chest pain and tachypnea reflect emboli in the lungs."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Compartment syndrome"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Fat embolism"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c1",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "After long-bone fractures, do frequent neurovascular checks (pain, pulse, pallor, paresthesia, paralysis) to detect compartment syndrome, and monitor breathing and mental status for fat embolism, which is most common 24–72 hours after the fracture. Both need immediate reporting."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/13-3-bone-fractures",
+        "section": "13.3 Bone Fractures",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-097",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Six hours after a cast is applied to a forearm fracture, a 16-year-old rates pain at 9/10 that is not relieved by the prescribed opioid. The fingers are swollen and numb, and the radial pulse is weaker than before. What should the nurse do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Raise the arm well above heart level and apply ice"
+        },
+        "rationale": {
+          "en": "Incorrect. In suspected compartment syndrome, raising the limb above the heart can further reduce arterial flow, and ice adds vasoconstriction."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give a second dose of opioid and reassess in 1 hour"
+        },
+        "rationale": {
+          "en": "Incorrect. Pain out of proportion to the injury is a warning sign; waiting risks permanent muscle and nerve damage."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Notify the provider immediately and prepare for the cast to be split or removed"
+        },
+        "rationale": {
+          "en": "Correct. These findings suggest compartment syndrome; releasing external pressure and urgent assessment (possibly fasciotomy) can save the limb."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage finger exercises to improve circulation"
+        },
+        "rationale": {
+          "en": "Incorrect. Exercise does not relieve compartment pressure and delays treatment."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Compartment syndrome is a surgical emergency: pressure in a closed muscle compartment cuts off blood flow. Severe pain not relieved by analgesics, swelling, paresthesia and weakening pulses must be reported at once. Treatment includes releasing casts or dressings and, if needed, fasciotomy."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/13-3-bone-fractures",
+        "section": "13.3 Bone Fractures",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-098",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 31-year-old client at 36 weeks' gestation with preeclampsia with severe features is receiving magnesium sulfate at 2 g/h. The nurse finds absent patellar reflexes, respirations of 10 breaths/min and a urine output of 20 mL/h for the past 2 hours. What should the nurse do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stop the magnesium sulfate infusion"
+        },
+        "rationale": {
+          "en": "Correct. Absent reflexes, respiratory depression and low urine output (which slows magnesium excretion) indicate toxicity; stopping the infusion is the first step."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Increase the infusion rate to prevent eclamptic seizures"
+        },
+        "rationale": {
+          "en": "Incorrect. Increasing the dose would worsen toxicity and could cause respiratory arrest."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give calcium gluconate without notifying the provider"
+        },
+        "rationale": {
+          "en": "Incorrect. Calcium gluconate is the antidote and is kept at the bedside, but it is given as ordered after the provider is notified."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Reassess the reflexes in 1 hour"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting allows magnesium to keep accumulating, risking respiratory and cardiac arrest."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Magnesium sulfate prevents eclamptic seizures but is excreted by the kidneys. Monitor deep tendon reflexes, respiratory rate, level of consciousness and urine output. For signs of toxicity, stop the infusion, notify the provider, draw a magnesium level and have calcium gluconate ready."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/12-2-conditions-limited-to-pregnancy",
+        "section": "12.2 Conditions Limited to Pregnancy",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-099",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Thirty minutes after a vaginal birth, a client who had preeclampsia has a soft, boggy fundus 2 cm above the umbilicus and heavy bright red lochia. BP is 150/96 mm Hg. Which actions should the nurse take? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Massage the fundus until it is firm"
+        },
+        "rationale": {
+          "en": "Correct. Fundal massage is almost always the first intervention for bleeding from uterine atony."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Help the client empty the bladder"
+        },
+        "rationale": {
+          "en": "Correct. A full bladder displaces the uterus and stops it from contracting well."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give oxytocin as prescribed"
+        },
+        "rationale": {
+          "en": "Correct. Oxytocin is the first-line uterotonic for postpartum hemorrhage."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Prepare methylergonovine IV as the next uterotonic"
+        },
+        "rationale": {
+          "en": "Incorrect. Methylergonovine is contraindicated with hypertension or preeclampsia and is not given IV."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Monitor BP, pulse and blood loss frequently"
+        },
+        "rationale": {
+          "en": "Correct. Frequent assessment detects hypovolemia and guides escalation."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Encourage the client to sleep and reassess in 4 hours"
+        },
+        "rationale": {
+          "en": "Incorrect. Active bleeding needs continuous assessment, not a 4-hour delay."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Uterine atony (tone) is the most common cause of early postpartum hemorrhage. Massage the fundus, empty the bladder, give oxytocin, monitor for hypovolemia, and check contraindications before second-line drugs: no methylergonovine with hypertension or preeclampsia, and no carboprost with asthma."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/21-2-postpartum-hemorrhage",
+        "section": "21.2 Postpartum Hemorrhage",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-100",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 4-year-old with newly diagnosed type 1 diabetes is admitted with diabetic ketoacidosis. Which prescription should the nurse clarify with the prescriber before acting?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Replace the fluid deficit evenly over 48 hours"
+        },
+        "rationale": {
+          "en": "Incorrect. Gradual replacement over 48 hours is recommended to reduce the risk of cerebral edema."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Start IV insulin at 0.05 units/kg/h 1 hour after IV fluids begin"
+        },
+        "rationale": {
+          "en": "Incorrect. This dose and timing follow pediatric recommendations."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Add dextrose to the IV fluid when glucose reaches 17.0 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. Adding dextrose at this level prevents hypoglycemia and a rapid fall in glucose."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give an IV insulin bolus of 0.1 units/kg before starting the infusion"
+        },
+        "rationale": {
+          "en": "Correct. An IV insulin bolus is not recommended in children with DKA and is a risk factor for cerebral edema."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Cerebral edema complicates 0.5–1% of pediatric DKA cases and has high mortality. Risk factors include age under 5, new-onset diabetes, severe acidosis, rapid hypotonic fluids, an IV insulin bolus and starting insulin in the first hour of fluids. Watch closely for neurological changes, and anticipate mannitol or hypertonic saline if they occur."
+    },
+    "references": [
+      {
+        "title": "Clinical Practice Guidelines, Chapter 34: Type 1 Diabetes in Children and Adolescents",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-34",
+        "section": "Diabetic ketoacidosis",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

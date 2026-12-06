@@ -1,0 +1,1748 @@
+[
+  {
+    "id": "nacc-psw-palliative-eol-001",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 1,
+    "stem": {
+      "en": "A family member asks the PSW when palliative care can begin. Which statement is accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "It focuses only on physical pain and not on the needs of the family"
+        },
+        "rationale": {
+          "en": "Incorrect. It addresses physical, emotional, social, spiritual and practical needs and supports caregivers and family."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "It can start only after all treatments aimed at cure have stopped"
+        },
+        "rationale": {
+          "en": "Incorrect. Palliative care does not require stopping curative treatment."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "It can start at diagnosis and be given along with treatments aimed at cure"
+        },
+        "rationale": {
+          "en": "Correct. Palliative care can begin at diagnosis, continue throughout the illness, and be provided alongside treatments meant to cure."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "It is offered only in a hospice during the last few days of life"
+        },
+        "rationale": {
+          "en": "Incorrect. It is provided at home, in hospitals, in long-term care and in hospices, and not only at the very end of life."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Palliative care is a holistic approach for people of any age living with a serious illness, and their families. It aims to improve quality of life and relieve symptoms, can begin at diagnosis, and can be provided alongside curative treatment in any setting. In Canada, hospice care and palliative care refer to the same kind of care."
+    },
+    "references": [
+      {
+        "title": "Palliative care",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/palliative-care.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "What is Hospice Palliative Care?",
+        "publisher": "Canadian Hospice Palliative Care Association",
+        "url": "https://www.chpca.ca/education/what-is-hospice-palliative-care/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-002",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Singh is receiving palliative care at home and says his back aches. The nurse gave his scheduled pain medication an hour ago. Which comfort measure can the PSW offer within the care plan?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give him an extra dose of his pain medication from the bottle"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving an extra dose is outside the PSW role and is not an ordered dose; report ongoing pain to the nurse."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Place a heating pad set on high under his back for the night"
+        },
+        "rationale": {
+          "en": "Incorrect. Heat must follow the care plan and is never left on high or overnight because of the risk of burns."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Reposition him with pillows for support and offer the quiet music he enjoys"
+        },
+        "rationale": {
+          "en": "Correct. Positioning and music are non-drug comfort measures within the PSW role; the client's preferences guide the choice."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage him to walk the hallway to loosen up his muscles"
+        },
+        "rationale": {
+          "en": "Incorrect. This may increase discomfort and fall risk and does not respect his current energy level."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "PSWs provide non-pharmacological comfort measures as directed by the plan of care, such as positioning, heat or cold as ordered, imagery, silence and music, and they ask clients about their preferences. Pain that is not relieved is reported to the nurse."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 13, Element F",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-003",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 3,
+    "stem": {
+      "en": "After the PSW repositions Ms. Abara and plays soft music, she continues to moan and grimace. What should the PSW do next?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell her family that this is expected and nothing more can be done"
+        },
+        "rationale": {
+          "en": "Incorrect. Unrelieved pain can usually be treated; the PSW does not make this judgement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Report promptly to the nurse that the comfort measures have not relieved her discomfort"
+        },
+        "rationale": {
+          "en": "Correct. When symptoms are not settling, the PSW communicates this to the team immediately so the nurse can assess and adjust care."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Repeat the same comfort measures again near the end of the shift"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting leaves her in distress; unrelieved symptoms need prompt reporting."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Record that she is comfortable because comfort measures were given"
+        },
+        "rationale": {
+          "en": "Incorrect. Documentation must reflect her actual response, not the task completed."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "PSWs seek and record the client's response to comfort measures and communicate concerns to the team immediately when symptoms are not settling. Accurate reporting allows the nurse to reassess and change the plan."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 13, Element G",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-004",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Dubois is unconscious in her last days of life and breathes through her mouth. Which mouth care is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Rinse her mouth with an alcohol-based mouthwash"
+        },
+        "rationale": {
+          "en": "Incorrect. Alcohol-based products dry the mouth; she also cannot safely rinse while unconscious."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Swab her mouth with lemon-glycerin swabs to freshen it"
+        },
+        "rationale": {
+          "en": "Incorrect. Lemon and glycerin products have been shown to cause dryness."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give her small sips of water to keep her mouth moist"
+        },
+        "rationale": {
+          "en": "Incorrect. A person who cannot swallow safely should not be given fluids, as even small amounts can cause choking."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Clean her mouth with water-moistened gauze and apply a water-based moisturizing gel"
+        },
+        "rationale": {
+          "en": "Correct. When brushing is not possible or the person is unconscious, gauze or a cloth moistened with water and a water-based moisturizer keep the mouth clean and comfortable."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Mouth care is provided three or four times a day, or more often, in advanced illness. Use an ultra-soft brush or moistened gauze, water-based gels and sprays for dry mouth and lips, and avoid lemon-glycerin, petroleum- and alcohol-based products. Never give fluids to a person who cannot swallow safely."
+    },
+    "references": [
+      {
+        "title": "Care of the Mouth",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Article/Providing+Care/Care+of+the+Mouth.aspx",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-005",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 1,
+    "stem": {
+      "en": "While giving mouth care, the PSW sees white, patchy areas on Mr. Tremblay's tongue and inner cheeks. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Report the white patches to the nurse, as they may be a yeast infection"
+        },
+        "rationale": {
+          "en": "Correct. White patchy areas are commonly associated with a yeast infection, and changes in the mouth should be reported to the health care team."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Scrub the patches off firmly with a toothbrush"
+        },
+        "rationale": {
+          "en": "Incorrect. Firm scrubbing can injure fragile tissue and does not treat the cause; use an ultra-soft brush gently."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Rinse his mouth well with an alcohol-based mouthwash"
+        },
+        "rationale": {
+          "en": "Incorrect. Alcohol-based mouthwash dries the mouth and does not treat a yeast infection."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ignore them, since mouth changes are expected near death"
+        },
+        "rationale": {
+          "en": "Incorrect. Mouth problems affect comfort and quality of life and can often be treated."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Check the mouth regularly during mouth care and report bleeding, open sores or white patches (a possible yeast infection). If treatment is ordered for a yeast infection, dentures also need to be treated."
+    },
+    "references": [
+      {
+        "title": "Care of the Mouth",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Article/Providing+Care/Care+of+the+Mouth.aspx",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-006",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Ahmed has advanced dementia and cannot describe pain. During repositioning he grimaces, groans and guards his right hip. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Avoid repositioning him for the rest of the shift"
+        },
+        "rationale": {
+          "en": "Incorrect. Skipping repositioning risks pressure injury and does not address the cause of the pain."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Assume he is not in pain because he has not said that he is"
+        },
+        "rationale": {
+          "en": "Incorrect. People with advanced dementia often cannot say they are in pain; behaviour may be their only way to show it."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give him acetaminophen from the supply in his bedside drawer"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving a medication on your own judgement is outside the PSW role."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Report these pain behaviours to the nurse and record them as the care plan directs"
+        },
+        "rationale": {
+          "en": "Correct. Facial grimacing, sounds and guarding are signs of pain in a person who cannot report it; the PSW observes, records and reports so the nurse can assess."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "PSWs observe, record and report clients' signs and expressions of pain, using standardized tools and communication methods such as flow sheets or SBAR. In people who cannot speak, behaviours such as grimacing, moaning, guarding and restlessness may be the main signs of pain."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 13, Element E",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pain",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Symptoms+_+Health+Concerns/Pain.aspx",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-007",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Laurent, who is receiving palliative care, rates her pain as 8 out of 10, yet she is smiling and chatting with visitors. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ask the visitors to leave because they are tiring her"
+        },
+        "rationale": {
+          "en": "Incorrect. Visitors may be a comfort; this does not address her reported pain."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Accept her rating and report it to the nurse"
+        },
+        "rationale": {
+          "en": "Correct. Pain is what the person says it is; for treatment to work, care providers need to believe what the person reports."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Record a lower score because she looks comfortable"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing her rating is inaccurate documentation and may lead to undertreated pain."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wait to see whether the pain is still there tomorrow"
+        },
+        "rationale": {
+          "en": "Incorrect. Delay leaves her in pain; severe pain should be reported promptly."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Everyone experiences pain differently, and people may smile or socialize despite severe pain. The person's own report is the best indicator. PSWs record and report pain ratings accurately so the team can treat pain."
+    },
+    "references": [
+      {
+        "title": "Pain",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Symptoms+_+Health+Concerns/Pain.aspx",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 13, Element E",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-008",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Clarke's physical pain is now well controlled, but she tells the PSW that she feels abandoned by God and asks, \"Why is this happening to me?\" What is the most appropriate PSW response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Listen with empathy and, with her permission, tell the nurse she may want spiritual care"
+        },
+        "rationale": {
+          "en": "Correct. Spiritual distress is part of the person's suffering; listening and connecting her with spiritual care through the team respects her needs."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell her not to think that way because God has not abandoned her"
+        },
+        "rationale": {
+          "en": "Incorrect. This imposes the PSW's beliefs and dismisses her feelings."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Change the subject to something more cheerful to distract her"
+        },
+        "rationale": {
+          "en": "Incorrect. Avoiding the topic leaves her alone with her distress."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Explain that her pain medication must be causing these thoughts"
+        },
+        "rationale": {
+          "en": "Incorrect. This is an unfounded conclusion and outside the PSW role."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Pain and suffering at the end of life have emotional, social and spiritual layers (the idea of total pain described by Dame Cicely Saunders). PSWs listen, offer empathy and open-ended questions, and refer spiritual concerns to the team."
+    },
+    "references": [
+      {
+        "title": "Pain",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Symptoms+_+Health+Concerns/Pain.aspx",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 13, Element C",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-009",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Lee is unconscious and close to death. His breathing has a rattling, gurgling sound, and his daughter is upset by it. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Lay him flat on his back so that his airway is straight"
+        },
+        "rationale": {
+          "en": "Incorrect. Lying flat allows secretions to pool further and can worsen the sound."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give him small sips of water to help clear his throat"
+        },
+        "rationale": {
+          "en": "Incorrect. He cannot swallow safely; fluids could cause choking or aspiration."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Turn him on his side with pillows, reassure his daughter, and inform the nurse"
+        },
+        "rationale": {
+          "en": "Correct. Side-lying can ease breathing. The sound comes from pooled secretions and usually does not distress him, which can be explained to his daughter; the nurse can consider other measures."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell his daughter he is choking and call 9-1-1 right away"
+        },
+        "rationale": {
+          "en": "Incorrect. This is an expected change near death, not choking; calling 9-1-1 is not consistent with his palliative plan."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Near death, secretions can pool in the throat and make a rattling sound. The person is usually unaware of it, but it can upset family. Repositioning on the side and raising the head with pillows may help; the health care team may use other measures such as medication."
+    },
+    "references": [
+      {
+        "title": "Signs that death is near",
+        "publisher": "Canadian Cancer Society",
+        "url": "https://cancer.ca/en/living-with-cancer/advanced-cancer/signs-that-death-is-near",
+        "section": "Breathing changes",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "What happens when someone is near death?",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Support/Support/Asked+and+Answered/When+Death+Is+Near/What+happens+when+someone+is+near+death_.aspx",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-010",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 1,
+    "stem": {
+      "en": "A dying client's hands and feet feel cool and look blotchy and bluish. Which comfort measure is appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Cover the client with a light blanket"
+        },
+        "rationale": {
+          "en": "Correct. Light covers keep the person comfortable; cool hands and feet are expected and usually not felt as cold by the person."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Soak the feet in a basin of hot water"
+        },
+        "rationale": {
+          "en": "Incorrect. Hot water can burn fragile skin with poor circulation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Apply an electric heating pad to the feet"
+        },
+        "rationale": {
+          "en": "Incorrect. Electric blankets and heating pads can cause burns and should not be used."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Massage the blotchy areas firmly"
+        },
+        "rationale": {
+          "en": "Incorrect. Reddened or fragile skin should not be rubbed firmly."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "As death nears, the skin may become pale, blotchy or bluish, and hands and feet may feel cool. Use light covers, not electric blankets or heating pads, and report skin changes to the nurse as part of observing signs of approaching death."
+    },
+    "references": [
+      {
+        "title": "Signs that death is near",
+        "publisher": "Canadian Cancer Society",
+        "url": "https://cancer.ca/en/living-with-cancer/advanced-cancer/signs-that-death-is-near",
+        "section": "Skin changes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-011",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ms. Morin is close to death and turns away from food. Her son asks the PSW to make her eat \"so she keeps her strength up.\" Which response is best?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell the son that she is starving and needs a feeding tube"
+        },
+        "rationale": {
+          "en": "Incorrect. This is inaccurate and alarming, and treatment decisions are outside the PSW role."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain gently that she needs less food now, offer mouth care, and tell the nurse"
+        },
+        "rationale": {
+          "en": "Correct. Near death, people need less food and do not feel hungry; forcing food can cause choking. Mouth care (and sips if she can swallow safely) keeps her comfortable, and the nurse can support the son."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep offering spoonfuls of food even though she turns her head away"
+        },
+        "rationale": {
+          "en": "Incorrect. Forcing food can cause choking or aspiration and does not respect her choice."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Leave a full meal tray at her bedside all day in case she wants it"
+        },
+        "rationale": {
+          "en": "Incorrect. This does not address the son's concern and is unsafe if she tries to eat alone."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Loss of appetite and thirst is expected as death approaches. Let the person decide what and when to eat or drink, never force food or fluids, offer comfort measures such as mouth care, and share family concerns with the nurse."
+    },
+    "references": [
+      {
+        "title": "Signs that death is near",
+        "publisher": "Canadian Cancer Society",
+        "url": "https://cancer.ca/en/living-with-cancer/advanced-cancer/signs-that-death-is-near",
+        "section": "Eating and drinking",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "What happens when someone is near death?",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Support/Support/Asked+and+Answered/When+Death+Is+Near/What+happens+when+someone+is+near+death_.aspx",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-012",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which statement about communicating with an unconscious person who is dying is accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Touch should be avoided because it may frighten the person"
+        },
+        "rationale": {
+          "en": "Incorrect. Light, gentle touch while speaking is encouraged as a way to connect."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Speaking is pointless because hearing is the first sense to be lost"
+        },
+        "rationale": {
+          "en": "Incorrect. Hearing may remain even when the person is unresponsive."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The person may still hear, so speak to them by name and explain care"
+        },
+        "rationale": {
+          "en": "Correct. People may still be able to hear even when they cannot respond, so staff and family should speak directly to them."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Staff can discuss upsetting topics freely at the bedside"
+        },
+        "rationale": {
+          "en": "Incorrect. Upsetting conversations should happen away from the bedside because the person may hear."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "People who are unconscious may still be able to hear. Speak to them by name, explain care before giving it, use gentle touch, and encourage family to keep talking to them. Hold difficult conversations away from the bedside."
+    },
+    "references": [
+      {
+        "title": "Signs that death is near",
+        "publisher": "Canadian Cancer Society",
+        "url": "https://cancer.ca/en/living-with-cancer/advanced-cancer/signs-that-death-is-near",
+        "section": "Withdrawal and drowsiness",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-013",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Gill has been mostly unresponsive for several days. Today he is alert, asks to see his grandchildren and eats a little. His wife says, \"He's getting better!\" What is the most appropriate PSW response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ask the family to leave so that he does not use up his energy"
+        },
+        "rationale": {
+          "en": "Incorrect. This takes away a valuable chance for the family to connect with him."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Agree that he is recovering and suggest they plan for his return home"
+        },
+        "rationale": {
+          "en": "Incorrect. Such improvements are usually temporary; giving false hope is not supportive."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell his wife plainly that he will most likely die within hours"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW does not predict the timing of death, and this is not a compassionate response."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Report the change to the nurse and support the family in using this time to connect"
+        },
+        "rationale": {
+          "en": "Correct. A brief, unexpected improvement can happen near death; it is reported, and the time can be used to share feelings with loved ones."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Some people near death have a short period of increased alertness. Families may hope for recovery, but the change is usually temporary. The PSW reports the change, avoids predicting outcomes, and supports the family to use the time for meaningful connection."
+    },
+    "references": [
+      {
+        "title": "Signs that death is near",
+        "publisher": "Canadian Cancer Society",
+        "url": "https://cancer.ca/en/living-with-cancer/advanced-cancer/signs-that-death-is-near",
+        "section": "Brief improvement",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 13, Element I",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-014",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 2,
+    "stem": {
+      "en": "A resident has died an expected death in long-term care, and the nurse has pronounced the death. While preparing the body according to policy, which action is appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Raise the head of the bed and bend the knees on a pillow"
+        },
+        "rationale": {
+          "en": "Incorrect. The bed is lowered flat and the legs kept straight so the body is positioned naturally."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wait until the body has stiffened before positioning it"
+        },
+        "rationale": {
+          "en": "Incorrect. Positioning is done before rigor mortis, which develops within about two to seven hours after death."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Remove the dentures and store them in a labelled denture cup"
+        },
+        "rationale": {
+          "en": "Incorrect. Dentures are best left in place, as they may be difficult to replace as the body stiffens."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Gently close the eyes, leave dentures in place, and lay the body flat with arms at the sides"
+        },
+        "rationale": {
+          "en": "Correct. Eyes and mouth are closed and the body positioned flat before stiffening sets in; dentures are left in because they are hard to replace once the body stiffens."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Care of the body after death is given with respect and modesty, following family wishes, cultural practices and employer policy. Close the eyes and mouth, keep dentures in place, position the body flat with legs straight and arms at the sides, use gloves, and place absorbent pads, since fluids may be released."
+    },
+    "references": [
+      {
+        "title": "Care of the Body After Death",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Final+Days/Care+of+the+body+after+death.aspx",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 13, Element I",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm leaving dentures in place matches typical Ontario LTC post-mortem care policy."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-015",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 2,
+    "stem": {
+      "en": "The family of a resident who has just died tells the PSW that their faith has specific rules about who may wash and prepare the body. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wash the body right away following the standard procedure"
+        },
+        "rationale": {
+          "en": "Incorrect. Proceeding against the family's beliefs is disrespectful and causes harm."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Respect their wishes, inform the nurse, and follow the family's direction within employer policy"
+        },
+        "rationale": {
+          "en": "Correct. Care of the body follows family direction and cultural practices, employer policy and the plan of care."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Explain that the home's rules do not allow religious rituals"
+        },
+        "rationale": {
+          "en": "Incorrect. PSWs support opportunities for religious and cultural rituals at the time of death."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the family to wait in the lounge until care is finished"
+        },
+        "rationale": {
+          "en": "Incorrect. This excludes the family from rituals that are important to them."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "The PSW provides care of the body after death according to family direction and cultural practices, employer policy or the plan of care, and supports families' religious, cultural and spiritual rituals throughout the illness and after death."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 13, Element I",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Care of the Body After Death",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Final+Days/Care+of+the+body+after+death.aspx",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-016",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 2,
+    "stem": {
+      "en": "After her husband's long illness ends in death, Mrs. Yoon tells the PSW she feels relieved and then feels guilty for feeling that way. Which response best reflects an understanding of grief?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Try to keep busy so that you don't have to think about it.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This discourages her from expressing her feelings."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Many people feel relief and guilt after a long illness. Both feelings are normal.\""
+        },
+        "rationale": {
+          "en": "Correct. Relief with accompanying guilt is common after an expected death; normalizing it is supportive."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"You should see a psychiatrist about these feelings right away.\""
+        },
+        "rationale": {
+          "en": "Incorrect. These are normal grief reactions, not signs of mental illness."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"You shouldn't feel relieved; it sounds as if you didn't love him.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This is judgemental and increases her guilt."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Grief is an individual, whole-person response to loss. Relief, guilt, sadness, anger and numbness are all common. PSWs listen, show empathy and accept the person's feelings, and they recognize when grief may need extra support."
+    },
+    "references": [
+      {
+        "title": "The Moments After a Death",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Final+Days/The+Moments+After+a+Death.aspx",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "MyGrief.ca",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.mygrief.ca/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-017",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which statement about grief is accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Grief is a natural, individual response to loss that can begin at diagnosis"
+        },
+        "rationale": {
+          "en": "Correct. Grief is an expected, adaptive response that is unique to each person and can occur from the time of diagnosis through death and bereavement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Grief begins only after the funeral or memorial service"
+        },
+        "rationale": {
+          "en": "Incorrect. Clients and families often grieve losses well before death (anticipatory grief)."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Grief that lasts longer than one month is always abnormal"
+        },
+        "rationale": {
+          "en": "Incorrect. Grief often lasts far longer than a month; extra help is needed when someone becomes stuck in grief."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Grief follows the same fixed stages in the same order for everyone"
+        },
+        "rationale": {
+          "en": "Incorrect. Each person grieves differently; there is no single correct order or timeline."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Grief is a natural, adaptive response to loss experienced uniquely by each person. It can begin at diagnosis and continue through death and bereavement. Historical trauma and other factors can increase the risk of complicated grief."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 13, Element B",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "MyGrief.ca",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.mygrief.ca/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-018",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Ramsay, who has advanced cancer, asks the PSW during care, \"Can you tell me how to get medical assistance in dying?\" What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell her that MAID is not legal for people with cancer"
+        },
+        "rationale": {
+          "en": "Incorrect. This is false; MAID is legal in Canada for people who meet the eligibility criteria."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain the eligibility criteria and the forms she must complete"
+        },
+        "rationale": {
+          "en": "Incorrect. Detailed MAID information and assessment come from physicians or nurse practitioners, not the PSW."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Listen respectfully and tell her you will let the nurse know so the right professional can talk with her"
+        },
+        "rationale": {
+          "en": "Correct. PSWs respond to MAID questions according to legislation and employer policy and respect the client's rights by connecting her to the appropriate health professional."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Change the subject because she should discuss this only with family"
+        },
+        "rationale": {
+          "en": "Incorrect. Avoiding her question disrespects her right to information and to discuss her goals of care."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Clients have the right to ask about medical assistance in dying (MAID). The PSW listens without judgement, does not give advice or opinions, and reports the request to the nurse according to employer policy so a qualified practitioner can respond."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 13, Element D",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical assistance in dying",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/health-services-benefits/medical-assistance-dying.html",
+        "section": "Where to get information",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-019",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 1,
+    "stem": {
+      "en": "In Canada, who may assess a person's eligibility for medical assistance in dying (MAID) and provide it?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Physicians and nurse practitioners"
+        },
+        "rationale": {
+          "en": "Correct. Only physicians, and nurse practitioners where permitted, may assess and provide MAID; two independent practitioners must assess each request."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A provincial judge after a court hearing"
+        },
+        "rationale": {
+          "en": "Incorrect. MAID is not authorized by a court; it is assessed by medical or nurse practitioners."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Any regulated health worker, including PSWs"
+        },
+        "rationale": {
+          "en": "Incorrect. PSWs may not assess or provide MAID; others who help practitioners must follow federal and provincial rules."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The substitute decision-maker with a nurse"
+        },
+        "rationale": {
+          "en": "Incorrect. The person must make the request and give consent themselves; an SDM cannot request MAID for them."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Under the Criminal Code, physicians and nurse practitioners assess eligibility for and provide MAID. Federal law does not require any health care worker to provide or help provide MAID. A person can withdraw a request at any time."
+    },
+    "references": [
+      {
+        "title": "Medical assistance in dying",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/health-services-benefits/medical-assistance-dying.html",
+        "section": "Who can provide MAID",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-020",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 2,
+    "stem": {
+      "en": "During care, Mr. Bianchi says he would not want to be kept alive on machines and asks who would make decisions for him if he could no longer speak for himself. What is the best PSW action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Listen, then let the nurse know he wants to discuss his wishes and advance care planning"
+        },
+        "rationale": {
+          "en": "Correct. The PSW supports clients who want to express their wishes and helps them discuss goals of care with the most appropriate health professional."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell him that his oldest child will decide everything for him"
+        },
+        "rationale": {
+          "en": "Incorrect. This is inaccurate; who acts as substitute decision-maker depends on his own choice and provincial law."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Write his wishes in the chart as his official advance directive"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW documents what he said, but cannot create an advance directive for him."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell him it is far too early to think about these questions"
+        },
+        "rationale": {
+          "en": "Incorrect. Advance care planning can be done at any time and should be encouraged."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Advance care planning means reflecting on one's values and wishes and sharing them with a chosen substitute decision-maker (SDM) and the health care team. PSWs support clients to express their wishes and connect them with the nurse or other appropriate professional."
+    },
+    "references": [
+      {
+        "title": "Palliative care: Preparing and deciding (options for decision-making at the end of life)",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/options-decision-making-end-life.html",
+        "section": "Advance care planning",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 13, Element D and H",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-021",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which statement about a substitute decision-maker (SDM) is accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The SDM can override decisions made by a capable person"
+        },
+        "rationale": {
+          "en": "Incorrect. A capable person makes their own decisions, even if the SDM disagrees."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The SDM is always the person's oldest adult child"
+        },
+        "rationale": {
+          "en": "Incorrect. A person can choose their SDM; otherwise provincial law sets who may act."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The SDM makes all decisions once the person moves into long-term care"
+        },
+        "rationale": {
+          "en": "Incorrect. Moving into long-term care does not remove a capable person's right to decide."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The SDM makes health decisions only when the person is not capable of making them"
+        },
+        "rationale": {
+          "en": "Correct. A substitute decision-maker decides on the person's behalf only if the person cannot make the decision themselves."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "A substitute decision-maker (in Ontario, often a power of attorney for personal care) makes decisions only when the person is incapable, and should follow the person's known wishes. Health care providers still ask a capable person for consent even if they have an advance care plan."
+    },
+    "references": [
+      {
+        "title": "Palliative care: Preparing and deciding (options for decision-making at the end of life)",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/options-decision-making-end-life.html",
+        "section": "Substitute decision makers",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 13, Element H",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-022",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW has cared for several dying clients this month. She feels emotionally numb, dreads coming to work and has trouble sleeping. What is the best step for her to take?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Pick up extra shifts so she stays busy and has no time to think"
+        },
+        "rationale": {
+          "en": "Incorrect. Overwork increases exhaustion and the risk of compassion fatigue."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ignore the feelings, since they show she is not suited to this work"
+        },
+        "rationale": {
+          "en": "Incorrect. These are common reactions to repeated loss, not a sign of failure; ignoring them can worsen them."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Recognize possible compassion fatigue and use her self-care plan and workplace supports"
+        },
+        "rationale": {
+          "en": "Correct. Numbness, dread and sleep problems can be signs of compassion fatigue; self-care strategies and support help prevent and manage it."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Share details about her clients with friends to relieve her stress"
+        },
+        "rationale": {
+          "en": "Incorrect. Sharing client information breaches privacy; support should come through appropriate channels."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Caring for dying clients and their families can lead to compassion fatigue. PSWs learn to recognize its emotional, cognitive and behavioural signs and to use a personal self-care plan and workplace supports to stay well."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 13, Element J",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-023",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Cardinal, a First Nations client receiving palliative care in hospital, asks the PSW whether an Elder can lead a smudging ceremony in his room. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Suggest that he wait until he is discharged to practise his traditions"
+        },
+        "rationale": {
+          "en": "Incorrect. He may not be discharged, and delaying denies him an important practice at the end of life."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain that smoke of any kind is never allowed in a care setting"
+        },
+        "rationale": {
+          "en": "Incorrect. Many facilities have protocols that allow smudging; a blanket refusal is not culturally safe."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask him to justify why the ceremony is needed before deciding"
+        },
+        "rationale": {
+          "en": "Incorrect. Requiring him to justify his culture is disrespectful; the PSW supports and refers the request."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Respect his request and tell the nurse so it can be arranged under the facility's protocols"
+        },
+        "rationale": {
+          "en": "Correct. Supporting cultural and spiritual practices is part of culturally safe palliative care; the nurse can arrange it according to the facility's protocols."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Culturally safe palliative care includes cultural humility and incorporating First Nations, Inuit and Métis community-specific protocols and practices. PSWs support clients' rituals and refer requests to the team so they can be arranged safely."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 13, Element K",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm that referring smudging requests to the nurse reflects typical Ontario hospital/LTC Indigenous ceremony protocols."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-palliative-eol-024",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "palliative-eol",
+    "difficulty": 3,
+    "stem": {
+      "en": "A dying resident becomes restless, pulls at her sheets and does not recognize her son, who is hurt by this. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell the son that his mother must be angry with him about something"
+        },
+        "rationale": {
+          "en": "Incorrect. Delirium is a sign of changing brain function, not a reflection of her true feelings."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep her safe, report the change, and explain that confusion can occur near death"
+        },
+        "rationale": {
+          "en": "Correct. Restlessness and confusion (delirium) are common near death; the nurse needs to know, and the son can be reassured that it does not reflect her feelings for him."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Turn on the television loudly to help her know where she is"
+        },
+        "rationale": {
+          "en": "Incorrect. Loud noise increases stimulation and can worsen restlessness."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Apply restraints so that she cannot pull at her bed sheets"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraints can increase agitation and are used only as ordered and as a last resort."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Delirium is common in the last days and hours of life and can cause restlessness, confusion and failure to recognize loved ones. The PSW keeps the person safe, provides a calm environment, reports changes, and supports family members, who may be distressed."
+    },
+    "references": [
+      {
+        "title": "Signs that death is near",
+        "publisher": "Canadian Cancer Society",
+        "url": "https://cancer.ca/en/living-with-cancer/advanced-cancer/signs-that-death-is-near",
+        "section": "Confusion and delirium",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "What happens when someone is near death?",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Support/Support/Asked+and+Answered/When+Death+Is+Near/What+happens+when+someone+is+near+death_.aspx",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

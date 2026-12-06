@@ -1,0 +1,896 @@
+[
+  {
+    "id": "nclex-rn-health-promotion-051",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "An 84-year-old resident in a long-term care home often tells staff stories about raising her family and her career as a teacher, and says she feels her life \"has meant something.\" According to Erikson, what does this behaviour most likely reflect?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Generativity vs. stagnation, as she focuses on guiding the next generation"
+        },
+        "rationale": {
+          "en": "Incorrect. Generativity vs. stagnation is the task of middle adulthood."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ego integrity vs. despair, as she reviews her life and finds meaning in it"
+        },
+        "rationale": {
+          "en": "Correct. In late adulthood, reflecting on life and accepting it as meaningful leads to ego integrity."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Intimacy vs. isolation, as she seeks close relationships with staff"
+        },
+        "rationale": {
+          "en": "Incorrect. Intimacy vs. isolation is the task of young adulthood."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Early cognitive decline that needs screening"
+        },
+        "rationale": {
+          "en": "Incorrect. Reminiscing is a healthy developmental behaviour, not a sign of cognitive impairment."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Erikson's final stage, ego integrity vs. despair, involves looking back on life. Nurses support it by encouraging reminiscence and life review, which can promote a sense of meaning and acceptance."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/38-2-specific-developmental-theories",
+        "section": "38.2 Specific Developmental Theories",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-052",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "The parent of a 2-week-old exclusively breastfed infant shares feeding plans with the nurse. Which statements indicate a need for further teaching? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"I'll feed her on a strict schedule of every 4 hours so she learns a routine.\""
+        },
+        "rationale": {
+          "en": "Needs teaching. Infants should be fed on cue; timed or restricted feeding should be avoided."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"When she roots or sucks on her hand, I'll offer the breast.\""
+        },
+        "rationale": {
+          "en": "Correct understanding. Rooting, restlessness and sucking on the hand are early hunger cues."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"At 3 months I'll start cow's milk in a bottle so my partner can help feed her.\""
+        },
+        "rationale": {
+          "en": "Needs teaching. Cow's milk is not appropriate for young infants; it can cause intestinal blood loss and iron deficiency."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"At about 6 months I'll start iron-rich foods like meat or iron-fortified cereal.\""
+        },
+        "rationale": {
+          "en": "Correct understanding. Iron-rich complementary foods are introduced at about 6 months, based on signs of readiness."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "\"I can keep breastfeeding after she starts solids, even past her second birthday.\""
+        },
+        "rationale": {
+          "en": "Correct understanding. Breastfeeding can continue for up to 2 years or longer alongside complementary foods."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "\"At 6 weeks I'll add infant cereal to her bottle so she sleeps longer.\""
+        },
+        "rationale": {
+          "en": "Needs teaching. Exclusive breastfeeding is recommended for the first 6 months; solids are not added to bottles or started early."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "Health Canada recommends exclusive breastfeeding for the first 6 months, feeding on cue, a vitamin D supplement of 400 IU daily, iron-rich complementary foods at about 6 months, and continued breastfeeding to 2 years and beyond. Cow's milk is not appropriate for young infants."
+    },
+    "references": [
+      {
+        "title": "Nutrition for Healthy Term Infants: Recommendations from Birth to Six Months",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/canada-food-guide/resources/nutrition-healthy-term-infants/nutrition-healthy-term-infants-recommendations-birth-six-months.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-053",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "A nurse is reviewing preventive care for four clients. According to the Canadian Task Force on Preventive Health Care, which client should be offered one-time screening for abdominal aortic aneurysm with ultrasound?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A 70-year-old man with no symptoms"
+        },
+        "rationale": {
+          "en": "Correct. One-time ultrasound screening is recommended for men aged 65 to 80."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A 72-year-old woman who smokes"
+        },
+        "rationale": {
+          "en": "Incorrect. The Task Force recommends against AAA screening in women, including those who smoke."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "An 84-year-old man with hypertension"
+        },
+        "rationale": {
+          "en": "Incorrect. The Task Force recommends against screening men over 80."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A 58-year-old man who has smoked for 30 years"
+        },
+        "rationale": {
+          "en": "Incorrect. The recommendation starts at age 65; there is no separate recommendation for younger smokers."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "The CTFPHC recommends one-time ultrasound screening for AAA in men aged 65 to 80, and recommends against screening men over 80 and all women. Smoking increases AAA risk, but the Task Force found no evidence to support a separate screening recommendation for smokers."
+    },
+    "references": [
+      {
+        "title": "Abdominal Aortic Aneurysm (2017)",
+        "publisher": "Canadian Task Force on Preventive Health Care",
+        "url": "https://canadiantaskforce.ca/guidelines/published-guidelines/abdominal-aortic-aneurysm/",
+        "section": "Recommendations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: The CTFPHC ended its mandate on 31 March 2026 and its pages are archived; confirm this recommendation is still current (successor: National Advisory Committee on Preventive Health Services) and consistent with provincial screening programs."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-054",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is teaching parents about typical developmental milestones. For each skill, select the age at which most children are expected to show it, according to the Canadian Paediatric Society."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Smiles, watches faces closely and follows moving objects"
+        },
+        "rationale": {
+          "en": "3 months. Social smiling and visual tracking are typical by 3 months."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Uses a pincer grasp and says \"mama\" or \"dada\" plus one other word"
+        },
+        "rationale": {
+          "en": "12 to 14 months. Pincer grasp and first meaningful words are typical at this age."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Puts two words together and plays alongside other children"
+        },
+        "rationale": {
+          "en": "24 months. Two-word phrases and parallel play are typical at 2 years."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Hops and balances on one foot and draws a person with 2 to 4 body parts"
+        },
+        "rationale": {
+          "en": "4 years. These gross- and fine-motor skills are typical at 4 years."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Pulls up to stand and cruises along furniture"
+        },
+        "rationale": {
+          "en": "12 to 14 months. Pulling to stand and cruising come before independent walking."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "3 months"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "12 to 14 months"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "24 months"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "4 years"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4",
+      "r5": "c2"
+    },
+    "rationale": {
+      "en": "Knowing typical milestones helps nurses and parents notice delays early. Children develop at their own pace, but being behind in more than one area, losing skills or any parental concern calls for further assessment. Use corrected age for children born preterm."
+    },
+    "references": [
+      {
+        "title": "Your child's development: What to expect (Caring for Kids)",
+        "publisher": "Canadian Paediatric Society",
+        "url": "https://caringforkids.cps.ca/handouts/behavior-and-development/your_childs_development",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-055",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is giving anticipatory guidance to the parents of a 20-month-old who has just learned to climb. Which recommendations are appropriate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Lock medications, cleaning products and cannabis edibles away, out of sight and reach."
+        },
+        "rationale": {
+          "en": "Correct. Poisoning is a leading cause of injury in toddlers, who explore everything."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stay within arm's reach whenever your child is in or near water, including the bathtub."
+        },
+        "rationale": {
+          "en": "Correct. Drowning is a leading cause of toddler injury death, and toddlers need constant supervision near water."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Install safety gates at the top and bottom of stairs."
+        },
+        "rationale": {
+          "en": "Correct. Falls are a leading cause of injury, and climbing toddlers need barriers on stairs."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Let your child bathe alone for a minute if the water is shallow."
+        },
+        "rationale": {
+          "en": "Incorrect. Toddlers can drown in a few centimetres of water in seconds; never leave them alone in the bath."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Turn the car seat to face forward now that your child can climb."
+        },
+        "rationale": {
+          "en": "Incorrect. The child should stay rear-facing until reaching the seat's rear-facing weight or height limit."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Toddlers' new mobility and curiosity raise the risk of suffocation, drowning, poisoning, burns and falls. Anticipatory guidance stresses constant supervision, locked storage of hazards, stair gates, water safety and correct car seat use."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/39-3-health-risks-for-each-stage",
+        "section": "39.3 Health Risks for Each Stage",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Choosing a child car seat or booster seat",
+        "publisher": "Transport Canada",
+        "url": "https://tc.canada.ca/en/road-transportation/child-car-seat-safety/choosing-child-car-seat-booster-seat",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-056",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "Complete the statement about pertussis immunization in pregnancy."
+    },
+    "template": {
+      "en": "The Canadian Immunization Guide recommends one dose of Tdap vaccine in [[b1]], ideally between [[b2]] weeks of gestation, so that the newborn is protected against [[b3]] in the first months of life."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "the first pregnancy only"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "every pregnancy"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "pregnancies at least 5 years apart"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Tdap is recommended in every pregnancy, regardless of the time since the last dose of a tetanus or diphtheria vaccine."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "12 and 16"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "36 and 40"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "27 and 32"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "The ideal timing is 27 to 32 weeks, so maternal antibodies peak and pass to the fetus before birth."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "pertussis (whooping cough)"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "measles"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "rotavirus"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Young infants are at highest risk of severe pertussis and are too young to be fully immunized themselves."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Tdap in every pregnancy, ideally at 27 to 32 weeks, protects newborns against pertussis until they can be immunized (DTaP-IPV-Hib starts at 2 months). Non-live vaccines such as influenza are also recommended in pregnancy."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide, Part 3: Immunization in pregnancy and breastfeeding",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-3-vaccination-specific-populations/page-4-immunization-pregnancy-breastfeeding.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Canadian Immunization Guide, Part 1: Recommended immunization schedules",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-1-key-immunization-information/page-13-recommended-immunization-schedules.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-057",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client attends her first prenatal visit at 10 weeks' gestation. Which laboratory tests should the nurse anticipate at this visit? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Blood group, Rh type and antibody screen"
+        },
+        "rationale": {
+          "en": "Correct. These identify the risk of Rh isoimmunization and guide RhIg use."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Rubella immunity"
+        },
+        "rationale": {
+          "en": "Correct. Rubella status is checked so non-immune clients can be vaccinated after birth."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hepatitis B, HIV and syphilis screening"
+        },
+        "rationale": {
+          "en": "Correct. Screening for these infections allows treatment and prevention of transmission to the newborn."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Complete blood count"
+        },
+        "rationale": {
+          "en": "Correct. A CBC screens for anemia, infection and platelet problems."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A glucose challenge test for every client"
+        },
+        "rationale": {
+          "en": "Incorrect. Routine screening for gestational diabetes is done later in pregnancy; earlier testing is only for clients at increased risk."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Group B streptococcus vaginal-rectal swab"
+        },
+        "rationale": {
+          "en": "Incorrect. GBS screening is done late in pregnancy, at about 36 weeks."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "First prenatal visit testing includes blood group, Rh and antibody screen, CBC, rubella immunity, hepatitis B and C, HIV, syphilis, gonorrhea and chlamydia, and urinalysis and culture. Gestational diabetes screening and GBS swabs come later in pregnancy."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/11-1-first-prenatal-visit",
+        "section": "11.1 First Prenatal Visit",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/11-4-care-in-the-third-trimester-of-pregnancy",
+        "section": "11.4 Care in the Third Trimester of Pregnancy",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-058",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "A healthy 67-year-old client with no chronic conditions received a Tdap booster 4 years ago and has no record of pneumococcal or shingles vaccines. Which vaccines should the nurse discuss at this visit? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Influenza vaccine every year"
+        },
+        "rationale": {
+          "en": "Correct. Annual influenza vaccine is recommended for all adults, with a focus on those 65 and older."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "One dose of pneumococcal conjugate vaccine (Pneu-C-20)"
+        },
+        "rationale": {
+          "en": "Correct. Pneu-C-20 is routinely recommended as one dose for adults 65 and older."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Recombinant zoster vaccine, 2 doses given 2 to 6 months apart"
+        },
+        "rationale": {
+          "en": "Correct. RZV is recommended for adults 50 and older."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A Td booster today"
+        },
+        "rationale": {
+          "en": "Incorrect. Td boosters are given every 10 years; the client received Tdap 4 years ago."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "HPV vaccine, 3 doses"
+        },
+        "rationale": {
+          "en": "Incorrect. HPV vaccine is recommended for ages 9 to 26; a 3-dose schedule is for people who are immunocompromised."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Routine adult immunizations in Canada include annual influenza vaccine, a Td booster every 10 years (with one adult Tdap dose), recombinant zoster vaccine (2 doses) from age 50, and one dose of Pneu-C-20 from age 65."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide, Part 1: Recommended immunization schedules",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-1-key-immunization-information/page-13-recommended-immunization-schedules.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Confirm current NACI pneumococcal recommendations for adults (the CIG schedule chapter notes a November 2024 update not yet reflected) and provincial funding."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-059",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is planning teaching for a client who has been asked to monitor blood glucose at home. Place the steps of the teaching process in order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ask the client to do a return demonstration"
+        },
+        "rationale": {
+          "en": "Fourth. Return demonstration evaluates whether the client can perform the skill correctly."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Assess the client's learning needs, readiness to learn, health literacy and preferred language"
+        },
+        "rationale": {
+          "en": "First. Assessment guides what and how to teach."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Demonstrate the skill with the client's own meter, using plain language"
+        },
+        "rationale": {
+          "en": "Third. Demonstration with familiar equipment and plain language supports learning."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Document the teaching and the client's response"
+        },
+        "rationale": {
+          "en": "Fifth. Documentation records what was taught and how well the client learned it, so the team can follow up."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Set learning goals together with the client"
+        },
+        "rationale": {
+          "en": "Second. Shared, measurable goals focus the session on what matters to the client."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "e",
+      "c",
+      "a",
+      "d"
+    ],
+    "rationale": {
+      "en": "Client teaching follows the nursing process: assess learning needs, readiness and health literacy; plan with shared goals; implement with plain language and demonstration; evaluate with return demonstration or teach-back; then document."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/17-2-methods-and-approaches-to-learning-and-teaching",
+        "section": "17.2 Methods and Approaches to Learning and Teaching",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/17-3-the-nurses-role-in-patient-and-family-education",
+        "section": "17.3 The Nurse's Role in Patient and Family Education",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/17-4-evaluation-of-teaching-and-learning",
+        "section": "17.4 Evaluation of Teaching and Learning",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-060",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "At a home visit 3 weeks after giving birth, a client says she cries most of the day, cannot sleep even when the baby sleeps, and has lost interest in things she used to enjoy. She adds, \"My baby would be better off without me.\" Which action should the nurse take first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Teach her to rest while the baby naps and to accept help from family"
+        },
+        "rationale": {
+          "en": "Incorrect. Self-care strategies help, but they do not address the possible risk of suicide."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask her directly whether she is having thoughts of harming herself or ending her life"
+        },
+        "rationale": {
+          "en": "Correct. Her statement may indicate suicidal thinking; asking directly is the priority safety assessment and does not increase risk."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Arrange a follow-up visit in 1 week to see whether her mood improves"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting delays assessment of a possible safety risk."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Reassure her that baby blues are common and will soon pass"
+        },
+        "rationale": {
+          "en": "Incorrect. Symptoms lasting longer than 2 weeks that impair functioning suggest postpartum depression, not baby blues."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Postpartum depression lasts at least 2 weeks and causes deep sadness, hopelessness and difficulty functioning; suicide is a leading cause of postpartum death. When a client expresses hopelessness or that others would be better off without her, assess suicide risk directly and get urgent help."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/21-5-postpartum-mood-disorders-and-psychiatric-disorders",
+        "section": "21.5 Postpartum Mood Disorders and Psychiatric Disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

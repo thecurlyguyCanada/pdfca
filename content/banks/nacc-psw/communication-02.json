@@ -1,0 +1,801 @@
+[
+  {
+    "id": "nacc-psw-communication-026",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 1,
+    "stem": {
+      "en": "A home care PSW realizes that the printed client schedule, listing names and addresses, has been lost on the bus. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Print a new copy and say nothing, since it was an accident"
+        },
+        "rationale": {
+          "en": "Incorrect. A loss must be reported whether or not it was accidental."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wait a few days to see if it is turned in to lost and found"
+        },
+        "rationale": {
+          "en": "Incorrect. Delaying the report delays steps to protect the clients and to notify them as required."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Phone each client personally to apologize for the loss"
+        },
+        "rationale": {
+          "en": "Incorrect. The agency (custodian) is responsible for notifying clients; the PSW's duty is to report to the employer."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Notify the supervisor right away so the agency can respond"
+        },
+        "rationale": {
+          "en": "Correct. Under PHIPA, an agent must notify the custodian at the first reasonable opportunity when personal health information is lost or stolen."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "PHIPA requires an agent of a health information custodian (such as a PSW employed by an agency) to notify the custodian at the first reasonable opportunity if personal health information is lost, stolen, or used or disclosed without authority. The custodian then notifies affected individuals."
+    },
+    "references": [
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (ontario.ca/laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 17(4)(b), responsibilities of the agent; s. 12(2), notice of theft or loss",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-027",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW in a long-term care home learns that a former teacher has been admitted to another unit. The PSW is not involved in the teacher's care. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Read the record but keep what it says to themself"
+        },
+        "rationale": {
+          "en": "Incorrect. Unauthorized access is itself a breach, and wilful misuse can be an offence under PHIPA."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Not look at the teacher's health record"
+        },
+        "rationale": {
+          "en": "Correct. Agents may access personal health information only when it is necessary to carry out their duties."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask a co-worker on that unit how the teacher is doing"
+        },
+        "rationale": {
+          "en": "Incorrect. Asking for information the PSW does not need for their work invites another privacy breach."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Look at the chart briefly to check the diagnosis"
+        },
+        "rationale": {
+          "en": "Incorrect. Viewing a record out of curiosity is an unauthorized use of personal health information, even if nothing is shared."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Under PHIPA, an agent may collect, use or disclose personal health information only if it is necessary to carry out their duties and permitted by the custodian. Looking at records out of curiosity is a privacy breach."
+    },
+    "references": [
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (ontario.ca/laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 17(2), restriction on agents; s. 72, offences",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-028",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client asks the PSW, \"Can I see what you people write about me in my chart?\" What is the PSW's best response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Explain that clients have a right to see their records and pass the request to the nurse or supervisor"
+        },
+        "rationale": {
+          "en": "Correct. Under PHIPA, individuals have a right of access to their own personal health information. The PSW supports the request by following agency procedures."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell the client to ask a family member to request it for them"
+        },
+        "rationale": {
+          "en": "Incorrect. The client can make the request personally; redirecting to family is unnecessary and may breach privacy."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hand over the chart and let the client take it home to read"
+        },
+        "rationale": {
+          "en": "Incorrect. Access requests follow agency procedures; removing the record risks loss and is not the PSW's decision."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Explain that health records are for staff use only"
+        },
+        "rationale": {
+          "en": "Incorrect. This is inaccurate; clients have a legal right of access to their records, with limited exceptions."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "PHIPA gives individuals a right of access to records of their personal health information held by a custodian, subject to limited exceptions. PSWs respect this right and refer requests according to employer policy."
+    },
+    "references": [
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (ontario.ca/laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 52, individual's right of access",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 5, element C",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-029",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 1,
+    "stem": {
+      "en": "Two PSWs are in a crowded hospital elevator. One begins talking about a client's behaviour, using the client's name. What should the other PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Suggest they wait and finish the conversation later in a private area"
+        },
+        "rationale": {
+          "en": "Correct. Client information should be discussed only with those who need it and in a private place where it cannot be overheard."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep talking, since the other people are strangers"
+        },
+        "rationale": {
+          "en": "Incorrect. Strangers may know the client, and any overheard information is a breach of privacy."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep talking, but use the room number instead of the name"
+        },
+        "rationale": {
+          "en": "Incorrect. Details such as a room number can still identify the client."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep talking, but lower their voices"
+        },
+        "rationale": {
+          "en": "Incorrect. Others in a crowded elevator can still overhear a lowered voice."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Choose a private setting for sharing client information, and avoid public areas such as elevators, cafeterias and hallways. Identifiers such as name, diagnosis or room number can all reveal who a client is."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing, 2.5 Barriers to Communication",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/2-5-barriers-to-communication",
+        "section": "Physical barriers: space configuration",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (ontario.ca/laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 12(1), security of personal health information",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-030",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 3,
+    "stem": {
+      "en": "A PSW wants to post a photo on personal social media of a resident's birthday cake, with the resident cropped out, captioned \"My favourite resident turned 100 today!\" What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Post only the caption, without the photo"
+        },
+        "rationale": {
+          "en": "Incorrect. The caption alone still shares identifiable information about a resident."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Post it, since the resident's face is not shown"
+        },
+        "rationale": {
+          "en": "Incorrect. Removing the face does not remove other details that can identify the resident."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Post it, but only to a friends-only audience"
+        },
+        "rationale": {
+          "en": "Incorrect. Limiting the audience does not prevent sharing or identification; it is still a disclosure."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Not post it, because the details can still identify the resident"
+        },
+        "rationale": {
+          "en": "Correct. Leaving out a name or face does not protect confidentiality; the age, occasion and the PSW's workplace can identify the resident."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Standards of confidentiality apply online and off shift. Omitting names or faces does not make a post anonymous; never share client or resident information on personal social media."
+    },
+    "references": [
+      {
+        "title": "Social media",
+        "publisher": "British Columbia College of Nurses and Midwives",
+        "url": "https://bccnm.ca/RN/learning/socialmedia/Pages/default.aspx",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (ontario.ca/laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 17(2), restriction on agents",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-031",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 3,
+    "stem": {
+      "en": "A home care PSW wants to let the evening PSW know that a client had several loose stools today. What is the most appropriate way to share this information?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Report it through the agency's approved method, such as calling the supervisor or documenting"
+        },
+        "rationale": {
+          "en": "Correct. Using the employer's approved, secure channels protects the client's privacy and makes sure the right people get the information."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Text the evening PSW on a personal phone using the client's initials"
+        },
+        "rationale": {
+          "en": "Incorrect. Personal devices are not secure, and initials plus details can still identify the client."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Post a message in a group chat with co-workers from the agency"
+        },
+        "rationale": {
+          "en": "Incorrect. Group chats are not secure, and the information would reach people who do not need it."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Send an email from the PSW's personal email account"
+        },
+        "rationale": {
+          "en": "Incorrect. Personal email is not an approved, secure channel for personal health information."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Custodians must take reasonable steps to protect personal health information, and agents must follow the custodian's conditions on how it is used and shared. PSWs use only the employer's approved methods to communicate client information."
+    },
+    "references": [
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (ontario.ca/laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 12(1), security; s. 17(4)(a), agent must comply with custodian's conditions",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Social media",
+        "publisher": "British Columbia College of Nurses and Midwives",
+        "url": "https://bccnm.ca/RN/learning/socialmedia/Pages/default.aspx",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm agency-approved communication methods; some agencies use secure messaging apps."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-032",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client's daughter arrives and starts shouting at the PSW because her mother's hair has not been washed in a week. What should the PSW do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Walk away until she has calmed down"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving without a word can feel dismissive; the PSW should listen first, then get help if needed."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stay calm, listen without interrupting, and acknowledge her concern"
+        },
+        "rationale": {
+          "en": "Correct. Calm, active listening and acknowledging feelings lower tension and help resolve the conflict. The PSW can then explain what they will do and report the concern."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell her to calm down or she will be asked to leave"
+        },
+        "rationale": {
+          "en": "Incorrect. This escalates the conflict and does not address her concern."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Explain how busy the shift has been so she understands"
+        },
+        "rationale": {
+          "en": "Incorrect. Defending yourself first can sound like an excuse and may increase her anger."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Basic conflict resolution starts with staying calm, listening actively and acknowledging the other person's feelings. PSWs then report the concern to the supervisor or nurse and use available resources."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 5, element H",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills, 3.1 Therapeutic Communication",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/3-1-therapeutic-communication",
+        "section": "Active listening",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-033",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 2,
+    "stem": {
+      "en": "During a client's care, a co-worker loudly criticizes the way the PSW is making the bed. What is the most appropriate response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Argue the point right there to settle it quickly"
+        },
+        "rationale": {
+          "en": "Incorrect. Arguing in front of the client is unprofessional and can upset the client."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Calmly suggest they discuss it privately once the client's care is finished"
+        },
+        "rationale": {
+          "en": "Correct. Disagreements between workers should be handled away from the client, calmly and respectfully, with the supervisor's help if needed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Complain to the client about the co-worker's attitude"
+        },
+        "rationale": {
+          "en": "Incorrect. Involving the client in staff conflict is unprofessional and unfair to the client."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Say nothing and avoid working with that co-worker"
+        },
+        "rationale": {
+          "en": "Incorrect. Avoiding the conflict does not resolve it and may affect teamwork and client care."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Conflict between caregivers should be prevented and resolved using respectful communication, in private, and with appropriate resources such as the supervisor. Never involve the client in staff conflict."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 5, element H",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-034",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ms. Dubois, a resident of a long-term care home, wants to make a private phone call to her lawyer. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell her personal calls must be made from the nursing station"
+        },
+        "rationale": {
+          "en": "Incorrect. Requiring a public location prevents a confidential conversation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Help her get to a private space and leave her undisturbed for the call"
+        },
+        "rationale": {
+          "en": "Correct. Residents have the right to communicate in confidence and consult in private with any person without interference."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Stay in the room during the call in case she needs help"
+        },
+        "rationale": {
+          "en": "Incorrect. Staying without being asked interferes with her right to communicate in confidence."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask what the call is about so it can be documented"
+        },
+        "rationale": {
+          "en": "Incorrect. The content of a private call is her business; asking is intrusive."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Under the Fixing Long-Term Care Act, 2021, every resident has the right to communicate in confidence, receive visitors of their choice and consult in private with any person without interference."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (ontario.ca/laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 3(1), Residents' Bill of Rights, para. 6",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-035",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 3,
+    "stem": {
+      "en": "A man phones the long-term care home, says he is Mr. Russo's son, and asks the PSW for his father's blood test results. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell him staff are never allowed to share information with family"
+        },
+        "rationale": {
+          "en": "Incorrect. Information can be shared with consent or with a substitute decision-maker; the nurse will determine what is permitted."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Read the results to him from the chart to save the nurse time"
+        },
+        "rationale": {
+          "en": "Incorrect. Interpreting and disclosing results is outside the PSW role and could be an unauthorized disclosure."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Refer the call to the nurse, who can confirm his authority and respond"
+        },
+        "rationale": {
+          "en": "Correct. Sharing test results is not in the PSW's role, and the caller's identity and right to the information must be confirmed by the appropriate team member."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Share the results, since family members have a right to know"
+        },
+        "rationale": {
+          "en": "Incorrect. Family members do not automatically have a right to a resident's health information; consent or legal authority is needed."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "PSWs refer requests for health information to the nurse or supervisor. Disclosure outside the care team generally needs the person's consent or that of their substitute decision-maker, and the caller's identity must be confirmed."
+    },
+    "references": [
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (ontario.ca/laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 18(3), express consent; s. 23, persons who may consent",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 5, element C",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-036",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW is reporting a client's lunch to the nurse. Which statement is clearest and most professional?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Mrs. Lee ate about half her lunch and drank 250 mL of water.\""
+        },
+        "rationale": {
+          "en": "Correct. This is clear, objective and measurable, using plain professional language."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Mrs. Lee didn't eat much, as usual.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This is vague and gives no amount; \"as usual\" is a judgment, not an observation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Mrs. Lee was in a bad mood and barely ate a thing.\""
+        },
+        "rationale": {
+          "en": "Incorrect. \"Bad mood\" is an opinion and \"barely ate\" is vague."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Mrs. Lee probably has a stomach bug today.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Suggesting a cause is a diagnosis, which is outside the PSW role."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "PSWs use clear professional vocabulary and objective, measurable observations (amounts in mL, portions eaten) when communicating with the interprofessional team, and avoid opinions or diagnoses."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 5, element G",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

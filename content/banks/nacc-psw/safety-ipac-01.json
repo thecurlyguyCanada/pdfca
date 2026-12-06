@@ -1,0 +1,1810 @@
+[
+  {
+    "id": "nacc-psw-safety-ipac-001",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW in a long-term care home is about to help Mr. Osei sit up at the side of his bed. According to Ontario's 4 Moments for Hand Hygiene, when must the PSW clean their hands?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Only after the care is finished and the PSW leaves the room"
+        },
+        "rationale": {
+          "en": "Incorrect. Cleaning hands after contact is also a moment, but skipping hand hygiene before contact lets organisms from the hallway reach the resident."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Before first touching Mr. Osei or the items around his bed"
+        },
+        "rationale": {
+          "en": "Correct. Moment 1 is before first touching the resident or their environment. It protects the resident from organisms carried on the PSW's hands."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Only if the PSW expects to touch blood or other body fluids"
+        },
+        "rationale": {
+          "en": "Incorrect. Hand hygiene is needed before every resident contact, not only when body fluid exposure is expected."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Only if Mr. Osei is on additional precautions for an infection"
+        },
+        "rationale": {
+          "en": "Incorrect. Hand hygiene is part of Routine Practices for every resident, whether or not additional precautions are in place."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Ontario's 4 Moments for Hand Hygiene are: before first touching the client or their environment, before an aseptic procedure, after body fluid exposure risk, and after touching the client or their environment. Hand hygiene is the most important measure to prevent health care-associated infections."
+    },
+    "references": [
+      {
+        "title": "4 Moments for Hand Hygiene",
+        "publisher": "Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/documents/9/2008/4-moments-print.pdf?sc_lang=en",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd edition (Fourth Revision: June 2025)",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "2.A Routine Practices: Hand Hygiene",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-002",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 1,
+    "stem": {
+      "en": "After helping a client who was incontinent of stool, a PSW removes their gloves and sees that their hands are visibly soiled. Which hand hygiene method should the PSW use?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wash with soap and running water"
+        },
+        "rationale": {
+          "en": "Correct. Alcohol-based hand rub (ABHR) does not remove visible soil. Soap, running water and friction are needed when hands are visibly soiled."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Apply alcohol-based hand rub and let it dry"
+        },
+        "rationale": {
+          "en": "Incorrect. ABHR is the preferred method only when hands are not visibly soiled; it cannot clean off visible dirt or stool."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Wipe the hands with a disinfectant surface wipe"
+        },
+        "rationale": {
+          "en": "Incorrect. Surface disinfectant wipes are made for equipment and surfaces, not skin, and are not an accepted hand hygiene method."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Put on a new pair of gloves over the soiled hands"
+        },
+        "rationale": {
+          "en": "Incorrect. Gloves never replace hand hygiene. Putting gloves on soiled hands spreads contamination to the new gloves."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "ABHR is the preferred hand hygiene method at the point of care when hands are not visibly soiled. When hands are visibly soiled, wash with soap and running water."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd edition (Fourth Revision: June 2025)",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "2.A Routine Practices: Alcohol-based Hand Rub (ABHR)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Hand Hygiene Fact Sheets",
+        "publisher": "Healthcare Excellence Canada",
+        "url": "https://healthcareexcellence.ca/en/resources/hand-hygiene-fact-sheets",
+        "section": "Proper Hand Hygiene Technique in Healthcare",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-003",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Tremblay, a resident in long-term care, has Clostridioides difficile (C. difficile) infection. The PSW has finished her care and removed their gloves. A dedicated staff hand-washing sink is just outside the room, and Mrs. Tremblay's bathroom sink is beside the bed. What is the best hand hygiene action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wash with soap and water at Mrs. Tremblay's bathroom sink"
+        },
+        "rationale": {
+          "en": "Incorrect. Hand hygiene should not be done at a resident's sink. Resident sinks can be contaminated, so the PSW's hands may be re-contaminated."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Skip hand hygiene because gloves were worn for all care"
+        },
+        "rationale": {
+          "en": "Incorrect. Gloves reduce contamination but can leak or be contaminated during removal. Hand hygiene is always needed after glove removal."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Wash with soap and water at the dedicated staff sink"
+        },
+        "rationale": {
+          "en": "Correct. When a dedicated staff hand-washing sink is immediately available, hands should be washed with soap and water after glove removal, because soap and water are better at removing C. difficile spores."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wipe the hands with the sporicidal wipes used for the room"
+        },
+        "rationale": {
+          "en": "Incorrect. Sporicidal products are for surfaces and equipment, not skin. They do not replace hand hygiene."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "For C. difficile, use soap and water at a dedicated staff sink after removing gloves when one is immediately available. If no staff sink is close by, use ABHR. Never use the resident's sink for staff hand hygiene."
+    },
+    "references": [
+      {
+        "title": "Annex C: Testing, Surveillance and Management of Clostridium difficile in All Health Care Settings",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/C/2013/cdiff-testing-surveillance-management.pdf",
+        "section": "Section 3. Hand Hygiene",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-004",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW wearing gloves has just finished perineal care for Mr. Singh. He now asks the PSW to comb his hair. What should the PSW do before combing his hair?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep the same gloves on, since it is the same resident"
+        },
+        "rationale": {
+          "en": "Incorrect. Using the same gloves for a clean task after a dirty task moves organisms from the perineal area to other parts of the body and the environment."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Remove the gloves and clean their hands"
+        },
+        "rationale": {
+          "en": "Correct. Gloves must be removed right after the task they were used for. Cleaning hands afterward stops organisms from the perineal area from spreading to his hair, face or belongings."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Rinse the gloved hands with water at the sink"
+        },
+        "rationale": {
+          "en": "Incorrect. Gloves must not be washed or reused. Washing gloves does not make them clean and can damage the glove material."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Put a second pair of gloves over the used pair"
+        },
+        "rationale": {
+          "en": "Incorrect. Double gloving over contaminated gloves does not remove contamination and is not a substitute for removing gloves and cleaning hands."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Gloves are task-specific. Remove them immediately after the activity they were used for, then clean your hands. Never wash or reuse gloves, and never use the same pair for more than one resident."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd edition (Fourth Revision: June 2025)",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "2.A Routine Practices: Gloves; Gloves and Hand Hygiene",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-005",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW teaches Ms. Nguyen, who has a cold, to cough into a tissue, put the tissue straight in the garbage and then clean her hands. Which link in the chain of transmission does this mainly break?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Susceptible host"
+        },
+        "rationale": {
+          "en": "Incorrect. Protecting a susceptible host means making other people less likely to get sick, for example by immunization. Covering a cough contains the source instead."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Infectious agent"
+        },
+        "rationale": {
+          "en": "Incorrect. The agent is the microorganism itself. Respiratory etiquette does not kill or eliminate the virus."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Portal of entry"
+        },
+        "rationale": {
+          "en": "Incorrect. The portal of entry is how organisms get into a new host. Covering one's own cough limits exit from the source, not entry into others."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Portal of exit"
+        },
+        "rationale": {
+          "en": "Correct. Respiratory secretions leave the body through the nose and mouth. Covering coughs contains this portal of exit so the organism cannot leave and spread."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Transmission needs all six links: agent, reservoir, portal of exit, mode of transmission, portal of entry and susceptible host. Breaking any one link stops transmission. Respiratory etiquette contains the portal of exit."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd edition (Fourth Revision: June 2025)",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "1.A Mechanisms of Transmission: The 'Chain of Transmission'; Respiratory Etiquette",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-006",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Lavoie, a resident in long-term care, has new diarrhea that is leaking past his incontinence product onto the bed. He is not yet on additional precautions. Before changing his bed linen, the PSW does a point-of-care risk assessment. Which action is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wear gloves only, because a gown is needed only for residents on precautions"
+        },
+        "rationale": {
+          "en": "Incorrect. The risk assessment is based on the expected exposure, not on whether precautions have been ordered. Clothing is likely to be soiled here."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wear gloves and a gown, and report the new diarrhea to the nurse"
+        },
+        "rationale": {
+          "en": "Correct. Uncontained diarrhea creates a risk of contaminating hands and clothing, so gloves and a gown are needed. Acute diarrhea may need Contact Precautions, which the nurse decides on."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Wear a fit-tested N95 respirator and gloves for the linen change"
+        },
+        "rationale": {
+          "en": "Incorrect. An N95 respirator protects against airborne infections such as tuberculosis. It is not indicated for diarrhea."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wait to change the bed until the nurse orders isolation precautions"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving a resident in soiled linen is unsafe and undignified. The PSW can protect themselves with PPE and give care now while reporting."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "A point-of-care risk assessment is done before every interaction with a client or their environment. Choose PPE based on the expected exposure (for example, gloves and a gown for uncontained diarrhea), and report new symptoms such as acute diarrhea so the nurse can start additional precautions."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd edition (Fourth Revision: June 2025)",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "2.A Routine Practices: Risk Assessment; Table 2: Clinical Syndromes Requiring Additional Precautions Pending Diagnosis",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-007",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW must put on a gown, mask, eye protection and gloves before entering a client's room. After performing hand hygiene, which item should the PSW put on first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Gloves"
+        },
+        "rationale": {
+          "en": "Incorrect. Gloves go on last so that they can be pulled over the cuffs of the gown."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Eye protection"
+        },
+        "rationale": {
+          "en": "Incorrect. Eye protection goes on after the mask, which is after the gown."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Gown"
+        },
+        "rationale": {
+          "en": "Correct. After hand hygiene, the gown goes on first and is tied at the neck and waist. The mask, eye protection and gloves follow, in that order."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Mask"
+        },
+        "rationale": {
+          "en": "Incorrect. The mask goes on after the gown, so tying the gown does not disturb the mask."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Public Health Ontario's order for putting on PPE: hand hygiene, gown, mask or N95 respirator (seal check for an N95), eye protection, then gloves pulled over the gown cuffs."
+    },
+    "references": [
+      {
+        "title": "How to Put On and Take Off Personal Protective Equipment (PPE)",
+        "publisher": "Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/nCoV/ipac/ppe-recommended-steps.pdf",
+        "section": "How to: Put On Personal Protective Equipment (PPE)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-008",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW is leaving the room of a client on Droplet and Contact Precautions and is wearing gloves, a gown, a mask and eye protection. Which item should be removed first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Gloves"
+        },
+        "rationale": {
+          "en": "Correct. Gloves are the most contaminated item, so they come off first. Take care not to let bare skin touch the outside of the glove."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Mask"
+        },
+        "rationale": {
+          "en": "Incorrect. The mask comes off last, after the eye protection, using the ear loops or straps."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Eye protection"
+        },
+        "rationale": {
+          "en": "Incorrect. Eye protection comes off after the gloves, the gown and a hand hygiene step."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Gown"
+        },
+        "rationale": {
+          "en": "Incorrect. The gown comes off second, after the gloves, by undoing the ties and rolling it inside out."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Public Health Ontario's order for taking off PPE: gloves, gown, hand hygiene, eye protection, mask or N95 respirator, then hand hygiene again."
+    },
+    "references": [
+      {
+        "title": "How to Put On and Take Off Personal Protective Equipment (PPE)",
+        "publisher": "Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/nCoV/ipac/ppe-recommended-steps.pdf",
+        "section": "How to: Take Off Personal Protective Equipment (PPE)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-009",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW has removed their gloves and gown after caring for a client on Droplet and Contact Precautions. They are still wearing a mask and a face shield. What is the next step?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Remove the mask by pulling it down from the front"
+        },
+        "rationale": {
+          "en": "Incorrect. Eye protection is removed before the mask, and a mask is removed by the ear loops or straps, never by touching the front."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Remove the face shield by grasping the front panel"
+        },
+        "rationale": {
+          "en": "Incorrect. Hands must be cleaned first, and the face shield should be removed from the back or sides without touching the front."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Leave the room and remove the rest at the nursing station"
+        },
+        "rationale": {
+          "en": "Incorrect. PPE should be removed promptly after the interaction and disposed of correctly. Walking out wearing contaminated PPE can spread organisms."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Perform hand hygiene"
+        },
+        "rationale": {
+          "en": "Correct. Hands may have been contaminated while removing the gloves and gown. Cleaning them now prevents contaminating the face when removing the face shield and mask."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "PPE removal includes hand hygiene twice: after removing the gloves and gown, and again after removing the eye protection and mask. Avoid touching the front of the eye protection or mask."
+    },
+    "references": [
+      {
+        "title": "How to Put On and Take Off Personal Protective Equipment (PPE)",
+        "publisher": "Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/nCoV/ipac/ppe-recommended-steps.pdf",
+        "section": "How to: Take Off Personal Protective Equipment (PPE)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd edition (Fourth Revision: June 2025)",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "2.A Routine Practices: Personal Protective Equipment (PPE)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-010",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Kowalski lives in a long-term care home and is on Contact Precautions for an antibiotic-resistant organism. For which task must the PSW wear both a gown and gloves?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Greeting her from the doorway to confirm lunch time"
+        },
+        "rationale": {
+          "en": "Incorrect. Speaking with a resident without touching her or her environment is not direct care, so a gown and gloves are not needed."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Walking past her room on the way to the dining room"
+        },
+        "rationale": {
+          "en": "Incorrect. Passing by the room involves no contact with the resident or her environment. No PPE is required."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Reading the posted precaution sign before entering"
+        },
+        "rationale": {
+          "en": "Incorrect. Reading signage is part of preparing for care. It involves no contact, so no PPE is required for it."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Helping her onto the toilet and giving perineal care"
+        },
+        "rationale": {
+          "en": "Correct. In long-term care, a gown and gloves are required for direct care, such as toileting, bathing or turning, when skin or clothing may contact the resident or her items."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "In long-term care, Contact Precautions require a gown and gloves for direct care (hands-on care such as bathing, toileting, turning or dressing changes). Remove them and clean hands right after that activity."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd edition (Fourth Revision: June 2025)",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "2.B Additional Precautions: Contact Precautions, PPE; Table 3; Glossary: Direct Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-011",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Chen has C. difficile infection and shares a two-bed room in a long-term care home with another resident. Which practice best prevents spread through the shared toileting facilities?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Dedicate a commode chair for Mr. Chen's use only"
+        },
+        "rationale": {
+          "en": "Correct. C. difficile spores spread easily on shared toileting equipment. A dedicated commode chair, along with signage and other personal care items for his use only, limits indirect contact spread."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Have both residents share the bathroom but flush with the lid up"
+        },
+        "rationale": {
+          "en": "Incorrect. Sharing a bathroom with a resident who has C. difficile increases the risk of spread. Flushing with the lid up can also spread droplets."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Clean the shared bathroom with a regular cleaner once a week"
+        },
+        "rationale": {
+          "en": "Incorrect. C. difficile spores can persist for months and need a sporicidal agent. Weekly routine cleaning is not enough."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Move his commode chair between residents after a quick wipe"
+        },
+        "rationale": {
+          "en": "Incorrect. Moving a commode between residents is a known route of C. difficile spread. The commode should be dedicated and cleaned with a sporicide."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "C. difficile spreads mainly by indirect contact with spore-contaminated surfaces and equipment. In a shared room, keep the resident's commode and personal care items for that resident only, and use sporicidal cleaning."
+    },
+    "references": [
+      {
+        "title": "Annex C: Testing, Surveillance and Management of Clostridium difficile in All Health Care Settings",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/C/2013/cdiff-testing-surveillance-management.pdf",
+        "section": "Section 2. Accommodation; Section 4. Environmental Cleaning",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd edition (Fourth Revision: June 2025)",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "2.B Additional Precautions: Contact Transmission",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-012",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 3,
+    "stem": {
+      "en": "During morning rounds in a long-term care home, a PSW finds that Mr. Haddad has a new cough and feels hot. He needs help washing and dressing. Which action is best?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wear gloves only and bring him to breakfast in the dining room as usual"
+        },
+        "rationale": {
+          "en": "Incorrect. Gloves alone do not protect against respiratory droplets, and taking a resident with new respiratory symptoms to a group area can expose others."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wear a mask, eye protection, gown and gloves, and report his symptoms to the nurse"
+        },
+        "rationale": {
+          "en": "Correct. An acute, undiagnosed respiratory infection calls for Droplet and Contact Precautions pending assessment. The nurse must know about the new symptoms."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Wear a fit-tested N95 respirator only, because he is coughing"
+        },
+        "rationale": {
+          "en": "Incorrect. An N95 is for airborne infections such as tuberculosis. For an acute respiratory infection, facial protection plus a gown and gloves are needed."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Postpone all care until his test results come back tomorrow"
+        },
+        "rationale": {
+          "en": "Incorrect. Precautions start when symptoms start, not after test results. Delaying hygiene and dressing care neglects his needs."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Start additional precautions based on symptoms, before a diagnosis. An acute, undiagnosed respiratory infection needs Droplet and Contact Precautions: facial protection (mask and eye protection) within 2 metres, plus a gown and gloves. Report new symptoms to the nurse."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd edition (Fourth Revision: June 2025)",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Table 2: Clinical Syndromes Requiring Additional Precautions Pending Diagnosis; Droplet Precautions, PPE",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-013",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW is assigned to a hospital patient on Airborne Precautions for suspected active tuberculosis. What must the PSW do before entering the room?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Put on their fit-tested N95 respirator and perform a seal check"
+        },
+        "rationale": {
+          "en": "Correct. A fit-tested, seal-checked N95 respirator must be worn by all staff entering the room of a person with suspected or confirmed infectious tuberculosis."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Put on a procedure mask and keep the door propped open"
+        },
+        "rationale": {
+          "en": "Incorrect. A procedure mask does not protect against airborne particles, and the door of an airborne infection isolation room must stay closed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Wear any N95 respirator from the supply cart, without a seal check"
+        },
+        "rationale": {
+          "en": "Incorrect. N95 respirators fail mainly because of poor fit. The PSW must use the make and size they were fit-tested for and seal-check it every time."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wear gloves and a gown only, since tuberculosis spreads by touch"
+        },
+        "rationale": {
+          "en": "Incorrect. Tuberculosis spreads through the air, not mainly by touch. Gloves and a gown alone do not protect the airway."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Airborne Precautions for tuberculosis: airborne infection isolation room with the door closed, and a fit-tested N95 respirator, seal-checked every time it is put on, for everyone who enters."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd edition (Fourth Revision: June 2025)",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "2.B Additional Precautions: Airborne Transmission and Airborne Precautions; Box 10; Box 12",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-014",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 3,
+    "stem": {
+      "en": "Ms. Okafor is on Airborne Precautions for suspected tuberculosis and must go to the X-ray department. Which plan for the transport is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ms. Okafor wears an N95 respirator; staff need no respirator"
+        },
+        "rationale": {
+          "en": "Incorrect. An N95 respirator is never put on a client. Its purpose is to protect the wearer, not to contain the wearer's own secretions."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ms. Okafor wears no mask; staff wear procedure masks"
+        },
+        "rationale": {
+          "en": "Incorrect. Without a mask on the client, infectious particles are released into the hallways, and procedure masks do not protect staff from airborne particles."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ms. Okafor wears a mask; the transport staff wear N95 respirators"
+        },
+        "rationale": {
+          "en": "Correct. During transport, the client wears a mask (if tolerated) to contain her secretions, and staff protect themselves with fit-tested N95 respirators."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ms. Okafor and the staff both wear N95 respirators the whole way"
+        },
+        "rationale": {
+          "en": "Incorrect. Clients should never wear N95 respirators. They can be hard to breathe through and are not needed to contain the source."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "For clients on Airborne Precautions: limit transport, have the client wear a mask during transport, and have transport staff wear fit-tested N95 respirators. Never put an N95 respirator on a client."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd edition (Fourth Revision: June 2025)",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Box 10: Appropriate Use of N95 Respirators; Table 5: Elements that comprise Airborne Precautions",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-015",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 3,
+    "stem": {
+      "en": "A hospital patient has a rash suggestive of measles and is on Airborne Precautions. The PSW assigned to the patient does not know whether they are immune to measles. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Enter wearing a procedure mask, because measles spreads by droplets"
+        },
+        "rationale": {
+          "en": "Incorrect. Measles spreads by the airborne route. A procedure mask does not protect a non-immune worker."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Enter without telling anyone, since the patient needs help right away"
+        },
+        "rationale": {
+          "en": "Incorrect. Entering while possibly non-immune puts the PSW at risk of infection and of spreading measles to others."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell the nurse in charge before entering, so immune staff can give the care"
+        },
+        "rationale": {
+          "en": "Correct. Only staff who are immune to measles should enter the room. The PSW should not enter until their immunity is confirmed, and they should raise the issue before care begins."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the patient to wear an N95 respirator so the PSW can enter safely"
+        },
+        "rationale": {
+          "en": "Incorrect. An N95 is never put on a patient. It does not make the room safe for a non-immune worker."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "For measles and varicella (chickenpox), immunization is the main protection, and only immune staff should enter the room. Every health care worker should know their own immunization status."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd edition (Fourth Revision: June 2025)",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Table 2; Airborne Precautions for measles and varicella; 2.C Occupational Health and Hygiene Issues",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-016",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW wakes up with a fever, cough and sore throat on a day they are scheduled to work in a long-term care home. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Go to work but wear a mask and avoid the dining room"
+        },
+        "rationale": {
+          "en": "Incorrect. A mask lowers the risk but does not make it safe to give hands-on care while infectious to vulnerable residents."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stay home and notify the employer according to its illness policy"
+        },
+        "rationale": {
+          "en": "Correct. Healthy workplace policies exclude staff who are ill with a communicable disease, because they could infect residents and colleagues."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Go to work and take acetaminophen to lower the fever"
+        },
+        "rationale": {
+          "en": "Incorrect. Lowering a fever hides a symptom but does not stop the PSW from spreading the infection."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Swap to a shift later in the week without telling anyone why"
+        },
+        "rationale": {
+          "en": "Incorrect. The employer needs to know about illness, especially during respiratory season or an outbreak, so it can protect residents and staff."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Staff who are ill with a communicable disease should not work. Healthy workplace policies, immunization programs and respiratory etiquette are administrative controls that protect residents and staff."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd edition (Fourth Revision: June 2025)",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "2.A Routine Practices: Administrative controls (healthy workplace policies); 2.C Occupational Health and Hygiene Issues",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-017",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW has stripped a bed with linen soiled by urine. Which way of handling the linen is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Shake it out first to check for personal items"
+        },
+        "rationale": {
+          "en": "Incorrect. Shaking soiled linen spreads organisms into the air and onto surfaces. It can also expose the worker to hidden sharps."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hold it against the chest to carry it to the laundry room"
+        },
+        "rationale": {
+          "en": "Incorrect. Carrying linen against the body contaminates the uniform. Linen and garbage bags should never be carried close to the body."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Roll it inward, hold it away from the uniform, and bag it at the bedside"
+        },
+        "rationale": {
+          "en": "Correct. Soiled linen should be contained at the point of collection and kept away from the body, so the worker's clothing and the environment are not contaminated."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Place it on the floor until the bed is remade"
+        },
+        "rationale": {
+          "en": "Incorrect. Placing soiled linen on the floor contaminates the floor and creates a fall hazard. It should be bagged right away."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Handle all linen soiled with blood or body fluids the same way: contain it at the site of collection, keep it away from your body and clothing, do not shake it, and do not overfill the linen bag."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd edition (Fourth Revision: June 2025)",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "2.A Routine Practices: Linen",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Needlestick and Sharps Injuries (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/diseases/needlestick_injuries.html",
+        "section": "How can needlestick and sharps injuries be prevented?",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-018",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 1,
+    "stem": {
+      "en": "During a home visit, a PSW finds a used lancet on the kitchen counter after the client checked his blood glucose. What should the PSW do with it?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Place it directly into a puncture-resistant sharps container"
+        },
+        "rationale": {
+          "en": "Correct. Used sharps go straight into a puncture-resistant sharps container. This protects the client, family members and workers from injuries."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Put the cap back on it, then put it in the kitchen garbage"
+        },
+        "rationale": {
+          "en": "Incorrect. Recapping is a common cause of needlestick injuries, and sharps in household garbage can injure family members and waste handlers."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Wrap it in a paper towel and leave it beside the meter"
+        },
+        "rationale": {
+          "en": "Incorrect. A paper towel does not prevent punctures, and leaving the sharp out leaves the hazard in place."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Flush it down the toilet to get it out of the home"
+        },
+        "rationale": {
+          "en": "Incorrect. Flushing sharps is unsafe and can injure others later. Sharps must go into an approved sharps container."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Do not recap used needles or lancets. Place sharps immediately into a puncture-resistant sharps container at the point of use, and report sharps left in unsafe places."
+    },
+    "references": [
+      {
+        "title": "Needlestick and Sharps Injuries (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/diseases/needlestick_injuries.html",
+        "section": "How can needlestick and sharps injuries be prevented?; How should sharps be disposed of?",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd edition (Fourth Revision: June 2025)",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "2.A Routine Practices: Handling of Sharps",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-019",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "While bagging linen, a PSW is pricked by a used needle that someone left in the bedding. What should the PSW do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Squeeze the wound hard and soak it in bleach"
+        },
+        "rationale": {
+          "en": "Incorrect. Squeezing the wound and putting bleach on skin are not recommended. Rinsing with running water and gentle washing with soap are the recommended first aid."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Rinse the area well under running water and wash it gently with soap"
+        },
+        "rationale": {
+          "en": "Correct. First aid comes first: rinse the site thoroughly under running water and wash it gently with soap and water if possible. Then report right away."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Finish the shift and mention it at the next staff meeting"
+        },
+        "rationale": {
+          "en": "Incorrect. Exposures must be reported to the employer right away so that follow-up and treatment, if needed, can start quickly."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Recap the needle so no one else is injured, then report it"
+        },
+        "rationale": {
+          "en": "Incorrect. Never recap a needle. Use a sharps container. First aid for the PSW's own wound is the first priority."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "After a needlestick or sharps injury: give first aid at once (rinse with running water, wash gently with soap), report it to the employer immediately, and follow the medical follow-up instructions. Unsafe needle disposal should also be reported."
+    },
+    "references": [
+      {
+        "title": "Needlestick and Sharps Injuries (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/diseases/needlestick_injuries.html",
+        "section": "How can needlestick and sharps injuries be prevented?",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd edition (Fourth Revision: June 2025)",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "2.C Occupational Health and Hygiene Issues: Post-exposure Follow-up",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-020",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "A sharps container mounted in a long-term care home's treatment room is filled to its marked fill line. What is the correct action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Push the sharps down to make room for more"
+        },
+        "rationale": {
+          "en": "Incorrect. Pushing sharps down with the hands or another object is a common way that sharps injuries happen."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep using it until sharps stick out of the top"
+        },
+        "rationale": {
+          "en": "Incorrect. An overfilled container leaves sharps exposed and is a serious injury risk."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Empty it into a garbage bag and reuse the container"
+        },
+        "rationale": {
+          "en": "Incorrect. Sharps containers must not be opened and emptied. Most are single-use and tamper-resistant."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Close and replace it following the home's procedure"
+        },
+        "rationale": {
+          "en": "Correct. Sharps containers should be replaced before they are completely full, at the marked fill level (usually about three-quarters full)."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Sharps containers must be puncture-resistant, labelled with a maximum fill line (usually about three-quarters full), and replaced before they are completely full. Never reach into or press down on the contents."
+    },
+    "references": [
+      {
+        "title": "Needlestick and Sharps Injuries (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/diseases/needlestick_injuries.html",
+        "section": "How should sharps be disposed of?",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-021",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 3,
+    "stem": {
+      "en": "A PSW finds Mrs. Ferreira, a resident in long-term care, sitting on the floor beside her bed. She says her hip hurts and asks the PSW to help her back into bed. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Lift her back into bed quickly so she does not get cold"
+        },
+        "rationale": {
+          "en": "Incorrect. Moving her before assessment could worsen an injury such as a hip fracture, and lifting her from the floor without proper equipment risks injury to both."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Help her stand and walk a few steps to test the hip"
+        },
+        "rationale": {
+          "en": "Incorrect. Testing weight bearing is an assessment decision for the nurse. Standing on an injured hip can cause more harm."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Stay with her, keep her comfortable, and call the nurse to assess her first"
+        },
+        "rationale": {
+          "en": "Correct. A resident who has fallen must be assessed before being moved, and Ontario long-term care homes must do a post-fall assessment. Hip pain may mean a fracture."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Leave her where she is and finish the rounds before reporting"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving a resident who has fallen alone and delaying the report puts her at risk. The nurse must be told right away."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "After a fall, do not move the person; stay with them, call the nurse, and keep them comfortable and safe. Ontario requires a post-fall assessment using a tool designed for falls. The PSW reports and documents but does not assess for injury."
+    },
+    "references": [
+      {
+        "title": "O. Reg. 246/22: General, under the Fixing Long-Term Care Act, 2021",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/220246",
+        "section": "s. 54 Falls prevention and management",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 7 C: falls risk",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-022",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW finishes helping Mr. Begay, a resident at high risk of falls, back into bed for a nap. Which action best reduces his risk of falling?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Lower the bed and place the call bell within his reach"
+        },
+        "rationale": {
+          "en": "Correct. A low bed height reduces the distance and injury if he gets up, and a reachable call bell lets him ask for help instead of getting up alone."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Raise the bed to its highest level so he cannot climb out"
+        },
+        "rationale": {
+          "en": "Incorrect. A high bed increases the risk of serious injury if he tries to get out. It is also a form of restricting movement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Place his walker against the far wall to keep the path clear"
+        },
+        "rationale": {
+          "en": "Incorrect. Moving his walker out of reach may lead him to walk without it. Mobility aids should be within reach if the plan of care allows."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Turn off the lights so that he will fall asleep sooner"
+        },
+        "rationale": {
+          "en": "Incorrect. Poor lighting is a fall hazard. A night light helps him see if he gets up."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Fall prevention includes keeping the bed at a safe, low height with brakes locked, keeping the call bell and needed aids within reach, good lighting and clear pathways, and following the falls prevention strategies in the plan of care."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing, 9.1 Safety: Individual and Environmental",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "Falls",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "O. Reg. 246/22: General, under the Fixing Long-Term Care Act, 2021",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/220246",
+        "section": "s. 54 Falls prevention and management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-023",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "During a first home visit, a PSW notices loose throw rugs in the hallway and clutter on the stairs of Mrs. Patel, an 84-year-old client who uses a cane. What is the most appropriate action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Throw the rugs away while Mrs. Patel is resting"
+        },
+        "rationale": {
+          "en": "Incorrect. The home belongs to the client. Removing belongings without her consent does not respect her right to make her own choices."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Point out the hazards to Mrs. Patel and report them to the supervisor"
+        },
+        "rationale": {
+          "en": "Correct. The PSW identifies the risks, discusses them respectfully with the client (who decides about her own home), and reports them so the care team can plan solutions such as removing or securing rugs."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Say nothing, since the PSW's role is personal care only"
+        },
+        "rationale": {
+          "en": "Incorrect. Identifying and reporting safety risks in the client's environment is part of the PSW role."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell her she must stop using the stairs from now on"
+        },
+        "rationale": {
+          "en": "Incorrect. This is not the PSW's decision and does not deal with the hazards. Limits on her activity would be a care team decision with her input."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Throw rugs, clutter, poor lighting and stairs without handrails are common home fall hazards. A PSW identifies, discusses and reports risks and supports solutions (such as securing rugs, grab bars and handrails) in partnership with the client."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing, 9.1 Safety: Individual and Environmental",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "Falls",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 7 B and C",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Prevention of Slips, Trips and Falls (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/safety_haz/falls.html",
+        "section": "Housekeeping",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-024",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 3,
+    "stem": {
+      "en": "At lunch time on a busy unit, a coworker suggests tying Mr. Gagnon into his wheelchair with a sheet so that he stops standing up while staff take their breaks. He has dementia and no restraint in his plan of care. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Refuse, explain that this would be an illegal restraint, and tell the nurse"
+        },
+        "rationale": {
+          "en": "Correct. Under the Fixing Long-Term Care Act, 2021, residents must never be restrained for staff convenience, and a physical restraint may be used only as set out in the plan of care. The nurse should know he is at risk when standing."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tie the sheet loosely so he can still move his arms"
+        },
+        "rationale": {
+          "en": "Incorrect. A loosely tied sheet that he cannot remove is still a physical restraint. It also has risks such as entanglement and strangulation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Agree, as long as the restraint is removed after the break"
+        },
+        "rationale": {
+          "en": "Incorrect. Short-term use does not make it legal. Restraining for staff convenience is prohibited."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give him extra juice so he will stay busy and seated"
+        },
+        "rationale": {
+          "en": "Incorrect. This does not address why he keeps standing (for example, a need to use the toilet), and it ignores the coworker's plan to restrain him."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "The Fixing Long-Term Care Act, 2021 prohibits restraining a resident for the convenience of staff or as discipline. A physical device may restrain a resident only if it is in the plan of care and every legal condition is met. PSWs should report unsafe practices."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 34 Protection from certain restraining; s. 35 Restraining by physical devices",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills, 9.5 Limited Movement Devices",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-5-limited-movement-devices",
+        "section": "Restraints",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-025",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 3,
+    "stem": {
+      "en": "Under Ontario's Fixing Long-Term Care Act, 2021, which situation is NOT considered restraining a resident?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A lap belt that the resident can physically and mentally undo whenever she wants"
+        },
+        "rationale": {
+          "en": "Correct. Using a physical device that the resident is both physically and cognitively able to release is not a restraint under the Act."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A table top on a wheelchair that a resident with dementia cannot remove"
+        },
+        "rationale": {
+          "en": "Incorrect. If the resident cannot remove the device and it limits movement, it may be a restraint or a PASD that limits movement, and legal rules apply."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A locked door used to keep a resident in her room so staff can chart"
+        },
+        "rationale": {
+          "en": "Incorrect. Keeping a resident in a room for staff convenience is prohibited restraining or confining."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A sedative given only to keep a resident quiet during the night shift"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving a drug to control a resident, rather than as treatment in the plan of care, is chemical restraint."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "The Act does not count as restraint a device the resident can release both physically and cognitively, a PASD used to help with a routine activity of living, or a drug given as treatment set out in the plan of care. Restraint for staff convenience is never allowed."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 34 Protection from certain restraining; s. 36 PASDs that limit or inhibit movement",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

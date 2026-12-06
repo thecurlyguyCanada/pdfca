@@ -1,0 +1,2165 @@
+[
+  {
+    "id": "rex-pn-physiological-adaptation-026",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ms. Desrosiers, 29, had a cast applied 2 hours ago for a fractured tibia. She now reports severe, increasing leg pain that her prescribed opioid has not relieved, and her toes feel numb and tingly. Her toes are swollen. What should the RPN do?",
+      "fr": "Mme Desrosiers, 29 ans, a reçu un plâtre il y a 2 heures pour une fracture du tibia. Elle se plaint maintenant d'une douleur à la jambe intense et croissante que l'opioïde prescrit n'a pas soulagée, et ses orteils sont engourdis et picotent. Ses orteils sont enflés. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Elevate her leg on three pillows and reassess in 2 hours",
+          "fr": "Surélever sa jambe sur trois oreillers et la réévaluer dans 2 heures"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting 2 hours with these signs risks permanent muscle and nerve damage.",
+          "fr": "Incorrect. Attendre 2 heures en présence de ces signes expose à des lésions musculaires et nerveuses permanentes."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Reassure her that severe pain is expected after a fracture",
+          "fr": "La rassurer en lui disant qu'une douleur intense est attendue après une fracture"
+        },
+        "rationale": {
+          "en": "Incorrect. Pain that keeps increasing despite opioids, with numbness, is not expected and suggests a complication.",
+          "fr": "Incorrect. Une douleur qui continue d'augmenter malgré les opioïdes, accompagnée d'engourdissement, n'est pas attendue et évoque une complication."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Notify the physician or surgeon immediately, as these signs suggest compartment syndrome",
+          "fr": "Aviser immédiatement le médecin ou le chirurgien, car ces signes évoquent un syndrome du compartiment"
+        },
+        "rationale": {
+          "en": "Correct. Unrelieved pain, swelling and paresthesia after a fracture suggest compartment syndrome, which needs urgent treatment.",
+          "fr": "Bonne réponse. Une douleur non soulagée, de l'enflure et des paresthésies après une fracture évoquent un syndrome du compartiment, qui exige un traitement urgent."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Apply a warm compress over the cast to relax the muscles",
+          "fr": "Appliquer une compresse chaude sur le plâtre pour détendre les muscles"
+        },
+        "rationale": {
+          "en": "Incorrect. Heat increases swelling and does not relieve pressure within the compartment.",
+          "fr": "Incorrect. La chaleur augmente l'enflure et ne soulage pas la pression dans le compartiment."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Compartment syndrome is rising pressure within a muscle compartment that cuts off blood flow. If the nurse suspects it, the treating provider must be alerted immediately; without quick intervention (sometimes fasciotomy), the limb can become necrotic.",
+      "fr": "Le syndrome du compartiment est une augmentation de la pression dans une loge musculaire qui interrompt la circulation sanguine. Si l'infirmière le soupçonne, elle doit aviser immédiatement le prestataire traitant; sans intervention rapide (parfois une fasciotomie), le membre peut se nécroser."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/13-3-bone-fractures",
+        "section": "13.3 Bone Fractures",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-027",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "The RPN is doing neurovascular checks on Mr. Lavallée, 45, who has a fractured forearm in a splint. Which findings suggest compartment syndrome? Select all that apply.",
+      "fr": "L'IAA effectue les vérifications neurovasculaires de M. Lavallée, 45 ans, qui a une fracture de l'avant-bras immobilisée par une attelle. Quelles constatations évoquent un syndrome du compartiment? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Numbness or a pins-and-needles feeling in the fingers",
+          "fr": "Engourdissement ou sensation de picotements dans les doigts"
+        },
+        "rationale": {
+          "en": "Correct. Paresthesia shows that nerves are being compressed.",
+          "fr": "Bonne réponse. La paresthésie indique une compression des nerfs."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Swelling with tight, taut skin over the forearm",
+          "fr": "Enflure avec une peau tendue et luisante sur l'avant-bras"
+        },
+        "rationale": {
+          "en": "Correct. Taut, swollen skin reflects rising pressure inside the compartment.",
+          "fr": "Bonne réponse. Une peau tendue et enflée reflète l'augmentation de la pression dans le compartiment."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Pink fingers with capillary refill under 2 seconds",
+          "fr": "Doigts roses avec un remplissage capillaire de moins de 2 secondes"
+        },
+        "rationale": {
+          "en": "Incorrect. Normal colour and capillary refill show adequate perfusion.",
+          "fr": "Incorrect. Une coloration et un remplissage capillaire normaux indiquent une perfusion adéquate."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Weaker radial pulse than on the other side",
+          "fr": "Pouls radial plus faible que du côté opposé"
+        },
+        "rationale": {
+          "en": "Correct. Diminished distal pulses show reduced blood flow to the limb.",
+          "fr": "Bonne réponse. Des pouls distaux diminués indiquent une réduction du débit sanguin vers le membre."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Pain that is fully relieved by the prescribed analgesic",
+          "fr": "Douleur entièrement soulagée par l'analgésique prescrit"
+        },
+        "rationale": {
+          "en": "Incorrect. Compartment syndrome pain is typically severe and out of proportion to the injury, and is poorly relieved by analgesics.",
+          "fr": "Incorrect. La douleur du syndrome du compartiment est habituellement intense, disproportionnée par rapport à la blessure et peu soulagée par les analgésiques."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": {
+      "en": "Signs of compartment syndrome include severe pain out of proportion to the injury, numbness or tingling, swelling with taut skin, difficulty moving the limb and diminished distal pulses. Report these immediately.",
+      "fr": "Les signes du syndrome du compartiment comprennent une douleur intense disproportionnée par rapport à la blessure, de l'engourdissement ou des picotements, une enflure avec peau tendue, de la difficulté à bouger le membre et des pouls distaux diminués. Il faut les signaler immédiatement."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/13-3-bone-fractures",
+        "section": "13.3 Bone Fractures",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-028",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "Kai, 16, is going home with a plaster cast on his arm. He asks how to deal with itching under the cast. Which instruction by the RPN is correct?",
+      "fr": "Kai, 16 ans, retourne à la maison avec un plâtre au bras. Il demande comment soulager les démangeaisons sous le plâtre. Quelle consigne de l'IAA est juste?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Slide a ruler or knitting needle under the cast to scratch",
+          "fr": "Glisser une règle ou une aiguille à tricoter sous le plâtre pour se gratter"
+        },
+        "rationale": {
+          "en": "Incorrect. Objects inside the cast can break the skin and lead to infection.",
+          "fr": "Incorrect. Les objets insérés dans le plâtre peuvent blesser la peau et causer une infection."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Do not put objects inside the cast, because this can damage the skin",
+          "fr": "Ne rien insérer dans le plâtre, car cela peut endommager la peau"
+        },
+        "rationale": {
+          "en": "Correct. Skin under a cast is dry and itchy, but scratching with objects causes skin breakdown.",
+          "fr": "Bonne réponse. La peau sous un plâtre est sèche et démange, mais se gratter avec des objets cause des lésions cutanées."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Pour a little water inside the cast to soothe the skin",
+          "fr": "Verser un peu d'eau dans le plâtre pour apaiser la peau"
+        },
+        "rationale": {
+          "en": "Incorrect. A plaster cast must stay dry; water can soften it and macerate the skin.",
+          "fr": "Incorrect. Un plâtre doit rester sec; l'eau peut le ramollir et macérer la peau."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Trim the edges of the cast with scissors to let in more air",
+          "fr": "Couper les bords du plâtre avec des ciseaux pour laisser entrer plus d'air"
+        },
+        "rationale": {
+          "en": "Incorrect. Altering the cast can weaken it and affect alignment of the fracture.",
+          "fr": "Incorrect. Modifier le plâtre peut l'affaiblir et nuire à l'alignement de la fracture."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Cast teaching includes keeping a non-waterproof cast dry (wrap it in plastic to shower) and never inserting objects to scratch, because this causes skin breakdown and infection. Report increasing pain, numbness, odour or drainage.",
+      "fr": "L'enseignement sur le plâtre comprend de garder sec un plâtre non imperméable (l'envelopper de plastique pour la douche) et de ne jamais y insérer d'objets pour se gratter, car cela cause des lésions cutanées et des infections. Il faut signaler une douleur croissante, un engourdissement, une odeur ou un écoulement."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/13-3-bone-fractures",
+        "section": "13.3 Bone Fractures",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-029",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Silva, 67, has peptic ulcer disease and takes ibuprofen for arthritis. He tells the RPN he has had black, tarry stools since yesterday and feels dizzy when he stands. His heart rate is 112 and blood pressure is 98/60 mm Hg (usually 132/80). What should the RPN do?",
+      "fr": "M. Silva, 67 ans, est atteint d'ulcère gastroduodénal et prend de l'ibuprofène pour son arthrite. Il dit à l'IAA qu'il a des selles noires et goudronneuses depuis hier et qu'il a des étourdissements lorsqu'il se lève. Sa fréquence cardiaque est de 112 et sa pression artérielle de 98/60 mm Hg (habituellement 132/80). Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage him to increase the fibre in his diet",
+          "fr": "L'encourager à augmenter les fibres dans son alimentation"
+        },
+        "rationale": {
+          "en": "Incorrect. Fibre does not address bleeding, and the vital signs show he is unstable.",
+          "fr": "Incorrect. Les fibres ne traitent pas le saignement, et les signes vitaux montrent qu'il est instable."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain that dark stools are expected with an ulcer",
+          "fr": "Lui expliquer que des selles foncées sont attendues avec un ulcère"
+        },
+        "rationale": {
+          "en": "Incorrect. Melena signals bleeding in the upper GI tract and is never a normal finding.",
+          "fr": "Incorrect. Le méléna indique un saignement du tube digestif haut et n'est jamais normal."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give his scheduled ibuprofen for his joint pain",
+          "fr": "Lui administrer l'ibuprofène prévu pour sa douleur articulaire"
+        },
+        "rationale": {
+          "en": "Incorrect. NSAIDs irritate the gastric lining and increase bleeding risk; the dose should be held and the prescriber informed.",
+          "fr": "Incorrect. Les AINS irritent la muqueuse gastrique et augmentent le risque de saignement; la dose doit être suspendue et le prescripteur informé."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep him in bed for safety and report possible GI bleeding to the RN or physician right away",
+          "fr": "Le garder au lit par sécurité et signaler immédiatement un possible saignement digestif à l'IA ou au médecin"
+        },
+        "rationale": {
+          "en": "Correct. Melena with tachycardia, low blood pressure and dizziness suggests significant blood loss that needs urgent assessment.",
+          "fr": "Bonne réponse. Le méléna accompagné de tachycardie, d'hypotension et d'étourdissements évoque une perte de sang importante qui exige une évaluation urgente."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Peptic ulcers can bleed, causing hematemesis or melena (black, tarry stools). Melena with dizziness, tachycardia and falling blood pressure suggests hypovolemia from blood loss: maintain safety, hold NSAIDs and escalate promptly.",
+      "fr": "Les ulcères gastroduodénaux peuvent saigner et causer une hématémèse ou un méléna (selles noires et goudronneuses). Un méléna accompagné d'étourdissements, de tachycardie et d'une baisse de la pression artérielle évoque une hypovolémie due à une perte de sang : il faut assurer la sécurité, suspendre les AINS et demander de l'aide rapidement."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-4-disorders-of-the-upper-gi-system",
+        "section": "19.4 Disorders of the Upper GI System",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-2-hypovolemic-shock",
+        "section": "23.2 Hypovolemic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-030",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "Four clients from the same house fire arrive in the emergency department, where an RPN is helping with initial care. Which client should the RPN bring to the RN's attention first?",
+      "fr": "Quatre clients victimes du même incendie de maison arrivent à l'urgence, où une IAA aide aux soins initiaux. Quel client l'IAA doit-elle signaler en premier à l'IA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client with a hoarse voice, singed nasal hair and soot in the sputum",
+          "fr": "Un client à la voix rauque, aux poils du nez roussis et aux expectorations contenant de la suie"
+        },
+        "rationale": {
+          "en": "Correct. These are signs of inhalation injury; airway swelling can progress quickly to obstruction.",
+          "fr": "Bonne réponse. Ce sont des signes de lésion par inhalation; l'œdème des voies respiratoires peut évoluer rapidement vers une obstruction."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client with blistered burns on the right forearm and pain rated 7/10",
+          "fr": "Un client présentant des brûlures avec phlyctènes à l'avant-bras droit et une douleur cotée à 7/10"
+        },
+        "rationale": {
+          "en": "Incorrect. Partial-thickness burns need pain control and wound care, but breathing threats come first.",
+          "fr": "Incorrect. Les brûlures d'épaisseur partielle exigent un soulagement de la douleur et des soins de plaie, mais les menaces respiratoires passent en premier."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client with red, painful skin on the back, like a sunburn",
+          "fr": "Un client dont la peau du dos est rouge et douloureuse, comme un coup de soleil"
+        },
+        "rationale": {
+          "en": "Incorrect. Superficial (first-degree) burns are the least urgent.",
+          "fr": "Incorrect. Les brûlures superficielles (premier degré) sont les moins urgentes."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client who is anxious and asking about a missing pet",
+          "fr": "Un client anxieux qui demande des nouvelles d'un animal disparu"
+        },
+        "rationale": {
+          "en": "Incorrect. Emotional support matters, but this client has no physical threat to airway or breathing.",
+          "fr": "Incorrect. Le soutien émotionnel est important, mais ce client ne présente aucune menace physique pour les voies respiratoires ou la respiration."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Burn care follows the ABCDE approach: airway first. Hoarseness, singed facial or nasal hair, soot in the mouth or sputum and a history of an enclosed-space fire suggest inhalation injury, which can quickly obstruct the airway.",
+      "fr": "Les soins aux personnes brûlées suivent l'approche ABCDE : les voies respiratoires d'abord. Une voix rauque, des poils du visage ou du nez roussis, de la suie dans la bouche ou les expectorations et un incendie dans un espace clos évoquent une lésion par inhalation, qui peut rapidement obstruer les voies respiratoires."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/14-2-burns",
+        "section": "14.2 Burns",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm that the cited OpenStax burns section lists hoarseness and singed nasal hair as inhalation-injury cues."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-031",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "While making tea in a group home, Daniel, 52, spills boiling water on the back of his hand. The skin is red and painful with no blisters. What first aid should the RPN provide?",
+      "fr": "En préparant du thé dans un foyer de groupe, Daniel, 52 ans, renverse de l'eau bouillante sur le dos de sa main. La peau est rouge et douloureuse, sans phlyctène. Quels premiers soins l'IAA doit-elle prodiguer?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Hold an ice pack directly on the burn",
+          "fr": "Appliquer un sac de glace directement sur la brûlure"
+        },
+        "rationale": {
+          "en": "Incorrect. Ice can cause further tissue injury and cold damage.",
+          "fr": "Incorrect. La glace peut aggraver les lésions tissulaires et causer des lésions dues au froid."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Spread butter on the burn to seal the skin",
+          "fr": "Étendre du beurre sur la brûlure pour sceller la peau"
+        },
+        "rationale": {
+          "en": "Incorrect. Butter traps heat and increases the risk of infection.",
+          "fr": "Incorrect. Le beurre emprisonne la chaleur et augmente le risque d'infection."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Cool the burn with cool running tap water",
+          "fr": "Refroidir la brûlure sous l'eau fraîche du robinet"
+        },
+        "rationale": {
+          "en": "Correct. Cool water stops the burning process and relieves pain.",
+          "fr": "Bonne réponse. L'eau fraîche arrête le processus de brûlure et soulage la douleur."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Cover the area tightly with an elastic bandage",
+          "fr": "Recouvrir la région d'un bandage élastique bien serré"
+        },
+        "rationale": {
+          "en": "Incorrect. Burns swell; a tight wrap can impair circulation. A loose, clean, non-adherent dressing is used.",
+          "fr": "Incorrect. Les brûlures enflent; un bandage serré peut nuire à la circulation. On utilise un pansement propre, non adhérent et lâche."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "For minor burns, the first step is to stop the burning process by cooling the area with tap water or saline. Do not use ice, butter or tight wraps; remove jewellery near the area and cover loosely with a clean dressing.",
+      "fr": "Pour les brûlures mineures, la première étape est d'arrêter le processus de brûlure en refroidissant la région avec de l'eau du robinet ou une solution saline. Il ne faut utiliser ni glace, ni beurre, ni bandage serré; retirer les bijoux près de la région et couvrir d'un pansement propre et lâche."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/8-4-burn-injuries-and-management",
+        "section": "8.4 Burn Injuries and Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-032",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "An adult client has burns covering the entire front of the trunk and the whole left arm, front and back. Using the Rule of Nines, what total body surface area (TBSA) is burned?",
+      "fr": "Un client adulte présente des brûlures sur toute la face antérieure du tronc et sur tout le bras gauche, face antérieure et postérieure. Selon la règle des neuf, quel est le pourcentage de surface corporelle totale (SCT) brûlée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "18%",
+          "fr": "18 %"
+        },
+        "rationale": {
+          "en": "Incorrect. This counts only the front of the trunk and leaves out the arm.",
+          "fr": "Incorrect. Ce calcul ne compte que la face antérieure du tronc et omet le bras."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "27%",
+          "fr": "27 %"
+        },
+        "rationale": {
+          "en": "Correct. Anterior trunk 18% plus the whole arm 9% (4.5% front and 4.5% back) equals 27%.",
+          "fr": "Bonne réponse. La face antérieure du tronc (18 %) plus le bras entier (9 %, soit 4,5 % à l'avant et 4,5 % à l'arrière) donnent 27 %."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "36%",
+          "fr": "36 %"
+        },
+        "rationale": {
+          "en": "Incorrect. This counts the front and back of the trunk, but only the front was burned.",
+          "fr": "Incorrect. Ce calcul compte les faces antérieure et postérieure du tronc, alors que seule la face antérieure est brûlée."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "22.5%",
+          "fr": "22,5 %"
+        },
+        "rationale": {
+          "en": "Incorrect. This counts only the front of the arm (4.5%) instead of the whole arm (9%).",
+          "fr": "Incorrect. Ce calcul ne compte que la face antérieure du bras (4,5 %) plutôt que le bras entier (9 %)."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "The adult Rule of Nines assigns 9% to the head, 9% to each arm (4.5% front, 4.5% back), 18% to the front of the trunk, 18% to the back, 18% to each leg and 1% to the perineum. TBSA guides fluid needs and the level of care.",
+      "fr": "La règle des neuf chez l'adulte attribue 9 % à la tête, 9 % à chaque bras (4,5 % à l'avant, 4,5 % à l'arrière), 18 % à la face antérieure du tronc, 18 % à la face postérieure, 18 % à chaque jambe et 1 % au périnée. La SCT oriente les besoins liquidiens et le niveau de soins."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/14-2-burns",
+        "section": "14.2 Burns",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-033",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "On day 5 after abdominal surgery, Mrs. Leblanc, 63, coughs hard and says she felt something give way. The RPN finds the incision edges separated, with underlying tissue visible. What should the RPN do first?",
+      "fr": "Au jour 5 après une chirurgie abdominale, Mme Leblanc, 63 ans, tousse fortement et dit avoir senti quelque chose céder. L'IAA constate que les bords de l'incision sont séparés et que les tissus sous-jacents sont visibles. Que doit faire l'IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Gently push the exposed tissue back into the wound",
+          "fr": "Repousser doucement les tissus exposés dans la plaie"
+        },
+        "rationale": {
+          "en": "Incorrect. Handling the tissue causes injury and contamination; it is never pushed back in.",
+          "fr": "Incorrect. Manipuler les tissus cause des lésions et une contamination; on ne les repousse jamais dans la plaie."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Help her walk to the bathroom to clean the area",
+          "fr": "L'aider à marcher jusqu'à la salle de bain pour nettoyer la région"
+        },
+        "rationale": {
+          "en": "Incorrect. Activity strains the wound and can worsen the separation.",
+          "fr": "Incorrect. L'activité exerce une tension sur la plaie et peut aggraver la séparation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Cover the wound with a sterile dressing, keep her calm and still, and have the surgeon notified at once",
+          "fr": "Couvrir la plaie d'un pansement stérile, la garder calme et immobile, et faire aviser le chirurgien sans délai"
+        },
+        "rationale": {
+          "en": "Correct. A sterile cover protects the tissue, rest reduces strain, and the surgeon must assess the dehiscence immediately.",
+          "fr": "Bonne réponse. Un pansement stérile protège les tissus, le repos réduit la tension, et le chirurgien doit évaluer la déhiscence immédiatement."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Apply firm pressure with clean gauze and reassess in 1 hour",
+          "fr": "Appliquer une pression ferme avec une compresse propre et réévaluer dans 1 heure"
+        },
+        "rationale": {
+          "en": "Incorrect. Firm pressure can damage exposed tissue, and waiting delays surgical assessment.",
+          "fr": "Incorrect. Une pression ferme peut endommager les tissus exposés, et attendre retarde l'évaluation chirurgicale."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Dehiscence is separation of surgical wound edges, often after coughing or straining. Apply a sterile dressing (moistened with sterile saline if organs are exposed, per policy), keep the client calm, avoid strain on the wound and notify the surgeon immediately.",
+      "fr": "La déhiscence est la séparation des bords d'une plaie chirurgicale, souvent après une toux ou un effort. Il faut appliquer un pansement stérile (humecté de solution saline stérile si des organes sont exposés, selon la politique), garder la cliente calme, éviter toute tension sur la plaie et aviser immédiatement le chirurgien."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-3-hospitalized-postoperative-patient",
+        "section": "27.3 Hospitalized Postoperative Patient",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: saline-moistened dressing for evisceration is standard teaching but is not stated in the cited OpenStax table; confirm and add a reference if kept in the rationale."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-034",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mr. Nakamura, 80, has had vomiting and diarrhea for 2 days. Which findings support a fluid volume deficit? Select all that apply.",
+      "fr": "M. Nakamura, 80 ans, a des vomissements et de la diarrhée depuis 2 jours. Quelles constatations appuient un déficit de volume liquidien? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Dark, concentrated urine",
+          "fr": "Urine foncée et concentrée"
+        },
+        "rationale": {
+          "en": "Correct. The kidneys conserve water when volume is low, concentrating the urine.",
+          "fr": "Bonne réponse. Les reins conservent l'eau lorsque le volume est bas, ce qui concentre l'urine."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Heart rate of 112",
+          "fr": "Fréquence cardiaque de 112"
+        },
+        "rationale": {
+          "en": "Correct. Tachycardia compensates for reduced circulating volume.",
+          "fr": "Bonne réponse. La tachycardie compense la diminution du volume circulant."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Bounding radial pulses",
+          "fr": "Pouls radiaux bondissants"
+        },
+        "rationale": {
+          "en": "Incorrect. Bounding pulses suggest fluid excess; a deficit causes weak, thready pulses.",
+          "fr": "Incorrect. Des pouls bondissants évoquent un excès liquidien; un déficit cause des pouls faibles et filants."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Flat neck veins when lying down",
+          "fr": "Veines jugulaires plates en position couchée"
+        },
+        "rationale": {
+          "en": "Correct. Low intravascular volume causes flat neck veins.",
+          "fr": "Bonne réponse. Un faible volume intravasculaire entraîne des jugulaires plates."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Dry mucous membranes",
+          "fr": "Muqueuses sèches"
+        },
+        "rationale": {
+          "en": "Correct. Dry mouth and mucous membranes are classic dehydration findings.",
+          "fr": "Bonne réponse. La bouche et les muqueuses sèches sont des signes classiques de déshydratation."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Crackles in both lung bases",
+          "fr": "Crépitants aux deux bases pulmonaires"
+        },
+        "rationale": {
+          "en": "Incorrect. Crackles reflect fluid overload in the lungs, not a deficit.",
+          "fr": "Incorrect. Les crépitants reflètent une surcharge liquidienne pulmonaire, et non un déficit."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Fluid volume deficit causes tachycardia, weak pulses, flat neck veins, dry mucous membranes, poor skin turgor, thirst and dark, concentrated urine with low output. In older adults, skin turgor is less reliable, so look at the whole picture.",
+      "fr": "Le déficit de volume liquidien cause de la tachycardie, des pouls faibles, des jugulaires plates, des muqueuses sèches, une diminution de la turgescence de la peau, de la soif et une urine foncée, concentrée et peu abondante. Chez la personne âgée, la turgescence de la peau est moins fiable; il faut donc considérer l'ensemble du tableau."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-2-fluid-disturbances-and-replacement",
+        "section": "10.2 Fluid Disturbances and Replacement",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-2-hypovolemic-shock",
+        "section": "23.2 Hypovolemic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-035",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Diallo, 74, has had poor oral intake for several days. Lying down, his BP is 128/76 mm Hg and heart rate 82. One minute after standing, his BP is 102/64 mm Hg and heart rate 110, and he says he feels dizzy. What should the RPN do?",
+      "fr": "M. Diallo, 74 ans, a un apport oral faible depuis plusieurs jours. En position couchée, sa PA est de 128/76 mm Hg et sa fréquence cardiaque de 82. Une minute après s'être levé, sa PA est de 102/64 mm Hg et sa fréquence cardiaque de 110, et il dit avoir des étourdissements. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Recognize orthostatic hypotension, possibly from fluid deficit; help him sit or lie down and report it",
+          "fr": "Reconnaître une hypotension orthostatique, peut-être due à un déficit liquidien; l'aider à s'asseoir ou à s'allonger et la signaler"
+        },
+        "rationale": {
+          "en": "Correct. A systolic drop of 20 mm Hg or more with a rising heart rate and dizziness meets the definition and puts him at risk of falling.",
+          "fr": "Bonne réponse. Une baisse de la systolique de 20 mm Hg ou plus avec une hausse de la fréquence cardiaque et des étourdissements correspond à la définition et l'expose à un risque de chute."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Consider it a normal response to standing and encourage him to keep walking",
+          "fr": "Considérer cela comme une réponse normale au lever et l'encourager à continuer de marcher"
+        },
+        "rationale": {
+          "en": "Incorrect. These changes are abnormal, and walking while dizzy risks a fall.",
+          "fr": "Incorrect. Ces changements sont anormaux, et marcher en ayant des étourdissements expose à une chute."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Recognize a hypertensive response and hold his next antihypertensive dose",
+          "fr": "Reconnaître une réponse hypertensive et suspendre sa prochaine dose d'antihypertenseur"
+        },
+        "rationale": {
+          "en": "Incorrect. His blood pressure fell rather than rose, and medication changes need a prescriber's direction.",
+          "fr": "Incorrect. Sa pression artérielle a baissé plutôt qu'augmenté, et tout changement de médicament exige la direction d'un prescripteur."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Recognize fluid volume excess and restrict his oral fluids",
+          "fr": "Reconnaître un excès de volume liquidien et restreindre ses liquides oraux"
+        },
+        "rationale": {
+          "en": "Incorrect. Orthostatic changes with poor intake point to a deficit; restricting fluids would worsen it.",
+          "fr": "Incorrect. Des changements orthostatiques avec un faible apport évoquent un déficit; restreindre les liquides l'aggraverait."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Orthostatic (postural) vital signs compare BP and heart rate lying and then sitting or standing. A drop of 20 mm Hg systolic or 10 mm Hg diastolic is orthostatic hypotension, often from hypovolemia. Protect the client from falls and report the findings.",
+      "fr": "Les signes vitaux orthostatiques (posturaux) comparent la PA et la fréquence cardiaque en position couchée, puis assise ou debout. Une baisse de 20 mm Hg de la systolique ou de 10 mm Hg de la diastolique constitue une hypotension orthostatique, souvent due à une hypovolémie. Il faut protéger le client contre les chutes et signaler les constatations."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
+        "section": "19.2 Nursing Assessment for Fluid and Electrolytes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-036",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mrs. Taylor, 76, takes furosemide daily and reports leg cramps and weakness. Before her morning dose, the RPN reviews today's results. Which result should the RPN report before giving the furosemide?",
+      "fr": "Mme Taylor, 76 ans, prend du furosémide tous les jours et se plaint de crampes et de faiblesse aux jambes. Avant sa dose du matin, l'IAA consulte les résultats du jour. Quel résultat l'IAA doit-elle signaler avant d'administrer le furosémide?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Sodium 139 mmol/L",
+          "fr": "Sodium 139 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This sodium value is within the normal range.",
+          "fr": "Incorrect. Cette valeur de sodium se situe dans les limites normales."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Fasting glucose 5.6 mmol/L",
+          "fr": "Glycémie à jeun 5,6 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This glucose value is acceptable and unrelated to the cramps.",
+          "fr": "Incorrect. Cette valeur de glycémie est acceptable et n'est pas liée aux crampes."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Creatinine 80 µmol/L",
+          "fr": "Créatinine 80 µmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This creatinine value is within the usual adult range.",
+          "fr": "Incorrect. Cette valeur de créatinine se situe dans les limites habituelles chez l'adulte."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Potassium 3.0 mmol/L",
+          "fr": "Potassium 3,0 mmol/L"
+        },
+        "rationale": {
+          "en": "Correct. Low potassium explains the cramps and weakness, and a loop diuretic will lower it further, raising dysrhythmia risk.",
+          "fr": "Bonne réponse. Une kaliémie basse explique les crampes et la faiblesse, et un diurétique de l'anse l'abaissera davantage, ce qui augmente le risque d'arythmie."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Loop diuretics such as furosemide cause potassium loss. Hypokalemia (below about 3.5 mmol/L) causes muscle weakness, cramps and dysrhythmias; report it before giving the diuretic so that the prescriber can adjust therapy.",
+      "fr": "Les diurétiques de l'anse comme le furosémide entraînent une perte de potassium. L'hypokaliémie (moins d'environ 3,5 mmol/L) cause de la faiblesse musculaire, des crampes et des arythmies; il faut la signaler avant d'administrer le diurétique afin que le prescripteur puisse ajuster le traitement."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-3-electrolyte-imbalance",
+        "section": "10.3 Electrolyte Imbalance",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-3-heart-failure",
+        "section": "12.3 Heart Failure",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-037",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "On day 2 after bowel surgery, the RPN assesses Mr. Abenov, 59, for paralytic ileus. Which findings should the RPN report as possible signs of ileus? Select all that apply.",
+      "fr": "Au jour 2 après une chirurgie intestinale, l'IAA évalue M. Abenov, 59 ans, à la recherche d'un iléus paralytique. Quelles constatations l'IAA doit-elle signaler comme des signes possibles d'iléus? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Increasing abdominal distension",
+          "fr": "Distension abdominale croissante"
+        },
+        "rationale": {
+          "en": "Correct. Gas and fluid build up when peristalsis stops, distending the abdomen.",
+          "fr": "Bonne réponse. Les gaz et les liquides s'accumulent lorsque le péristaltisme cesse, ce qui distend l'abdomen."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Nausea and vomiting",
+          "fr": "Nausées et vomissements"
+        },
+        "rationale": {
+          "en": "Correct. Contents that cannot move forward cause nausea and vomiting.",
+          "fr": "Bonne réponse. Le contenu qui ne peut pas progresser cause des nausées et des vomissements."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Passing gas and asking for something to eat",
+          "fr": "Évacue des gaz et demande à manger"
+        },
+        "rationale": {
+          "en": "Incorrect. Passing flatus and hunger show that bowel function is returning.",
+          "fr": "Incorrect. L'évacuation de gaz et la faim indiquent un retour de la fonction intestinale."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Inability to pass gas",
+          "fr": "Incapacité à évacuer des gaz"
+        },
+        "rationale": {
+          "en": "Correct. No flatus suggests peristalsis has not returned.",
+          "fr": "Bonne réponse. L'absence de gaz suggère que le péristaltisme n'est pas revenu."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A soft, non-tender abdomen",
+          "fr": "Un abdomen souple et non douloureux"
+        },
+        "rationale": {
+          "en": "Incorrect. This is an expected, reassuring finding.",
+          "fr": "Incorrect. C'est une constatation attendue et rassurante."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Clear yellow urine of 60 mL/h",
+          "fr": "Urine jaune clair à 60 mL/h"
+        },
+        "rationale": {
+          "en": "Incorrect. Adequate urine output is unrelated to ileus.",
+          "fr": "Incorrect. Un débit urinaire adéquat n'est pas lié à l'iléus."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": {
+      "en": "Paralytic ileus is common after abdominal surgery and anesthesia, and with opioids or electrolyte imbalance. Signs include distension or fullness, cramping, vomiting and inability to pass gas; diets are not advanced until the client passes flatus.",
+      "fr": "L'iléus paralytique est fréquent après une chirurgie abdominale et une anesthésie, ainsi qu'avec les opioïdes ou un déséquilibre électrolytique. Les signes comprennent une distension ou une sensation de plénitude, des crampes, des vomissements et l'incapacité à évacuer des gaz; l'alimentation n'est pas progressée avant que le client évacue des gaz."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-5-disorders-of-the-lower-gi-system",
+        "section": "19.5 Disorders of the Lower GI System",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-038",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Chen, 79, has a serum sodium of 123 mmol/L. Since this morning she has a headache and is newly confused about where she is. Which action by the RPN is the priority?",
+      "fr": "Mme Chen, 79 ans, a une natrémie de 123 mmol/L. Depuis ce matin, elle a mal à la tête et présente une nouvelle confusion quant à l'endroit où elle se trouve. Quelle intervention de l'IAA est prioritaire?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage her to drink extra water throughout the day",
+          "fr": "L'encourager à boire de l'eau supplémentaire tout au long de la journée"
+        },
+        "rationale": {
+          "en": "Incorrect. Extra free water would dilute her sodium further and worsen the confusion.",
+          "fr": "Incorrect. De l'eau supplémentaire diluerait davantage son sodium et aggraverait la confusion."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Put safety and seizure precautions in place and report the result and her mental status change promptly",
+          "fr": "Mettre en place des mesures de sécurité et de prévention des convulsions, et signaler rapidement le résultat et le changement de son état mental"
+        },
+        "rationale": {
+          "en": "Correct. Low sodium with new neurological signs can progress to seizures; safety and prompt escalation are the priorities.",
+          "fr": "Bonne réponse. Une hyponatrémie accompagnée de nouveaux signes neurologiques peut évoluer vers des convulsions; la sécurité et une demande d'aide rapide sont prioritaires."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Document the confusion as a normal change with aging",
+          "fr": "Consigner la confusion comme un changement normal lié au vieillissement"
+        },
+        "rationale": {
+          "en": "Incorrect. New confusion is never normal aging and needs a cause found.",
+          "fr": "Incorrect. Une nouvelle confusion n'est jamais un effet normal du vieillissement; il faut en trouver la cause."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give acetaminophen for the headache and reassess tomorrow",
+          "fr": "Lui donner de l'acétaminophène pour le mal de tête et la réévaluer demain"
+        },
+        "rationale": {
+          "en": "Incorrect. Treating the headache alone misses a dangerous electrolyte imbalance.",
+          "fr": "Incorrect. Traiter seulement le mal de tête fait manquer un dangereux déséquilibre électrolytique."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Normal serum sodium is about 135 to 145 mmol/L. Hyponatremia mainly affects the brain: headache, confusion, lethargy and, as levels fall, seizures. New neurological changes call for safety measures and prompt reporting.",
+      "fr": "La natrémie normale se situe entre environ 135 et 145 mmol/L. L'hyponatrémie touche surtout le cerveau : céphalée, confusion, léthargie et, à mesure que le taux baisse, convulsions. De nouveaux changements neurologiques exigent des mesures de sécurité et un signalement rapide."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-3-electrolyte-imbalance",
+        "section": "10.3 Electrolyte Imbalance",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/b-major-fluid-and-electrolyte-imbalances",
+        "section": "Appendix B: Major Fluid and Electrolyte Imbalances",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-039",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "The day after a total thyroidectomy, Ms. Patel, 45, tells the RPN that she has tingling around her mouth and in her fingertips. When the RPN inflates the BP cuff, her hand goes into spasm. What should the RPN do?",
+      "fr": "Le lendemain d'une thyroïdectomie totale, Mme Patel, 45 ans, dit à l'IAA qu'elle ressent des picotements autour de la bouche et au bout des doigts. Lorsque l'IAA gonfle le brassard de pression artérielle, sa main se contracte en spasme. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Recognize possible hypocalcemia and report it immediately",
+          "fr": "Reconnaître une possible hypocalcémie et la signaler immédiatement"
+        },
+        "rationale": {
+          "en": "Correct. The parathyroid glands can be injured or removed during thyroidectomy; tingling and a positive Trousseau's sign suggest low calcium.",
+          "fr": "Bonne réponse. Les parathyroïdes peuvent être lésées ou retirées pendant une thyroïdectomie; les picotements et un signe de Trousseau positif évoquent une hypocalcémie."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Recognize hypercalcemia and encourage oral fluids",
+          "fr": "Reconnaître une hypercalcémie et encourager les liquides oraux"
+        },
+        "rationale": {
+          "en": "Incorrect. Tingling and carpal spasm reflect increased nerve excitability from low, not high, calcium.",
+          "fr": "Incorrect. Les picotements et le spasme carpien reflètent une excitabilité nerveuse accrue causée par une hypocalcémie, et non une hypercalcémie."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Recognize anxiety and coach her in slow breathing",
+          "fr": "Reconnaître de l'anxiété et l'accompagner dans une respiration lente"
+        },
+        "rationale": {
+          "en": "Incorrect. Attributing these signs to anxiety delays treatment of a potentially dangerous imbalance.",
+          "fr": "Incorrect. Attribuer ces signes à l'anxiété retarde le traitement d'un déséquilibre potentiellement dangereux."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Recognize hypokalemia and offer a banana with lunch",
+          "fr": "Reconnaître une hypokaliémie et offrir une banane au dîner"
+        },
+        "rationale": {
+          "en": "Incorrect. Perioral tingling and Trousseau's sign are characteristic of low calcium, not low potassium.",
+          "fr": "Incorrect. Les picotements péribuccaux et le signe de Trousseau sont caractéristiques de l'hypocalcémie, et non de l'hypokaliémie."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Hypocalcemia increases neuromuscular excitability: tingling around the mouth and in the fingers, muscle cramps, tetany and positive Chvostek's and Trousseau's signs. It can follow thyroid or parathyroid surgery and can progress to laryngospasm and seizures, so report it at once.",
+      "fr": "L'hypocalcémie augmente l'excitabilité neuromusculaire : picotements autour de la bouche et dans les doigts, crampes musculaires, tétanie et signes de Chvostek et de Trousseau positifs. Elle peut survenir après une chirurgie de la thyroïde ou des parathyroïdes et évoluer vers un laryngospasme et des convulsions; il faut la signaler sans délai."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/21-3-thyroid-and-parathyroid-disorders",
+        "section": "21.3 Thyroid and Parathyroid Disorders",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-3-electrolyte-imbalance",
+        "section": "10.3 Electrolyte Imbalance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-040",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Four hours after a bowel resection, Mr. Arsenault, 66, has become restless and anxious. Which findings suggest early hypovolemic shock? Select all that apply.",
+      "fr": "Quatre heures après une résection intestinale, M. Arsenault, 66 ans, est devenu agité et anxieux. Quelles constatations évoquent un choc hypovolémique précoce? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Heart rate rising from 84 to 116",
+          "fr": "Fréquence cardiaque passant de 84 à 116"
+        },
+        "rationale": {
+          "en": "Correct. Tachycardia is an early compensation for low circulating volume.",
+          "fr": "Bonne réponse. La tachycardie est une compensation précoce d'un faible volume circulant."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Cool, clammy skin",
+          "fr": "Peau froide et moite"
+        },
+        "rationale": {
+          "en": "Correct. Vasoconstriction shunts blood away from the skin to vital organs.",
+          "fr": "Bonne réponse. La vasoconstriction détourne le sang de la peau vers les organes vitaux."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Heart rate of 56 with warm, dry skin",
+          "fr": "Fréquence cardiaque de 56 avec peau chaude et sèche"
+        },
+        "rationale": {
+          "en": "Incorrect. Hypovolemia causes a fast heart rate and cool skin, not bradycardia with warm skin.",
+          "fr": "Incorrect. L'hypovolémie entraîne une fréquence cardiaque rapide et une peau froide, et non une bradycardie avec peau chaude."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Urine output falling to 20 mL/h",
+          "fr": "Débit urinaire passant à 20 mL/h"
+        },
+        "rationale": {
+          "en": "Correct. The kidneys conserve fluid and receive less blood flow, so output falls.",
+          "fr": "Bonne réponse. Les reins conservent les liquides et reçoivent moins de sang, ce qui diminue le débit urinaire."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Steadily rising blood pressure with bounding pulses",
+          "fr": "Pression artérielle en hausse constante avec pouls bondissants"
+        },
+        "rationale": {
+          "en": "Incorrect. Blood pressure may be normal early but then falls; bounding pulses suggest fluid excess.",
+          "fr": "Incorrect. La pression artérielle peut être normale au début, mais elle baisse ensuite; des pouls bondissants évoquent un excès liquidien."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": {
+      "en": "A change in mental status, such as anxiety or restlessness, is one of the earliest signs of hypovolemic shock. It is followed by tachycardia, tachypnea, cool clammy skin, weak pulses, falling urine output and, later, hypotension. Report early, before blood pressure drops.",
+      "fr": "Un changement de l'état mental, comme l'anxiété ou l'agitation, est l'un des premiers signes du choc hypovolémique. Suivent la tachycardie, la tachypnée, une peau froide et moite, des pouls faibles, une baisse du débit urinaire et, plus tard, l'hypotension. Il faut signaler tôt, avant que la pression artérielle chute."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-2-hypovolemic-shock",
+        "section": "23.2 Hypovolemic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-041",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Joe, 82, lives in a long-term care home and is being treated for a urinary tract infection. Which findings suggest sepsis and need urgent escalation? Select all that apply.",
+      "fr": "Mme Joe, 82 ans, vit dans un foyer de soins de longue durée et est traitée pour une infection urinaire. Quelles constatations évoquent un sepsis et exigent une demande d'aide urgente? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Respiratory rate of 24",
+          "fr": "Fréquence respiratoire de 24"
+        },
+        "rationale": {
+          "en": "Correct. A respiratory rate of 22 or more is one of the qSOFA criteria.",
+          "fr": "Bonne réponse. Une fréquence respiratoire de 22 ou plus est l'un des critères du qSOFA."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "SpO2 of 97% on room air",
+          "fr": "SpO2 de 97 % à l'air ambiant"
+        },
+        "rationale": {
+          "en": "Incorrect. This saturation is normal and is not a sepsis warning sign.",
+          "fr": "Incorrect. Cette saturation est normale et n'est pas un signe d'alerte du sepsis."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Systolic blood pressure of 94 mm Hg",
+          "fr": "Pression artérielle systolique de 94 mm Hg"
+        },
+        "rationale": {
+          "en": "Correct. Systolic pressure of 100 mm Hg or less is a qSOFA criterion.",
+          "fr": "Bonne réponse. Une pression systolique de 100 mm Hg ou moins est un critère du qSOFA."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "New confusion compared with her baseline",
+          "fr": "Nouvelle confusion par rapport à son état habituel"
+        },
+        "rationale": {
+          "en": "Correct. Altered mental status is a qSOFA criterion and is often the first change in older adults.",
+          "fr": "Bonne réponse. L'altération de l'état mental est un critère du qSOFA et souvent le premier changement chez la personne âgée."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Regular heart rate of 76",
+          "fr": "Fréquence cardiaque régulière de 76"
+        },
+        "rationale": {
+          "en": "Incorrect. A normal heart rate is not a sign of sepsis; tachycardia would be.",
+          "fr": "Incorrect. Une fréquence cardiaque normale n'est pas un signe de sepsis; c'est la tachycardie qui le serait."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Sepsis screening tools such as qSOFA flag clients with infection who are at risk: altered mental status, respiratory rate of 22 or more, and systolic BP of 100 mm Hg or less. Early recognition and escalation lower organ failure and death.",
+      "fr": "Les outils de dépistage du sepsis comme le qSOFA repèrent les clients infectés à risque : altération de l'état mental, fréquence respiratoire de 22 ou plus et PA systolique de 100 mm Hg ou moins. Une reconnaissance et une demande d'aide précoces réduisent la défaillance organique et la mortalité."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-3-septic-shock",
+        "section": "23.3 Septic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: OpenStax lists qSOFA as SBP < 100 and RR > 22; the original Sepsis-3 criteria are SBP <= 100 and RR >= 22. Confirm wording."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-042",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Okoro, 88, a resident in a long-term care home, is being treated for pneumonia. Today his temperature is 38.6 °C, heart rate 118, respiratory rate 28 and BP 88/50 mm Hg, and he is newly confused. His daughter is his substitute decision-maker. What should the RPN do first?",
+      "fr": "M. Okoro, 88 ans, résident d'un foyer de soins de longue durée, est traité pour une pneumonie. Aujourd'hui, sa température est de 38,6 °C, sa fréquence cardiaque de 118, sa fréquence respiratoire de 28 et sa PA de 88/50 mm Hg, et il présente une nouvelle confusion. Sa fille est sa mandataire spéciale. Que doit faire l'IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage oral fluids and recheck his vital signs in 4 hours",
+          "fr": "Encourager les liquides oraux et revérifier ses signes vitaux dans 4 heures"
+        },
+        "rationale": {
+          "en": "Incorrect. He meets sepsis warning criteria; a 4-hour delay is unsafe, and confusion raises aspiration risk with oral fluids.",
+          "fr": "Incorrect. Il répond aux critères d'alerte du sepsis; un délai de 4 heures n'est pas sécuritaire, et la confusion augmente le risque d'aspiration avec les liquides oraux."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Call his daughter to discuss the plan before contacting the physician",
+          "fr": "Appeler sa fille pour discuter du plan avant de communiquer avec le médecin"
+        },
+        "rationale": {
+          "en": "Incorrect. The SDM should be informed, but urgent clinical escalation comes first.",
+          "fr": "Incorrect. La mandataire spéciale doit être informée, mais la demande d'aide clinique urgente passe en premier."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Urgently report the findings to the physician or NP, using SBAR, as they suggest sepsis",
+          "fr": "Signaler d'urgence les constatations au médecin ou à l'IP, au moyen de la technique SBAR, car elles évoquent un sepsis"
+        },
+        "rationale": {
+          "en": "Correct. Hypotension, tachypnea and altered mental status with a known infection suggest sepsis, which needs immediate treatment.",
+          "fr": "Bonne réponse. L'hypotension, la tachypnée et l'altération de l'état mental en présence d'une infection connue évoquent un sepsis, qui exige un traitement immédiat."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give acetaminophen and recheck his temperature in 1 hour",
+          "fr": "Lui donner de l'acétaminophène et revérifier sa température dans 1 heure"
+        },
+        "rationale": {
+          "en": "Incorrect. Treating the fever alone does not address possible septic shock.",
+          "fr": "Incorrect. Traiter seulement la fièvre ne répond pas à un possible choc septique."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Early recognition of sepsis saves lives. A client with infection plus hypotension, tachypnea or new confusion needs immediate escalation (for example, using SBAR) to the RN, physician or NP per setting, then transfer or treatment as directed and communication with the SDM.",
+      "fr": "La reconnaissance précoce du sepsis sauve des vies. Un client infecté qui présente une hypotension, une tachypnée ou une nouvelle confusion exige une demande d'aide immédiate (par exemple au moyen de la technique SBAR) à l'IA, au médecin ou à l'IP selon le milieu, puis un transfert ou un traitement selon les directives et une communication avec le mandataire spécial."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-3-septic-shock",
+        "section": "23.3 Septic Shock",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Entry-to-Practice Competencies for Registered Practical Nurses",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Become-a-Nurse/41042_entrypracrpn-2020.pdf",
+        "section": "Foundations of Practice, competency 60",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-043",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "In a community influenza clinic, a 30-year-old client develops hives, throat tightness, wheezing and dizziness 5 minutes after vaccination. The RPN follows the clinic's anaphylaxis protocol. Which action comes first?",
+      "fr": "Dans une clinique communautaire de vaccination contre la grippe, une cliente de 30 ans présente de l'urticaire, un serrement à la gorge, des sibilances et des étourdissements 5 minutes après la vaccination. L'IAA suit le protocole d'anaphylaxie de la clinique. Quelle intervention vient en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give an oral antihistamine and observe her for 30 minutes",
+          "fr": "Lui donner un antihistaminique oral et l'observer pendant 30 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Antihistamines do not replace epinephrine and act too slowly for airway and circulation symptoms.",
+          "fr": "Incorrect. Les antihistaminiques ne remplacent pas l'épinéphrine et agissent trop lentement sur les symptômes respiratoires et circulatoires."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Have her sit in a chair and recheck her symptoms in 5 minutes",
+          "fr": "La faire asseoir sur une chaise et réévaluer ses symptômes dans 5 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting delays epinephrine, and anaphylaxis can progress within minutes.",
+          "fr": "Incorrect. Attendre retarde l'épinéphrine, et l'anaphylaxie peut progresser en quelques minutes."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Inject epinephrine into the deltoid of the arm that was vaccinated",
+          "fr": "Injecter l'épinéphrine dans le deltoïde du bras vacciné"
+        },
+        "rationale": {
+          "en": "Incorrect. The Canadian Immunization Guide directs epinephrine into the mid-anterolateral thigh, not the deltoid.",
+          "fr": "Incorrect. Le Guide canadien d'immunisation prévoit l'injection d'épinéphrine dans la face antérolatérale moyenne de la cuisse, et non dans le deltoïde."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give epinephrine 1 mg/mL, 0.5 mg IM, into the mid-anterolateral thigh and call 9-1-1",
+          "fr": "Administrer 0,5 mg d'épinéphrine à 1 mg/mL par voie IM dans la face antérolatérale moyenne de la cuisse et composer le 9-1-1"
+        },
+        "rationale": {
+          "en": "Correct. Prompt IM epinephrine in the thigh is first-line treatment, with emergency services called at the same time.",
+          "fr": "Bonne réponse. L'épinéphrine IM rapide dans la cuisse est le traitement de première intention, et les services d'urgence sont appelés en même temps."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Anaphylaxis involves two or more body systems and can progress quickly. Epinephrine 1 mg/mL, 0.01 mg/kg up to 0.5 mg IM in the mid-anterolateral thigh, is first-line; call 9-1-1, position the client and repeat every 5 minutes as needed.",
+      "fr": "L'anaphylaxie touche au moins deux systèmes et peut progresser rapidement. L'épinéphrine à 1 mg/mL, à raison de 0,01 mg/kg jusqu'à 0,5 mg IM dans la face antérolatérale moyenne de la cuisse, est le traitement de première intention; il faut composer le 9-1-1, installer la personne et répéter toutes les 5 minutes au besoin."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide, Part 2: Early vaccine reactions including anaphylaxis",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-2-vaccine-safety/page-4-early-vaccine-reactions-including-anaphylaxis.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-044",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "After giving a first dose of epinephrine for anaphylaxis in a community clinic, which further actions should the RPN take? Select all that apply.",
+      "fr": "Après avoir administré une première dose d'épinéphrine pour une anaphylaxie dans une clinique communautaire, quelles autres interventions l'IAA doit-elle effectuer? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Repeat epinephrine every 5 minutes if symptoms persist, per protocol",
+          "fr": "Répéter l'épinéphrine toutes les 5 minutes si les symptômes persistent, selon le protocole"
+        },
+        "rationale": {
+          "en": "Correct. Most people respond to one or two doses; doses may be repeated every 5 minutes.",
+          "fr": "Bonne réponse. La plupart des personnes répondent à une ou deux doses; les doses peuvent être répétées toutes les 5 minutes."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Record the time of each epinephrine dose",
+          "fr": "Noter l'heure de chaque dose d'épinéphrine"
+        },
+        "rationale": {
+          "en": "Correct. Dose times guide repeat dosing and are needed by paramedics and the hospital.",
+          "fr": "Bonne réponse. L'heure des doses oriente l'administration de doses supplémentaires et est nécessaire aux paramédics et à l'hôpital."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Have the client stand and walk to check whether the dizziness has passed",
+          "fr": "Faire lever et marcher la cliente pour vérifier si les étourdissements ont disparu"
+        },
+        "rationale": {
+          "en": "Incorrect. Sudden sitting or standing can cause collapse; the client stays lying down, with legs raised if tolerated.",
+          "fr": "Incorrect. S'asseoir ou se lever brusquement peut provoquer un collapsus; la cliente reste allongée, les jambes surélevées si elle le tolère."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Arrange transfer to hospital even if the symptoms resolve",
+          "fr": "Organiser le transfert à l'hôpital même si les symptômes disparaissent"
+        },
+        "rationale": {
+          "en": "Correct. Symptoms can return hours later (biphasic reaction), so hospital observation is needed.",
+          "fr": "Bonne réponse. Les symptômes peuvent réapparaître quelques heures plus tard (réaction biphasique); une observation à l'hôpital est donc nécessaire."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Send the client home once she has been symptom-free for 15 minutes",
+          "fr": "Renvoyer la cliente à la maison après 15 minutes sans symptômes"
+        },
+        "rationale": {
+          "en": "Incorrect. Early discharge risks a delayed or biphasic reaction without monitoring.",
+          "fr": "Incorrect. Un congé précoce expose à une réaction tardive ou biphasique sans surveillance."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": {
+      "en": "After epinephrine: keep the client lying down (side-lying if vomiting, sitting up if breathing is hard), repeat epinephrine every 5 minutes as needed, record dose times, support ABCs and transfer to hospital even if symptoms improve.",
+      "fr": "Après l'épinéphrine : garder la personne allongée (sur le côté si elle vomit, assise si elle a de la difficulté à respirer), répéter l'épinéphrine toutes les 5 minutes au besoin, noter l'heure des doses, soutenir les fonctions vitales (ABC) et transférer à l'hôpital même si les symptômes s'améliorent."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide, Part 2: Early vaccine reactions including anaphylaxis",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-2-vaccine-safety/page-4-early-vaccine-reactions-including-anaphylaxis.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/24-7-anaphylaxis",
+        "section": "24.7 Anaphylaxis",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-045",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "Right after receiving a vaccine, Malik, 16, becomes pale, cool and clammy. His pulse is 52, his breathing is normal and there are no hives or swelling. He improves as soon as he lies down. Which interpretation and action are most appropriate?",
+      "fr": "Juste après avoir reçu un vaccin, Malik, 16 ans, devient pâle, froid et moite. Son pouls est de 52, sa respiration est normale et il n'y a ni urticaire ni enflure. Il s'améliore dès qu'il s'allonge. Quelles interprétation et intervention sont les plus appropriées?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Anaphylaxis; give epinephrine in the thigh right away",
+          "fr": "Anaphylaxie; administrer immédiatement l'épinéphrine dans la cuisse"
+        },
+        "rationale": {
+          "en": "Incorrect. Anaphylaxis typically causes a fast pulse, skin or breathing signs, and does not improve with lying down.",
+          "fr": "Incorrect. L'anaphylaxie entraîne habituellement un pouls rapide et des signes cutanés ou respiratoires, et ne s'améliore pas en position couchée."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Fainting (vasovagal syncope); keep him lying down and observe him",
+          "fr": "Évanouissement (syncope vasovagale); le garder allongé et l'observer"
+        },
+        "rationale": {
+          "en": "Correct. Pallor, clammy skin, slow pulse, normal breathing and improvement when lying down fit vasovagal syncope.",
+          "fr": "Bonne réponse. La pâleur, la peau moite, le pouls lent, la respiration normale et l'amélioration en position couchée correspondent à une syncope vasovagale."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hypoglycemia; give him juice while he is still lying flat",
+          "fr": "Hypoglycémie; lui donner du jus pendant qu'il est encore allongé à plat"
+        },
+        "rationale": {
+          "en": "Incorrect. Nothing suggests low glucose, and drinking while lying flat risks aspiration.",
+          "fr": "Incorrect. Rien n'évoque une hypoglycémie, et boire en position couchée expose à l'aspiration."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A seizure; place a padded tongue blade in his mouth",
+          "fr": "Une convulsion; placer un abaisse-langue coussiné dans sa bouche"
+        },
+        "rationale": {
+          "en": "Incorrect. There is no seizure activity, and nothing should ever be placed in the mouth.",
+          "fr": "Incorrect. Il n'y a aucune activité convulsive, et rien ne doit jamais être placé dans la bouche."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Fainting after vaccination causes pallor, cool clammy skin, a slow pulse and normal breathing, and improves when the person lies down. Anaphylaxis causes hives or swelling, wheeze or stridor, a fast pulse and low BP, and does not improve with lying down.",
+      "fr": "L'évanouissement après une vaccination cause de la pâleur, une peau froide et moite, un pouls lent et une respiration normale, et s'améliore en position couchée. L'anaphylaxie cause de l'urticaire ou de l'enflure, des sibilances ou un stridor, un pouls rapide et une PA basse, et ne s'améliore pas en position couchée."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide, Part 2: Early vaccine reactions including anaphylaxis",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-2-vaccine-safety/page-4-early-vaccine-reactions-including-anaphylaxis.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-046",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "At lunch in a long-term care home, Mr. Ferreira, 76, suddenly clutches his throat. He cannot speak, his cough is weak and silent, and his lips are turning blue. The RPN has called for emergency help. What should the RPN do next?",
+      "fr": "Au dîner, dans un foyer de soins de longue durée, M. Ferreira, 76 ans, porte soudainement les mains à sa gorge. Il ne peut pas parler, sa toux est faible et silencieuse, et ses lèvres bleuissent. L'IAA a demandé de l'aide d'urgence. Que doit faire l'IAA ensuite?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give repeated cycles of 5 back blows followed by 5 abdominal thrusts until the object comes out or he becomes unresponsive",
+          "fr": "Effectuer des cycles répétés de 5 tapes dans le dos suivies de 5 poussées abdominales jusqu'à l'expulsion de l'objet ou jusqu'à ce qu'il perde conscience"
+        },
+        "rationale": {
+          "en": "Correct. The 2025 guidelines recommend cycles of 5 back blows then 5 abdominal thrusts for severe airway obstruction in adults.",
+          "fr": "Bonne réponse. Les lignes directrices de 2025 recommandent des cycles de 5 tapes dans le dos, puis de 5 poussées abdominales en cas d'obstruction grave des voies respiratoires chez l'adulte."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give him a sip of water to help wash the food down",
+          "fr": "Lui donner une gorgée d'eau pour aider à faire descendre la nourriture"
+        },
+        "rationale": {
+          "en": "Incorrect. He cannot move air; water could worsen the obstruction or be aspirated.",
+          "fr": "Incorrect. Il ne peut pas faire circuler l'air; l'eau pourrait aggraver l'obstruction ou être aspirée."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Do a blind finger sweep to try to hook out the food",
+          "fr": "Faire un balayage à l'aveugle avec le doigt pour essayer de retirer la nourriture"
+        },
+        "rationale": {
+          "en": "Incorrect. Blind finger sweeps can push the object deeper; only remove an object you can see.",
+          "fr": "Incorrect. Le balayage à l'aveugle peut enfoncer l'objet plus loin; on ne retire qu'un objet visible."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage him to keep coughing and wait for the team",
+          "fr": "L'encourager à continuer de tousser et attendre l'équipe"
+        },
+        "rationale": {
+          "en": "Incorrect. Encouraging coughing is for mild obstruction; a weak, silent cough and cyanosis mean severe obstruction that needs action now.",
+          "fr": "Incorrect. Encourager la toux convient à une obstruction légère; une toux faible et silencieuse et une cyanose indiquent une obstruction grave qui exige une intervention immédiate."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Severe foreign-body airway obstruction (weak or absent cough, unable to speak, cyanosis) needs immediate action. Updated 2025 guidance: activate emergency response, then give repeated cycles of 5 back blows followed by 5 abdominal thrusts (chest thrusts in late pregnancy or if the abdomen cannot be encircled).",
+      "fr": "Une obstruction grave des voies respiratoires par un corps étranger (toux faible ou absente, incapacité à parler, cyanose) exige une intervention immédiate. Selon les lignes directrices de 2025 : activer les secours, puis effectuer des cycles répétés de 5 tapes dans le dos suivies de 5 poussées abdominales (poussées thoraciques en fin de grossesse ou si l'on ne peut entourer l'abdomen)."
+    },
+    "references": [
+      {
+        "title": "Highlights of the 2025 American Heart Association Guidelines for CPR and ECC (Heart & Stroke Edition)",
+        "publisher": "Heart and Stroke Foundation of Canada / American Heart Association",
+        "url": "https://cpr.heartandstroke.ca/resource/GuidelinesHighlightsEN2025",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: the 2025 adult choking sequence (back blows first) is new; confirm Heart & Stroke Canadian course materials match and that French terms follow Heart & Stroke usage."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-047",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "While the RPN is giving back blows and abdominal thrusts to a choking client, the client becomes unresponsive. What should the RPN do next?",
+      "fr": "Pendant que l'IAA effectue des tapes dans le dos et des poussées abdominales à un client qui s'étouffe, celui-ci perd conscience. Que doit faire l'IAA ensuite?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep giving abdominal thrusts with the client propped up in a chair",
+          "fr": "Continuer les poussées abdominales en maintenant le client assis sur une chaise"
+        },
+        "rationale": {
+          "en": "Incorrect. Once the client is unresponsive, the rescuer switches to CPR on a firm surface.",
+          "fr": "Incorrect. Lorsque le client perd conscience, le secouriste passe à la RCR sur une surface ferme."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Do a blind finger sweep before starting any other care",
+          "fr": "Faire un balayage à l'aveugle avec le doigt avant toute autre intervention"
+        },
+        "rationale": {
+          "en": "Incorrect. Blind sweeps can push the object deeper and delay CPR.",
+          "fr": "Incorrect. Le balayage à l'aveugle peut enfoncer l'objet plus loin et retarder la RCR."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Check for a pulse for 30 seconds before deciding what to do",
+          "fr": "Vérifier le pouls pendant 30 secondes avant de décider quoi faire"
+        },
+        "rationale": {
+          "en": "Incorrect. Pulse checks should take no more than 10 seconds; a long check delays compressions.",
+          "fr": "Incorrect. La vérification du pouls ne doit pas dépasser 10 secondes; une longue vérification retarde les compressions."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Lower the client to the floor, start CPR with compressions, and look in the mouth for the object before giving breaths",
+          "fr": "Allonger le client au sol, commencer la RCR par les compressions et regarder dans la bouche pour voir l'objet avant de donner les insufflations"
+        },
+        "rationale": {
+          "en": "Correct. An unresponsive choking client gets CPR starting with compressions; remove an object only if it is visible.",
+          "fr": "Bonne réponse. Un client qui s'étouffe et qui perd conscience reçoit la RCR en commençant par les compressions; on ne retire l'objet que s'il est visible."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "If an adult with airway obstruction becomes unresponsive, activate emergency response, start CPR beginning with compressions and look in the mouth for a visible object before each set of breaths. Never do blind finger sweeps.",
+      "fr": "Si un adulte dont les voies respiratoires sont obstruées perd conscience, il faut activer les secours, commencer la RCR par les compressions et regarder dans la bouche pour repérer un objet visible avant chaque série d'insufflations. Il ne faut jamais faire de balayage à l'aveugle."
+    },
+    "references": [
+      {
+        "title": "Highlights of the 2025 American Heart Association Guidelines for CPR and ECC (Heart & Stroke Edition)",
+        "publisher": "Heart and Stroke Foundation of Canada / American Heart Association",
+        "url": "https://cpr.heartandstroke.ca/resource/GuidelinesHighlightsEN2025",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-048",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "The RPN finds Mrs. Ito, 70, in her bed. She does not respond to touch or voice and is not breathing normally; she is only gasping. What should the RPN do first?",
+      "fr": "L'IAA trouve Mme Ito, 70 ans, dans son lit. Elle ne réagit ni au toucher ni à la voix et ne respire pas normalement; elle a seulement des respirations agoniques. Que doit faire l'IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Check her capillary blood glucose",
+          "fr": "Vérifier sa glycémie capillaire"
+        },
+        "rationale": {
+          "en": "Incorrect. Gasping is not normal breathing; she needs CPR, and a glucose check would delay it.",
+          "fr": "Incorrect. Les respirations agoniques ne sont pas une respiration normale; elle a besoin de la RCR, et vérifier la glycémie la retarderait."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Leave the room to find the RN assigned to her",
+          "fr": "Quitter la chambre pour trouver l'IA qui lui est assignée"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving delays CPR; the RPN calls for help from the bedside.",
+          "fr": "Incorrect. Quitter la chambre retarde la RCR; l'IAA appelle à l'aide à partir du chevet."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Shout for help, activate the code team and get an AED, then start chest compressions",
+          "fr": "Appeler à l'aide, activer l'équipe de code et faire apporter un DEA, puis commencer les compressions thoraciques"
+        },
+        "rationale": {
+          "en": "Correct. Unresponsiveness with absent or gasping breathing means cardiac arrest; activate help and an AED, then start CPR right away.",
+          "fr": "Bonne réponse. L'absence de réaction et une respiration absente ou agonique signifient un arrêt cardiaque; il faut obtenir de l'aide et un DEA, puis commencer la RCR immédiatement."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give two rescue breaths and wait to see whether she wakes up",
+          "fr": "Donner deux insufflations et attendre de voir si elle se réveille"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting delays compressions; CPR starts with compressions.",
+          "fr": "Incorrect. Attendre retarde les compressions; la RCR commence par les compressions."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Signs of cardiac arrest are sudden collapse, no response and no normal breathing (gasping is not normal). Call for help and an AED, start CPR right away and use the AED as soon as it arrives.",
+      "fr": "Les signes de l'arrêt cardiaque sont un effondrement soudain, l'absence de réaction et l'absence de respiration normale (les respirations agoniques ne sont pas normales). Il faut demander de l'aide et un DEA, commencer la RCR immédiatement et utiliser le DEA dès son arrivée."
+    },
+    "references": [
+      {
+        "title": "Cardiac arrest (cardiopulmonary arrest)",
+        "publisher": "Heart and Stroke Foundation of Canada",
+        "url": "https://www.heartandstroke.ca/heart-disease/conditions/cardiac-arrest",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-049",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN is performing CPR on an adult in cardiac arrest. Which actions reflect high-quality CPR? Select all that apply.",
+      "fr": "Une IAA effectue la RCR chez un adulte en arrêt cardiaque. Quelles interventions correspondent à une RCR de haute qualité? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Compress at a rate of 100 to 120 per minute",
+          "fr": "Comprimer à une fréquence de 100 à 120 par minute"
+        },
+        "rationale": {
+          "en": "Correct. Heart & Stroke recommends pushing hard and fast at about 100 to 120 per minute.",
+          "fr": "Bonne réponse. Cœur + AVC recommande de pousser fort et vite à environ 100 à 120 compressions par minute."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Allow the chest to recoil fully between compressions",
+          "fr": "Laisser la poitrine reprendre complètement sa position entre les compressions"
+        },
+        "rationale": {
+          "en": "Correct. Full recoil lets the heart refill between compressions.",
+          "fr": "Bonne réponse. Le retour complet permet au cœur de se remplir entre les compressions."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give 30 compressions followed by 2 breaths before an advanced airway is placed",
+          "fr": "Donner 30 compressions suivies de 2 insufflations avant la mise en place d'une voie aérienne avancée"
+        },
+        "rationale": {
+          "en": "Correct. The 30:2 ratio is recommended for rescuers before an advanced airway.",
+          "fr": "Bonne réponse. Le rapport 30:2 est recommandé pour les secouristes avant la mise en place d'une voie aérienne avancée."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Stop compressions every 30 seconds to check for a pulse",
+          "fr": "Arrêter les compressions toutes les 30 secondes pour vérifier le pouls"
+        },
+        "rationale": {
+          "en": "Incorrect. Frequent pauses reduce blood flow and lower survival; interruptions are kept as short as possible.",
+          "fr": "Incorrect. Des pauses fréquentes réduisent le débit sanguin et la survie; les interruptions doivent être aussi courtes que possible."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Do compressions with the client on a firm surface",
+          "fr": "Effectuer les compressions alors que le client est sur une surface ferme"
+        },
+        "rationale": {
+          "en": "Correct. A firm surface makes compressions effective.",
+          "fr": "Bonne réponse. Une surface ferme rend les compressions efficaces."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Give large, rapid breaths to deliver as much air as possible",
+          "fr": "Donner des insufflations amples et rapides pour fournir le plus d'air possible"
+        },
+        "rationale": {
+          "en": "Incorrect. Hyperventilation is harmful; give just enough volume to make the chest rise.",
+          "fr": "Incorrect. L'hyperventilation est nuisible; il faut donner juste assez de volume pour soulever la poitrine."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "High-quality CPR means compressions at 100 to 120 per minute on a firm surface with full chest recoil, minimal interruptions, a 30:2 ratio before an advanced airway, and breaths that just make the chest rise. Use an AED as soon as one is available.",
+      "fr": "Une RCR de haute qualité comprend des compressions à 100 à 120 par minute sur une surface ferme avec retour complet de la poitrine, un minimum d'interruptions, un rapport 30:2 avant une voie aérienne avancée et des insufflations qui soulèvent juste la poitrine. Il faut utiliser un DEA dès qu'il est disponible."
+    },
+    "references": [
+      {
+        "title": "Signs of a heart attack",
+        "publisher": "Heart and Stroke Foundation of Canada",
+        "url": "https://www.heartandstroke.ca/heart-disease/emergency-signs",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Highlights of the 2025 American Heart Association Guidelines for CPR and ECC (Heart & Stroke Edition)",
+        "publisher": "Heart and Stroke Foundation of Canada / American Heart Association",
+        "url": "https://cpr.heartandstroke.ca/resource/GuidelinesHighlightsEN2025",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-050",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Fontaine, 62, is on a hydromorphone PCA after surgery. The RPN finds him difficult to rouse, with a respiratory rate of 7, SpO2 of 86% and pinpoint pupils. What should the RPN do first?",
+      "fr": "M. Fontaine, 62 ans, reçoit de l'hydromorphone par analgésie contrôlée par le patient (ACP) après une chirurgie. L'IAA le trouve difficile à réveiller, avec une fréquence respiratoire de 7, une SpO2 de 86 % et des pupilles en tête d'épingle. Que doit faire l'IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Press the PCA button for him so his pain stays controlled",
+          "fr": "Appuyer sur le bouton de l'ACP à sa place pour que sa douleur reste maîtrisée"
+        },
+        "rationale": {
+          "en": "Incorrect. Only the client may press the PCA button, and more opioid would deepen the respiratory depression.",
+          "fr": "Incorrect. Seul le client peut appuyer sur le bouton de l'ACP, et plus d'opioïde aggraverait la dépression respiratoire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stop the PCA, stimulate him, call for help and support breathing, giving naloxone per order or protocol",
+          "fr": "Arrêter l'ACP, le stimuler, demander de l'aide et soutenir sa respiration, en administrant la naloxone selon l'ordonnance ou le protocole"
+        },
+        "rationale": {
+          "en": "Correct. These are signs of opioid-induced respiratory depression; stopping the opioid, supporting ventilation and reversing with naloxone are the priorities.",
+          "fr": "Bonne réponse. Ce sont des signes de dépression respiratoire induite par les opioïdes; arrêter l'opioïde, soutenir la ventilation et administrer la naloxone sont les priorités."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Let him sleep, as rest after surgery is helpful",
+          "fr": "Le laisser dormir, puisque le repos après une chirurgie est bénéfique"
+        },
+        "rationale": {
+          "en": "Incorrect. Difficulty rousing with a respiratory rate of 7 is oversedation, not restful sleep.",
+          "fr": "Incorrect. La difficulté à le réveiller avec une fréquence respiratoire de 7 est une sédation excessive, et non un sommeil réparateur."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Raise the head of the bed and reassess him in 30 minutes",
+          "fr": "Relever la tête du lit et le réévaluer dans 30 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Positioning alone does not reverse opioid effects, and a 30-minute delay is unsafe.",
+          "fr": "Incorrect. Le positionnement seul n'inverse pas l'effet des opioïdes, et un délai de 30 minutes n'est pas sécuritaire."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Respiratory depression is the most serious adverse effect of opioids. Monitor sedation level, respiratory rate and SpO2 in clients on opioids or PCA; if oversedation occurs, stop the opioid, stimulate the client, support breathing, call for help and give naloxone per order or protocol.",
+      "fr": "La dépression respiratoire est l'effet indésirable le plus grave des opioïdes. Il faut surveiller le niveau de sédation, la fréquence respiratoire et la SpO2 des clients qui reçoivent des opioïdes ou une ACP; en cas de sédation excessive, arrêter l'opioïde, stimuler le client, soutenir la respiration, demander de l'aide et administrer la naloxone selon l'ordonnance ou le protocole."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/7-3-pharmacological-pain-management",
+        "section": "7.3 Pharmacological Pain Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,2374 @@
+[
+  {
+    "id": "nclex-rn-physiological-adaptation-051",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 34-year-old client is admitted to the neurosurgical unit after a fall with a closed head injury. Vital signs have been stable since admission. Which change should the nurse recognize as the earliest sign that intracranial pressure (ICP) may be rising?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Blood pressure rising from 128/76 to 168/62 mm Hg"
+        },
+        "rationale": {
+          "en": "Incorrect. Systolic hypertension with a widening pulse pressure is part of Cushing triad, a late sign that appears when compensation is failing."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "New restlessness and difficulty staying oriented to place"
+        },
+        "rationale": {
+          "en": "Correct. A change in level of consciousness, such as restlessness or new confusion, is often the first and most easily missed sign of rising ICP."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Heart rate falling from 84 to 52 beats/min"
+        },
+        "rationale": {
+          "en": "Incorrect. Bradycardia is part of Cushing triad and is a late sign of increased ICP."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A fixed, dilated pupil on the side of the injury"
+        },
+        "rationale": {
+          "en": "Incorrect. A fixed, dilated pupil reflects advanced pressure on the oculomotor nerve and possible herniation. It is a late finding, not an early one."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Level of consciousness is the most sensitive early indicator of increased ICP. Cushing triad (bradycardia, irregular respirations, systolic hypertension with widening pulse pressure) and pupil changes are late signs that call for emergency intervention."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-4-neurological-concerns",
+        "section": "35.4 Neurological Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/17-1-intracranial-pressure-changes",
+        "section": "17.1 Intracranial Pressure Changes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-052",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with a traumatic brain injury has an intracranial pressure of 22 mm Hg. Which nursing actions help lower intracranial pressure or prevent further increases? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Elevate the head of the bed to 30 degrees"
+        },
+        "rationale": {
+          "en": "Correct. Raising the head of the bed to 30 degrees promotes venous and CSF drainage from the head."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep the head and neck in midline alignment"
+        },
+        "rationale": {
+          "en": "Correct. Turning or flexing the neck compresses the jugular veins and impairs venous outflow from the brain."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Flex the hips to 90 degrees to keep the client from sliding down"
+        },
+        "rationale": {
+          "en": "Incorrect. Hip flexion raises intra-abdominal and intrathoracic pressure, which impedes venous return from the head. Avoid it."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give the prescribed stool softener and teach the client not to strain"
+        },
+        "rationale": {
+          "en": "Correct. Straining (Valsalva manoeuvre) raises intrathoracic pressure and ICP; stool softeners help prevent it."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Schedule the bath, linen change and repositioning back-to-back to finish quickly"
+        },
+        "rationale": {
+          "en": "Incorrect. Stacking stimulating activities causes sustained rises in ICP. Space activities and allow rest between them."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Keep the room dim and quiet and limit visitors as needed"
+        },
+        "rationale": {
+          "en": "Correct. A low-stimulus environment reduces metabolic demand and agitation, both of which can raise ICP."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Nursing measures for increased ICP promote venous drainage (head of bed 30 degrees, head midline, no hip flexion), avoid increases in intrathoracic pressure (no straining or Valsalva manoeuvre) and reduce cerebral metabolic demand (low-stimulus environment, spaced care, fever prevention)."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-4-neurological-concerns",
+        "section": "35.4 Neurological Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/17-1-intracranial-pressure-changes",
+        "section": "17.1 Intracranial Pressure Changes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-053",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "The nurse reviews the 0400 assessment of a 58-year-old client admitted 12 hours ago with an intracerebral hemorrhage. Highlight the findings that indicate intracranial pressure is worsening and need immediate follow-up."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "0400 assessment: "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Opens eyes only to painful stimulus (at 0000, opened eyes to voice). "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. A declining level of consciousness is often the first sign of rising intracranial pressure."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "BP 186/70 mm Hg (at 0000, 150/82 mm Hg). "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. Rising systolic pressure with a widening pulse pressure is part of Cushing triad, a late and ominous sign."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Heart rate 54 beats/min (at 0000, 80 beats/min). "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. New bradycardia is part of Cushing triad and suggests brainstem compression."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Respirations irregular with brief pauses. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. Irregular breathing is the third component of Cushing triad and needs emergency action."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Temperature 37.2 °C. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. This temperature is normal. Fever would need treatment because it raises cerebral metabolic demand, but it is not present."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Capillary glucose 6.4 mmol/L. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. This glucose value is within the normal range and does not point to worsening intracranial pressure."
+        }
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "Urinary catheter draining 60 mL/h of clear yellow urine."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. Urine output is adequate and does not indicate rising intracranial pressure."
+        }
+      }
+    ],
+    "answer": [
+      "s2",
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "rationale": {
+      "en": "Cushing triad (bradycardia, irregular respirations and systolic hypertension with a widening pulse pressure) plus a falling level of consciousness signals failing intracranial compensation and possible herniation. The nurse calls for urgent help rather than waiting for the next scheduled check."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-4-neurological-concerns",
+        "section": "35.4 Neurological Concerns",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-054",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 72-year-old client with a history of heart failure is receiving IV mannitol for cerebral edema after a stroke. Two hours into therapy, the nurse finds new bibasilar crackles, dyspnea and SpO2 of 89% on room air. What is the nurse's priority action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Increase the mannitol rate to promote faster diuresis"
+        },
+        "rationale": {
+          "en": "Incorrect. Speeding the infusion pulls even more fluid into the vascular space and worsens volume overload."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Have the client cough and deep breathe, then reassess in 1 hour"
+        },
+        "rationale": {
+          "en": "Incorrect. These findings suggest pulmonary edema; waiting an hour delays treatment of a dangerous adverse effect."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Lower the head of the bed flat to improve cerebral perfusion"
+        },
+        "rationale": {
+          "en": "Incorrect. Lying flat worsens both breathing and intracranial pressure."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Stop the mannitol, apply oxygen and notify the prescriber"
+        },
+        "rationale": {
+          "en": "Correct. Mannitol shifts fluid from cells into the bloodstream; in heart failure this can cause pulmonary edema, which is a contraindication to continuing the drug."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Mannitol is an osmotic diuretic that draws water out of brain tissue into the circulation. In clients with heart failure, the fluid shift can cause volume overload and pulmonary edema. Monitor lung sounds, intake and output, electrolytes and serum osmolality, and stop and report signs of overload."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/12-3-intracranial-emergencies-and-intracranial-emergency-drugs",
+        "section": "12.3 Intracranial Emergencies and Intracranial Emergency Drugs",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-4-neurological-concerns",
+        "section": "35.4 Neurological Concerns",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-055",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Complete the statement about IV thrombolysis for acute ischemic stroke."
+    },
+    "template": {
+      "en": "A client is not eligible for IV thrombolysis while blood pressure stays persistently at or above [[b1]]. After alteplase, the nurse keeps blood pressure at or below [[b2]] for at least 24 hours. The client stays NPO until [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "180/110 mm Hg"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "140/90 mm Hg"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "160/100 mm Hg"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "200/120 mm Hg"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Persistent systolic pressure of 180 mm Hg or more, or diastolic pressure of 110 mm Hg or more, excludes thrombolysis because of the bleeding risk."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "140/90 mm Hg"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "180/105 mm Hg"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "220/120 mm Hg"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "After thrombolysis, blood pressure is kept at or below 180/105 mm Hg during at least 24 hours of close monitoring to reduce the risk of intracranial hemorrhage."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a swallow screen has been completed"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "bowel sounds are heard in all four quadrants"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "the 24-hour CT scan is done"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "the client asks for a drink"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Dysphagia is common after stroke. No food, fluid or oral medication is given until a trained nurse or speech-language pathologist completes an evidence-based swallow screen."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Thrombolysis is given within 4.5 hours of onset or last known well, after CT rules out hemorrhage. Blood pressure limits (below 180/110 mm Hg before, at or below 180/105 mm Hg after) and NPO status until a swallow screen are key safety checks."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/15-2-ischemic-stroke",
+        "section": "15.2 Ischemic Stroke",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-056",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "Forty minutes into an alteplase infusion for acute ischemic stroke, a 66-year-old client reports a sudden, severe headache and vomits. The client is now drowsy, and the left pupil reacts sluggishly. What should the nurse do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stop the alteplase infusion and call the rapid response team"
+        },
+        "rationale": {
+          "en": "Correct. Sudden headache, vomiting and a falling level of consciousness suggest intracranial hemorrhage, the main risk of thrombolysis. Stop the drug and get urgent help."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the prescribed antiemetic and recheck neuro status in 15 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Treating the nausea ignores a likely hemorrhage and delays life-saving action."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Lower the head of the bed and increase the IV fluid rate"
+        },
+        "rationale": {
+          "en": "Incorrect. Lowering the head can raise intracranial pressure, and extra fluid does not address bleeding."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Document the findings and continue the infusion as ordered"
+        },
+        "rationale": {
+          "en": "Incorrect. Continuing a thrombolytic during suspected hemorrhage can be fatal."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Hemorrhagic transformation is the main danger of thrombolysis and usually happens within 24 hours. New headache, vomiting, rising blood pressure or any neurological decline during or after the infusion means stop the thrombolytic, call for help and anticipate an emergency CT."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/15-2-ischemic-stroke",
+        "section": "15.2 Ischemic Stroke",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-057",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client with epilepsy who is sitting up in bed begins a generalized tonic-clonic seizure. What should the nurse do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Place a padded tongue blade between the teeth"
+        },
+        "rationale": {
+          "en": "Incorrect. Never put anything in the mouth during a seizure; it can break teeth, injure the client or the nurse, or block the airway."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hold the arms and legs to stop the movements"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraint can cause musculoskeletal injury; let the body move freely while protecting it from hazards."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Turn the client onto their side and protect the head"
+        },
+        "rationale": {
+          "en": "Correct. Side-lying keeps the tongue and secretions from blocking the airway, and padding the head prevents injury."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Leave the room to get the antiseizure medication"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse stays with the client and calls for help; leaving risks injury and airway compromise."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "During a tonic-clonic seizure, protect the airway and prevent injury: turn the client onto their side, cushion the head, remove nearby hazards, never restrain or place objects in the mouth, and time the seizure."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/17-5-seizures",
+        "section": "17.5 Seizures",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-058",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is caring for a client during and right after a generalized tonic-clonic seizure. For each action, indicate whether it is indicated or contraindicated."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Note the time the seizure starts and how long it lasts"
+        },
+        "rationale": {
+          "en": "Indicated. Timing guides treatment; a seizure lasting more than 5 minutes needs the provider right away."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Insert an oral airway while the jaw is clenched"
+        },
+        "rationale": {
+          "en": "Contraindicated. Nothing is forced between clenched teeth; it can injure the client and the nurse."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Loosen clothing around the neck and remove eyeglasses"
+        },
+        "rationale": {
+          "en": "Indicated. This protects the airway and prevents injury during convulsive movements."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Restrain the limbs to stop the jerking movements"
+        },
+        "rationale": {
+          "en": "Contraindicated. Restraint can cause fractures and soft-tissue injury; let the body move freely."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Notify the provider if the seizure lasts longer than 5 minutes"
+        },
+        "rationale": {
+          "en": "Indicated. A prolonged seizure is an emergency that needs prompt medication."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Offer sips of water as soon as the jerking stops"
+        },
+        "rationale": {
+          "en": "Contraindicated. After a seizure the client is often drowsy and confused, so oral fluids risk aspiration. Provide oxygen and suction as needed."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Indicated"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Contraindicated"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c1",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Seizure care focuses on airway, safety and observation: side-lying, nothing in the mouth, no restraint, loosen tight clothing, time the event, and stay with the client. Postictal care includes oxygen and suction as needed, orientation checks and vital signs."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/17-5-seizures",
+        "section": "17.5 Seizures",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-059",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with a C6 spinal cord injury sustained 3 hours ago has a blood pressure of 82/48 mm Hg. Which additional finding best supports neurogenic shock rather than hemorrhagic shock?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Heart rate 128 beats/min with cool, clammy skin"
+        },
+        "rationale": {
+          "en": "Incorrect. Tachycardia with cool, clammy skin is the expected compensation in hypovolemic (hemorrhagic) shock."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Heart rate 48 beats/min with warm skin"
+        },
+        "rationale": {
+          "en": "Correct. Loss of sympathetic tone causes vasodilation (warm skin at first) and unopposed vagal activity (bradycardia)."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Urine output of 15 mL/h"
+        },
+        "rationale": {
+          "en": "Incorrect. Low urine output occurs in any shock state and does not distinguish the cause."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Respiratory rate of 28 breaths/min"
+        },
+        "rationale": {
+          "en": "Incorrect. Tachypnea is nonspecific and occurs in many types of shock."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Neurogenic shock follows cervical or high thoracic cord injury. Loss of sympathetic outflow produces hypotension with bradycardia and initially warm skin. Because the problem is vascular tone rather than volume, fluids alone often fail, and vasopressors and atropine may be needed."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-4-neurogenic-shock",
+        "section": "23.4 Neurogenic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-060",
+    "exam": "nclex-rn",
+    "type": "bowtie",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 29-year-old client with a complete T4 spinal cord injury from 2 years ago is in a rehabilitation unit. The client suddenly reports a pounding headache and blurred vision. BP is 188/102 mm Hg (usual 100/60 mm Hg) and heart rate is 50 beats/min. The face is flushed and sweaty, and the skin below the injury is pale with goosebumps. The urinary catheter bag has had no urine for 3 hours. Complete the diagram: choose the condition the client is most likely experiencing, 2 actions to take, and 2 parameters to monitor."
+    },
+    "bowtie": {
+      "conditions": [
+        {
+          "id": "c1",
+          "text": {
+            "en": "Autonomic dysreflexia"
+          },
+          "rationale": {
+            "en": "Correct. A sudden rise of 20–40 mm Hg or more above baseline with headache, flushing above the injury and slow heart rate, in a client with injury at T6 or above, is autonomic dysreflexia. A blocked catheter is a classic trigger."
+          }
+        },
+        {
+          "id": "c2",
+          "text": {
+            "en": "Neurogenic shock"
+          },
+          "rationale": {
+            "en": "Incorrect. Neurogenic shock causes hypotension and bradycardia soon after injury, not severe hypertension years later."
+          }
+        },
+        {
+          "id": "c3",
+          "text": {
+            "en": "Hemorrhagic stroke"
+          },
+          "rationale": {
+            "en": "Incorrect. Untreated autonomic dysreflexia can cause a stroke, but the pattern here (trigger below the injury, flushing, goosebumps) points to dysreflexia."
+          }
+        },
+        {
+          "id": "c4",
+          "text": {
+            "en": "Thyroid storm"
+          },
+          "rationale": {
+            "en": "Incorrect. Thyroid storm causes fever and tachycardia, not bradycardia with a bladder trigger."
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "a1",
+          "text": {
+            "en": "Sit the client upright and lower the legs"
+          },
+          "rationale": {
+            "en": "Correct. Sitting up with legs down pools blood in the lower body and helps lower blood pressure."
+          }
+        },
+        {
+          "id": "a2",
+          "text": {
+            "en": "Check the catheter tubing for kinks or blockage and restore drainage"
+          },
+          "rationale": {
+            "en": "Correct. A full bladder or blocked catheter is the most common trigger; removing the cause is the key treatment."
+          }
+        },
+        {
+          "id": "a3",
+          "text": {
+            "en": "Lay the client flat and raise the legs"
+          },
+          "rationale": {
+            "en": "Incorrect. This increases venous return and can raise blood pressure further."
+          }
+        },
+        {
+          "id": "a4",
+          "text": {
+            "en": "Give a 500 mL IV fluid bolus"
+          },
+          "rationale": {
+            "en": "Incorrect. The client is hypertensive; fluid is not indicated."
+          }
+        },
+        {
+          "id": "a5",
+          "text": {
+            "en": "Wait for the scheduled bowel routine before checking for stool"
+          },
+          "rationale": {
+            "en": "Incorrect. Bowel distension is another common trigger and should be checked promptly (with anesthetic gel) if bladder drainage does not resolve the episode."
+          }
+        }
+      ],
+      "parameters": [
+        {
+          "id": "p1",
+          "text": {
+            "en": "Blood pressure every 5 minutes"
+          },
+          "rationale": {
+            "en": "Correct. Frequent blood pressure checks show whether removing the trigger is working or whether medication and emergency care are needed."
+          }
+        },
+        {
+          "id": "p2",
+          "text": {
+            "en": "Volume of urine drained from the bladder"
+          },
+          "rationale": {
+            "en": "Correct. A large volume confirms bladder distension as the trigger and that it has been relieved."
+          }
+        },
+        {
+          "id": "p3",
+          "text": {
+            "en": "Capillary blood glucose"
+          },
+          "rationale": {
+            "en": "Incorrect. Glucose is not related to this episode."
+          }
+        },
+        {
+          "id": "p4",
+          "text": {
+            "en": "Oral temperature"
+          },
+          "rationale": {
+            "en": "Incorrect. Temperature does not guide treatment of autonomic dysreflexia."
+          }
+        },
+        {
+          "id": "p5",
+          "text": {
+            "en": "Serum potassium"
+          },
+          "rationale": {
+            "en": "Incorrect. Potassium is not a priority parameter for this condition."
+          }
+        }
+      ]
+    },
+    "answer": {
+      "condition": "c1",
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    },
+    "rationale": {
+      "en": "Autonomic dysreflexia affects people with spinal cord injury at T6 or above. It is a medical emergency triggered by a noxious stimulus below the injury, most often a full bladder or bowel. Sit the client up, lower the legs, loosen tight clothing, find and remove the cause, and check blood pressure every 5 minutes; get emergency help if it stays high."
+    },
+    "references": [
+      {
+        "title": "Autonomic Dysreflexia (AD) – Spinal Cord Essentials",
+        "publisher": "University Health Network – Toronto Rehab",
+        "url": "https://www.uhn.ca/TorontoRehab/Spinal-Cord-Rehab/Spinal-Cord-Essentials/Documents/General-Health/SCE2-Ge2-Autonomic-Dysreflexia.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-061",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 45-year-old client is admitted with Guillain-Barré syndrome. The weakness began in the feet 3 days ago. Which findings should the nurse report immediately because they suggest the paralysis is reaching the muscles needed for breathing and airway protection? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Shallow breathing with a weak cough"
+        },
+        "rationale": {
+          "en": "Correct. Weak respiratory muscles reduce ventilation and the ability to clear secretions; intubation may be needed."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Difficulty swallowing saliva"
+        },
+        "rationale": {
+          "en": "Correct. Weakness of the throat muscles threatens the airway and raises aspiration risk."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "SpO2 falling from 97% to 91%"
+        },
+        "rationale": {
+          "en": "Correct. Falling oxygen saturation shows ventilation is failing and needs urgent action."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tingling in both feet"
+        },
+        "rationale": {
+          "en": "Incorrect. Distal paresthesia is an expected early feature of Guillain-Barré syndrome."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Absent ankle reflexes"
+        },
+        "rationale": {
+          "en": "Incorrect. Reduced or absent reflexes are expected with this demyelinating neuropathy."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Aching pain in the lower back and thighs"
+        },
+        "rationale": {
+          "en": "Incorrect. Pain is common in Guillain-Barré syndrome and is managed with analgesia; it does not signal respiratory compromise."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Guillain-Barré syndrome causes ascending weakness that can progress to the respiratory muscles. The nurse's priority is frequent respiratory assessment (breathing effort, cough, swallowing, oxygen saturation) and early escalation. IVIG and plasma exchange are the disease-specific treatments."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/17-2-acute-disorders-of-the-nervous-system",
+        "section": "17.2 Acute Disorders of the Nervous System",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-062",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 19-year-old university student who lives in residence arrives at the emergency department with fever, severe headache, a stiff neck and a purple, pinpoint rash on the legs. Bacterial meningitis is suspected. Which actions should the nurse take? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Start droplet precautions until the type of meningitis is confirmed"
+        },
+        "rationale": {
+          "en": "Correct. The client is isolated until the cause is known; meningococcal infection spreads by respiratory droplets."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Dim the lights and reduce noise in the room"
+        },
+        "rationale": {
+          "en": "Correct. Photophobia and phonophobia are common; a quiet, dim room improves comfort."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Prepare the client for a lumbar puncture as ordered"
+        },
+        "rationale": {
+          "en": "Correct. CSF analysis identifies the organism and shows high protein, high white cells and low glucose in bacterial meningitis."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hold antibiotics until the lumbar puncture results are back"
+        },
+        "rationale": {
+          "en": "Incorrect. Bacterial meningitis needs immediate treatment; antibiotics are not delayed for results."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Place the client in a shared room for closer observation"
+        },
+        "rationale": {
+          "en": "Incorrect. A shared room exposes others; the client needs a private room with precautions."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Assess for Kernig and Brudzinski signs"
+        },
+        "rationale": {
+          "en": "Correct. These signs of meningeal irritation support the diagnosis."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "Suspected bacterial meningitis is an emergency. Isolate with droplet precautions until the type is confirmed, give antibiotics promptly, support comfort (dim, quiet room) and monitor neurological status. A petechial rash suggests meningococcal infection."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/17-2-acute-disorders-of-the-nervous-system",
+        "section": "17.2 Acute Disorders of the Nervous System",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-063",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "An 81-year-old resident of a long-term care home who has type 2 diabetes is admitted with new confusion and very dry mucous membranes after several days of a urinary tract infection. Which set of results is most consistent with hyperosmolar hyperglycemic state (HHS) rather than diabetic ketoacidosis (DKA)?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Glucose 46 mmol/L, osmolality 342 mmol/kg, pH 7.36, minimal ketones"
+        },
+        "rationale": {
+          "en": "Correct. Very high glucose and osmolality with little acidosis and minimal ketones are the hallmarks of HHS."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Glucose 22 mmol/L, pH 7.12, bicarbonate 9 mmol/L, anion gap 24 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. Low pH, low bicarbonate and a high anion gap indicate DKA."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Glucose 11 mmol/L, pH 7.21, bicarbonate 12 mmol/L, positive ketones"
+        },
+        "rationale": {
+          "en": "Incorrect. This is ketoacidosis with near-normal glucose, which can happen with SGLT2 inhibitors; it is DKA, not HHS."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Glucose 3.2 mmol/L, pH 7.40, bicarbonate 24 mmol/L, no ketones"
+        },
+        "rationale": {
+          "en": "Incorrect. These results show hypoglycemia, not a hyperglycemic emergency."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "In DKA, ketoacidosis dominates (pH 7.3 or lower, bicarbonate 15 mmol/L or lower, anion gap above 12 mmol/L, positive ketones). In HHS, the main features are severe extracellular fluid depletion and hyperosmolality (glucose usually 34.0 mmol/L or higher, osmolality above 320 mmol/kg) with minimal acid–base change. Infection is a common trigger of HHS."
+    },
+    "references": [
+      {
+        "title": "Clinical Practice Guidelines, Chapter 15: Hyperglycemic Emergencies in Adults",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-15",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-064",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "For each finding, indicate whether it is more typical of diabetic ketoacidosis (DKA) or hyperosmolar hyperglycemic state (HHS) in adults."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Arterial pH of 7.3 or lower"
+        },
+        "rationale": {
+          "en": "DKA. Ketoacid production lowers the pH; HHS has minimal acid–base disturbance."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Plasma osmolality above 320 mmol/kg"
+        },
+        "rationale": {
+          "en": "HHS. Marked hyperosmolality is a defining feature of HHS; in DKA it is usually 320 mmol/kg or lower."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Plasma glucose typically 34.0 mmol/L or higher"
+        },
+        "rationale": {
+          "en": "HHS. Glucose is usually much higher in HHS than in DKA, where it is often 14.0 mmol/L or higher and can be lower."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Serum bicarbonate of 15 mmol/L or lower"
+        },
+        "rationale": {
+          "en": "DKA. Bicarbonate is used up buffering ketoacids."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Anion gap above 12 mmol/L with positive serum ketones"
+        },
+        "rationale": {
+          "en": "DKA. The raised anion gap reflects unmeasured ketoacids."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Severe extracellular fluid volume depletion with little acid–base change"
+        },
+        "rationale": {
+          "en": "HHS. Profound dehydration and hyperosmolality without significant ketoacidosis characterize HHS."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "DKA"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "HHS"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c1",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "DKA and HHS overlap, but DKA is defined by ketoacidosis and HHS by extracellular fluid depletion and hyperosmolality. Both are emergencies that need fluid, insulin and electrolyte management with close monitoring."
+    },
+    "references": [
+      {
+        "title": "Clinical Practice Guidelines, Chapter 15: Hyperglycemic Emergencies in Adults",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-15",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-065",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 24-year-old client with type 1 diabetes is admitted with DKA. Initial results: glucose 31 mmol/L, pH 7.14, bicarbonate 8 mmol/L, potassium 3.0 mmol/L. IV 0.9% sodium chloride is infusing, and an IV insulin infusion at 0.1 units/kg/h is ordered. What is the nurse's best action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Start the insulin infusion right away to correct the acidosis"
+        },
+        "rationale": {
+          "en": "Incorrect. Insulin drives potassium into cells; starting it with potassium below 3.3 mmol/L can cause dangerous hypokalemia and dysrhythmias."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give an IV insulin bolus first, then start the infusion"
+        },
+        "rationale": {
+          "en": "Incorrect. A bolus is not routinely recommended in adults and would lower potassium even faster."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hold the insulin and confirm the plan to replace potassium first"
+        },
+        "rationale": {
+          "en": "Correct. Insulin is withheld until IV potassium replacement brings the level to at least 3.3 mmol/L."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Change the IV fluid to 0.45% sodium chloride before starting insulin"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the fluid does not address the low potassium, and hypotonic fluid is not the first choice early in DKA."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Total-body potassium is depleted in DKA even when the serum level looks normal. If potassium is below 3.3 mmol/L, insulin is held while potassium is replaced (up to 40 mmol/h), with cardiac monitoring. Potassium is added to IV fluids once it is below 5.0–5.5 mmol/L and the client is passing urine."
+    },
+    "references": [
+      {
+        "title": "Clinical Practice Guidelines, Chapter 15: Hyperglycemic Emergencies in Adults",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-15",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-066",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Complete the statement about insulin therapy for an adult with diabetic ketoacidosis (DKA)."
+    },
+    "template": {
+      "en": "IV short-acting insulin for adult DKA usually runs at [[b1]]. When plasma glucose falls to [[b2]], the nurse anticipates adding IV dextrose while the insulin continues, because insulin must continue until [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "0.1 units/kg/h"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1 unit/kg/h"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0.01 units/kg/h"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Diabetes Canada recommends IV short-acting insulin at 0.10 units/kg/h for adults with DKA."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "10.0 mmol/L"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "14.0 mmol/L"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "20.0 mmol/L"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "7.0 mmol/L"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "At 14.0 mmol/L, IV dextrose is started to keep glucose at 12.0–14.0 mmol/L and prevent hypoglycemia while insulin clears the ketones."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "plasma glucose is below 10 mmol/L"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "the anion gap has returned to normal"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "the urine is free of glucose"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "the client is able to eat"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Insulin is needed to stop ketone production. It continues until ketosis resolves, shown by a normal anion gap, not just until glucose falls."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "In DKA, glucose falls faster than ketones clear. Adding dextrose at 14.0 mmol/L lets the insulin infusion continue safely until the anion gap closes. Lower plasma osmolality no faster than 3 mmol/kg/h to reduce the risk of cerebral edema."
+    },
+    "references": [
+      {
+        "title": "Clinical Practice Guidelines, Chapter 15: Hyperglycemic Emergencies in Adults",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-15",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-067",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client with untreated Graves disease is admitted with pneumonia. Which findings should alert the nurse to possible thyroid storm? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Temperature 40.1 °C"
+        },
+        "rationale": {
+          "en": "Correct. Hyperthermia is a key feature of thyroid storm and needs cooling and urgent treatment."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Irregular heart rate of 148 beats/min"
+        },
+        "rationale": {
+          "en": "Correct. Tachycardia and dysrhythmias such as atrial fibrillation are common and dangerous."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "New agitation and confusion"
+        },
+        "rationale": {
+          "en": "Correct. Agitation, delirium and confusion reflect the effect of excess thyroid hormone on the brain."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Heart rate 48 beats/min"
+        },
+        "rationale": {
+          "en": "Incorrect. Bradycardia suggests hypothyroidism or myxedema coma, not thyroid storm."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Temperature 35.0 °C with lethargy"
+        },
+        "rationale": {
+          "en": "Incorrect. Hypothermia and lethargy point to myxedema coma."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Vomiting and diarrhea"
+        },
+        "rationale": {
+          "en": "Correct. GI symptoms are common in thyroid storm and worsen fluid loss."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "Thyroid storm is a life-threatening release of thyroid hormone, often triggered by infection, surgery, childbirth or stopping antithyroid drugs. Watch for hyperthermia, tachycardia and dysrhythmias, hypertension, agitation or delirium, and GI symptoms. Care is ICU-level, with antithyroid drugs, beta blockers, cooling and treatment of the trigger."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/21-3-thyroid-and-parathyroid-disorders",
+        "section": "21.3 Thyroid and Parathyroid Disorders",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/27-2-thyroid-and-antithyroid-drugs",
+        "section": "27.2 Thyroid and Antithyroid Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-068",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client who started methimazole 6 weeks ago for hyperthyroidism calls the clinic reporting a sore throat and a temperature of 38.4 °C. What is the nurse's best response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Gargle with warm salt water and keep taking your methimazole.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This misses a possible sign of agranulocytosis, a serious adverse effect."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Please come in today for an assessment and a blood count before your next dose.\""
+        },
+        "rationale": {
+          "en": "Correct. Sore throat and fever can signal agranulocytosis; a CBC is needed before more doses are given, and the prescriber must be informed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Double your next dose, because an infection can trigger thyroid storm.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Increasing the dose could worsen bone marrow suppression and is never done without a prescriber."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Take acetaminophen and call back if the fever lasts 3 days.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting 3 days could allow a life-threatening infection to progress."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Methimazole and propylthiouracil can cause agranulocytosis. Teach clients to report sore throat, fever, rash or malaise right away, and monitor the CBC. Propylthiouracil also carries a boxed warning for severe liver injury."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/27-2-thyroid-and-antithyroid-drugs",
+        "section": "27.2 Thyroid and Antithyroid Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-069",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "On the evening after a total thyroidectomy, a 52-year-old client reports tingling around the mouth and in the fingertips. While taking a blood pressure, the nurse sees the client's hand go into spasm. What should the nurse do next?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Reassure the client that numbness is an expected effect of anesthesia"
+        },
+        "rationale": {
+          "en": "Incorrect. These are signs of hypocalcemia, which can progress to laryngospasm and seizures."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Apply a warm pack to the hand to relax the muscle spasm"
+        },
+        "rationale": {
+          "en": "Incorrect. Heat does not correct low calcium and delays treatment."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Have the client breathe into a paper bag to slow breathing"
+        },
+        "rationale": {
+          "en": "Incorrect. Rebreathing is not a treatment for hypocalcemia and could delay care."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Notify the provider and prepare to give IV calcium as ordered"
+        },
+        "rationale": {
+          "en": "Correct. A positive Trousseau sign with perioral tingling indicates hypocalcemia from parathyroid injury and needs prompt calcium replacement."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "The parathyroid glands can be injured or removed during thyroidectomy. Assess for perioral and fingertip tingling, Chvostek and Trousseau signs, and muscle spasm. Severe hypocalcemia can paralyze respiratory muscles, so keep airway equipment ready, monitor calcium and give replacement as ordered."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/21-3-thyroid-and-parathyroid-disorders",
+        "section": "21.3 Thyroid and Parathyroid Disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-070",
+    "exam": "nclex-rn",
+    "type": "bowtie",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 63-year-old client who has taken prednisone 20 mg daily for 2 years stopped it suddenly 4 days ago because of the cost. The client now has vomiting, abdominal pain and confusion. BP 78/44 mm Hg, heart rate 122 beats/min, capillary glucose 3.1 mmol/L, sodium 127 mmol/L, potassium 5.7 mmol/L. Complete the diagram: choose the condition the client is most likely experiencing, 2 actions to take, and 2 parameters to monitor."
+    },
+    "bowtie": {
+      "conditions": [
+        {
+          "id": "c1",
+          "text": {
+            "en": "Thyroid storm"
+          },
+          "rationale": {
+            "en": "Incorrect. Thyroid storm causes fever and tachycardia but not hypoglycemia, hyponatremia and hyperkalemia after steroid withdrawal."
+          }
+        },
+        {
+          "id": "c2",
+          "text": {
+            "en": "Acute adrenal crisis"
+          },
+          "rationale": {
+            "en": "Correct. Abrupt withdrawal of long-term glucocorticoids, with hypotension, vomiting, confusion, hypoglycemia, hyponatremia and hyperkalemia, indicates adrenal crisis."
+          }
+        },
+        {
+          "id": "c3",
+          "text": {
+            "en": "Syndrome of inappropriate antidiuretic hormone (SIADH)"
+          },
+          "rationale": {
+            "en": "Incorrect. SIADH causes hyponatremia with euvolemia, not shock, hyperkalemia and hypoglycemia."
+          }
+        },
+        {
+          "id": "c4",
+          "text": {
+            "en": "Diabetic ketoacidosis"
+          },
+          "rationale": {
+            "en": "Incorrect. DKA causes hyperglycemia, not a glucose of 3.1 mmol/L."
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "a1",
+          "text": {
+            "en": "Give IV hydrocortisone as prescribed"
+          },
+          "rationale": {
+            "en": "Correct. Glucocorticoid replacement is the definitive emergency treatment."
+          }
+        },
+        {
+          "id": "a2",
+          "text": {
+            "en": "Restrict fluids to 800 mL per day"
+          },
+          "rationale": {
+            "en": "Incorrect. The client is hypotensive and volume depleted; fluid restriction would worsen shock."
+          }
+        },
+        {
+          "id": "a3",
+          "text": {
+            "en": "Give IV fluids with dextrose as prescribed"
+          },
+          "rationale": {
+            "en": "Correct. IV fluids restore volume and dextrose corrects hypoglycemia."
+          }
+        },
+        {
+          "id": "a4",
+          "text": {
+            "en": "Start an insulin infusion at 0.1 units/kg/h"
+          },
+          "rationale": {
+            "en": "Incorrect. The client is hypoglycemic; insulin would be dangerous."
+          }
+        },
+        {
+          "id": "a5",
+          "text": {
+            "en": "Give oral potassium chloride"
+          },
+          "rationale": {
+            "en": "Incorrect. Potassium is already high, and the client is vomiting."
+          }
+        }
+      ],
+      "parameters": [
+        {
+          "id": "p1",
+          "text": {
+            "en": "Blood pressure and heart rate"
+          },
+          "rationale": {
+            "en": "Correct. Hemodynamic response shows whether fluids and hydrocortisone are reversing shock."
+          }
+        },
+        {
+          "id": "p2",
+          "text": {
+            "en": "Capillary blood glucose"
+          },
+          "rationale": {
+            "en": "Correct. Hypoglycemia is present and must be rechecked until it resolves."
+          }
+        },
+        {
+          "id": "p3",
+          "text": {
+            "en": "Serum lipase"
+          },
+          "rationale": {
+            "en": "Incorrect. Lipase is used for pancreatitis and does not guide adrenal crisis care."
+          }
+        },
+        {
+          "id": "p4",
+          "text": {
+            "en": "INR"
+          },
+          "rationale": {
+            "en": "Incorrect. Coagulation is not a priority parameter here."
+          }
+        },
+        {
+          "id": "p5",
+          "text": {
+            "en": "Peak expiratory flow"
+          },
+          "rationale": {
+            "en": "Incorrect. This measures airflow obstruction and is not relevant."
+          }
+        }
+      ]
+    },
+    "answer": {
+      "condition": "c2",
+      "actions": [
+        "a1",
+        "a3"
+      ],
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    },
+    "rationale": {
+      "en": "Adrenal crisis is an emergency, often caused by abruptly stopping long-term steroids or by infection or trauma in adrenal insufficiency. Report it immediately and anticipate IV fluids, dextrose and hydrocortisone. Teach clients never to stop steroids suddenly, to increase doses during illness as directed, and to carry emergency hydrocortisone and medical identification."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/21-5-adrenal-disorders",
+        "section": "21.5 Adrenal Disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-071",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 70-year-old client with small-cell lung cancer has a serum sodium of 124 mmol/L, low serum osmolality and concentrated urine. The client is alert with mild nausea. Which order should the nurse anticipate first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Restrict oral fluid intake"
+        },
+        "rationale": {
+          "en": "Correct. Fluid restriction is first-line treatment for mild SIADH because the problem is water retention."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Infuse 0.45% sodium chloride at 125 mL/h"
+        },
+        "rationale": {
+          "en": "Incorrect. Hypotonic fluid adds free water and would lower the sodium further."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give desmopressin intranasally"
+        },
+        "rationale": {
+          "en": "Incorrect. Desmopressin is an antidiuretic; it would worsen water retention."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage 3 L of fluid daily"
+        },
+        "rationale": {
+          "en": "Incorrect. Extra water worsens dilutional hyponatremia."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "SIADH, often linked to small-cell lung cancer, causes water retention with dilutional hyponatremia. Mild cases are treated with fluid restriction (under about 800 mL/day). Severe cases may need hypertonic saline. Correct sodium slowly, weigh daily, keep strict intake and output, and start seizure precautions when sodium is very low."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/21-4-pituitary-disorders",
+        "section": "21.4 Pituitary Disorders",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/31-3-care-of-the-patient-with-cancer",
+        "section": "31.3 Care of the Patient with Cancer",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-072",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "For each finding or treatment, indicate whether it is associated with the syndrome of inappropriate antidiuretic hormone (SIADH) or diabetes insipidus (DI)."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Urine output of more than 3 L in 24 hours"
+        },
+        "rationale": {
+          "en": "DI. Lack of ADH effect causes large volumes of dilute urine."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Serum sodium 122 mmol/L"
+        },
+        "rationale": {
+          "en": "SIADH. Retained water dilutes serum sodium."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Low urine osmolality with rising serum osmolality"
+        },
+        "rationale": {
+          "en": "DI. The kidneys cannot concentrate urine, so the blood becomes concentrated."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "High urine sodium with water retention"
+        },
+        "rationale": {
+          "en": "SIADH. Excess ADH retains water while sodium is still lost in the urine."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Treated with desmopressin"
+        },
+        "rationale": {
+          "en": "DI. Desmopressin replaces the missing antidiuretic effect."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Treated with fluid restriction"
+        },
+        "rationale": {
+          "en": "SIADH. Limiting water intake corrects dilutional hyponatremia."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "SIADH"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Diabetes insipidus"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c2",
+      "r2": "c1",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "SIADH and DI are opposites: too much ADH (water retention, hyponatremia, concentrated urine) versus too little ADH effect (polyuria, dilute urine, hypernatremia and dehydration). Both need strict intake and output and daily weights."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/21-4-pituitary-disorders",
+        "section": "21.4 Pituitary Disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-073",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client receiving clindamycin develops 6 watery stools in 24 hours and tests positive for Clostridioides difficile. Which action is most important to prevent transmission?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use alcohol-based hand rub after leaving the room"
+        },
+        "rationale": {
+          "en": "Incorrect. Alcohol does not kill C. difficile spores."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wear a fit-tested N95 respirator during care"
+        },
+        "rationale": {
+          "en": "Incorrect. C. difficile spreads by contact, not through the air."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Wash hands with soap and water, and wear a gown and gloves for care"
+        },
+        "rationale": {
+          "en": "Correct. Contact precautions and soap-and-water handwashing physically remove spores."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wipe room surfaces with an alcohol wipe each shift"
+        },
+        "rationale": {
+          "en": "Incorrect. Surfaces need a sporicidal cleaner such as bleach; alcohol is not effective."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "C. difficile forms spores that resist alcohol. Use contact precautions (gown and gloves), soap-and-water hand hygiene and bleach-based environmental cleaning. Antibiotic exposure is a major risk factor."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/22-4-preventing-secondary-infections",
+        "section": "22.4 Preventing Secondary Infections",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-074",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 68-year-old client's serum creatinine has risen from 88 to 190 µmol/L over 48 hours, and urine output is falling. The nurse reviews the medication administration record with the pharmacist. Which medications should the nurse flag as potentially nephrotoxic? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Gentamicin IV"
+        },
+        "rationale": {
+          "en": "Correct. Aminoglycosides are directly toxic to the renal tubules."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ibuprofen PO"
+        },
+        "rationale": {
+          "en": "Correct. NSAIDs reduce renal blood flow and can cause or worsen acute kidney injury."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Vancomycin IV"
+        },
+        "rationale": {
+          "en": "Correct. Vancomycin is nephrotoxic, especially at high levels or with other nephrotoxins."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Acyclovir IV"
+        },
+        "rationale": {
+          "en": "Correct. Acyclovir can cause kidney injury, especially with dehydration."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Ondansetron IV"
+        },
+        "rationale": {
+          "en": "Incorrect. Ondansetron is not a recognized nephrotoxin."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Metoprolol PO"
+        },
+        "rationale": {
+          "en": "Incorrect. Metoprolol is not nephrotoxic, although blood pressure should be monitored."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Acute kidney injury shows up as rising creatinine and falling urine output. Reviewing medications for nephrotoxins (aminoglycosides, vancomycin, NSAIDs, some antivirals, contrast) with the pharmacist, and adjusting doses to GFR, prevents further injury."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-6-renal-concerns",
+        "section": "35.6 Renal Concerns",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-physiological-adaptation-075",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client with acute kidney injury has a potassium of 6.9 mmol/L. The cardiac monitor shows tall, peaked T waves and a widening QRS. The prescriber orders calcium gluconate IV, regular insulin with dextrose IV, and sodium polystyrene sulfonate. Which should the nurse give first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Sodium polystyrene sulfonate"
+        },
+        "rationale": {
+          "en": "Incorrect. This resin removes potassium through the gut, but it works slowly and does not protect the heart now."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Regular insulin with dextrose"
+        },
+        "rationale": {
+          "en": "Incorrect. Insulin shifts potassium into cells within minutes, but it does not stabilize the heart muscle against dysrhythmia."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hold all three until a repeat potassium confirms the result"
+        },
+        "rationale": {
+          "en": "Incorrect. ECG changes confirm a dangerous level; delaying treatment risks cardiac arrest."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Calcium gluconate"
+        },
+        "rationale": {
+          "en": "Correct. Calcium stabilizes the cardiac cell membranes and protects against life-threatening dysrhythmias while other treatments lower potassium."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "With hyperkalemia and ECG changes, first protect the heart (IV calcium), then shift potassium into cells (insulin with dextrose), then remove it from the body (binders, diuretics or dialysis). Keep the client on continuous cardiac monitoring."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-6-renal-concerns",
+        "section": "35.6 Renal Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/20-7-renal-function-and-chronic-kidney-disease",
+        "section": "20.7 Renal Function and Chronic Kidney Disease",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

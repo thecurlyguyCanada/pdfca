@@ -1,0 +1,2155 @@
+[
+  {
+    "id": "nclex-rn-health-promotion-026",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "A 44-year-old client in Ontario with no breast symptoms and no personal or strong family history of breast cancer asks how to get a screening mammogram. Which response by the nurse is accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"You need to wait until age 50 to be screened through the provincial program.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Since October 8, 2024, Ontario's program accepts people aged 40 to 49."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"You need a referral from a physician or nurse practitioner first.\""
+        },
+        "rationale": {
+          "en": "Incorrect. People aged 40 to 74 can self-refer without a referral."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Monthly breast self-examination replaces mammography at your age.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Breast self-examination is not a substitute for screening mammography."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"You can book directly with the Ontario Breast Screening Program. Talk with your provider about whether screening is right for you.\""
+        },
+        "rationale": {
+          "en": "Correct. Ontarians aged 40 to 74 can self-refer to the program, and people in their 40s are encouraged to make an informed decision with their provider."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "In Ontario, people aged 40 to 74 at average risk can self-refer to the Ontario Breast Screening Program (OHIP-covered); most are screened every 2 years. Clients should be supported to make an informed choice about benefits and harms."
+    },
+    "references": [
+      {
+        "title": "Ontario Increases Access to Breast Cancer Screening by Lowering Starting Age",
+        "publisher": "Ontario Health",
+        "url": "https://www.ontariohealth.ca/news/breast-cancer-screening-lowering-starting-age",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Eligibility and intervals differ by province or territory; confirm current Ontario Breast Screening Program details (interval every 2 years for most people)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-027",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client at 33 weeks' gestation is receiving prenatal teaching. Which findings should the nurse teach the client to report to the health care provider right away? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Noticeably fewer fetal movements than usual"
+        },
+        "rationale": {
+          "en": "Correct. Decreased fetal movement may signal fetal distress or fetal demise and needs prompt assessment."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Vaginal bleeding"
+        },
+        "rationale": {
+          "en": "Correct. Bleeding in the third trimester may signal placenta previa or placental abruption."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A gush or steady leak of fluid from the vagina"
+        },
+        "rationale": {
+          "en": "Correct. Leaking fluid may mean rupture of membranes and needs assessment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Severe headache with blurred vision"
+        },
+        "rationale": {
+          "en": "Correct. Headache and visual disturbances can be signs of preeclampsia."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Heartburn after large meals"
+        },
+        "rationale": {
+          "en": "Incorrect. Heartburn is a common discomfort of later pregnancy caused by progesterone and the enlarging uterus; it is managed with small meals and staying upright."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Irregular, painless tightening of the abdomen that eases with rest"
+        },
+        "rationale": {
+          "en": "Incorrect. These are Braxton Hicks contractions, which are expected; regular, painful contractions before 37 weeks should be reported."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Teach pregnant clients to report warning signs promptly: decreased fetal movement, vaginal bleeding, leaking fluid, severe headache or visual changes, epigastric pain, persistent vomiting, fever, and regular contractions or pelvic pressure before term. Common discomforts such as heartburn are managed with self-care."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/11-4-care-in-the-third-trimester-of-pregnancy",
+        "section": "11.4 Care in the Third Trimester of Pregnancy",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/10-3-common-discomforts-of-pregnancy",
+        "section": "10.3 Common Discomforts of Pregnancy",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-028",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client at 32 weeks' gestation is lying flat on her back for a fundal height measurement. She says she feels dizzy and nauseated, and she looks pale and sweaty. Which action should the nurse take first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Turn the client onto her side, preferably the left"
+        },
+        "rationale": {
+          "en": "Correct. The enlarged uterus is compressing the vena cava; a lateral position relieves the pressure and restores venous return."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Raise the client's legs on two pillows"
+        },
+        "rationale": {
+          "en": "Incorrect. Raising the legs does not relieve uterine pressure on the vena cava."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Check the client's capillary blood glucose"
+        },
+        "rationale": {
+          "en": "Incorrect. The timing with the supine position points to vena cava compression; relieving it comes first."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Have the client sit up and breathe into a paper bag"
+        },
+        "rationale": {
+          "en": "Incorrect. This is not a hyperventilation episode, and rebreathing is not indicated."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "From about 28 weeks, lying flat on the back can compress the vena cava, reducing blood return to the heart (supine hypotension or vena cava syndrome). Turn the client to a lateral position and teach her to rest on her side rather than flat on her back."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/10-3-common-discomforts-of-pregnancy",
+        "section": "10.3 Common Discomforts of Pregnancy",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-029",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "Complete the statement about folic acid before and during pregnancy."
+    },
+    "template": {
+      "en": "The Public Health Agency of Canada advises that everyone who could become pregnant take a daily multivitamin containing [[b1]] of folic acid, starting at least [[b2]] before conception and continuing through pregnancy and breastfeeding, to reduce the risk of [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "4 mg"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "0.04 mg"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0.4 mg"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "40 mg"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Most people need 0.4 mg (400 µg) daily. Higher doses are only for people at increased risk and only on a provider's advice; do not exceed 1 mg a day without advice."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3 months"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2 weeks"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "the first missed period"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Neural tube closure happens very early, often before pregnancy is known, so supplements should start at least 3 months before conception."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "gestational diabetes"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "neural tube defects"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "preterm labour"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Folic acid helps prevent neural tube defects such as spina bifida."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Because many pregnancies are unplanned and the neural tube closes early, everyone who could become pregnant should take a multivitamin with 0.4 mg folic acid daily, starting at least 3 months before conception. Food alone is not enough to protect against neural tube defects."
+    },
+    "references": [
+      {
+        "title": "Folic acid, healthy pregnancy and neural tube defect prevention",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/pregnancy/folic-acid.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-030",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 4-year-old who had hives after eating scrambled eggs comes to a clinic for the annual influenza vaccine. Which action should the nurse take?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Withhold the vaccine and refer the child to an allergist"
+        },
+        "rationale": {
+          "en": "Incorrect. Egg allergy is not a contraindication to influenza vaccine, so referral is not needed before vaccinating."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give half the dose, wait 30 minutes, then give the rest"
+        },
+        "rationale": {
+          "en": "Incorrect. Split dosing is not required for people with egg allergy."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the influenza vaccine as usual, with the standard observation period afterward"
+        },
+        "rationale": {
+          "en": "Correct. The Canadian Immunization Guide states egg allergy is not a contraindication to influenza vaccine."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give an antihistamine 1 hour before the vaccine"
+        },
+        "rationale": {
+          "en": "Incorrect. Premedication is not recommended and could mask early signs of a reaction."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Egg allergy is not a contraindication to influenza, MMR or MMRV vaccines. True contraindications include anaphylaxis to a previous dose of the same vaccine or to a vaccine component."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide, Part 2: Contraindications, precautions and concerns",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-2-vaccine-safety/page-3-contraindications-precautions-concerns.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-031",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "A public health nurse is reviewing clients at an immunization clinic. For each situation, indicate whether the nurse should give the vaccine today or not give it today."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "A playful 12-month-old with a runny nose and a temperature of 37.9 °C: MMR"
+        },
+        "rationale": {
+          "en": "Give today. Minor illness, with or without fever, is not a contraindication to vaccination."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "A 6-month-old taking amoxicillin for otitis media: DTaP-IPV-Hib"
+        },
+        "rationale": {
+          "en": "Give today. Antibiotics do not interfere with most vaccines, including DTaP-IPV-Hib."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "A 4-month-old who had anaphylaxis after the previous dose of the same vaccine"
+        },
+        "rationale": {
+          "en": "Do not give today. Anaphylaxis to a previous dose of the same vaccine is a contraindication; consult an allergist if more doses are needed."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "A 2-month-old with a history of intussusception: rotavirus vaccine"
+        },
+        "rationale": {
+          "en": "Do not give today. A history of intussusception is a contraindication to rotavirus vaccine."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "A 15-month-old receiving chemotherapy for leukemia: varicella vaccine"
+        },
+        "rationale": {
+          "en": "Do not give today. Live vaccines are contraindicated in people who are severely immunocompromised."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "A 2-month-old whose parent is pregnant: routine infant vaccines"
+        },
+        "rationale": {
+          "en": "Give today. Household contacts of pregnant people should stay up to date with routine vaccines."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Give today"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Do not give today"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c2",
+      "r4": "c2",
+      "r5": "c2",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "Distinguish true contraindications (anaphylaxis to a previous dose or component; live vaccines in severe immunocompromise; intussusception for rotavirus vaccine) from conditions that are not contraindications (minor illness, antibiotics, egg allergy, a pregnant household contact). Unnecessary deferral leaves children unprotected."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide, Part 2: Contraindications, precautions and concerns",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-2-vaccine-safety/page-3-contraindications-precautions-concerns.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-032",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "Prenatal blood work for a client at 10 weeks' gestation shows she is not immune to rubella. Which plan should the nurse anticipate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give MMR vaccine now to protect the fetus from congenital rubella"
+        },
+        "rationale": {
+          "en": "Incorrect. MMR is a live vaccine and is generally contraindicated during pregnancy because of a theoretical risk to the fetus."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Avoid live vaccines during pregnancy and give MMR vaccine after the birth, before hospital discharge"
+        },
+        "rationale": {
+          "en": "Correct. Non-immune clients should receive MMR immediately postpartum, before discharge, unless they recently received RhIg or other blood products."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Discuss ending the pregnancy because of the risk of congenital rubella"
+        },
+        "rationale": {
+          "en": "Incorrect. Non-immunity alone is not an indication to end a pregnancy; the plan is to avoid exposure and vaccinate after birth."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give MMR vaccine only after breastfeeding has ended"
+        },
+        "rationale": {
+          "en": "Incorrect. MMR is recommended during breastfeeding for people who are not immune."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Live vaccines (MMR, varicella) are generally not given during pregnancy; people planning pregnancy should avoid conception for at least 28 days after a live vaccine. Rubella-non-immune clients receive MMR immediately postpartum, and breastfeeding is not a reason to delay. Inadvertent vaccination in pregnancy is not a reason to end the pregnancy."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide, Part 3: Immunization in pregnancy and breastfeeding",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-3-vaccination-specific-populations/page-4-immunization-pregnancy-breastfeeding.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-033",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client chooses depot medroxyprogesterone acetate (DMPA) injections for contraception. Which points should the nurse include in teaching? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Return for an injection every 12 weeks."
+        },
+        "rationale": {
+          "en": "Correct. DMPA is effective when injections are repeated every 12 weeks; a pregnancy test may be needed if a dose is missed."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Irregular bleeding or spotting is common, especially at first."
+        },
+        "rationale": {
+          "en": "Correct. Irregular bleeding is a common side effect."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Bone density can decrease with use, so include enough calcium and vitamin D in your diet."
+        },
+        "rationale": {
+          "en": "Correct. DMPA is linked to decreased bone mineral density, so calcium and vitamin D intake is encouraged."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Fertility returns as soon as you stop the injections."
+        },
+        "rationale": {
+          "en": "Incorrect. Return to fertility is delayed after stopping DMPA, which matters for clients planning a pregnancy soon."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "The injection also protects against sexually transmitted infections."
+        },
+        "rationale": {
+          "en": "Incorrect. Hormonal contraception does not protect against STIs; condoms are needed for STI prevention."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Report repeated severe headaches or very heavy bleeding."
+        },
+        "rationale": {
+          "en": "Correct. These are warning signs that need assessment."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "DMPA teaching: injection every 12 weeks, irregular bleeding and possible weight gain, decreased bone density (calcium, vitamin D and activity), delayed return to fertility, no STI protection, and warning signs such as severe headaches, heavy bleeding, depression or severe lower abdominal pain."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/5-4-short-acting-reversible-hormonal-methods-of-contraception",
+        "section": "5.4 Short-Acting Reversible Hormonal Methods of Contraception",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-034",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "At 1 minute after birth, a newborn has a heart rate of 130 beats/min, a strong cry, some flexion of the arms and legs, a grimace when the soles are rubbed, and a pink body with blue hands and feet. What Apgar score should the nurse record?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "7"
+        },
+        "rationale": {
+          "en": "Correct. Heart rate over 100 = 2, strong cry = 2, some flexion = 1, grimace = 1, acrocyanosis = 1, for a total of 7."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "8"
+        },
+        "rationale": {
+          "en": "Incorrect. This total gives full marks to one of the categories that scores 1 (tone, reflex irritability or colour)."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "9"
+        },
+        "rationale": {
+          "en": "Incorrect. Only colour is commonly scored 1 in healthy newborns; here tone and reflex irritability also score 1."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "6"
+        },
+        "rationale": {
+          "en": "Incorrect. Heart rate over 100 and a strong cry each score 2, so the total is higher than 6."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "The Apgar score rates heart rate, respiratory effort, muscle tone, reflex irritability and colour from 0 to 2 at 1 and 5 minutes. A score of 7 or more is reassuring; a 5-minute score below 7 means the score is repeated at 10 minutes and care is escalated. Acrocyanosis scores 1 for colour."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/22-1-apgar-scoring",
+        "section": "22.1 Apgar Scoring",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-035",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 72-year-old client at an annual visit asks whether she should \"take one of those memory tests.\" She reports no memory problems, manages her own finances and medications, and her daughter has no concerns. Which response by the nurse is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Yes, everyone over 65 should have a cognitive screening test every year.\""
+        },
+        "rationale": {
+          "en": "Incorrect. The Task Force recommends against instrument-based screening of older adults without symptoms."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Let's do a quick test today so we have a baseline for the future.\""
+        },
+        "rationale": {
+          "en": "Incorrect. A baseline screening test in an asymptomatic person is the screening the Task Force recommends against."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Memory tests are only useful after dementia has been diagnosed.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Cognitive assessment is appropriate whenever there are signs, symptoms or concerns, not only after diagnosis."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Routine memory screening isn't recommended for people without symptoms, but please tell us if you or your family notice changes in memory or thinking.\""
+        },
+        "rationale": {
+          "en": "Correct. Screening asymptomatic adults showed no benefit, but anyone with concerns or symptoms should be assessed."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "The CTFPHC recommends against instrument-based screening for cognitive impairment in asymptomatic adults aged 65 and older. The recommendation does not apply when the client, family or clinician has concerns or when signs such as memory, language or executive function changes are present."
+    },
+    "references": [
+      {
+        "title": "Cognitive Impairment (2024)",
+        "publisher": "Canadian Task Force on Preventive Health Care",
+        "url": "https://canadiantaskforce.ca/guidelines/published-guidelines/cognitive-impairment/",
+        "section": "Recommendations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: The CTFPHC ended its mandate on 31 March 2026 and its pages are archived; confirm this recommendation is still current (successor: National Advisory Committee on Preventive Health Services) and consistent with provincial screening programs."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-036",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A home care nurse visits an 81-year-old client who lives alone and recently tripped on the front steps. Which recommendations are appropriate to reduce the client's risk of falls at home? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Install handrails on both sides of stairs, inside and outside the house."
+        },
+        "rationale": {
+          "en": "Correct. Handrails improve stability on stairs."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Install grab bars and non-slip mats in the bathroom."
+        },
+        "rationale": {
+          "en": "Correct. Bathrooms are a common site of falls; grab bars and non-slip mats reduce the risk."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Remove or secure throw rugs and keep walkways clear of clutter."
+        },
+        "rationale": {
+          "en": "Correct. Rugs and clutter are common tripping hazards."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the prescriber or pharmacist to review medications that cause drowsiness or dizziness."
+        },
+        "rationale": {
+          "en": "Correct. Medications such as opioids and sedatives increase fall risk."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Walk as little as possible to avoid tripping."
+        },
+        "rationale": {
+          "en": "Incorrect. Inactivity worsens muscle weakness and balance, which increases fall risk."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Raise the bed as high as possible so it is easier to stand up."
+        },
+        "rationale": {
+          "en": "Incorrect. The bed should be at a reasonable height so the client can get in and out safely with feet on the floor."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Falls are a leading cause of injury in older adults. Prevention combines home hazard changes (handrails, grab bars, lighting, removing rugs and clutter), medication review, attention to vision and footwear, and staying active to maintain strength and balance."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "9.1 Safety: Individual and Environmental",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/41-3-health-risks-for-older-adults",
+        "section": "41.3 Health Risks for Older Adults",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-037",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse gives a client newly diagnosed with hypertension a printed handout about lowering sodium. The client says, \"I'll read it later, I left my glasses at home,\" and asks no questions. The nurse suspects limited literacy. Which action is best?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the client a longer, more detailed handout to read at home"
+        },
+        "rationale": {
+          "en": "Incorrect. More text is a bigger barrier for a client with limited literacy."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask the client to read the first paragraph aloud to check their reading level"
+        },
+        "rationale": {
+          "en": "Incorrect. Testing reading out loud can embarrass the client and damage trust."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Document that teaching is complete because the handout was given"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving a handout is not the same as teaching; understanding has not been checked."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Review the key points in plain language with pictures of food labels, then ask the client to explain how they will choose lower-sodium foods"
+        },
+        "rationale": {
+          "en": "Correct. Plain language, visual aids and teach-back are universal precautions for health literacy."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Excuses such as forgotten glasses can be a sign of limited literacy. Use plain language, focus on a few key actions, use pictures or demonstrations, and confirm understanding with teach-back, without making the client feel ashamed."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/17-3-the-nurses-role-in-patient-and-family-education",
+        "section": "17.3 The Nurse's Role in Patient and Family Education",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/17-4-evaluation-of-teaching-and-learning",
+        "section": "17.4 Evaluation of Teaching and Learning",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-038",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "A 67-year-old woman with no history of fracture asks whether she needs a bone density test. According to the Canadian Task Force on Preventive Health Care, what is the recommended first step?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Bone mineral density testing of the hip and spine every 2 years"
+        },
+        "rationale": {
+          "en": "Incorrect. Routine repeat BMD testing is not the first step, and rescreening within 8 years does not appear useful."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "No assessment until she has a fracture"
+        },
+        "rationale": {
+          "en": "Incorrect. Women 65 and older should have their fracture risk assessed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Estimate her 10-year fracture risk with the Canadian FRAX tool, and test bone density if medication is being considered"
+        },
+        "rationale": {
+          "en": "Correct. The Task Force recommends a risk-assessment-first approach for women 65 and older."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Start calcium and vitamin D supplements instead of any assessment"
+        },
+        "rationale": {
+          "en": "Incorrect. Supplements do not replace fracture risk assessment."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "For women aged 65 and older, the CTFPHC recommends a risk-assessment-first approach: calculate 10-year fracture risk with the Canadian FRAX tool (without BMD), discuss preventive medication, and order hip BMD only if medication is being considered. It recommends against screening women aged 40 to 64 and men."
+    },
+    "references": [
+      {
+        "title": "Fragility Fractures (2023)",
+        "publisher": "Canadian Task Force on Preventive Health Care",
+        "url": "https://canadiantaskforce.ca/guidelines/published-guidelines/fragility-fractures/",
+        "section": "Recommendations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: The CTFPHC ended its mandate on 31 March 2026 and its pages are archived; confirm this recommendation is still current (successor: National Advisory Committee on Preventive Health Services) and consistent with provincial screening programs."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-039",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "Complete the statement about type 2 diabetes screening in adults without symptoms."
+    },
+    "template": {
+      "en": "The Canadian Task Force on Preventive Health Care recommends first estimating an adult's 10-year diabetes risk with a validated tool such as [[b1]]. Adults at high risk should be screened with [[b2]] every [[b3]], and those at very high risk should be screened every year. Routine screening is not recommended for adults at low to moderate risk."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "the Braden Scale"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "FINDRISC or CANRISK"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "the Morse Fall Scale"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "FINDRISC is the preferred risk calculator and CANRISK is an acceptable alternative. The Braden and Morse scales assess pressure injury and fall risk."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a random capillary glucose"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a urine glucose dipstick"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A1C"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "A1C is the preferred screening test; fasting glucose or an oral glucose tolerance test are acceptable alternatives."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3 to 5 years"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "6 months"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "10 years"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "High-risk adults are screened every 3 to 5 years; very-high-risk adults are screened yearly."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "The CTFPHC uses a risk-based approach to diabetes screening: estimate risk with FINDRISC (or CANRISK), screen high-risk adults with A1C every 3 to 5 years and very-high-risk adults yearly, and do not routinely screen low- to moderate-risk adults. An A1C of 6.5% or higher is diagnostic."
+    },
+    "references": [
+      {
+        "title": "Type 2 Diabetes (2012)",
+        "publisher": "Canadian Task Force on Preventive Health Care",
+        "url": "https://canadiantaskforce.ca/guidelines/published-guidelines/type-2-diabetes/",
+        "section": "Recommendations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: The CTFPHC ended its mandate on 31 March 2026 and its pages are archived; confirm this recommendation is still current (successor: National Advisory Committee on Preventive Health Services) and consistent with provincial screening programs. Also compare with current Diabetes Canada screening guidance."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-040",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 45-year-old client who smokes a pack of cigarettes a day says, \"I'm ready to quit this time. What works best?\" Which response by the nurse is most consistent with current Canadian preventive care guidance?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"E-cigarettes are the best first choice for quitting because they are safe in the long term.\""
+        },
+        "rationale": {
+          "en": "Incorrect. The guidance suggests against e-cigarettes for quitting except in certain circumstances, and long-term safety data are lacking."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Using a medication such as nicotine replacement or varenicline together with counselling or other support gives you the best support to quit.\""
+        },
+        "rationale": {
+          "en": "Correct. Pharmacotherapy and behavioural support are each strongly recommended, and they can be combined."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Hypnotherapy or acupuncture works as well as medication.\""
+        },
+        "rationale": {
+          "en": "Incorrect. The Task Force recommends against acupuncture, hypnotherapy and similar approaches for quitting."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Cutting down slowly on your own, without help, works best.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Proven supports such as medication and counselling increase the chance of quitting."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Ask every adult about tobacco use and offer at least one cessation intervention through shared decision-making. Effective options include behavioural support (brief advice, counselling, text-message programs) and medications (nicotine replacement therapy, varenicline, bupropion, cytisine), alone or combined."
+    },
+    "references": [
+      {
+        "title": "Tobacco Smoking in Adults (2025)",
+        "publisher": "Canadian Task Force on Preventive Health Care",
+        "url": "https://canadiantaskforce.ca/guidelines/published-guidelines/tobacco-smoking-in-adults/",
+        "section": "Recommendations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: The CTFPHC ended its mandate on 31 March 2026 and its pages are archived; confirm this recommendation is still current (successor: National Advisory Committee on Preventive Health Services) and consistent with provincial screening programs."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-041",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "For each event, select the stage of labour in which it occurs."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "The cervix dilates from 0 to 10 cm"
+        },
+        "rationale": {
+          "en": "First stage. It begins with contractions that cause cervical change and ends at full dilation."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "The baby is born"
+        },
+        "rationale": {
+          "en": "Second stage. It runs from full dilation to the birth of the baby."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "The placenta separates and is delivered"
+        },
+        "rationale": {
+          "en": "Third stage. It runs from the birth of the baby to delivery of the placenta, usually 5 to 30 minutes."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "The 1 to 4 hours of recovery after the placenta is delivered"
+        },
+        "rationale": {
+          "en": "Fourth stage. This recovery period needs close monitoring for hemorrhage."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "The client feels the urge to push and begins pushing efforts"
+        },
+        "rationale": {
+          "en": "Second stage. Pushing begins once the cervix is fully dilated."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "First stage"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Second stage"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Third stage"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Fourth stage"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4",
+      "r5": "c2"
+    },
+    "rationale": {
+      "en": "Stages of labour: first (onset of regular contractions to full dilation at 10 cm), second (full dilation to birth), third (birth to delivery of the placenta) and fourth (the first 1 to 4 hours after the placenta is delivered)."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/15-2-stages-of-labor",
+        "section": "15.2 Stages of Labor",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-042",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is preparing to complete a psychosocial assessment with a 15-year-old using the HEADSS framework (Home, Education, Activities, Drugs, Sexuality, Suicide/depression). Which approaches are appropriate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Spend part of the visit with the teen alone, without the parent present."
+        },
+        "rationale": {
+          "en": "Correct. Time alone helps adolescents share sensitive information."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain confidentiality and its limits, such as a risk of serious harm, before asking questions."
+        },
+        "rationale": {
+          "en": "Correct. Teens need to know what stays private and when information must be shared to keep them safe."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Begin with less sensitive topics, such as home and school, before asking about drugs and sexual activity."
+        },
+        "rationale": {
+          "en": "Correct. The HEADSS sequence moves from less to more sensitive topics to build rapport."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Promise the teen that nothing they say will ever be shared with anyone."
+        },
+        "rationale": {
+          "en": "Incorrect. Absolute confidentiality cannot be promised, because disclosures of abuse or a risk of serious harm must be acted on."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Use open-ended, non-judgmental questions and do not assume the teen's sexual orientation or gender identity."
+        },
+        "rationale": {
+          "en": "Correct. Inclusive, non-judgmental language supports honest disclosure, including by 2SLGBTQI+ youth."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Ask the parent to answer the questions to save time."
+        },
+        "rationale": {
+          "en": "Incorrect. The assessment is about the adolescent's own experiences and risks."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "The HEADSS assessment screens adolescents for psychosocial risks. Interview the teen alone for part of the visit, explain confidentiality and its limits, move from less to more sensitive topics, and use open, inclusive, non-judgmental questions."
+    },
+    "references": [
+      {
+        "title": "Population Health for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/population-health/pages/26-3-preschool-school-age-and-adolescent-health",
+        "section": "26.3 Preschool, School-Age, and Adolescent Health",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-043",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 3-week-old exclusively breastfed infant weighs 3.2 kg at a clinic visit. The birth weight was 3.5 kg. The parent says the baby \"sleeps a lot\" and breastfeeds about 5 times a day. Which action should the nurse take?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Report the findings to the primary care provider and arrange a prompt feeding assessment"
+        },
+        "rationale": {
+          "en": "Correct. Newborns usually regain their birth weight within about 2 weeks; this infant has not, and 5 feeds a day is fewer than the expected 8 to 12."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Reassure the parent that weight loss during the first month is expected"
+        },
+        "rationale": {
+          "en": "Incorrect. Weight loss and recovery are expected in the first 2 weeks only; ongoing weight below birth weight at 3 weeks is a concern."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Advise the parent to offer cow's milk between breastfeeds"
+        },
+        "rationale": {
+          "en": "Incorrect. Cow's milk is not appropriate for young infants and can cause intestinal blood loss and iron deficiency."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Recommend starting iron-fortified infant cereal to improve weight gain"
+        },
+        "rationale": {
+          "en": "Incorrect. Complementary foods are introduced at about 6 months; this infant needs a feeding assessment, not solids."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Newborns lose some weight and regain birth weight within about the first 2 weeks; steady gain after that shows adequate intake. Breastfed newborns usually feed 8 to 12 times in 24 hours, on cue. A sleepy infant who feeds infrequently and is below birth weight needs prompt assessment."
+    },
+    "references": [
+      {
+        "title": "Nutrition for Healthy Term Infants: Recommendations from Birth to Six Months",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/canada-food-guide/resources/nutrition-healthy-term-infants/nutrition-healthy-term-infants-recommendations-birth-six-months.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/24-1-basic-newborn-care",
+        "section": "24.1 Basic Newborn Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-044",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is assessing a client on postpartum day 2 after a vaginal birth. For each finding, indicate whether it is expected or should be reported to the health care provider."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Dark red lochia with a few clots smaller than a quarter"
+        },
+        "rationale": {
+          "en": "Expected. Lochia rubra lasts about the first 3 to 4 days, and small clots are normal."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Saturating a full pad in 45 minutes"
+        },
+        "rationale": {
+          "en": "Report. Soaking a pad in less than 1 hour is excessive bleeding and needs immediate uterine and vital sign assessment."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Temperature of 38.4 °C"
+        },
+        "rationale": {
+          "en": "Report. A temperature above 38 °C after birth is not expected and may signal infection."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Strong cramping during breastfeeding"
+        },
+        "rationale": {
+          "en": "Expected. Oxytocin released during breastfeeding causes afterpains, which are often stronger in multiparous clients."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Lochia with a foul odour"
+        },
+        "rationale": {
+          "en": "Report. Foul-smelling lochia may signal a uterine infection."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Firm fundus 2 fingerbreadths below the umbilicus"
+        },
+        "rationale": {
+          "en": "Expected. After the first day, the fundus descends about 1 cm a day."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Expected"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Report to provider"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "Expected postpartum findings include a firm fundus descending about 1 cm a day, lochia rubra with small clots, and afterpains during breastfeeding. Report heavy bleeding (soaking a pad in under 1 hour), large clots, foul-smelling lochia, fever above 38 °C, or a boggy fundus that does not firm with massage."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/20-1-physiologic-changes-during-the-postpartum-period",
+        "section": "20.1 Physiologic Changes During the Postpartum Period",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-045",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "While percussing an adult client's abdomen, the nurse hears a hollow, drum-like sound over most areas, but the sound becomes dull over one area of the lower abdomen. How should the nurse interpret these findings?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tympany over the abdomen indicates fluid in the bowel"
+        },
+        "rationale": {
+          "en": "Incorrect. Tympany is the expected sound over air-filled intestines, not fluid."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Dullness is the expected sound over gas-filled intestines"
+        },
+        "rationale": {
+          "en": "Incorrect. Gas-filled bowel produces tympany; dullness indicates denser contents."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tympany is expected; the area of dullness may indicate fluid, a full bladder or a solid mass"
+        },
+        "rationale": {
+          "en": "Correct. Percussion sounds reflect underlying density; a change from tympany to dullness suggests fluid or solid tissue."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Percussion findings are not useful in an abdominal assessment"
+        },
+        "rationale": {
+          "en": "Incorrect. Percussion helps assess organ size and detect fluid such as ascites."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Percussion produces sounds that reflect the density of underlying tissue: tympany over air-filled structures, resonance over normal lung, and dullness over fluid or solid organs. A shift from tympany to dullness in the abdomen can point to fluid (such as ascites), a full bladder or a mass."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/12-3-collection-of-assessment-data",
+        "section": "12.3 Collection of Assessment Data",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-046",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "The parent of an 11-year-old asks the school health nurse about the HPV vaccine. Which statements by the nurse are accurate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The vaccine is recommended for young people of all genders."
+        },
+        "rationale": {
+          "en": "Correct. The 9-valent HPV vaccine is recommended for everyone aged 9 to 26, regardless of gender."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "It helps prevent several cancers, including cervical, anal and oropharyngeal (throat) cancers."
+        },
+        "rationale": {
+          "en": "Correct. HPV vaccine protects against high-risk types linked to cervical, oropharyngeal, anal, vaginal, vulvar and penile cancers."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "For a healthy 11-year-old, one dose is recommended."
+        },
+        "rationale": {
+          "en": "Correct. The Canadian Immunization Guide recommends a 1-dose schedule for healthy young people in this age group."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "It works best when given before any sexual activity begins."
+        },
+        "rationale": {
+          "en": "Correct. Vaccination before exposure to HPV gives the greatest benefit."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Once vaccinated, your child will not need cervical screening as an adult."
+        },
+        "rationale": {
+          "en": "Incorrect. Screening is still needed, because the vaccine does not cover every high-risk HPV type."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "The vaccine can clear an HPV infection that is already present."
+        },
+        "rationale": {
+          "en": "Incorrect. The vaccine prevents infection; it does not treat existing infection or disease."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "HPV vaccine (9vHPV) is recommended for all genders aged 9 to 26, ideally before sexual activity begins. Healthy young people need one dose; people who are immunocompromised need three. It prevents several HPV-related cancers and anogenital warts but does not treat existing infection or replace cervical screening."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide, Part 4: Human papillomavirus (HPV) vaccines",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-4-active-vaccines/page-9-human-papillomavirus-vaccine.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Canadian Immunization Guide, Part 1: Recommended immunization schedules",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-1-key-immunization-information/page-13-recommended-immunization-schedules.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-047",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "A healthy 16-week-old infant who recently arrived in Canada comes to the clinic with no record of any vaccines. Which statement about this infant's immunization plan is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Rotavirus vaccine should not be started, because the first dose must be given before 15 weeks of age."
+        },
+        "rationale": {
+          "en": "Correct. The first rotavirus dose is given between 6 weeks and before 15 weeks of age, so the series cannot be started at 16 weeks."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "MMR vaccine should be given today to catch up on missed doses."
+        },
+        "rationale": {
+          "en": "Incorrect. The first MMR dose is given at 12 to 15 months of age."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "DTaP-IPV-Hib should be delayed until the 18-month booster is due."
+        },
+        "rationale": {
+          "en": "Incorrect. The infant should start the DTaP-IPV-Hib series now rather than wait; delay leaves the infant unprotected."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Only one vaccine should be given per visit to reduce side effects."
+        },
+        "rationale": {
+          "en": "Incorrect. Several vaccines can be given at the same visit; spreading them out delays protection."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Know the age limits in the routine schedule: rotavirus must start before 15 weeks and be completed before 8 months; DTaP-IPV-Hib and pneumococcal conjugate vaccines start at 2 months; MMR and varicella start at 12 to 15 months. Infants behind schedule should start the vaccines they can still receive without delay."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide, Part 1: Recommended immunization schedules",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-1-key-immunization-information/page-13-recommended-immunization-schedules.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-048",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "Complete the statement about the Canadian 24-Hour Movement Guidelines for adults."
+    },
+    "template": {
+      "en": "The Canadian 24-Hour Movement Guidelines advise adults aged 18 to 64 to get at least [[b1]] of moderate to vigorous aerobic physical activity per week, do muscle-strengthening activities at least [[b2]] per week, limit recreational screen time to no more than [[b3]] per day, and get 7 to 9 hours of good-quality sleep."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "60 minutes"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "150 minutes"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "300 minutes"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "30 minutes"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "The guideline is at least 150 minutes per week of moderate to vigorous aerobic activity."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "5 days"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1 day"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2 days"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Muscle-strengthening activities for the major muscle groups are recommended at least twice a week."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3 hours"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1 hour"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "6 hours"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Total sedentary time should be 8 hours or less a day, including no more than 3 hours of recreational screen time."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "The 24-Hour Movement Guidelines combine activity, sedentary time and sleep: at least 150 minutes of moderate to vigorous activity a week, muscle strengthening twice a week, several hours of light activity, no more than 8 hours sedentary (3 hours or less of recreational screen time), and 7 to 9 hours of sleep. Any progress toward these targets brings benefit."
+    },
+    "references": [
+      {
+        "title": "Canadian 24-Hour Movement Guidelines for Adults aged 18-64",
+        "publisher": "Canadian Society for Exercise Physiology",
+        "url": "https://csepguidelines.ca/guidelines/adults-18-64/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-049",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "On postpartum day 4, a breastfeeding client has firm, warm, swollen and painful breasts, and the baby has trouble latching because the nipples are flattened. Which instruction is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Skip feedings on the more painful side until the swelling goes down"
+        },
+        "rationale": {
+          "en": "Incorrect. Skipping feedings worsens engorgement and can lead to plugged ducts or mastitis."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Pump both breasts until they are completely empty after every feed"
+        },
+        "rationale": {
+          "en": "Incorrect. Fully emptying the breasts by pumping increases milk production and makes engorgement worse."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Apply ice packs right before each feeding to help the milk flow"
+        },
+        "rationale": {
+          "en": "Incorrect. Cold reduces swelling between feeds; warmth before a feed helps the milk flow."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Use a warm compress or shower and hand express a little milk to soften the areola before latching, then apply cool compresses between feeds"
+        },
+        "rationale": {
+          "en": "Correct. Softening the areola lets the nipple protrude for latching, and cool compresses between feeds reduce inflammation."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Engorgement usually occurs on days 3 to 5 as mature milk comes in. Feed often and on cue, soften the areola with warmth and hand expression before latching, use cool compresses and an NSAID for comfort between feeds, and avoid pumping to empty."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/21-3-breasts-and-breast-feeding",
+        "section": "21.3 Breasts and Breast-Feeding",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-050",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse in a primary care clinic is identifying which clients to offer opportunistic chlamydia and gonorrhea screening, according to the Canadian Task Force on Preventive Health Care. None of the clients has symptoms or is seeking care for a possible sexually transmitted infection. Which clients should be offered screening? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A 19-year-old woman who has had one sexual partner"
+        },
+        "rationale": {
+          "en": "Correct. The recommendation covers sexually active people under 30, regardless of the number of partners."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A sexually active 24-year-old man attending for a sports physical"
+        },
+        "rationale": {
+          "en": "Correct. Males are included in the recommendation for sexually active people under 30."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A sexually active 28-year-old nonbinary client"
+        },
+        "rationale": {
+          "en": "Correct. Screening is offered to sexually active people under 30 of any gender."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A 16-year-old who has never had oral, vaginal or anal sex"
+        },
+        "rationale": {
+          "en": "Incorrect. The recommendation applies to people who have ever been sexually active."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A 42-year-old in a long-term relationship with no known risk factors"
+        },
+        "rationale": {
+          "en": "Incorrect. The recommendation is for people under 30; people in higher-risk groups follow national or local guidance."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "The CTFPHC recommends opportunistic screening for chlamydia and gonorrhea once a year, at primary care visits, for sexually active people under 30 who are not in a known high-risk group. Self-collected or clinician-collected samples can be used, and screening is offered in a confidential, inclusive way."
+    },
+    "references": [
+      {
+        "title": "Chlamydia and Gonorrhea (2021)",
+        "publisher": "Canadian Task Force on Preventive Health Care",
+        "url": "https://canadiantaskforce.ca/guidelines/published-guidelines/chlamydia-and-gonorrhea/",
+        "section": "Recommendations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: The CTFPHC ended its mandate on 31 March 2026 and its pages are archived; confirm this recommendation is still current (successor: National Advisory Committee on Preventive Health Services) and consistent with provincial screening programs."
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

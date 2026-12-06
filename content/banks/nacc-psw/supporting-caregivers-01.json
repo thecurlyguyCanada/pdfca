@@ -1,0 +1,870 @@
+[
+  {
+    "id": "nacc-psw-supporting-caregivers-001",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "supporting-caregivers",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mr. Silva cares for his wife, who has Alzheimer disease, at home. Which observation by the PSW is most likely a sign of caregiver stress?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "He asks the PSW detailed questions about his wife's day"
+        },
+        "rationale": {
+          "en": "Incorrect. Asking about his wife's day shows involvement and interest; it is not, by itself, a sign of stress."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "He takes his wife to her weekly adult day program"
+        },
+        "rationale": {
+          "en": "Incorrect. Using an adult day program is a healthy way to get a break; it helps prevent caregiver burden."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "He says he has stopped seeing friends and cannot sleep"
+        },
+        "rationale": {
+          "en": "Correct. Social withdrawal and sleeplessness are recognized warning signs of caregiver stress."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "He keeps a calendar of his wife's appointments on the fridge"
+        },
+        "rationale": {
+          "en": "Incorrect. Keeping track of appointments is good organization, not a sign of stress."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "The Alzheimer Society of Canada lists ten signs of caregiver stress: denial, anger, social withdrawal, anxiety, depression, exhaustion, sleeplessness, emotional reactions, lack of concentration and health problems. PSWs are expected to recognize signs of stress in primary caregivers and report what they observe to the supervisor."
+    },
+    "references": [
+      {
+        "title": "Reducing caregiver stress",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/help-support/im-caring-person-living-dementia/looking-after-yourself/reducing-caregiver-stress",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 2, Element G",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-supporting-caregivers-002",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "supporting-caregivers",
+    "difficulty": 1,
+    "stem": {
+      "en": "A daughter who cares for her father at home asks the PSW what \"respite care\" means. Which explanation is accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Short-term care for her father so that she can take a break"
+        },
+        "rationale": {
+          "en": "Correct. Respite gives the caregiver temporary relief while the person continues to receive care, at home, in an adult day program or in a short-stay bed."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A permanent move for her father into a long-term care home"
+        },
+        "rationale": {
+          "en": "Incorrect. Respite is temporary. A short respite stay in a care home is possible, but a permanent move is not respite."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Care that focuses only on comfort at the end of her father's life"
+        },
+        "rationale": {
+          "en": "Incorrect. That describes palliative or end-of-life care, not respite."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Counselling sessions that help her cope with feelings of guilt"
+        },
+        "rationale": {
+          "en": "Incorrect. Counselling is a separate emotional support for caregivers; it does not provide a break from caregiving."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Respite care gives caregivers temporary relief or time away from caregiving to rest, recharge and attend to their own needs. Common forms are in-home respite, adult day programs and short-stay (residential) respite beds. Respite is one of the most commonly identified gaps in caregiver support in Ontario."
+    },
+    "references": [
+      {
+        "title": "Landscape of Caregiver Support in Ontario",
+        "publisher": "Ontario Caregiver Organization",
+        "url": "https://ontariocaregiver.ca/wp-content/uploads/2025/02/Landscape-of-Caregiver-Support-in-Ontario-V4-FINAL-s.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Senior Caregiver Supports",
+        "publisher": "City of Toronto",
+        "url": "https://www.toronto.ca/community-people/children-parenting/seniors-services/senior-caregiver-supports/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-supporting-caregivers-003",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "supporting-caregivers",
+    "difficulty": 1,
+    "stem": {
+      "en": "A family caregiver in Ontario tells the PSW she does not know where to start looking for caregiver supports in her area. Which resource is designed specifically to give Ontario caregivers information, support and referrals?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The Office of the Public Guardian and Trustee"
+        },
+        "rationale": {
+          "en": "Incorrect. This office can act as a decision-maker of last resort for people who are not mentally capable; it is not a caregiver support service."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The College of Nurses of Ontario"
+        },
+        "rationale": {
+          "en": "Incorrect. The College regulates nurses to protect the public; it does not provide supports for family caregivers."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The Ontario Ombudsman"
+        },
+        "rationale": {
+          "en": "Incorrect. The Ombudsman reviews complaints about public sector organizations; it does not link caregivers with local supports."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The Ontario Caregiver Helpline (1-833-416-2273)"
+        },
+        "rationale": {
+          "en": "Correct. The Ontario Caregiver Organization runs this helpline to give caregivers support and connect them with information and services such as respite."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "The Ontario Caregiver Organization supports Ontario's family caregivers, including through the Ontario Caregiver Helpline (1-833-416-2273), which helps caregivers find information and local services. The PSW can share agency-approved resource information and also reports the caregiver's need to the supervisor so the team can follow up."
+    },
+    "references": [
+      {
+        "title": "Landscape of Caregiver Support in Ontario",
+        "publisher": "Ontario Caregiver Organization",
+        "url": "https://ontariocaregiver.ca/wp-content/uploads/2025/02/Landscape-of-Caregiver-Support-in-Ontario-V4-FINAL-s.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Senior Caregiver Supports",
+        "publisher": "City of Toronto",
+        "url": "https://www.toronto.ca/community-people/children-parenting/seniors-services/senior-caregiver-supports/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the Ontario Caregiver Helpline number (1-833-416-2273) is still current before publishing."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-supporting-caregivers-004",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "supporting-caregivers",
+    "difficulty": 2,
+    "stem": {
+      "en": "While the PSW is helping Mr. Ali with his bath, his daughter, who is his main caregiver, says, \"I haven't slept properly in weeks, and I keep snapping at Dad. I don't know how much longer I can do this.\" What is the PSW's best response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Every caregiver feels this way. It will get easier once you settle into a routine.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This is false reassurance; it dismisses her feelings and ignores warning signs that she needs more support."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"That sounds exhausting. I'll let my supervisor know so we can find you more support.\""
+        },
+        "rationale": {
+          "en": "Correct. The PSW acknowledges her feelings and is open about reporting her strain so the team can assess her needs, such as respite."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"You should ask your doctor for sleeping pills so that you can get some proper rest.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Recommending medication is outside the PSW role and does not address the cause of her exhaustion."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"If you can't cope anymore, your father may need to move into a long-term care home.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This sounds like a threat, may increase her guilt, and is not the PSW's decision to suggest."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Sleeplessness, exhaustion and emotional reactions are signs of caregiver stress. The PSW listens with empathy, avoids false reassurance and advice outside the role, and reports the caregiver's strain to the supervisor or care coordinator, who can assess the family's needs and arrange supports such as respite."
+    },
+    "references": [
+      {
+        "title": "Reducing caregiver stress",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/help-support/im-caring-person-living-dementia/looking-after-yourself/reducing-caregiver-stress",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 11, Element E",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-supporting-caregivers-005",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "supporting-caregivers",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Bianchi's husband wants to help her more on days the PSW does not visit. Her plan of care includes a long-handled sponge and a tub transfer bench for bathing. Which request can the PSW appropriately help him with?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Showing him how she uses the bath bench and sponge, as set out in her plan"
+        },
+        "rationale": {
+          "en": "Correct. Demonstrating care that is already in the plan of care and within the PSW's role supports the caregiver safely."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explaining how to adjust the dose of her blood pressure pill when she is dizzy"
+        },
+        "rationale": {
+          "en": "Incorrect. Advice about medication doses is outside the PSW role. Dizziness should be reported to the nurse."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Teaching him how to change the dressing on her new surgical wound"
+        },
+        "rationale": {
+          "en": "Incorrect. Teaching wound care to family is a nursing responsibility. The PSW refers this request to the nurse or supervisor."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Telling him which exercises will strengthen her weak hip after her fall"
+        },
+        "rationale": {
+          "en": "Incorrect. Exercise programs are designed by the physiotherapist. The PSW reports the request so the team can arrange this."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "PSWs support family caregivers within their role and the direction of the plan of care: they can demonstrate and reinforce care that is part of the plan, such as the safe use of bathing equipment. Requests for teaching about medications, wound care or therapy programs are referred to the nurse or supervisor."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 11, Elements B and E",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-supporting-caregivers-006",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "supporting-caregivers",
+    "difficulty": 1,
+    "stem": {
+      "en": "Ms. Gagnon, a home care client, tells the PSW that her closest friend, Ruth, is \"my family\" and should be included when they talk about her daily care. Ruth is not a relative. How should the PSW view Ruth's role?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "As a visitor who should be kept out of the client's care routines"
+        },
+        "rationale": {
+          "en": "Incorrect. Excluding Ruth goes against the client's wishes and her right to define her own support system."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "As family only if Ruth can show proof of a legal relationship"
+        },
+        "rationale": {
+          "en": "Incorrect. Being family in the client's life does not depend on legal or biological ties."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "As family, since the client decides who her family is"
+        },
+        "rationale": {
+          "en": "Correct. The client defines her own family; the PSW respects that Ruth is part of her support system."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "As family only once the client's relatives have agreed to it"
+        },
+        "rationale": {
+          "en": "Incorrect. A capable client decides who her family is; her relatives do not need to approve."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Family is whoever the person identifies as their family, which may include friends, partners and chosen family. The PSW respects the client's definition and involves Ruth as the client wishes, while sharing personal health information only with the client's consent and following agency policy. Being chosen family is separate from the legal role of substitute decision-maker."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Glossary (Family) and Vocational Learning Outcome 11, Element A",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-supporting-caregivers-007",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "supporting-caregivers",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Varga, 80, lives with her son and daughter-in-law. The daughter-in-law explains that, in their family's culture, she is expected to help with Mrs. Varga's bathing, and she wants to keep doing this with the PSW. Mrs. Varga agrees. What is the PSW's best approach?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Explain that bathing is the PSW's job and ask her to wait in another room"
+        },
+        "rationale": {
+          "en": "Incorrect. This ignores the family's cultural roles and the client's wishes, and may harm the PSW's relationship with the family."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Agree, and change the plan of care so that the daughter-in-law does all the bathing"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW cannot change the plan of care; changes are made by the team."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell her that family members are not allowed to help with personal care"
+        },
+        "rationale": {
+          "en": "Incorrect. This is not true; families can be partners in care when the client agrees."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Include her in the bath as the client wishes, and share this with the supervisor"
+        },
+        "rationale": {
+          "en": "Correct. The PSW respects the family's cultural role and the client's choice, and informs the supervisor so the plan of care reflects it."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "PSWs identify and respect diverse family structures, cultural norms and roles, and reflect on their own biases so these do not affect care. When a family wants to take part in care, the PSW works with them according to the client's wishes and reports to the supervisor so the plan of care can be updated."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 11, Elements A and B",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-supporting-caregivers-008",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "supporting-caregivers",
+    "difficulty": 3,
+    "stem": {
+      "en": "During a home visit, Mr. Ndlovu's two adult children start arguing loudly in front of him about whether he should move to a long-term care home. One of them turns to the PSW and says, \"You see him every day. Tell my brother he can't stay here.\" What is the PSW's best action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give an honest opinion, since the PSW sees what Mr. Ndlovu needs every day"
+        },
+        "rationale": {
+          "en": "Incorrect. Taking sides in a family conflict crosses professional boundaries and can damage the PSW's relationship with the family. The decision is not the PSW's to make."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stay neutral, attend to Mr. Ndlovu, and report the conflict to the supervisor"
+        },
+        "rationale": {
+          "en": "Correct. The PSW avoids taking sides, protects the client's dignity and well-being in the moment, and involves the team, which can help the family."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask both children to leave the home until they can stay calm"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW is a guest in the client's home and cannot order family members to leave, unless there is a safety risk and the PSW follows agency policy."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell them that his doctor will make the final decision for the family"
+        },
+        "rationale": {
+          "en": "Incorrect. This is inaccurate. Decisions about moving involve Mr. Ndlovu himself (or his substitute decision-maker, if he is not capable) with the care team."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Family conflict is common when care needs increase. The PSW stays neutral, keeps the focus on the client, maintains professional boundaries and reports the conflict to the interprofessional team, which can offer supports such as a family meeting or social work. The client, or the client's substitute decision-maker if the client is not capable, remains at the centre of decisions about where to live."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 11, Elements B and C",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-supporting-caregivers-009",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "supporting-caregivers",
+    "difficulty": 3,
+    "stem": {
+      "en": "A PSW visits Ms. Rossi, who has multiple sclerosis, three mornings a week. Her 13-year-old son is often home on school days helping her to the bathroom and making her meals. He tells the PSW that he is \"falling behind\" at school. What is the PSW's most appropriate action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Report the son's caregiving role and what he said to the supervisor"
+        },
+        "rationale": {
+          "en": "Correct. The team needs to know that a young carer is carrying a heavy load so they can reassess the family's needs and supports."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Praise the son for his maturity and encourage him to keep helping"
+        },
+        "rationale": {
+          "en": "Incorrect. Recognition is kind, but encouraging him to keep missing school ignores the harm caregiving is causing him."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Call the son's school and ask his teachers to give him more time"
+        },
+        "rationale": {
+          "en": "Incorrect. Contacting the school would share private family information without consent and is outside the PSW role."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Teach the son safe transfer techniques so his mother is not at risk"
+        },
+        "rationale": {
+          "en": "Incorrect. This adds to a child's caregiving load, and family teaching is planned by the team, not decided by the PSW alone."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Young carers are children and youth who help care for a family member. Canadian data show that many young caregivers report lower grades, feeling overwhelmed and less time with friends, and that respite and recognition help. The PSW does not judge the family; the PSW reports what is observed so the team can adjust services and support the whole family."
+    },
+    "references": [
+      {
+        "title": "More than a quarter of young Canadians aged 15 to 19 are caregivers, research shows",
+        "publisher": "University of Alberta (Folio)",
+        "url": "https://www.ualberta.ca/en/folio/2019/11/more-than-a-quarter-of-young-canadians-aged-15-to-19-are-caregivers-research-shows.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 11, Elements D and E",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-supporting-caregivers-010",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "supporting-caregivers",
+    "difficulty": 2,
+    "stem": {
+      "en": "At the end of a visit, a client's wife asks the PSW to stay an extra hour, unpaid, so she can go grocery shopping. She says, \"You're like family to us.\" What is the PSW's best response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Agree just this one time, since the wife clearly needs a break today"
+        },
+        "rationale": {
+          "en": "Incorrect. Staying unpaid, outside the assignment, blurs professional boundaries, creates expectations and may not be covered by the agency."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Agree, but ask the wife not to mention it to the agency"
+        },
+        "rationale": {
+          "en": "Incorrect. Keeping secrets from the employer is a boundary violation and puts the client, family and PSW at risk."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Say no, and suggest that she ask a neighbour or friend to help instead"
+        },
+        "rationale": {
+          "en": "Incorrect. Declining is right, but this response brushes off her need for a break, and the team never learns about it."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Decline kindly, explain the PSW role, and report her need for a break"
+        },
+        "rationale": {
+          "en": "Correct. The PSW keeps professional boundaries and reports the caregiver's need so the supervisor can explore options such as respite."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Professional boundaries protect clients, families and workers. The PSW works within the assignment and plan of care, declines requests outside it kindly, and treats the request as useful information: a caregiver asking for extra help may need respite, which the supervisor or care coordinator can assess."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 11, Element B",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 2, Element E",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-supporting-caregivers-011",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "supporting-caregivers",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Okonkwo's wife, who has dementia, now attends an adult day program twice a week. He tells the PSW, \"I feel guilty sending her. A good husband should be able to do it all himself.\" What is the PSW's best response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"You're right that she would probably be happier staying at home with you.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This reinforces his guilt and undermines a support that benefits both of them."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Don't feel guilty. Lots of people send their spouses to that program.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Telling someone not to feel an emotion dismisses it; this is false reassurance."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"That feeling is common. Breaks can help you keep caring for her.\""
+        },
+        "rationale": {
+          "en": "Correct. The PSW accepts his feelings and gives accurate information about how respite supports caregivers."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"If you feel guilty, you could cancel the program and see how it goes.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This undermines the plan of care and could increase his risk of burnout."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Adult day programs give people social and recreational activities in a supervised group setting, and give caregivers a break that helps prevent caregiver burden. Guilt is a common feeling; accepting one's feelings and getting help are recommended ways to reduce caregiver stress. The PSW responds with empathy and accurate information."
+    },
+    "references": [
+      {
+        "title": "Adult Day Programs",
+        "publisher": "Ontario Health atHome",
+        "url": "https://ontariohealthathome.ca/supportive-living/adult-day-programs/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Reducing caregiver stress",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/help-support/im-caring-person-living-dementia/looking-after-yourself/reducing-caregiver-stress",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-supporting-caregivers-012",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "supporting-caregivers",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Dubé has cared for his husband, Alain, alone for years. Since PSW visits began, he watches every step of Alain's care, redoes the way the PSW folds the towels and says, \"I know how he likes things.\" What is the PSW's best approach?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ask him to leave the room during care so the PSW can work efficiently"
+        },
+        "rationale": {
+          "en": "Incorrect. Excluding him ignores his expertise and his long-standing role, and may increase his distress."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask him how Alain likes things done, and report his reaction to the team"
+        },
+        "rationale": {
+          "en": "Correct. The PSW values his knowledge, involves him in care, and informs the team about the effect the visits are having on the family."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ignore his comments and keep following the agency's usual routine"
+        },
+        "rationale": {
+          "en": "Incorrect. Ignoring him misses useful information about Alain's preferences and leaves the tension unresolved."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell him the PSW is trained and does not need to be supervised by family"
+        },
+        "rationale": {
+          "en": "Incorrect. This is defensive and dismissive; it is likely to damage trust with the family."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "A PSW's presence can change family roles, and a long-time caregiver may feel displaced or anxious about losing control. The PSW recognizes this, respects the caregiver's knowledge of the client's preferences, tries to reduce any negative impact and reports the situation to the interprofessional team."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 11, Elements C and E",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

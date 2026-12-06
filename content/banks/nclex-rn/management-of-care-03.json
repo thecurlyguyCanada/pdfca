@@ -1,0 +1,919 @@
+[
+  {
+    "id": "nclex-rn-management-of-care-051",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN on a surgical unit receives a phone call from a person who says she is the client's sister and asks, \"What did the biopsy show?\" The client is capable and has not said who may receive information. Which response is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Share the result, because family members are part of the circle of care."
+        },
+        "rationale": {
+          "en": "Incorrect. Family members are not health information custodians; disclosing results to them needs the client's consent."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Say that the nurse cannot share health information without the client's permission, and offer to pass a message to the client."
+        },
+        "rationale": {
+          "en": "Correct. The nurse protects confidentiality, does not confirm details, and respects the client's right to decide who receives information."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the caller to verify the client's date of birth and then share the result."
+        },
+        "rationale": {
+          "en": "Incorrect. Knowing identifying details does not give the caller authority; the client's consent is still required."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Transfer the call to the surgeon so that the result can be explained properly."
+        },
+        "rationale": {
+          "en": "Incorrect. The problem is authorization, not who explains the result; the surgeon also needs the client's consent."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Disclosure of personal health information outside the health care team requires the capable client's consent. Nurses verify authority before releasing information and ask clients who may receive information about their care."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41069_privacy.pdf",
+        "section": "Disclosure: Accountabilities",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 18(3)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-052",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Under Ontario's PHIPA, which disclosures of a client's personal health information require the client's express consent? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Sending a copy of the client's record to the client's private insurance company for a claim"
+        },
+        "rationale": {
+          "en": "Correct. An insurer is not a health information custodian, so disclosure needs express consent."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Sending discharge information to the client's family physician for follow-up care"
+        },
+        "rationale": {
+          "en": "Incorrect. Custodians may rely on implied consent when disclosing to another custodian to provide health care, unless the client has withheld consent."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Completing a return-to-work form for the client's employer"
+        },
+        "rationale": {
+          "en": "Correct. An employer is not a custodian; disclosure outside the health care team needs express consent."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Providing records to the client's lawyer at the client's request"
+        },
+        "rationale": {
+          "en": "Correct. A lawyer is not a health information custodian, so the client's express consent is needed."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Asking the unit pharmacist to review the client's medications for interactions"
+        },
+        "rationale": {
+          "en": "Incorrect. Sharing within the custodian's team to provide care is a use under implied consent."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Giving a client list to a medical supply company to market its products"
+        },
+        "rationale": {
+          "en": "Correct. PHIPA requires express consent for collection, use or disclosure for marketing."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Implied consent covers sharing among custodians for providing health care. Express consent is needed for disclosure to people who are not custodians (insurers, employers, lawyers), for purposes other than health care, and for marketing."
+    },
+    "references": [
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "ss. 18(3), 20(2)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41069_privacy.pdf",
+        "section": "Situations where a client's express consent is required",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-053",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "For each situation in an Ontario emergency department, indicate what the Health Care Consent Act, 1996 permits."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "An incapable client is in severe pain from a dislocated shoulder; the SDM cannot be reached, and delay would prolong the suffering."
+        },
+        "rationale": {
+          "en": "Emergency treatment is permitted without consent. There is an emergency, and the delay needed to reach the SDM would prolong suffering; efforts to find the SDM continue."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "A capable client wants time to think about a scheduled knee replacement."
+        },
+        "rationale": {
+          "en": "Consent is required first. There is no emergency, and a capable client decides for themselves."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "An unconscious client with respiratory failure told the team, while capable at age 70, that she refuses intubation in this situation."
+        },
+        "rationale": {
+          "en": "Must not be given under the emergency provisions. A known applicable refusal expressed while capable and at 16 or older prohibits emergency treatment."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "An incapable client needs routine dressing changes for a stable chronic wound, and her daughter (the SDM) can be reached by phone."
+        },
+        "rationale": {
+          "en": "Consent is required first. There is no emergency and an SDM is available, so consent is obtained from the SDM."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "A client who is incoherent after a fall needs an examination to determine whether an emergency exists."
+        },
+        "rationale": {
+          "en": "Permitted without consent. The Act allows an examination or diagnostic procedure reasonably needed to determine whether there is an emergency."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Treatment permitted without consent"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Consent from the client or SDM required first"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Treatment must not be given under emergency provisions"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c2",
+      "r5": "c1"
+    },
+    "rationale": {
+      "en": "The HCCA allows treatment without consent only in an emergency (severe suffering or risk of serious bodily harm if not treated promptly) when consent cannot be obtained in time, and never against a known applicable refusal expressed while capable and at 16 or older. Otherwise, consent comes from the capable client or the SDM."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "ss. 25, 26",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41020_consent.pdf",
+        "section": "Step 2 Provide emergency treatment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-054",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Laurent, 69, is incapable of a treatment decision and has no guardian, attorney for personal care or Board-appointed representative. He is legally married, but he and his wife have lived separate and apart for three years because their relationship broke down. His adult daughter is at the bedside and willing to decide. Who is the appropriate SDM?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "His wife, because a legal marriage ranks ahead of children"
+        },
+        "rationale": {
+          "en": "Incorrect. Under the Act, two people are not spouses if they are living separate and apart because their relationship has broken down."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The Public Guardian and Trustee, because the family situation is complicated"
+        },
+        "rationale": {
+          "en": "Incorrect. The Public Guardian and Trustee decides only when no one in the hierarchy meets the requirements, or when equally ranked SDMs disagree."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "His adult daughter, because his separated wife is not considered his spouse"
+        },
+        "rationale": {
+          "en": "Correct. The separated wife does not count as a spouse, so the daughter, as a child of the client who meets the requirements, is the next-ranked SDM."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The attending physician, because no attorney for personal care was named"
+        },
+        "rationale": {
+          "en": "Incorrect. Health practitioners do not make treatment decisions for clients, except emergency treatment when no authorized person is available."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "In the HCCA hierarchy, a spouse or partner ranks ahead of children, but people living separate and apart because of a breakdown of their relationship are not spouses for this purpose (s. 20(8)). The next eligible person who is capable, at least 16, available and willing becomes the SDM."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 20(1), (2), (7), (8)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41020_consent.pdf",
+        "section": "Hierarchy of substitute decision-makers",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-055",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "An incapable client has no spouse, guardian or attorney for personal care. His two adult children, who both meet the requirements to be SDM, strongly disagree about whether he should have surgery. Under the Health Care Consent Act, 1996, who makes the decision?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The older of the two children"
+        },
+        "rationale": {
+          "en": "Incorrect. The Act does not rank children by age; both are in the same paragraph of the hierarchy."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The surgeon who proposed the treatment"
+        },
+        "rationale": {
+          "en": "Incorrect. Health practitioners have no authority to make non-emergency treatment decisions for incapable clients."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The client's sibling, as a tie-breaker"
+        },
+        "rationale": {
+          "en": "Incorrect. A lower-ranked relative cannot decide while higher-ranked SDMs meet the requirements."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The Public Guardian and Trustee"
+        },
+        "rationale": {
+          "en": "Correct. When people in the same paragraph who rank ahead of all others disagree, the Public Guardian and Trustee decides in their place."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "If two or more equally ranked SDMs who meet the requirements disagree, and no one ranks above them, the Public Guardian and Trustee makes the decision (HCCA s. 20(6)). The Public Guardian and Trustee is also the SDM of last resort when no one qualifies."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 20(5), (6)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41020_consent.pdf",
+        "section": "Hierarchy of substitute decision-makers",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-056",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A nurse manager audits documentation on a medical unit. Which practices meet CNO's Documentation standard? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "An RN charts the 2200 medications at 2100 so that she can leave on time."
+        },
+        "rationale": {
+          "en": "Incorrect. Nurses do not document care before it is provided."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "An RN documents a phone call with the NP, including the NP's name and title, the mode of communication and the outcome."
+        },
+        "rationale": {
+          "en": "Correct. CNO requires documentation of communication with team members, including name, title, mode and outcome."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "An RN co-signs a nursing student's entry for care she did not observe."
+        },
+        "rationale": {
+          "en": "Incorrect. CNO states that nurses do not co-sign documentation entries; each nurse documents the care they provide."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "An RN documents a dressing change done by another nurse as if she did it herself."
+        },
+        "rationale": {
+          "en": "Incorrect. Nurses do not document care provided by someone else, except when acting as a designated recorder."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "An RN acts as the designated recorder during a cardiac arrest, as policy allows."
+        },
+        "rationale": {
+          "en": "Correct. A designated recorder may document care given by others in situations such as a cardiac arrest, when policy supports it."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "An RN documents using the client's self-identified name and pronouns."
+        },
+        "rationale": {
+          "en": "Correct. Documentation must be free from discrimination and respect how a client self-identifies."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Documentation must be accurate, timely and attributable: never before care is given, never for care someone else gave (except as a designated recorder), no co-signing, and always respectful of how clients self-identify. Communication with the team is recorded with name, title, mode and outcome."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Documentation",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf",
+        "section": "Communication; Documentation requirements; Glossary: Designated recorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-057",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Under Ontario's Health Care Consent Act, 1996 and CNO's consent guideline, who is responsible for determining a client's capacity to consent to a proposed treatment?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The health practitioner who proposes the treatment"
+        },
+        "rationale": {
+          "en": "Correct. The practitioner proposing the treatment determines capacity for that treatment and obtains consent."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The client's closest family member"
+        },
+        "rationale": {
+          "en": "Incorrect. Family members may become SDMs, but they do not determine capacity."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A capacity assessor appointed by the Attorney General"
+        },
+        "rationale": {
+          "en": "Incorrect. Capacity assessors assess capacity under the Substitute Decisions Act, 1992 for ongoing decision-making, not for each treatment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The charge nurse on the unit"
+        },
+        "rationale": {
+          "en": "Incorrect. Capacity for a treatment is assessed by the practitioner proposing it, whether or not that person is the charge nurse."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Capacity to consent to treatment is decision-specific and is determined by the health practitioner who proposes the treatment. Capacity assessors under the Substitute Decisions Act, 1992 assess capacity for ongoing decisions about property or personal care."
+    },
+    "references": [
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41020_consent.pdf",
+        "section": "Major features of the legislation; Step 1",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 10",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-058",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is reviewing PHIPA's rules on consent for collecting, using and disclosing personal health information. Complete the statement."
+    },
+    "template": {
+      "en": "Under PHIPA, consent must be [[b1]], must relate to the information, and must not be obtained through [[b2]]. If a capable child younger than 16 and a parent disagree about sharing the child's information, the child's decision [[b3]] the parent's decision."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "in writing"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "knowledgeable"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "witnessed"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "PHIPA requires knowledgeable consent; it may be express or implied and does not have to be written."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a telephone call"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "an interpreter"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "deception or coercion"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Consent obtained through deception or coercion is not valid under PHIPA s. 18(1)."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "prevails over"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "is overridden by"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "must be co-signed with"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "PHIPA s. 23(3) states that a capable child's decision prevails over a conflicting decision of the parent or other SDM."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "PHIPA consent must be the individual's own, knowledgeable, related to the information and free of deception or coercion. It can be express or implied. Capable children control their own health information, even when a parent disagrees."
+    },
+    "references": [
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "ss. 18(1), 23(3)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41069_privacy.pdf",
+        "section": "Consent",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-059",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "The adult children of Mr. Petrov, 75, a capable client newly diagnosed with metastatic cancer, ask the RN, \"Please don't tell Dad. It will destroy him.\" Which response by the nurse is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"All right, we will keep the diagnosis from him to protect him.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Withholding information from a capable client against his interests violates his right to information and the principle of veracity."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"I hear how worried you are. Your father has a right to information about his health; let's talk with the team about how much he wants to know and how to support him.\""
+        },
+        "rationale": {
+          "en": "Correct. The nurse acknowledges the family's concern, upholds the client's right to information, and plans a team approach that respects how the client wants to receive information."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"I will tell him the diagnosis right now, before anyone else can interfere.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Abrupt disclosure ignores the client's preferences and the team's role and could cause unnecessary harm."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"It's your decision as his family, so we will follow your wishes.\""
+        },
+        "rationale": {
+          "en": "Incorrect. A capable client makes his own decisions; family members are not SDMs while he is capable."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Capable clients have a legal and ethical right to information about their health and care. Nurses respond to family requests to withhold information with empathy, uphold veracity and autonomy, and work with the team to learn how much the client wants to know."
+    },
+    "references": [
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41020_consent.pdf",
+        "section": "Summary",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/16-2-ethics-in-nursing-practice",
+        "section": "16.2 Ethics in Nursing Practice",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 1: 1.4, 1.7",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-060",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Alex, 34, a transgender man, is admitted to a surgical unit. His health card still shows his previous name. Which actions by the RN are appropriate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Address Alex by his chosen name and pronouns in all interactions."
+        },
+        "rationale": {
+          "en": "Correct. Nurses address clients by their preferred name, title and pronoun."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Document in a way that respects how Alex self-identifies, following policy for legal identifiers."
+        },
+        "rationale": {
+          "en": "Correct. Documentation must respect how a client self-identifies and be free from discrimination."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Call out his legal name in the waiting area because it matches his health card."
+        },
+        "rationale": {
+          "en": "Incorrect. This disregards his identity and may disclose personal information to others."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Involve his partner in care planning as Alex wishes."
+        },
+        "rationale": {
+          "en": "Correct. Nurses collaborate with the people the client wants involved in their care."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Tell staff who are not caring for him about his gender history."
+        },
+        "rationale": {
+          "en": "Incorrect. Sharing personal health information with people who do not need it for care is a privacy breach."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Choose his room assignment based on staff assumptions without asking him."
+        },
+        "rationale": {
+          "en": "Incorrect. Nurses do not act on assumptions; they involve the client in decisions about care."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": {
+      "en": "Inclusive, culturally safe care respects clients' identities: use chosen names and pronouns, document respectfully, involve the supports the client chooses, avoid assumptions, and share personal health information only with those who need it for care."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principles 1 and 2: 1.5, 2.2, 2.7",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Documentation",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf",
+        "section": "Communication",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41069_privacy.pdf",
+        "section": "Access",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

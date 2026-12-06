@@ -1,0 +1,39 @@
+[
+  {
+    "id": "rex-pn-pharmacology-051",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "Order: cefazolin 1 g in 100 mL 0.9% sodium chloride IV over 30 minutes. The infusion will run by gravity with tubing that has a drop factor of 10 gtt/mL. How many drops per minute should the RPN set? Round to the nearest whole drop.",
+      "fr": "Ordonnance : céfazoline 1 g dans 100 mL de chlorure de sodium à 0,9 % IV en 30 minutes. La perfusion se fera par gravité avec une tubulure dont le facteur d'écoulement est de 10 gouttes/mL. Combien de gouttes par minute (gtt/min) l'IAA doit-elle régler? Arrondir à la goutte entière près."
+    },
+    "answer": {
+      "value": 33,
+      "tolerance": 0,
+      "unit": "gtt/min"
+    },
+    "rationale": {
+      "en": "gtt/min = volume (mL) × drop factor ÷ time (min) = 100 × 10 ÷ 30 = 33.3, rounded to 33 gtt/min. The 1 g is the drug dose, not part of the rate calculation; only volume, drop factor and time are used.",
+      "fr": "gtt/min = volume (mL) × facteur d'écoulement ÷ durée (min) = 100 × 10 ÷ 30 = 33,3, arrondi à 33 gtt/min. Le 1 g est la dose du médicament et n'entre pas dans le calcul du débit; on utilise seulement le volume, le facteur d'écoulement et la durée."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills (Open RN)",
+        "publisher": "Open RN (Chippewa Valley Technical College), hosted by LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/05%3A_Math_Calculations/5.14%3A_IV_Infusion_by_Gravity",
+        "section": "5.14 IV Infusion by Gravity",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

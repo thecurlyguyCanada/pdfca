@@ -1,0 +1,1801 @@
+[
+  {
+    "id": "nacc-psw-mental-health-cognition-001",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 1,
+    "stem": {
+      "en": "A family member tells the PSW that their father's growing memory loss is \"just normal aging.\" Which statement about dementia is accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "It is a single disease that always begins with sudden changes in personality"
+        },
+        "rationale": {
+          "en": "Incorrect. Dementia is not one disease; Alzheimer's disease, vascular, Lewy body and frontotemporal dementia are different types, and onset is usually gradual."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "It is an umbrella term for symptoms caused by brain disorders and is not a normal part of aging"
+        },
+        "rationale": {
+          "en": "Correct. Dementia describes a set of symptoms (memory loss, problems with thinking or language, mood and behaviour changes) caused by disorders that affect the brain. Mild memory changes can occur with aging, but dementia is not normal aging."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "It is an expected result of aging that eventually happens to most people over 65"
+        },
+        "rationale": {
+          "en": "Incorrect. Most people with dementia are over 65, but most older adults do not develop it; brain diseases such as Alzheimer's disease are not part of normal aging."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "It affects only short-term memory and does not change mood or behaviour"
+        },
+        "rationale": {
+          "en": "Incorrect. Dementia can affect long-term memory, thinking, problem-solving and language, and often changes mood and behaviour."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Dementia is an umbrella term for symptoms caused by brain disorders. It is not a normal part of aging, and most types gradually worsen. Changes in memory, thinking, mood or behaviour should be reported so the team can follow up."
+    },
+    "references": [
+      {
+        "title": "What is dementia?",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/about-dementia/what-dementia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-002",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 2,
+    "stem": {
+      "en": "A resident often sees small animals in her room that are not there. Her alertness changes markedly from day to day, and she walks with slow, shuffling steps. These features are most typical of which type of dementia?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Dementia with Lewy bodies"
+        },
+        "rationale": {
+          "en": "Correct. Visual hallucinations, marked changes in attention and alertness, and Parkinson-like movement (stiffness, shuffling, stooped posture) are hallmark features of Lewy body dementia."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Vascular dementia"
+        },
+        "rationale": {
+          "en": "Incorrect. Vascular dementia is linked to reduced blood flow (often stroke) and typically affects planning and decision-making, with step-wise decline."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Frontotemporal dementia"
+        },
+        "rationale": {
+          "en": "Incorrect. Frontotemporal dementia mainly causes early changes in personality, behaviour, judgement or language, not visual hallucinations with shuffling gait."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Creutzfeldt-Jakob disease"
+        },
+        "rationale": {
+          "en": "Incorrect. Creutzfeldt-Jakob disease is a rare, rapidly progressive dementia; this combination of features points to Lewy body dementia."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Lewy body dementia often presents with visual hallucinations, fluctuating attention and alertness, sleep disturbance and Parkinson-like movement changes. Knowing the type helps the PSW anticipate fall risk and respond calmly to hallucinations, and report changes."
+    },
+    "references": [
+      {
+        "title": "Lewy body dementia",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/about-dementia/other-types-dementia/lewy-body-dementia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-003",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Okafor, 56, has frontotemporal dementia. During a home visit he makes tactless comments to a neighbour and takes food from other people's plates. His memory for recent events seems fairly intact. How should the PSW understand this behaviour?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "This is a sign of depression and he needs more social outings to improve it"
+        },
+        "rationale": {
+          "en": "Incorrect. Disinhibition is a typical feature of frontotemporal dementia, not depression; changes should be reported, not self-treated with a new plan."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "He is choosing to be rude and should be told firmly that this is unacceptable"
+        },
+        "rationale": {
+          "en": "Incorrect. The behaviour results from brain changes, not choice; scolding does not help and can increase distress."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Loss of inhibition and judgement is a common early change in this type of dementia"
+        },
+        "rationale": {
+          "en": "Correct. Frontotemporal dementia often causes early changes in personality, behaviour and judgement, including rude or tactless comments and overeating, while memory may be spared early on."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "His intact memory shows that he cannot have dementia and needs a new diagnosis"
+        },
+        "rationale": {
+          "en": "Incorrect. Unlike Alzheimer's disease, memory is often not affected early in frontotemporal dementia. The PSW does not question a diagnosis."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Frontotemporal dementia is the most common dementia in people under 60. Early signs are often changes in behaviour, personality, judgement or language, such as disinhibition, rather than memory loss. The PSW responds without blame and reports behaviour changes to the team."
+    },
+    "references": [
+      {
+        "title": "Frontotemporal dementia",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/about-dementia/other-types-dementia/frontotemporal-dementia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-004",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 1,
+    "stem": {
+      "en": "The care plan states that a client has vascular dementia. Which pattern of change is typical of this type of dementia?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Abilities decline in steps, level off for a time, then decline again"
+        },
+        "rationale": {
+          "en": "Correct. In vascular dementia, specific impairments may occur in steps: abilities decline, stay stable for a while, and then decline again."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Abilities steadily improve once blood pressure is controlled"
+        },
+        "rationale": {
+          "en": "Incorrect. Managing risk factors such as blood pressure is important, but vascular dementia does not steadily reverse."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Personality changes appear early while memory stays normal for years"
+        },
+        "rationale": {
+          "en": "Incorrect. Early personality and behaviour change with spared memory is more typical of frontotemporal dementia."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Confusion starts suddenly over hours and clears when an infection is treated"
+        },
+        "rationale": {
+          "en": "Incorrect. Sudden confusion that clears when the cause is treated describes delirium, not vascular dementia."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Vascular dementia results from blocked, diseased or bleeding blood vessels in the brain (often stroke). It commonly progresses in a step-wise pattern and affects planning, organizing, walking speed and balance."
+    },
+    "references": [
+      {
+        "title": "Vascular dementia",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/about-dementia/other-types-dementia/vascular-dementia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-005",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Ferreira is in the late stage of Alzheimer's disease and no longer speaks in words others can understand. Which approach best supports communication with her during care?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use calm nonverbal communication such as gentle touch, facial expression and tone of voice"
+        },
+        "rationale": {
+          "en": "Correct. In the late stage the person loses recognizable speech, so nonverbal communication becomes more important for comfort and connection."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Write short instructions on a card so she can read what will happen"
+        },
+        "rationale": {
+          "en": "Incorrect. Reading and processing new information are severely affected in the late stage, so written cues are unlikely to help."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Speak louder and repeat each question until she gives an answer"
+        },
+        "rationale": {
+          "en": "Incorrect. The problem is not hearing; raising the voice and pressing for answers can frighten or frustrate her."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Speak only to her family because she can no longer understand anything"
+        },
+        "rationale": {
+          "en": "Incorrect. She still responds to tone, touch and expression; ignoring her is disrespectful and removes her from her own care."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "In late-stage dementia, people lose the ability to speak recognizably and need help with most activities. Care focuses on comfort and quality of life, and nonverbal communication (touch, tone, facial expression, eye contact) becomes the main way to connect."
+    },
+    "references": [
+      {
+        "title": "Stages of Alzheimer's disease",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/about-dementia/what-alzheimers-disease/stages-alzheimers-disease",
+        "section": "Late stage",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-006",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Chen, 82, has moderate dementia and is usually calm and chatty. Since yesterday he has been drowsy, cannot keep his attention on a conversation, and was picking at the air overnight. What should the PSW do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage him to nap today so that he will be more alert at supper"
+        },
+        "rationale": {
+          "en": "Incorrect. Drowsiness may be part of delirium; delaying the report delays treatment of the cause."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Report the sudden change to the nurse right away because it may be delirium"
+        },
+        "rationale": {
+          "en": "Correct. A sudden change over hours to days, with impaired attention and altered alertness, suggests delirium, which can signal a serious medical problem and needs prompt assessment."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Record that his dementia is progressing and continue his usual routine"
+        },
+        "rationale": {
+          "en": "Incorrect. Dementia progresses slowly; a change since yesterday is not expected progression and must not be dismissed."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask his family later whether he ever acted like this when he lived at home"
+        },
+        "rationale": {
+          "en": "Incorrect. Background information may help, but the priority is to report the acute change to the nurse now."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Delirium starts suddenly (hours to days), fluctuates, and impairs attention and alertness; dementia begins gradually. People with dementia are at higher risk of delirium. A sudden change in a person with dementia is reported immediately because delirium usually improves when the cause is found and treated."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing: 14.3 Dementia",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/14-3-dementia",
+        "section": "Dementia vs. delirium comparison",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing: 14.2 Delirium",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/14-2-delirium",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-007",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW notices new confusion in a resident who has had cloudy, strong-smelling urine and has been drinking very little for two days. Which statement about this confusion is most accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "It is a mental illness, so the PSW should begin reality orientation sessions"
+        },
+        "rationale": {
+          "en": "Incorrect. This is likely a medical problem; the PSW reports it rather than starting a new intervention."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "It is expected in older adults and does not need to be reported"
+        },
+        "rationale": {
+          "en": "Incorrect. New confusion is never simply expected; it can signal a serious illness and must be reported."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "It is most likely a new type of dementia that will continue to worsen"
+        },
+        "rationale": {
+          "en": "Incorrect. Dementia develops gradually; new confusion with signs of infection and low intake points to delirium."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "It may be delirium caused by infection or dehydration and can improve once the cause is treated"
+        },
+        "rationale": {
+          "en": "Correct. Infections such as urinary tract infections and dehydration are common causes of delirium, which resolves as the underlying condition is treated."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Common causes of delirium include infections (for example, urinary tract infection or pneumonia), dehydration, electrolyte imbalance, medications, pain, and alcohol or drug withdrawal. The PSW reports new confusion and related observations, such as urine changes and low fluid intake, to the nurse."
+    },
+    "references": [
+      {
+        "title": "11.2: Psychosis and Delirium",
+        "publisher": "Open RN, Chippewa Valley Technical College (Nursing: Mental Health and Community Concepts), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing%3A_Mental_Health_and_Community_Concepts_(OpenRN)/11%3A_Psychosis_and_Schizophrenia/11.02%3A_Psychosis_and_Delirium",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing: 14.2 Delirium",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/14-2-delirium",
+        "section": "Causes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-008",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Haddad, 79, has mild memory problems. Over the past three weeks she has stopped attending activities she enjoyed, says she feels worthless, sleeps poorly and eats little. What is the most appropriate PSW action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Insist that she attend every activity so that her mood will improve"
+        },
+        "rationale": {
+          "en": "Incorrect. Forcing participation is not person-centred and does not replace assessment and treatment."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Record that her dementia has moved into a more advanced stage"
+        },
+        "rationale": {
+          "en": "Incorrect. These mood changes fit depression; the PSW observes and reports rather than drawing a conclusion about the stage of dementia."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Report these changes to the nurse because they may be signs of depression"
+        },
+        "rationale": {
+          "en": "Correct. Loss of interest, feelings of worthlessness, and changes in sleep and appetite lasting more than two weeks are signs of depression, which is treatable and needs assessment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Reassure her that everyone feels low sometimes and it will soon pass"
+        },
+        "rationale": {
+          "en": "Incorrect. This minimizes her feelings and delays help for a possibly treatable condition."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Depression may be present when symptoms such as sadness, loss of interest, worthlessness, fatigue, and changes in sleep or appetite occur most days for more than two weeks. In older adults, depression can be mistaken for dementia. The PSW reports these observations so the team can assess."
+    },
+    "references": [
+      {
+        "title": "Depression",
+        "publisher": "Centre for Addiction and Mental Health (CAMH)",
+        "url": "https://www.camh.ca/en/health-info/mental-illness-and-addiction-index/depression",
+        "section": "Signs and symptoms",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 14, Element A",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-009",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which statement best describes responsive behaviours in a person living with dementia?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "They are medication side effects that always require an extra dose of a sedative"
+        },
+        "rationale": {
+          "en": "Incorrect. Medication is not the first response; the team first looks for the cause, such as pain, fear or overstimulation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "They are deliberate attempts by the person to manipulate or upset staff"
+        },
+        "rationale": {
+          "en": "Incorrect. Responsive behaviours result from brain changes and the person's experience, not deliberate manipulation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "They are signs that the person must be moved to a locked unit right away"
+        },
+        "rationale": {
+          "en": "Incorrect. Most responsive behaviours can be reduced by finding and addressing the trigger and adapting the approach."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "They are actions, words or gestures that often express an unmet need or a reaction to something upsetting"
+        },
+        "rationale": {
+          "en": "Correct. Responsive behaviours are a way the person responds to something negative, frustrating or confusing; they are treated as communication."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Responsive behaviours (such as agitation, aggression, pacing or calling out) are a person's response to something in their body, environment or care. Staff look for the meaning behind the behaviour (for example pain, fear, noise or unmet needs) and adapt their approach."
+    },
+    "references": [
+      {
+        "title": "Dementia and behaviour",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/help-support/im-caring-person-living-dementia/understanding-symptoms/dementia-behaviour",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-010",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Novak, who has dementia and arthritis in his knees, has started striking out during morning care whenever the PSW moves his legs to dress him. Using P.I.E.C.E.S. thinking, which possible cause should the PSW consider and report first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A social cause, such as missing the friends he used to see"
+        },
+        "rationale": {
+          "en": "Incorrect. Loneliness can contribute to behaviour, but the timing with leg movement strongly suggests pain."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A physical cause, such as joint pain when his legs are moved"
+        },
+        "rationale": {
+          "en": "Correct. The behaviour happens during leg movement in a man with arthritis, pointing to pain, a Physical cause in P.I.E.C.E.S."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "An environmental cause, such as the colour of his bedroom walls"
+        },
+        "rationale": {
+          "en": "Incorrect. Nothing in the situation links the behaviour to the room; the trigger is movement of painful joints."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "An intellectual cause, such as forgetting the PSW's name"
+        },
+        "rationale": {
+          "en": "Incorrect. Memory loss may be present, but it does not explain why he strikes out only when his legs are moved."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "P.I.E.C.E.S. stands for Physical, Intellectual, Emotional, Capabilities, Environment and Social. Physical causes such as pain, sensory loss, temperature and medication changes are common triggers of responsive behaviours and should be observed and reported."
+    },
+    "references": [
+      {
+        "title": "P.I.E.C.E.S.",
+        "publisher": "Baycrest",
+        "url": "https://www.baycrest.org/health-wellness-information-portal/p-i-e-c-e-s/",
+        "section": "P: Physical causes for behaviours",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Dementia and behaviour",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/help-support/im-caring-person-living-dementia/understanding-symptoms/dementia-behaviour",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-011",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ms. Begay has moderate dementia. She can still dress herself if her clothes are laid out in order and she is given time, but she is slow. The morning is busy. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ask her family to dress her during their visits instead"
+        },
+        "rationale": {
+          "en": "Incorrect. This removes her independence and is not part of the care plan."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Lay out her clothes in order and give her time and simple cues to dress herself"
+        },
+        "rationale": {
+          "en": "Correct. Supporting retained abilities with visual cues and enough time maintains independence and dignity and avoids frustration."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Dress her quickly so that the morning schedule stays on track"
+        },
+        "rationale": {
+          "en": "Incorrect. Doing too much for her takes away abilities she still has and can trigger frustration."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Leave her clothes on the bed and come back in an hour to check"
+        },
+        "rationale": {
+          "en": "Incorrect. Without cues and nearby support she may not be able to sequence the task safely."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "The Capabilities part of P.I.E.C.E.S. reminds care providers to assess what the person can still do and to create chances for them to do it, using visual aids, consistent routines and enough time rather than doing everything for them."
+    },
+    "references": [
+      {
+        "title": "P.I.E.C.E.S.",
+        "publisher": "Baycrest",
+        "url": "https://www.baycrest.org/health-wellness-information-portal/p-i-e-c-e-s/",
+        "section": "C: Capabilities",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 14, Element D",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-012",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 1,
+    "stem": {
+      "en": "The Gentle Persuasive Approaches (GPA) education program teaches care providers to respond to responsive behaviours in people with dementia mainly by using:"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Person-centred, emotion-focused strategies delivered with empathy and attention to safety"
+        },
+        "rationale": {
+          "en": "Correct. GPA is a Canadian, evidence-informed program built on person-centred care that teaches emotion-focused strategies to respond with empathy, safety and skill."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Physical restraints early to prevent the person from injuring others"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraints are a last resort with legal requirements; GPA focuses on gentle, person-centred responses."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Requests to the physician for sedating medication as the first step"
+        },
+        "rationale": {
+          "en": "Incorrect. Non-drug, person-centred approaches come first; medication decisions belong to the prescriber."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Planned ignoring so the behaviour is not rewarded with attention"
+        },
+        "rationale": {
+          "en": "Incorrect. Ignoring the person misses the unmet need behind the behaviour."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "The Ontario PSW standard names Gentle Persuasive Approaches (GPA) as a best-practice, person-centred approach for responsive behaviours. GPA focuses on understanding the person, responding with empathy and keeping everyone safe."
+    },
+    "references": [
+      {
+        "title": "About GPA (Gentle Persuasive Approaches)",
+        "publisher": "Advanced Gerontological Education Inc. (AGE)",
+        "url": "https://ageinc.ca/about-gpa/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 14, Element G",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-013",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ms. Brown, who has dementia, becomes startled and upset when staff approach her quickly from the side while she sits in her chair. Which approach should the PSW use?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Approach slowly from the front, at her eye level, and speak calmly"
+        },
+        "rationale": {
+          "en": "Correct. Approaching from the front at eye level lets her see who is coming, and a calm voice reduces fear."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stand over her and explain the whole care plan for the day at once"
+        },
+        "rationale": {
+          "en": "Incorrect. Standing over her can feel threatening, and too much information at once is confusing."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Touch her shoulder firmly before speaking to get her attention"
+        },
+        "rationale": {
+          "en": "Incorrect. Unexpected touch can frighten a person with dementia; make eye contact and speak first."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Approach from behind so she is not alarmed by seeing someone coming"
+        },
+        "rationale": {
+          "en": "Incorrect. Approaching from behind is more likely to startle her because she cannot see you."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "To reduce responsive behaviours, approach a person with dementia from the front at eye level, speak slowly and gently, use simple cues, and avoid arguing or showing irritation."
+    },
+    "references": [
+      {
+        "title": "Dementia and behaviour",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/help-support/im-caring-person-living-dementia/understanding-symptoms/dementia-behaviour",
+        "section": "Approaches",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-014",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Ito, who has Alzheimer's disease, is frightened and says a strange man is standing in the corner of her dim room. No one is there. What is the best initial response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Close the door and tell her to go back to sleep and stop worrying"
+        },
+        "rationale": {
+          "en": "Incorrect. This dismisses her fear and leaves her alone and frightened."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell her firmly that no one is there and that she is imagining it"
+        },
+        "rationale": {
+          "en": "Incorrect. The experience is real to her; arguing increases distress and does not change what she perceives."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Acknowledge her fear, reassure her, and turn on more light to reduce shadows"
+        },
+        "rationale": {
+          "en": "Correct. Validating the feeling, reassuring her and improving lighting (shadows can be misread) are recommended responses."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Leave the room so that she can settle down on her own"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving a frightened person alone does not address her fear or the possible cause."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "When a person with dementia has a distressing hallucination, do not argue. Acknowledge the feeling (\"That sounds frightening\"), reassure, check the environment for shadows or objects that may be misread, and report new or worsening hallucinations to the nurse."
+    },
+    "references": [
+      {
+        "title": "Delusions and hallucinations",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/help-information/im-caring-person-living-dementia/understanding-symptoms/delusions-hallucinations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-015",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 2,
+    "stem": {
+      "en": "A resident with dementia accuses the PSW of stealing her purse. The PSW has not taken it. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Explain firmly that she is mistaken and that staff never steal"
+        },
+        "rationale": {
+          "en": "Incorrect. Arguing with a false belief usually increases distress and does not help her feel safe."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stay calm, avoid arguing, and offer to help her look for the purse"
+        },
+        "rationale": {
+          "en": "Correct. Helping to search for the missing item, without scolding or arguing, addresses her worry and often finds the item."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Report her to the police for making a false accusation"
+        },
+        "rationale": {
+          "en": "Incorrect. The accusation is a symptom of dementia; involving police is not appropriate."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Avoid her for the rest of the shift so the accusation is not repeated"
+        },
+        "rationale": {
+          "en": "Incorrect. Avoiding her neglects her care and leaves her worry unresolved."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Suspicion and accusations of theft are common in dementia. Recommended responses are to stay calm, avoid scolding or arguing, help look for the item, and remind the person where valuables are kept. Suspicions that could be true are investigated and reported."
+    },
+    "references": [
+      {
+        "title": "Delusions and hallucinations",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/help-information/im-caring-person-living-dementia/understanding-symptoms/delusions-hallucinations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-016",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Lindqvist, 90, has advanced dementia. In the late afternoon she is crying and says she must go home to make supper for her children, who are now in their sixties. Which response is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Don't worry, the bus will take you home right after supper.\""
+        },
+        "rationale": {
+          "en": "Incorrect. A promise that will not be kept can increase distress and erode trust when the bus does not come."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"If you stop crying, I will phone your children later tonight.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Making comfort conditional on behaviour is not person-centred and does not respond to her feelings."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"You really love caring for your children. Tell me about the meals you made for them.\""
+        },
+        "rationale": {
+          "en": "Correct. This acknowledges the feeling behind her words and gently redirects her through a pleasant memory, without arguing or misleading her."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Your children are grown up now, and this is where you live.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Repeated reorientation to facts she cannot retain often causes fresh distress; her feelings are left unaddressed."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "When reorientation would cause distress, focus on the person's feelings and their reality: validate the emotion, then redirect with reminiscence, music or a familiar activity. Avoid arguing and avoid making promises that cannot be kept."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing: 14.3 Dementia",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/14-3-dementia",
+        "section": "Communication approaches",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Dementia and behaviour",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/help-support/im-caring-person-living-dementia/understanding-symptoms/dementia-behaviour",
+        "section": "Approaches",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-017",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Diallo, who has dementia, goes to the locked exit door every afternoon at about 3 p.m., pulls on the handle and says he is late for work. Which approach best addresses the likely cause?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ask the nurse for a sleeping pill so he rests through the afternoon"
+        },
+        "rationale": {
+          "en": "Incorrect. Requesting sleeping pills is discouraged as a first response; it does not meet the underlying need and adds risks such as falls."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Remind him each time that he retired from his job many years ago"
+        },
+        "rationale": {
+          "en": "Incorrect. Repeated correction is unlikely to be retained and may increase his distress."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep him in his room each afternoon so he cannot reach the exit"
+        },
+        "rationale": {
+          "en": "Incorrect. Confining him is a form of restraint and increases frustration without addressing the cause."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Offer him a meaningful task he enjoys at that time of day, such as sorting or folding"
+        },
+        "rationale": {
+          "en": "Correct. His behaviour may reflect a lifelong routine and a need for purpose; a meaningful activity at that time meets the need behind the exit-seeking."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Walking about and exit-seeking often signal an unmet need, such as boredom, lack of purpose, or a lifelong routine like going to work. Addressing the need with meaningful activity, consistent routines and reassurance is preferred over medication or confinement."
+    },
+    "references": [
+      {
+        "title": "Disorientation and losing one's way",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/help-information/im-caring-person-living-dementia/understanding-symptoms/disorientation-losing-ones",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 14, Element D",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-018",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 3,
+    "stem": {
+      "en": "During evening rounds in a long-term care home, the PSW cannot find Mr. Ross, a resident with dementia who is known to wander. What should the PSW do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Notify the nurse or supervisor immediately so the home's missing-resident procedure can start"
+        },
+        "rationale": {
+          "en": "Correct. A missing person with dementia is at serious risk; immediate reporting starts the organized search and, if needed, the call to police."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Phone his family first to ask whether he may have gone home"
+        },
+        "rationale": {
+          "en": "Incorrect. The family may be contacted as part of the procedure, but the team must be alerted first."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Finish the rest of the rounds and check his room again in 30 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Delay can put him at risk of injury, exposure or getting lost."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Search the grounds alone before telling anyone that he is missing"
+        },
+        "rationale": {
+          "en": "Incorrect. Searching alone delays an organized search and leaves other residents without care."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "People living with dementia are at risk of getting lost. When a resident cannot be found, the PSW reports immediately so the employer's missing-person procedure can begin; emergency services are contacted for an active missing-person situation."
+    },
+    "references": [
+      {
+        "title": "Disorientation and losing one's way",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/help-information/im-caring-person-living-dementia/understanding-symptoms/disorientation-losing-ones",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 14, Element G",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm wording against typical Ontario LTC missing-resident (e.g., Code Yellow) procedures."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-019",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which factors are thought to contribute to late-day confusion (sometimes called sundowning) in people with dementia?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Sleeping through the night in a quiet, dark bedroom"
+        },
+        "rationale": {
+          "en": "Incorrect. Good night-time sleep supports the sleep–wake cycle; disrupted sleep is the contributing factor."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Eating a large breakfast early in the morning"
+        },
+        "rationale": {
+          "en": "Incorrect. Breakfast size is not a recognized cause; diet advice focuses on limiting sweets and evening caffeine."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Fatigue, dim lighting and a disrupted sleep–wake cycle"
+        },
+        "rationale": {
+          "en": "Correct. End-of-day tiredness, poor lighting and shadows, and a disturbed body clock are listed causes of late-day confusion."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Having many enjoyable activities planned in the daytime"
+        },
+        "rationale": {
+          "en": "Incorrect. Daytime activity is recommended; low afternoon activity can increase restlessness later."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Late-day confusion may be caused by fatigue, poor lighting, a disrupted sleep–wake cycle and less activity in the afternoon. Knowing the causes helps the PSW plan care that prevents it."
+    },
+    "references": [
+      {
+        "title": "Restlessness or confusion, especially later in the day",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/help-support/im-caring-person-living-dementia/understanding-symptoms/restlessness-or-confusion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-020",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Dupont, who has dementia, becomes restless and anxious every day at about 4 p.m. The care plan lets the PSW adjust her afternoon routine. Which plan is most helpful?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Schedule her bath and family visits for late afternoon"
+        },
+        "rationale": {
+          "en": "Incorrect. Demanding or stimulating activities are better planned for the morning, when she copes best."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Offer her a cup of coffee with supper to keep her alert"
+        },
+        "rationale": {
+          "en": "Incorrect. Caffeine at night should be avoided because it worsens restlessness and sleep."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Let her nap for several hours in the early afternoon"
+        },
+        "rationale": {
+          "en": "Incorrect. Long naps disrupt the sleep–wake cycle; naps should be discouraged or kept short."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Start a calm, familiar activity before 4 p.m. and keep her room well lit"
+        },
+        "rationale": {
+          "en": "Correct. Scheduling calming activities for the time agitation usually starts and providing good lighting are recommended strategies."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "To reduce late-day confusion: keep naps short, plan calming activities before the usual time of agitation, encourage daytime activity, limit sweets and evening caffeine, provide good lighting and familiar comfort items, and reassure and redirect."
+    },
+    "references": [
+      {
+        "title": "Restlessness or confusion, especially later in the day",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/help-support/im-caring-person-living-dementia/understanding-symptoms/restlessness-or-confusion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-021",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 1,
+    "stem": {
+      "en": "Why does the care plan for a client with dementia call for the same daily routine and, when possible, the same caregivers?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "It means the client will never need to make any choices"
+        },
+        "rationale": {
+          "en": "Incorrect. Clients should still be offered simple choices to keep a sense of control."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "It allows staff to skip reading the care plan each shift"
+        },
+        "rationale": {
+          "en": "Incorrect. Staff must always follow the current care plan; consistency does not replace it."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Consistency reduces confusion and anxiety and can help prevent responsive behaviours"
+        },
+        "rationale": {
+          "en": "Correct. Predictable routines and familiar caregivers lower stress and confusion, which are common triggers of responsive behaviours."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "It helps the client relearn the abilities lost to dementia"
+        },
+        "rationale": {
+          "en": "Incorrect. Consistency supports remaining abilities, but it does not reverse losses caused by dementia."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "The Ontario PSW standard expects PSWs to provide consistency in approach and respect routines in the plan of care. Consistent routines and caregivers reduce confusion and anxiety and are a key non-drug strategy for preventing responsive behaviours."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 14, Element F",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Dementia and behaviour",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/help-support/im-caring-person-living-dementia/understanding-symptoms/dementia-behaviour",
+        "section": "Approaches",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-022",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ms. Romero, who has an anxiety disorder, is pacing, breathing quickly and says, \"Something terrible is going to happen.\" What is the most helpful PSW response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage her to drink a strong coffee to help her focus"
+        },
+        "rationale": {
+          "en": "Incorrect. Caffeine can cause or worsen anxiety symptoms."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give her a detailed explanation of everything planned for today"
+        },
+        "rationale": {
+          "en": "Incorrect. Severe anxiety narrows attention, so lengthy information is overwhelming."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Stay with her, speak calmly in short sentences, and report to the nurse"
+        },
+        "rationale": {
+          "en": "Correct. At high levels of anxiety a person cannot process much information; a calm presence and simple words help, and the nurse needs to know."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell her there is nothing to worry about and leave so she can rest"
+        },
+        "rationale": {
+          "en": "Incorrect. Dismissing her fear and leaving her alone can increase anxiety."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "As anxiety increases, a person's ability to focus, learn and problem-solve decreases. Support includes staying with the person, using a calm voice and short, simple sentences, reducing stimulation, and reporting the episode so the team can review the care plan."
+    },
+    "references": [
+      {
+        "title": "9.2: Basic Concepts (Anxiety Disorders)",
+        "publisher": "Open RN, Chippewa Valley Technical College (Nursing: Mental Health and Community Concepts), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing%3A_Mental_Health_and_Community_Concepts_(OpenRN)/09%3A_Anxiety_Disorders/9.02%3A_Basic_Concepts",
+        "section": "Levels of anxiety",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Anxiety disorders",
+        "publisher": "Centre for Addiction and Mental Health (CAMH)",
+        "url": "https://www.camh.ca/en/health-info/mental-illness-and-addiction-index/anxiety-disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-023",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 3,
+    "stem": {
+      "en": "While helping Mr. Arcand, 68, with his bath, he says quietly, \"I've given away my fishing gear. Soon nobody will have to look after me.\" What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stay with him and report what he said to the nurse immediately"
+        },
+        "rationale": {
+          "en": "Correct. Giving away possessions and talking about being a burden are warning signs of suicide; he should not be left alone, and the nurse must be told right away."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Change the subject to something cheerful to lift his mood"
+        },
+        "rationale": {
+          "en": "Incorrect. Ignoring warning signs misses a chance to keep him safe and get help."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Write a note about his comment in the chart at the end of the shift"
+        },
+        "rationale": {
+          "en": "Incorrect. Delaying the report puts him at risk; this needs immediate action, then documentation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Promise to keep his words a secret so that he will keep trusting you"
+        },
+        "rationale": {
+          "en": "Incorrect. Risk of suicide cannot be kept confidential; it must be reported to keep him safe."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Warning signs of suicide include feeling like a burden, hopelessness, giving away possessions, saying goodbye and withdrawal. A PSW who hears such statements stays with the person and reports immediately; in immediate danger, call 9-1-1. The 9-8-8 Suicide Crisis Helpline is available 24/7."
+    },
+    "references": [
+      {
+        "title": "Preventing suicide: Warning signs and how to help",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/suicide-prevention/warning-signs.html",
+        "section": "Warning signs",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "7.5: Applying the Nursing Process to Depressive Disorders",
+        "publisher": "Open RN, Chippewa Valley Technical College (Nursing: Mental Health and Community Concepts), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing%3A_Mental_Health_and_Community_Concepts_(OpenRN)/07%3A_Depressive_Disorders/7.05%3A_Applying_the_Nursing_Process_to_Depressive_Disorders",
+        "section": "Table 7.5a",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-024",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW worries that asking a client directly about suicide might \"put the idea in his head.\" Which statement is accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Asking about suicide raises the risk and should always be avoided"
+        },
+        "rationale": {
+          "en": "Incorrect. This is a common myth; avoiding the topic can leave a person at risk without help."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Talking about suicide is helpful only if the client raises it first"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting for the client to raise it may miss warning signs."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Only a psychiatrist is allowed to use the word suicide with a client"
+        },
+        "rationale": {
+          "en": "Incorrect. Anyone can ask caringly; concerns are then reported so the team can assess."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Asking directly about suicide does not increase the risk and can open an important conversation"
+        },
+        "rationale": {
+          "en": "Correct. Asking someone whether they are thinking about suicide does not increase risk and can help them talk about it and get support."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Asking directly about suicide does not increase risk. Listen, show concern, and connect the person to help: report to the nurse immediately, call 9-1-1 if there is immediate danger, and know that 9-8-8 (call or text) is available 24/7."
+    },
+    "references": [
+      {
+        "title": "Preventing suicide: Warning signs and how to help",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/suicide-prevention/warning-signs.html",
+        "section": "What to do",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-025",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which observation is an example of a negative symptom of schizophrenia?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Hearing voices that other people do not hear"
+        },
+        "rationale": {
+          "en": "Incorrect. Hallucinations add to normal experience, so they are positive symptoms."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Jumping quickly between unrelated topics when talking"
+        },
+        "rationale": {
+          "en": "Incorrect. Disorganized speech is a positive symptom that distorts normal functioning."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Little facial expression, very little speech and low motivation"
+        },
+        "rationale": {
+          "en": "Correct. Negative symptoms are a loss or reduction of normal functioning, such as restricted emotional expression, reduced speech and decreased motivation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Believing a TV news anchor is sending secret messages"
+        },
+        "rationale": {
+          "en": "Incorrect. A fixed false belief is a delusion, which is a positive symptom."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Positive symptoms of psychosis (hallucinations, delusions, disorganized thinking) add to or distort normal functioning. Negative symptoms (flat expression, reduced speech, low motivation, social withdrawal) are losses of normal functioning and can be mistaken for laziness."
+    },
+    "references": [
+      {
+        "title": "Psychosis",
+        "publisher": "Centre for Addiction and Mental Health (CAMH)",
+        "url": "https://www.camh.ca/en/health-info/mental-illness-and-addiction-index/psychosis",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Schizophrenia",
+        "publisher": "Centre for Addiction and Mental Health (CAMH)",
+        "url": "https://www.camh.ca/en/health-info/mental-illness-and-addiction-index/schizophrenia",
+        "section": "Signs and symptoms",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

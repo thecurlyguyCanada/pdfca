@@ -1,0 +1,2116 @@
+[
+  {
+    "id": "rex-pn-basic-care-026",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Thompson, 74, is receiving palliative care at home for advanced lung cancer and says she feels \"hungry for air\" when she tries to wash at the sink. Which comfort measures can the practical nurse suggest? Select all that apply.",
+      "fr": "Mme Thompson, 74 ans, reçoit des soins palliatifs à domicile pour un cancer du poumon avancé et dit qu'elle « manque d'air » lorsqu'elle essaie de se laver au lavabo. Quelles mesures de confort l'IAA peut-elle suggérer? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep a fan on low speed nearby or open a window",
+          "fr": "Garder un ventilateur à basse vitesse à proximité ou ouvrir une fenêtre"
+        },
+        "rationale": {
+          "en": "Correct. A gentle flow of cool air on the face can ease the sensation of breathlessness.",
+          "fr": "Bonne réponse. Un léger courant d'air frais sur le visage peut atténuer la sensation d'essoufflement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Use pillows behind her back and under her arms when resting in bed",
+          "fr": "Utiliser des oreillers derrière le dos et sous les bras pour se reposer au lit"
+        },
+        "rationale": {
+          "en": "Correct. Supported upright positioning lets the chest expand more easily.",
+          "fr": "Bonne réponse. Une position assise bien soutenue permet au thorax de prendre de l'expansion plus facilement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep the room warm with the windows and door closed",
+          "fr": "Garder la pièce chaude, fenêtres et porte fermées"
+        },
+        "rationale": {
+          "en": "Incorrect. A warm, closed room tends to increase the feeling of air hunger; cool moving air is more helpful.",
+          "fr": "Incorrect. Une pièce chaude et fermée tend à accentuer la sensation de manque d'air; l'air frais en mouvement est plus utile."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Practise slow breathing and relaxation when breathlessness starts",
+          "fr": "Pratiquer la respiration lente et la relaxation quand l'essoufflement commence"
+        },
+        "rationale": {
+          "en": "Correct. Breathlessness and anxiety feed each other; relaxation helps break the cycle.",
+          "fr": "Bonne réponse. L'essoufflement et l'anxiété s'alimentent mutuellement; la relaxation aide à briser ce cercle."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Lie flat in bed for an hour after any activity",
+          "fr": "S'allonger à plat dans le lit pendant une heure après toute activité"
+        },
+        "rationale": {
+          "en": "Incorrect. Lying flat usually worsens breathlessness; an upright, supported position is more comfortable.",
+          "fr": "Incorrect. La position allongée à plat aggrave habituellement l'essoufflement; une position assise et bien soutenue est plus confortable."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Sit on a chair to wash instead of standing at the sink",
+          "fr": "S'asseoir sur une chaise pour se laver plutôt que de rester debout au lavabo"
+        },
+        "rationale": {
+          "en": "Correct. Energy-saving strategies reduce the work of breathing during daily activities.",
+          "fr": "Bonne réponse. Les stratégies d'économie d'énergie réduisent l'effort respiratoire pendant les activités quotidiennes."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Dyspnea is a subjective feeling, so the client's own report guides care. Non-drug comfort measures include moving cool air across the face with a fan on low or an open window, sitting upright supported by pillows, saving energy (for example, sitting to wash or dress) and relaxation or breathing techniques, alongside any medications or oxygen the prescriber orders.",
+      "fr": "La dyspnée est une sensation subjective; c'est donc ce que la personne rapporte qui oriente les soins. Les mesures de confort non médicamenteuses comprennent la circulation d'air frais sur le visage avec un ventilateur à basse vitesse ou une fenêtre ouverte, la position assise bien soutenue par des oreillers, l'économie d'énergie (par exemple, s'asseoir pour se laver ou s'habiller) et les techniques de relaxation ou de respiration, en plus des médicaments ou de l'oxygène prescrits."
+    },
+    "references": [
+      {
+        "title": "Shortness of Breath",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Symptoms+_+Health+Concerns/Shortness+of+Breath.aspx",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-027",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Bouchard receives a continuous gastrostomy feeding at 55 mL/h from 0700 to 1500. During this period he also receives a 30 mL water flush before and a 30 mL water flush after his 0900 medications, plus routine 30 mL water flushes at 1100 and 1500. What is his total enteral intake for 0700 to 1500, in mL?",
+      "fr": "M. Bouchard reçoit une alimentation continue par gastrostomie à 55 mL/h de 7 h à 15 h. Pendant cette période, il reçoit aussi un rinçage de 30 mL d'eau avant et un autre de 30 mL après ses médicaments de 9 h, ainsi que des rinçages de routine de 30 mL d'eau à 11 h et à 15 h. Quel est son apport entéral total de 7 h à 15 h, en mL?"
+    },
+    "answer": {
+      "value": 560,
+      "tolerance": 0,
+      "unit": "mL"
+    },
+    "rationale": {
+      "en": "Feeding: 55 mL/h × 8 h = 440 mL. Medication flushes: 30 mL + 30 mL = 60 mL. Routine flushes: 30 mL + 30 mL = 60 mL. Total intake = 440 + 60 + 60 = 560 mL. Water flushes are fluid intake and must be recorded on the intake and output (fluid balance) record along with the formula.",
+      "fr": "Alimentation : 55 mL/h × 8 h = 440 mL. Rinçages liés aux médicaments : 30 mL + 30 mL = 60 mL. Rinçages de routine : 30 mL + 30 mL = 60 mL. Apport total = 440 + 60 + 60 = 560 mL. Les rinçages à l'eau font partie de l'apport liquidien et doivent être inscrits au bilan des ingesta et excreta (bilan hydrique), en plus de la préparation nutritive."
+    },
+    "references": [
+      {
+        "title": "Standard of Care: Enteral Feeding Tubes and Nutrition",
+        "publisher": "London Health Sciences Centre",
+        "url": "https://www.lhsc.on.ca/critical-care-trauma-centre/enteral-feeding-standards",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets",
+        "section": "17.3 Specialized Diets: Enteral Nutrition",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-028",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client is receiving a continuous nasogastric tube feeding by pump. Unless contraindicated, how should the practical nurse position the head of the bed?",
+      "fr": "Une cliente reçoit une alimentation continue par sonde nasogastrique au moyen d'une pompe. Sauf contre-indication, comment l'IAA doit-elle placer la tête du lit?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Flat, with the client turned onto the left side",
+          "fr": "À plat, la cliente tournée sur le côté gauche"
+        },
+        "rationale": {
+          "en": "Incorrect. A flat position allows formula to reflux into the esophagus and be aspirated.",
+          "fr": "Incorrect. La position à plat permet à la préparation de refluer dans l'œsophage et d'être aspirée."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Raised 10 to 15 degrees for comfort",
+          "fr": "Relevée de 10 à 15 degrés pour le confort"
+        },
+        "rationale": {
+          "en": "Incorrect. This elevation is too low to protect against aspiration.",
+          "fr": "Incorrect. Cette élévation est trop faible pour protéger contre l'aspiration."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Raised 30 to 45 degrees",
+          "fr": "Relevée de 30 à 45 degrés"
+        },
+        "rationale": {
+          "en": "Correct. An elevation of 30 to 45 degrees is the standard aspiration-prevention position during feeding.",
+          "fr": "Bonne réponse. Une élévation de 30 à 45 degrés est la position habituelle de prévention de l'aspiration pendant l'alimentation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Flat, with the knees elevated to prevent sliding",
+          "fr": "À plat, les genoux surélevés pour éviter le glissement"
+        },
+        "rationale": {
+          "en": "Incorrect. Raising the knees does not protect the airway; the head and trunk must be elevated.",
+          "fr": "Incorrect. Surélever les genoux ne protège pas les voies respiratoires; il faut relever la tête et le tronc."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Keeping the head of the bed elevated 30 to 45 degrees during enteral feeding, and for a time afterward, reduces the risk of reflux and aspiration. If the head of the bed cannot be raised, the reason is documented and the team considers alternatives such as reverse Trendelenburg.",
+      "fr": "Garder la tête du lit relevée de 30 à 45 degrés pendant l'alimentation entérale, et un certain temps après, réduit le risque de reflux et d'aspiration. Si la tête du lit ne peut pas être relevée, on documente la raison et l'équipe envisage des solutions comme la position de Trendelenburg inversée."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets",
+        "section": "17.3 Specialized Diets: Enteral Nutrition",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Standard of Care: Enteral Feeding Tubes and Nutrition",
+        "publisher": "London Health Sciences Centre",
+        "url": "https://www.lhsc.on.ca/critical-care-trauma-centre/enteral-feeding-standards",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-029",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Diallo, who has a nasogastric tube, is receiving a continuous feeding. The practical nurse finds him coughing forcefully, short of breath and with formula-coloured secretions in his mouth. What should the nurse do first?",
+      "fr": "M. Diallo, qui a une sonde nasogastrique, reçoit une alimentation continue. L'IAA le trouve en train de tousser fortement, essoufflé, avec des sécrétions de la couleur de la préparation dans la bouche. Que doit faire l'IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stop the feeding pump and keep the head of the bed elevated",
+          "fr": "Arrêter la pompe d'alimentation et garder la tête du lit relevée"
+        },
+        "rationale": {
+          "en": "Correct. Stopping the feeding prevents further aspiration, and an upright position helps protect the airway.",
+          "fr": "Bonne réponse. Arrêter l'alimentation prévient une aspiration supplémentaire, et la position relevée aide à protéger les voies respiratoires."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Lower the head of the bed flat to help him cough",
+          "fr": "Abaisser la tête du lit à plat pour l'aider à tousser"
+        },
+        "rationale": {
+          "en": "Incorrect. Lying flat increases the risk of further reflux and aspiration.",
+          "fr": "Incorrect. La position à plat augmente le risque de reflux et d'aspiration supplémentaires."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Flush the tube with 30 mL of water to clear it",
+          "fr": "Rincer la sonde avec 30 mL d'eau pour la dégager"
+        },
+        "rationale": {
+          "en": "Incorrect. Adding fluid could worsen aspiration; the problem is not a blocked tube.",
+          "fr": "Incorrect. Ajouter du liquide pourrait aggraver l'aspiration; le problème n'est pas une sonde obstruée."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Slow the feeding rate by half and reassess in 30 minutes",
+          "fr": "Réduire le débit de moitié et réévaluer dans 30 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Continuing the feeding, even slowly, allows more formula to enter the airway.",
+          "fr": "Incorrect. Poursuivre l'alimentation, même lentement, laisse entrer davantage de préparation dans les voies respiratoires."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Coughing, breathlessness and formula in the mouth during a tube feeding suggest vomiting or aspiration. The first action is to stop the feeding so no more formula can be aspirated, keep the head elevated and clear the airway, then notify the RN or physician and follow up per protocol (for example, checking tube placement).",
+      "fr": "Une toux, de l'essoufflement et de la préparation dans la bouche pendant une alimentation par sonde évoquent un vomissement ou une aspiration. La première action consiste à arrêter l'alimentation pour qu'aucune autre quantité ne soit aspirée, à garder la tête relevée et à dégager les voies respiratoires, puis à aviser l'IA ou le médecin et à assurer le suivi selon le protocole (par exemple, vérifier la position de la sonde)."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets",
+        "section": "17.3 Specialized Diets: Enteral Nutrition",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Standard of Care: Enteral Feeding Tubes and Nutrition",
+        "publisher": "London Health Sciences Centre",
+        "url": "https://www.lhsc.on.ca/critical-care-trauma-centre/enteral-feeding-standards",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-030",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "The practical nurse is giving a bolus feeding and medications through a client's gastrostomy tube. Which actions are appropriate? Select all that apply.",
+      "fr": "L'IAA administre une alimentation en bolus et des médicaments par la sonde de gastrostomie d'un client. Quelles actions sont appropriées? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Flush the tube with water before and after the medications",
+          "fr": "Rincer la sonde à l'eau avant et après les médicaments"
+        },
+        "rationale": {
+          "en": "Correct. Flushing keeps the tube patent and ensures the full dose reaches the stomach.",
+          "fr": "Bonne réponse. Le rinçage garde la sonde perméable et assure que toute la dose atteint l'estomac."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep the head of the bed elevated 30 to 45 degrees during and after the feeding",
+          "fr": "Garder la tête du lit relevée de 30 à 45 degrés pendant et après l'alimentation"
+        },
+        "rationale": {
+          "en": "Correct. Elevation reduces reflux and aspiration.",
+          "fr": "Bonne réponse. L'élévation réduit le reflux et l'aspiration."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the formula at room temperature",
+          "fr": "Administrer la préparation à la température ambiante"
+        },
+        "rationale": {
+          "en": "Correct. Cold formula can cause cramping and gastric distress.",
+          "fr": "Bonne réponse. Une préparation froide peut causer des crampes et un inconfort gastrique."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Pour the formula in quickly to finish the bolus in under a minute",
+          "fr": "Verser la préparation rapidement pour terminer le bolus en moins d'une minute"
+        },
+        "rationale": {
+          "en": "Incorrect. Rapid administration causes distension, cramping and vomiting; feeds are given slowly at the prescribed rate.",
+          "fr": "Incorrect. Une administration rapide cause de la distension, des crampes et des vomissements; on administre lentement, au débit prescrit."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Check tube position per agency protocol before giving anything",
+          "fr": "Vérifier la position de la sonde selon le protocole de l'établissement avant toute administration"
+        },
+        "rationale": {
+          "en": "Correct. Placement is confirmed before every feeding or medication to avoid giving formula into the wrong place.",
+          "fr": "Bonne réponse. On confirme la position avant chaque alimentation ou médicament pour éviter d'administrer la préparation au mauvais endroit."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Use a Luer-lock syringe from the IV supply cart if no enteral syringe is available",
+          "fr": "Utiliser une seringue Luer-lock du chariot de perfusion s'il n'y a pas de seringue entérale"
+        },
+        "rationale": {
+          "en": "Incorrect. IV-compatible syringes must never be used for enteral products; this practice has led to fatal IV administration errors.",
+          "fr": "Incorrect. On ne doit jamais utiliser de seringue compatible avec les voies intraveineuses pour des produits entéraux; cette pratique a causé des erreurs mortelles d'administration intraveineuse."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Safe enteral care includes checking tube position before each feeding or medication per protocol, flushing with water before and after feedings and medications, giving formula at room temperature at the prescribed rate, and keeping the head of the bed up. Enteral equipment must never be compatible with IV connections: use enteral (catheter-tip or ENFit) syringes, never Luer-lock IV syringes.",
+      "fr": "Des soins entéraux sécuritaires comprennent la vérification de la position de la sonde avant chaque alimentation ou médicament selon le protocole, le rinçage à l'eau avant et après l'alimentation et les médicaments, l'administration de la préparation à la température ambiante au débit prescrit et la tête du lit relevée. Le matériel entéral ne doit jamais être compatible avec les raccords intraveineux : on utilise des seringues entérales (à embout cathéter ou ENFit), jamais des seringues intraveineuses Luer-lock."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets",
+        "section": "17.3 Specialized Diets: Enteral Nutrition",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Standard of Care: Enteral Feeding Tubes and Nutrition",
+        "publisher": "London Health Sciences Centre",
+        "url": "https://www.lhsc.on.ca/critical-care-trauma-centre/enteral-feeding-standards",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-031",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Before a scheduled feeding, the practical nurse sees that the external mark on a client's nasogastric feeding tube is now 6 cm farther out from the nostril than documented at insertion. The client has no distress. What should the nurse do?",
+      "fr": "Avant une alimentation prévue, l'IAA constate que le repère externe de la sonde nasogastrique d'alimentation d'une cliente est maintenant 6 cm plus loin de la narine que ce qui avait été documenté à l'insertion. La cliente ne présente aucune détresse. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Push the tube back in to the documented mark and start the feeding",
+          "fr": "Réinsérer la sonde jusqu'au repère documenté et commencer l'alimentation"
+        },
+        "rationale": {
+          "en": "Incorrect. Advancing the tube blindly does not confirm where the tip is and could place it in the airway.",
+          "fr": "Incorrect. Avancer la sonde à l'aveugle ne confirme pas l'emplacement de l'extrémité et pourrait la placer dans les voies respiratoires."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hold the feeding and report so tube placement can be confirmed",
+          "fr": "Suspendre l'alimentation et signaler la situation pour que la position de la sonde soit confirmée"
+        },
+        "rationale": {
+          "en": "Correct. A migrated tube must not be used until placement is verified per protocol.",
+          "fr": "Bonne réponse. Une sonde déplacée ne doit pas être utilisée tant que sa position n'est pas vérifiée selon le protocole."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the feeding, because the client is not coughing",
+          "fr": "Administrer l'alimentation, puisque la cliente ne tousse pas"
+        },
+        "rationale": {
+          "en": "Incorrect. Absence of coughing does not rule out malposition; aspiration can be silent.",
+          "fr": "Incorrect. L'absence de toux n'exclut pas une mauvaise position; l'aspiration peut être silencieuse."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tape the tube more securely at the new mark and proceed",
+          "fr": "Fixer la sonde plus solidement au nouveau repère et poursuivre"
+        },
+        "rationale": {
+          "en": "Incorrect. Securing the tube at the wrong length does not make it safe to use.",
+          "fr": "Incorrect. Fixer la sonde à la mauvaise longueur ne la rend pas sécuritaire."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "A change in the external length suggests the tube has migrated and its tip may be in the esophagus or airway. Feeding is held, the tube is never simply pushed back in, and placement is reconfirmed per protocol (initial placement is confirmed by X-ray; aspirate pH may be checked when placement is in question). The nurse reports the finding.",
+      "fr": "Un changement de la longueur externe indique que la sonde s'est déplacée et que son extrémité pourrait se trouver dans l'œsophage ou les voies respiratoires. On suspend l'alimentation, on ne réinsère jamais simplement la sonde, et on reconfirme la position selon le protocole (la position initiale est confirmée par radiographie; on peut vérifier le pH de l'aspirat en cas de doute). L'IAA signale le constat."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets",
+        "section": "17.3 Specialized Diets: Enteral Nutrition",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-032",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client is prescribed 1,500 mL of enteral formula per day, divided into 5 equal bolus feedings. How many mL should the practical nurse give at each feeding?",
+      "fr": "Une cliente doit recevoir 1 500 mL de préparation entérale par jour, répartis en 5 bolus égaux. Combien de mL l'IAA doit-elle administrer à chaque bolus?"
+    },
+    "answer": {
+      "value": 300,
+      "tolerance": 0,
+      "unit": "mL"
+    },
+    "rationale": {
+      "en": "Volume per feeding = total daily volume ÷ number of feedings = 1,500 mL ÷ 5 = 300 mL. The water flushes before and after each bolus are recorded separately as fluid intake.",
+      "fr": "Volume par bolus = volume quotidien total ÷ nombre de bolus = 1 500 mL ÷ 5 = 300 mL. Les rinçages à l'eau avant et après chaque bolus sont inscrits séparément dans l'apport liquidien."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets",
+        "section": "17.3 Specialized Diets: Enteral Nutrition",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-033",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client with dysphagia after a stroke has just finished lunch. What should the practical nurse do next?",
+      "fr": "Un client atteint de dysphagie à la suite d'un AVC vient de terminer son dîner. Que doit faire l'IAA ensuite?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Lower the head of the bed so he can rest after the meal",
+          "fr": "Abaisser la tête du lit pour qu'il se repose après le repas"
+        },
+        "rationale": {
+          "en": "Incorrect. Lying down soon after eating increases the risk of reflux and aspiration.",
+          "fr": "Incorrect. S'allonger peu après le repas augmente le risque de reflux et d'aspiration."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Offer a glass of thin water to rinse his mouth",
+          "fr": "Lui offrir un verre d'eau non épaissie pour se rincer la bouche"
+        },
+        "rationale": {
+          "en": "Incorrect. Thin liquids may be unsafe for him; only the consistency in his swallowing plan should be offered.",
+          "fr": "Incorrect. Les liquides clairs peuvent être dangereux pour lui; on n'offre que la consistance prévue à son plan de déglutition."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Help him lie on his side to prevent pressure on the sacrum",
+          "fr": "L'aider à se coucher sur le côté pour éviter la pression au sacrum"
+        },
+        "rationale": {
+          "en": "Incorrect. Repositioning can wait; lying down right after a meal raises aspiration risk.",
+          "fr": "Incorrect. Le changement de position peut attendre; s'allonger juste après le repas augmente le risque d'aspiration."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep him sitting upright for at least 30 minutes",
+          "fr": "Le garder assis bien droit pendant au moins 30 minutes"
+        },
+        "rationale": {
+          "en": "Correct. Remaining upright after eating helps food clear the throat and esophagus and reduces aspiration risk.",
+          "fr": "Bonne réponse. Rester assis après le repas aide les aliments à franchir la gorge et l'œsophage et réduit le risque d'aspiration."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "People with dysphagia should sit upright to eat and drink and stay as upright as possible for at least 30 minutes after meals and snacks, not lie flat, to reduce the risk of food or fluid entering the airway.",
+      "fr": "La personne atteinte de dysphagie doit être assise bien droite pour manger et boire et rester aussi droite que possible pendant au moins 30 minutes après les repas et les collations, sans s'allonger à plat, pour réduire le risque que des aliments ou des liquides passent dans les voies respiratoires."
+    },
+    "references": [
+      {
+        "title": "Tips to Eat and Swallow Safely",
+        "publisher": "Alberta Health Services, Nutrition Services",
+        "url": "https://albertahealthservices.ca/assets/info/nutrition/if-nfs-tips-to-eat-swallow-safely.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-034",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Petrov, 80, has dysphagia and is on modified textures and thickened fluids. Which findings should the practical nurse report to the RN or swallowing team? Select all that apply.",
+      "fr": "M. Petrov, 80 ans, est atteint de dysphagie et reçoit des textures modifiées et des liquides épaissis. Quels constats l'IAA doit-elle signaler à l'IA ou à l'équipe de déglutition? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A temperature of 38.4 °C the morning after a meal-time coughing episode",
+          "fr": "Une température de 38,4 °C le lendemain matin d'un épisode de toux au repas"
+        },
+        "rationale": {
+          "en": "Correct. Fever after a coughing episode may indicate a chest infection from aspiration.",
+          "fr": "Bonne réponse. Une fièvre après un épisode de toux peut indiquer une infection pulmonaire liée à l'aspiration."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "He asks to sit fully upright in his chair to eat",
+          "fr": "Il demande à s'asseoir bien droit dans son fauteuil pour manger"
+        },
+        "rationale": {
+          "en": "Incorrect. Sitting upright to eat is a recommended safe-swallowing strategy.",
+          "fr": "Incorrect. S'asseoir bien droit pour manger est une stratégie de déglutition sécuritaire recommandée."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "He says it now hurts to swallow",
+          "fr": "Il dit qu'il a maintenant mal en avalant"
+        },
+        "rationale": {
+          "en": "Correct. A change in swallowing, including pain, warrants reassessment.",
+          "fr": "Bonne réponse. Un changement de la déglutition, y compris la douleur, justifie une réévaluation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Coughing or choking during meals",
+          "fr": "Toux ou étouffement pendant les repas"
+        },
+        "rationale": {
+          "en": "Correct. These suggest food or fluid is entering the airway.",
+          "fr": "Bonne réponse. Ces signes indiquent que des aliments ou des liquides passent dans les voies respiratoires."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A new congested chest and a cough with lots of phlegm",
+          "fr": "Une nouvelle congestion thoracique et une toux avec beaucoup d'expectorations"
+        },
+        "rationale": {
+          "en": "Correct. These can signal aspiration pneumonia.",
+          "fr": "Bonne réponse. Ces signes peuvent indiquer une pneumonie d'aspiration."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "He finishes his minced lunch in 25 minutes without coughing",
+          "fr": "Il termine son dîner à texture hachée en 25 minutes sans tousser"
+        },
+        "rationale": {
+          "en": "Incorrect. This indicates safe, unhurried eating and is an expected outcome.",
+          "fr": "Incorrect. Cela indique une alimentation sécuritaire et sans précipitation; c'est un résultat attendu."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Dysphagia places clients at risk of choking, aspiration (sometimes silent), pneumonia, malnutrition and dehydration. Coughing or choking with meals, a congested chest or cough with lots of phlegm, fever, new pain or difficulty swallowing, and poor intake are reported so the swallowing team can reassess.",
+      "fr": "La dysphagie expose la personne à l'étouffement, à l'aspiration (parfois silencieuse), à la pneumonie, à la malnutrition et à la déshydratation. On signale la toux ou l'étouffement pendant les repas, une congestion thoracique ou une toux avec beaucoup d'expectorations, la fièvre, une nouvelle douleur ou difficulté à avaler et un faible apport afin que l'équipe de déglutition réévalue la situation."
+    },
+    "references": [
+      {
+        "title": "Tips to Eat and Swallow Safely",
+        "publisher": "Alberta Health Services, Nutrition Services",
+        "url": "https://albertahealthservices.ca/assets/info/nutrition/if-nfs-tips-to-eat-swallow-safely.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Problems swallowing (dysphagia)",
+        "publisher": "Heart & Stroke Foundation of Canada",
+        "url": "https://prod.heartandstroke.ca/stroke/recovery-and-support/physical-changes/swallowing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-035",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Gagnon's swallowing plan from the speech-language pathologist specifies IDDSI Level 2 (mildly thick) drinks. Her lunch tray arrives with a glass of regular water. What should the practical nurse do?",
+      "fr": "Le plan de déglutition établi par l'orthophoniste pour Mme Gagnon prévoit des boissons de niveau 2 de l'IDDSI (légèrement épaisses). Son plateau du dîner arrive avec un verre d'eau ordinaire. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Remove the water and provide a drink thickened to Level 2 as directed",
+          "fr": "Retirer l'eau et offrir une boisson épaissie au niveau 2 selon les instructions"
+        },
+        "rationale": {
+          "en": "Correct. Regular water is Level 0 (thin) and may be aspirated; she needs the prescribed thickness.",
+          "fr": "Bonne réponse. L'eau ordinaire est de niveau 0 (liquide clair) et pourrait être aspirée; elle a besoin de la consistance prescrite."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Let her take small sips of the water with a straw",
+          "fr": "La laisser boire l'eau à petites gorgées avec une paille"
+        },
+        "rationale": {
+          "en": "Incorrect. Small sips do not make thin liquid safe, and a straw can increase the speed of flow.",
+          "fr": "Incorrect. De petites gorgées ne rendent pas un liquide clair sécuritaire, et une paille peut accélérer l'écoulement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the water, as most clients tolerate plain water",
+          "fr": "Donner l'eau, puisque la plupart des personnes tolèrent l'eau ordinaire"
+        },
+        "rationale": {
+          "en": "Incorrect. The plan is individualized; changing it is the swallowing team's decision, not the nurse's.",
+          "fr": "Incorrect. Le plan est individualisé; le modifier relève de l'équipe de déglutition, et non de l'IAA."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Thicken the water until it is as thick as pudding",
+          "fr": "Épaissir l'eau jusqu'à ce qu'elle ait la consistance d'un pouding"
+        },
+        "rationale": {
+          "en": "Incorrect. Over-thickening is also an error; she needs Level 2 (mildly thick), not an extremely thick consistency.",
+          "fr": "Incorrect. Trop épaissir est aussi une erreur; elle a besoin du niveau 2 (légèrement épais), et non d'une consistance extrêmement épaisse."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "The IDDSI framework uses levels 0 to 4 for drinks (0 is thin) and 3 to 7 for foods so that every team member describes textures the same way. Clients must receive only the textures and drink thicknesses in their swallowing plan, prepared as instructed; any mismatch is corrected before the client eats or drinks.",
+      "fr": "Le cadre de l'IDDSI utilise les niveaux 0 à 4 pour les boissons (0 = liquide clair) et 3 à 7 pour les aliments, afin que tous les membres de l'équipe décrivent les textures de la même façon. La personne ne doit recevoir que les textures et les consistances prévues à son plan de déglutition, préparées selon les instructions; toute erreur est corrigée avant qu'elle mange ou boive."
+    },
+    "references": [
+      {
+        "title": "The IDDSI Framework",
+        "publisher": "International Dysphagia Diet Standardisation Initiative (IDDSI)",
+        "url": "https://iddsi.org/framework/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Tips to Eat and Swallow Safely",
+        "publisher": "Alberta Health Services, Nutrition Services",
+        "url": "https://albertahealthservices.ca/assets/info/nutrition/if-nfs-tips-to-eat-swallow-safely.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-036",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client with dysphagia has difficulty swallowing a large tablet that is due now, even with the thickened fluid in her plan. What is the most appropriate action by the practical nurse?",
+      "fr": "Une cliente atteinte de dysphagie a de la difficulté à avaler un gros comprimé qui doit être administré maintenant, même avec le liquide épaissi prévu à son plan. Quelle est l'action la plus appropriée de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Crush the tablet and mix it with applesauce",
+          "fr": "Écraser le comprimé et le mélanger à de la compote de pommes"
+        },
+        "rationale": {
+          "en": "Incorrect. Not all tablets can be crushed; crushing some forms can cause overdose or loss of effect.",
+          "fr": "Incorrect. Ce ne sont pas tous les comprimés qui peuvent être écrasés; écraser certaines formes peut causer un surdosage ou une perte d'effet."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give it with a glass of thin water to help it go down",
+          "fr": "L'administrer avec un verre d'eau non épaissie pour l'aider à passer"
+        },
+        "rationale": {
+          "en": "Incorrect. Thin fluids may be aspirated by a client whose plan specifies thickened fluids.",
+          "fr": "Incorrect. La personne dont le plan prévoit des liquides épaissis risque d'aspirer les liquides clairs."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Check with the pharmacist about crushing it or an alternative form",
+          "fr": "Vérifier auprès du pharmacien si le comprimé peut être écrasé ou s'il existe une autre forme"
+        },
+        "rationale": {
+          "en": "Correct. The pharmacist can confirm whether the tablet may be crushed or suggest a liquid or other suitable form.",
+          "fr": "Bonne réponse. Le pharmacien peut confirmer si le comprimé peut être écrasé ou proposer une forme liquide ou une autre forme adaptée."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Omit the dose and document that she refused it",
+          "fr": "Omettre la dose et documenter qu'elle l'a refusée"
+        },
+        "rationale": {
+          "en": "Incorrect. She did not refuse; omitting a dose without follow-up is unsafe and inaccurate documentation.",
+          "fr": "Incorrect. Elle n'a pas refusé; omettre une dose sans suivi est dangereux et la documentation serait inexacte."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "People with dysphagia take pills one at a time with the food or fluid their swallowing team recommends. Some tablets (for example, extended-release or enteric-coated forms) must not be crushed or split, so the nurse checks with the pharmacist or prescriber about crushing or another form before altering any medication.",
+      "fr": "La personne atteinte de dysphagie prend ses comprimés un à la fois avec l'aliment ou le liquide recommandé par l'équipe de déglutition. Certains comprimés (par exemple, à libération prolongée ou à enrobage entérique) ne doivent pas être écrasés ni coupés; l'IAA consulte donc le pharmacien ou le prescripteur au sujet de l'écrasement ou d'une autre forme avant de modifier un médicament."
+    },
+    "references": [
+      {
+        "title": "Tips to Eat and Swallow Safely",
+        "publisher": "Alberta Health Services, Nutrition Services",
+        "url": "https://albertahealthservices.ca/assets/info/nutrition/if-nfs-tips-to-eat-swallow-safely.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-037",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Laroche had a stroke that left the right side of his face and mouth weak. Which mealtime strategy should the practical nurse use?",
+      "fr": "M. Laroche a subi un AVC qui a laissé une faiblesse du côté droit du visage et de la bouche. Quelle stratégie l'IAA doit-elle utiliser pendant les repas?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use a tablespoon so he can finish the meal before he tires",
+          "fr": "Utiliser une cuillère à soupe pour qu'il termine le repas avant d'être fatigué"
+        },
+        "rationale": {
+          "en": "Incorrect. Large mouthfuls are harder to control; a teaspoon limits bite size.",
+          "fr": "Incorrect. De grosses bouchées sont plus difficiles à contrôler; une cuillère à thé limite la taille des bouchées."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Place food on the left side of his mouth and have him chew on that side",
+          "fr": "Placer les aliments du côté gauche de la bouche et lui faire mâcher de ce côté"
+        },
+        "rationale": {
+          "en": "Correct. Chewing on the stronger (unaffected) side gives better control and reduces pocketing on the weak side.",
+          "fr": "Bonne réponse. Mâcher du côté le plus fort (non atteint) donne un meilleur contrôle et réduit l'accumulation d'aliments du côté faible."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Turn on the television so he relaxes while eating",
+          "fr": "Allumer la télévision pour qu'il se détende en mangeant"
+        },
+        "rationale": {
+          "en": "Incorrect. Distractions such as TV take attention away from chewing and swallowing.",
+          "fr": "Incorrect. Les distractions comme la télévision détournent l'attention de la mastication et de la déglutition."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask him questions about his day during each mouthful",
+          "fr": "Lui poser des questions sur sa journée pendant chaque bouchée"
+        },
+        "rationale": {
+          "en": "Incorrect. Talking while chewing increases the risk of choking.",
+          "fr": "Incorrect. Parler en mâchant augmente le risque d'étouffement."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "After a stroke, safe eating means sitting upright, removing distractions such as the TV, not talking while chewing, taking small bites (a teaspoon rather than a tablespoon), chewing on the stronger side and swallowing each bite before the next.",
+      "fr": "Après un AVC, manger de façon sécuritaire signifie s'asseoir bien droit, éliminer les distractions comme la télévision, ne pas parler en mâchant, prendre de petites bouchées (une cuillère à thé plutôt qu'une cuillère à soupe), mâcher du côté le plus fort et avaler chaque bouchée avant la suivante."
+    },
+    "references": [
+      {
+        "title": "Problems swallowing (dysphagia)",
+        "publisher": "Heart & Stroke Foundation of Canada",
+        "url": "https://prod.heartandstroke.ca/stroke/recovery-and-support/physical-changes/swallowing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-038",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Ms. Chen, 45, weighs 82 kg and is 168 cm tall. Calculate her body mass index (BMI) in kg/m², rounded to one decimal place.",
+      "fr": "Mme Chen, 45 ans, pèse 82 kg et mesure 168 cm. Calculez son indice de masse corporelle (IMC) en kg/m², arrondi à une décimale."
+    },
+    "answer": {
+      "value": 29.1,
+      "tolerance": 0.1,
+      "unit": "kg/m²"
+    },
+    "rationale": {
+      "en": "BMI = weight (kg) ÷ height (m)². Height = 168 cm = 1.68 m; 1.68 × 1.68 = 2.8224 m². BMI = 82 ÷ 2.8224 = 29.05, rounded to 29.1 kg/m². This falls in the overweight range (25.0 to 29.9) of the Canadian classification.",
+      "fr": "IMC = poids (kg) ÷ taille (m)². Taille = 168 cm = 1,68 m; 1,68 × 1,68 = 2,8224 m². IMC = 82 ÷ 2,8224 = 29,05, arrondi à 29,1 kg/m². Ce résultat se situe dans la catégorie de l'embonpoint (25,0 à 29,9) de la classification canadienne."
+    },
+    "references": [
+      {
+        "title": "Canadian Guidelines for Body Weight Classification in Adults: Quick Reference Tool for Professionals",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/healthy-weights/canadian-guidelines-body-weight-classification-adults/quick-reference-tool-professionals.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-039",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A 52-year-old client's BMI is 31.4 kg/m². According to the Canadian guidelines for body weight classification in adults, how is this BMI classified?",
+      "fr": "L'IMC d'une personne de 52 ans est de 31,4 kg/m². Selon les lignes directrices canadiennes pour la classification du poids chez les adultes, comment cet IMC est-il classé?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Normal weight",
+          "fr": "Poids normal"
+        },
+        "rationale": {
+          "en": "Incorrect. Normal weight is 18.5 to 24.9 kg/m².",
+          "fr": "Incorrect. Le poids normal correspond à un IMC de 18,5 à 24,9 kg/m²."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Overweight",
+          "fr": "Embonpoint"
+        },
+        "rationale": {
+          "en": "Incorrect. Overweight is 25.0 to 29.9 kg/m²; 31.4 is above this range.",
+          "fr": "Incorrect. L'embonpoint correspond à 25,0 à 29,9 kg/m²; 31,4 dépasse cette plage."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Obese class II",
+          "fr": "Obésité de classe II"
+        },
+        "rationale": {
+          "en": "Incorrect. Obese class II begins at 35.0 kg/m².",
+          "fr": "Incorrect. L'obésité de classe II commence à 35,0 kg/m²."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Obese class I",
+          "fr": "Obésité de classe I"
+        },
+        "rationale": {
+          "en": "Correct. A BMI of 30.0 to 34.9 kg/m² is obese class I, associated with high health risk.",
+          "fr": "Bonne réponse. Un IMC de 30,0 à 34,9 kg/m² correspond à l'obésité de classe I, associée à un risque élevé pour la santé."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Canadian adult BMI categories are: under 18.5 underweight; 18.5 to 24.9 normal weight; 25.0 to 29.9 overweight; 30.0 to 34.9 obese class I; 35.0 to 39.9 obese class II; 40.0 or more obese class III. BMI is a screening tool, and for adults 65 and older the healthy range may extend into the overweight range.",
+      "fr": "Les catégories canadiennes d'IMC chez l'adulte sont : moins de 18,5, poids insuffisant; 18,5 à 24,9, poids normal; 25,0 à 29,9, embonpoint; 30,0 à 34,9, obésité de classe I; 35,0 à 39,9, obésité de classe II; 40,0 ou plus, obésité de classe III. L'IMC est un outil de dépistage, et chez les adultes de 65 ans et plus, la plage santé peut s'étendre dans la catégorie de l'embonpoint."
+    },
+    "references": [
+      {
+        "title": "Canadian Guidelines for Body Weight Classification in Adults: Quick Reference Tool for Professionals",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/healthy-weights/canadian-guidelines-body-weight-classification-adults/quick-reference-tool-professionals.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-040",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "The practical nurse is providing mouth care to Mr. Ahenakew, who is unconscious and receiving end-of-life care. Which approach is safest?",
+      "fr": "L'IAA prodigue des soins de la bouche à M. Ahenakew, qui est inconscient et reçoit des soins de fin de vie. Quelle approche est la plus sécuritaire?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Turn him on his side and clean his mouth with gauze moistened with water",
+          "fr": "Le tourner sur le côté et nettoyer sa bouche avec une compresse humectée d'eau"
+        },
+        "rationale": {
+          "en": "Correct. Side-lying lets secretions drain out, and moistened gauze cleans without adding fluid he could aspirate.",
+          "fr": "Bonne réponse. La position latérale permet aux sécrétions de s'écouler, et la compresse humectée nettoie sans ajouter de liquide qu'il pourrait aspirer."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep him flat on his back and rinse his mouth with a cup of water",
+          "fr": "Le garder à plat sur le dos et rincer sa bouche avec un verre d'eau"
+        },
+        "rationale": {
+          "en": "Incorrect. Pouring water into the mouth of an unconscious person in the supine position risks aspiration.",
+          "fr": "Incorrect. Verser de l'eau dans la bouche d'une personne inconsciente couchée sur le dos l'expose à l'aspiration."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Swab his mouth with lemon-glycerin swabs to stimulate saliva",
+          "fr": "Badigeonner sa bouche avec des bâtonnets citron-glycérine pour stimuler la salive"
+        },
+        "rationale": {
+          "en": "Incorrect. Lemon and glycerin products dry the mouth and are not recommended.",
+          "fr": "Incorrect. Les produits au citron et à la glycérine assèchent la bouche et ne sont pas recommandés."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Use an alcohol-based mouthwash to freshen his breath",
+          "fr": "Utiliser un rince-bouche à base d'alcool pour rafraîchir son haleine"
+        },
+        "rationale": {
+          "en": "Incorrect. Alcohol-based mouthwash dries the mouth and should be avoided.",
+          "fr": "Incorrect. Le rince-bouche à base d'alcool assèche la bouche et doit être évité."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "When a person cannot brush or is unconscious, the mouth is cleaned with gauze or a soft swab moistened with water and a water-based moisturizer is applied. The client is positioned on the side with the head turned so fluid drains out rather than into the airway, and no fluids are given by mouth to a person who cannot swallow safely.",
+      "fr": "Lorsqu'une personne ne peut pas se brosser les dents ou est inconsciente, on nettoie la bouche avec une compresse ou un écouvillon doux humecté d'eau et on applique un hydratant à base d'eau. La personne est placée sur le côté, la tête tournée, pour que le liquide s'écoule hors de la bouche plutôt que dans les voies respiratoires, et on ne donne aucun liquide par la bouche à une personne qui ne peut pas avaler de façon sécuritaire."
+    },
+    "references": [
+      {
+        "title": "Care of the Mouth",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Providing+Care/Care+of+the+Mouth.aspx",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: side-lying position for mouth care of an unconscious client is standard practice but not stated on the cited Canadian Virtual Hospice page; reviewer may add an agency procedure reference."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-041",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A resident in long-term care removes her full dentures at bedtime. How should the practical nurse store them overnight?",
+      "fr": "Une personne résidant en soins de longue durée retire ses prothèses dentaires complètes au coucher. Comment l'IAA doit-elle les ranger pour la nuit?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wrapped in a dry paper towel on the bedside table",
+          "fr": "Enveloppées dans un essuie-tout sec sur la table de chevet"
+        },
+        "rationale": {
+          "en": "Incorrect. Dentures must not dry out, and a paper towel is easily thrown away by mistake.",
+          "fr": "Incorrect. Les prothèses ne doivent pas se dessécher, et un essuie-tout risque d'être jeté par erreur."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Soaking in hot water to kill bacteria",
+          "fr": "Dans de l'eau chaude pour tuer les bactéries"
+        },
+        "rationale": {
+          "en": "Incorrect. Hot water can warp dentures so they no longer fit.",
+          "fr": "Incorrect. L'eau chaude peut déformer les prothèses, qui ne s'ajusteront plus."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "In a labelled denture cup with lukewarm water or denture solution",
+          "fr": "Dans un contenant à prothèses identifié, avec de l'eau tiède ou une solution pour prothèses"
+        },
+        "rationale": {
+          "en": "Correct. This keeps the dentures moist, undamaged and identified as hers.",
+          "fr": "Bonne réponse. Cela garde les prothèses humides, intactes et identifiées à son nom."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "In her mouth, so the gums keep their shape overnight",
+          "fr": "Dans sa bouche, pour que les gencives gardent leur forme pendant la nuit"
+        },
+        "rationale": {
+          "en": "Incorrect. Dentures should be left out at least 6 hours at night so the gums can rest.",
+          "fr": "Incorrect. Il faut retirer les prothèses au moins 6 heures la nuit pour permettre aux gencives de se reposer."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Dentures are cleaned with a soft denture brush and denture cleanser (not toothpaste), handled over a towel or basin of water, and stored overnight in lukewarm water or denture-cleaning solution in a labelled cup. Hot water can warp them and letting them dry out damages them; leaving them out for at least 6 hours lets the gums rest.",
+      "fr": "Les prothèses dentaires se nettoient avec une brosse douce et un nettoyant à prothèses (pas de dentifrice), au-dessus d'une serviette ou d'un bassin d'eau, et se rangent la nuit dans de l'eau tiède ou une solution nettoyante, dans un contenant identifié. L'eau chaude peut les déformer et le dessèchement les abîme; les retirer pendant au moins 6 heures permet aux gencives de se reposer."
+    },
+    "references": [
+      {
+        "title": "Dental Care for Older Adults",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/dental-care-older-adults",
+        "section": "Denture care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-042",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "The practical nurse is reinforcing foot care teaching with Mr. Singh, 70, who has type 2 diabetes and reduced sensation in his feet. Which instructions are appropriate? Select all that apply.",
+      "fr": "L'IAA renforce l'enseignement sur les soins des pieds auprès de M. Singh, 70 ans, qui a un diabète de type 2 et une sensibilité réduite aux pieds. Quelles consignes sont appropriées? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Apply lotion generously between the toes to prevent cracking",
+          "fr": "Appliquer généreusement de la lotion entre les orteils pour prévenir les fissures"
+        },
+        "rationale": {
+          "en": "Incorrect. Moisture between the toes promotes maceration and fungal infection; lotion goes on the feet but not between the toes.",
+          "fr": "Incorrect. L'humidité entre les orteils favorise la macération et les infections fongiques; la lotion s'applique sur les pieds, mais pas entre les orteils."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Look at the tops, soles and between the toes every day, using a mirror if needed",
+          "fr": "Examiner chaque jour le dessus, la plante et l'espace entre les orteils, avec un miroir au besoin"
+        },
+        "rationale": {
+          "en": "Correct. Daily inspection finds blisters, cuts and cracks before they become ulcers.",
+          "fr": "Bonne réponse. L'inspection quotidienne permet de déceler les ampoules, les coupures et les fissures avant qu'elles deviennent des ulcères."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Walk barefoot at home so you can feel the floor better",
+          "fr": "Marcher pieds nus à la maison pour mieux sentir le sol"
+        },
+        "rationale": {
+          "en": "Incorrect. Walking barefoot exposes numb feet to unnoticed injuries; supportive footwear is needed.",
+          "fr": "Incorrect. Marcher pieds nus expose des pieds insensibles à des blessures qui passent inaperçues; des chaussures de soutien sont nécessaires."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Test the bath water with your wrist or elbow, not your feet",
+          "fr": "Vérifier la température de l'eau avec le poignet ou le coude, pas avec les pieds"
+        },
+        "rationale": {
+          "en": "Correct. With reduced sensation, his feet cannot sense water that is hot enough to burn.",
+          "fr": "Bonne réponse. En raison de la sensibilité réduite, ses pieds ne peuvent pas percevoir une eau assez chaude pour brûler."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Check inside your shoes for pebbles or torn linings before putting them on",
+          "fr": "Vérifier l'intérieur des chaussures pour repérer des cailloux ou des doublures déchirées avant de les mettre"
+        },
+        "rationale": {
+          "en": "Correct. Small objects or rough linings can cause sores he may not feel.",
+          "fr": "Bonne réponse. De petits objets ou des doublures rugueuses peuvent causer des plaies qu'il ne sentirait pas."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Pat your feet dry, especially between the toes",
+          "fr": "Sécher les pieds en tapotant, surtout entre les orteils"
+        },
+        "rationale": {
+          "en": "Correct. Gentle, thorough drying protects fragile skin and prevents moisture build-up.",
+          "fr": "Bonne réponse. Un séchage doux et complet protège la peau fragile et prévient l'accumulation d'humidité."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Diabetes damages nerves and blood vessels in the feet, so injuries may go unnoticed and heal poorly. Daily foot care includes inspecting all surfaces (using a mirror or helper), washing in warm water tested with the wrist or elbow, patting dry especially between the toes, applying lotion but not between the toes, wearing well-fitting shoes and seamless socks, checking shoes for objects, and reporting any problem early.",
+      "fr": "Le diabète endommage les nerfs et les vaisseaux sanguins des pieds; les blessures peuvent donc passer inaperçues et guérir mal. Les soins quotidiens comprennent l'inspection de toutes les surfaces (avec un miroir ou de l'aide), le lavage à l'eau tiède dont on vérifie la température avec le poignet ou le coude, le séchage en tapotant, surtout entre les orteils, l'application de lotion mais pas entre les orteils, des chaussures bien ajustées et des bas sans coutures, la vérification de l'intérieur des chaussures et le signalement rapide de tout problème."
+    },
+    "references": [
+      {
+        "title": "Diabetes: Taking Care of Your Feet",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/diabetes-taking-care-your-feet",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-043",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Moreau, 86, is in the last days of life in a long-term care home. He eats and drinks very little and sleeps most of the day. His daughter says, \"He's starving and dying of thirst. You have to make him eat.\" Which responses by the practical nurse are appropriate? Select all that apply.",
+      "fr": "M. Moreau, 86 ans, est dans ses derniers jours de vie dans un foyer de soins de longue durée. Il mange et boit très peu et dort la plus grande partie de la journée. Sa fille dit : « Il meurt de faim et de soif. Vous devez le faire manger. » Quelles réponses de l'IAA sont appropriées? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage her to feed him a full meal at each mealtime to keep his strength up",
+          "fr": "L'encourager à lui faire manger un repas complet à chaque repas pour garder ses forces"
+        },
+        "rationale": {
+          "en": "Incorrect. Forcing food can cause nausea, bloating and choking and will not change the course of the illness.",
+          "fr": "Incorrect. Forcer l'alimentation peut causer des nausées, des ballonnements et un étouffement, et ne changera pas l'évolution de la maladie."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Acknowledge how hard it is for her to see her father eat so little",
+          "fr": "Reconnaître à quel point il est difficile pour elle de voir son père manger si peu"
+        },
+        "rationale": {
+          "en": "Correct. Food is often an expression of love; acknowledging her feelings supports her grief.",
+          "fr": "Bonne réponse. La nourriture est souvent une façon d'exprimer son amour; reconnaître ses sentiments soutient son deuil."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Explain that losing appetite and thirst is a normal part of the body slowing down",
+          "fr": "Expliquer que la perte d'appétit et de soif fait normalement partie du ralentissement du corps"
+        },
+        "rationale": {
+          "en": "Correct. Explaining this expected change helps the family understand that he is not suffering from hunger.",
+          "fr": "Bonne réponse. Expliquer ce changement attendu aide la famille à comprendre qu'il ne souffre pas de la faim."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Offer small sips of a favourite drink when he is awake, alert and able to swallow",
+          "fr": "Offrir de petites gorgées de sa boisson préférée lorsqu'il est éveillé, alerte et capable d'avaler"
+        },
+        "rationale": {
+          "en": "Correct. Small amounts offered for comfort, not forced, respect his wishes and safety.",
+          "fr": "Bonne réponse. De petites quantités offertes pour le confort, sans le forcer, respectent ses souhaits et sa sécurité."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Show her how to keep his mouth and lips moist with a swab and water-based gel",
+          "fr": "Lui montrer comment garder sa bouche et ses lèvres humides avec un écouvillon et un gel à base d'eau"
+        },
+        "rationale": {
+          "en": "Correct. Mouth care relieves dryness, the main source of discomfort, and gives the family a meaningful way to help.",
+          "fr": "Bonne réponse. Les soins de la bouche soulagent la sécheresse, principale source d'inconfort, et donnent à la famille une façon significative d'aider."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Give him water by mouth while he is drowsy so he does not become dehydrated",
+          "fr": "Lui donner de l'eau par la bouche pendant qu'il est somnolent pour éviter la déshydratation"
+        },
+        "rationale": {
+          "en": "Incorrect. Fluids given to a drowsy person who cannot swallow safely can cause choking and aspiration.",
+          "fr": "Incorrect. Des liquides donnés à une personne somnolente qui ne peut pas avaler de façon sécuritaire peuvent causer un étouffement et une aspiration."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Near the end of life, appetite and thirst naturally decrease because the body can no longer use nutrients, and forcing food or fluid can cause nausea, bloating or choking. Care focuses on comfort: frequent mouth care to keep the mouth moist, small amounts of preferred foods or fluids only if the person wants them and can swallow safely, and support and explanation for the family.",
+      "fr": "À l'approche de la fin de la vie, l'appétit et la soif diminuent naturellement, car le corps ne peut plus utiliser les nutriments; forcer l'alimentation ou l'hydratation peut causer des nausées, des ballonnements ou un étouffement. Les soins visent le confort : soins de la bouche fréquents pour la garder humide, petites quantités d'aliments ou de liquides préférés seulement si la personne le souhaite et peut avaler de façon sécuritaire, ainsi que soutien et explications à la famille."
+    },
+    "references": [
+      {
+        "title": "Final weeks and days: What to expect",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Final+Days/Final+weeks+and+days_+What+to+expect.aspx",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Dehydration",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Symptoms+_+Health+Concerns/Dehydration.aspx",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Care of the Mouth",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Providing+Care/Care+of+the+Mouth.aspx",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-044",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client with insomnia tells the practical nurse that she lies awake in bed for an hour or more most nights. Which sleep-hygiene advice is most appropriate?",
+      "fr": "Une cliente qui souffre d'insomnie dit à l'IAA qu'elle reste éveillée au lit pendant une heure ou plus la plupart des nuits. Quel conseil d'hygiène du sommeil est le plus approprié?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Stay in bed with your eyes closed until you fall asleep.\"",
+          "fr": "« Restez au lit les yeux fermés jusqu'à ce que vous vous endormiez. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Lying awake for long periods links the bed with wakefulness and worry.",
+          "fr": "Incorrect. Rester éveillée longtemps au lit associe le lit à l'éveil et à l'inquiétude."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"If you are not asleep after about 15 to 20 minutes, get up and do something quiet until you feel sleepy.\"",
+          "fr": "« Si vous ne dormez pas après 15 à 20 minutes environ, levez-vous et faites une activité calme jusqu'à ce que vous ayez sommeil. »"
+        },
+        "rationale": {
+          "en": "Correct. Leaving the bed when unable to sleep helps re-establish the bed as a cue for sleep.",
+          "fr": "Bonne réponse. Quitter le lit lorsqu'on n'arrive pas à dormir aide à rétablir le lit comme signal du sommeil."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Watch TV in bed until you feel drowsy.\"",
+          "fr": "« Regardez la télévision au lit jusqu'à ce que vous soyez somnolente. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Screens and TV in bed are habits that prolong insomnia.",
+          "fr": "Incorrect. Les écrans et la télévision au lit sont des habitudes qui prolongent l'insomnie."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Take a long nap in the afternoon to make up for lost sleep.\"",
+          "fr": "« Faites une longue sieste l'après-midi pour récupérer le sommeil perdu. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Daytime naps reduce sleep drive at night.",
+          "fr": "Incorrect. Les siestes diminuent le besoin de sommeil la nuit."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Behavioural strategies (the core of cognitive behavioural therapy for insomnia) include a regular bedtime and wake time, avoiding daytime naps, a relaxing routine, and getting out of bed to do a quiet activity if sleep does not come within about 15 to 20 minutes, so the bed stays linked with sleep.",
+      "fr": "Les stratégies comportementales (au cœur de la thérapie cognitivo-comportementale de l'insomnie) comprennent des heures régulières de coucher et de lever, l'absence de siestes, une routine relaxante et le fait de se lever pour faire une activité calme si le sommeil ne vient pas en 15 à 20 minutes environ, afin que le lit reste associé au sommeil."
+    },
+    "references": [
+      {
+        "title": "Insomnia",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/insomnia",
+        "section": "Self-care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-045",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Fontaine, 82, recently moved into a long-term care home and has trouble sleeping. Which interventions can the practical nurse include in her plan of care? Select all that apply.",
+      "fr": "Mme Fontaine, 82 ans, a récemment emménagé dans un foyer de soins de longue durée et a de la difficulté à dormir. Quelles interventions l'IAA peut-elle inclure dans son plan de soins? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Offer a warm bath or soothing music as part of a bedtime routine",
+          "fr": "Offrir un bain tiède ou de la musique apaisante dans le cadre d'une routine du coucher"
+        },
+        "rationale": {
+          "en": "Correct. A relaxing routine signals the body that it is time to wind down.",
+          "fr": "Bonne réponse. Une routine relaxante indique au corps qu'il est temps de se détendre."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Encourage time outdoors or near a window during the day",
+          "fr": "Encourager le temps passé à l'extérieur ou près d'une fenêtre pendant la journée"
+        },
+        "rationale": {
+          "en": "Correct. Daylight exposure helps reset the body clock.",
+          "fr": "Bonne réponse. L'exposition à la lumière du jour aide à régler l'horloge biologique."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Help her keep the same bedtime and wake-up time every day",
+          "fr": "L'aider à garder les mêmes heures de coucher et de lever chaque jour"
+        },
+        "rationale": {
+          "en": "Correct. A regular schedule supports the body's sleep-wake cycle.",
+          "fr": "Bonne réponse. Un horaire régulier soutient le cycle veille-sommeil."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Offer a cup of regular coffee with her evening snack",
+          "fr": "Lui offrir une tasse de café ordinaire avec sa collation du soir"
+        },
+        "rationale": {
+          "en": "Incorrect. Caffeine in the evening interferes with falling asleep.",
+          "fr": "Incorrect. La caféine en soirée nuit à l'endormissement."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Plan a long afternoon nap in bed each day",
+          "fr": "Prévoir une longue sieste au lit chaque après-midi"
+        },
+        "rationale": {
+          "en": "Incorrect. Long daytime naps reduce night-time sleep.",
+          "fr": "Incorrect. De longues siestes réduisent le sommeil nocturne."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Keep her room quiet, dark and cool at night",
+          "fr": "Garder sa chambre calme, sombre et fraîche la nuit"
+        },
+        "rationale": {
+          "en": "Correct. A quiet, dark, cool environment supports sleep onset and continuity.",
+          "fr": "Bonne réponse. Un environnement calme, sombre et frais favorise l'endormissement et la continuité du sommeil."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "Older adults sleep less deeply, wake more often and adjust poorly to new surroundings. Helpful measures include a quiet, dark, cool room, a relaxing bedtime routine, regular bed and wake times, daytime activity and exposure to daylight, and limiting fluids and caffeine in the evening to reduce night-time waking.",
+      "fr": "La personne âgée a un sommeil moins profond, se réveille plus souvent et s'adapte mal à un nouvel environnement. Les mesures utiles comprennent une chambre calme, sombre et fraîche, une routine relaxante au coucher, des heures régulières de coucher et de lever, de l'activité et une exposition à la lumière du jour pendant la journée, ainsi que la limitation des liquides et de la caféine en soirée pour réduire les réveils nocturnes."
+    },
+    "references": [
+      {
+        "title": "Coping With Changing Sleep Patterns as You Get Older",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/coping-changing-sleep-patterns-you-get-older",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Insomnia",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/insomnia",
+        "section": "Self-care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-046",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Two hours after a knee arthroscopy, a client asks the practical nurse whether he can keep an ice pack on his knee all afternoon. Which response is correct?",
+      "fr": "Deux heures après une arthroscopie du genou, un client demande à l'IAA s'il peut garder un sac de glace sur son genou tout l'après-midi. Quelle réponse est exacte?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Use it for 10 to 20 minutes at a time, with a thin cloth between the pack and your skin.\"",
+          "fr": "« Utilisez-le de 10 à 20 minutes à la fois, avec un linge mince entre le sac et votre peau. »"
+        },
+        "rationale": {
+          "en": "Correct. Limited, repeated applications with a barrier relieve pain and swelling without injuring the skin.",
+          "fr": "Bonne réponse. Des applications courtes et répétées avec une barrière soulagent la douleur et l'enflure sans blesser la peau."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Yes, continuous cold works best for swelling.\"",
+          "fr": "« Oui, le froid continu est le plus efficace contre l'enflure. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Continuous cold can injure the skin and tissues (frostbite) and impair circulation.",
+          "fr": "Incorrect. Le froid continu peut léser la peau et les tissus (gelure) et nuire à la circulation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Apply the ice directly to your skin for the strongest effect.\"",
+          "fr": "« Appliquez la glace directement sur la peau pour un effet maximal. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Ice directly on the skin can cause cold injury; a cloth barrier is needed.",
+          "fr": "Incorrect. La glace directement sur la peau peut causer une lésion par le froid; une barrière de tissu est nécessaire."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Switch to a heating pad now; cold is only for sprains.\"",
+          "fr": "« Utilisez plutôt un coussin chauffant maintenant; le froid sert seulement aux entorses. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Cold is commonly used in the first few days after surgery; heat is not the preferred choice early on.",
+          "fr": "Incorrect. Le froid est couramment utilisé dans les premiers jours après une chirurgie; la chaleur n'est pas le premier choix à ce stade."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Cold therapy is often used in the first days after a procedure or injury to reduce swelling and pain. It is applied for 10 to 20 minutes at a time, several times a day, with a thin cloth between the pack and the skin, and is avoided over areas with poor circulation or numbness.",
+      "fr": "Le froid est souvent utilisé dans les premiers jours après une intervention ou une blessure pour réduire l'enflure et la douleur. On l'applique de 10 à 20 minutes à la fois, plusieurs fois par jour, avec un linge mince entre le sac et la peau, et on l'évite sur les zones mal irriguées ou engourdies."
+    },
+    "references": [
+      {
+        "title": "Using Cold and Heat Therapies",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/using-cold-and-heat-therapies",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-047",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Sato, 77, has diabetic peripheral neuropathy and chronic aching in her feet. She asks the practical nurse for an electric heating pad to use on her feet overnight. What is the most appropriate response?",
+      "fr": "Mme Sato, 77 ans, a une neuropathie périphérique diabétique et des douleurs chroniques aux pieds. Elle demande à l'IAA un coussin chauffant électrique pour ses pieds pendant la nuit. Quelle est la réponse la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Provide the heating pad on the low setting with a cloth cover",
+          "fr": "Fournir le coussin chauffant au réglage bas avec une housse en tissu"
+        },
+        "rationale": {
+          "en": "Incorrect. Even on low, prolonged heat on numb feet overnight can cause burns she will not feel.",
+          "fr": "Incorrect. Même au réglage bas, une chaleur prolongée toute la nuit sur des pieds insensibles peut causer des brûlures qu'elle ne sentira pas."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Suggest she soak her feet in hot water before bed instead",
+          "fr": "Lui suggérer plutôt de tremper ses pieds dans l'eau chaude avant le coucher"
+        },
+        "rationale": {
+          "en": "Incorrect. Hot soaks also risk burns with reduced sensation and dry the skin; feet are washed in warm water tested by hand.",
+          "fr": "Incorrect. Les bains chauds présentent aussi un risque de brûlure lorsque la sensibilité est réduite et assèchent la peau; on lave les pieds à l'eau tiède vérifiée avec la main."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Explain that heat is unsafe on feet with reduced feeling, and report her pain",
+          "fr": "Expliquer que la chaleur est dangereuse sur des pieds dont la sensibilité est réduite et signaler sa douleur"
+        },
+        "rationale": {
+          "en": "Correct. Neuropathy is a contraindication to heat therapy; her pain still needs follow-up and other comfort options.",
+          "fr": "Bonne réponse. La neuropathie est une contre-indication à la thermothérapie; sa douleur exige tout de même un suivi et d'autres options de confort."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Apply an ice pack instead, since cold is safer than heat",
+          "fr": "Appliquer plutôt un sac de glace, puisque le froid est plus sécuritaire que la chaleur"
+        },
+        "rationale": {
+          "en": "Incorrect. Cold is also unsafe over areas with numbness or poor circulation.",
+          "fr": "Incorrect. Le froid est aussi dangereux sur les zones engourdies ou mal irriguées."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Heat and cold should not be applied where sensation or circulation is reduced, because the person cannot feel when the skin is being burned or frozen. Electric heating pads should never be used while sleeping. The nurse explains the risk, offers safer comfort measures and reports the pain so it can be reassessed.",
+      "fr": "On ne doit pas appliquer de chaleur ni de froid là où la sensibilité ou la circulation est réduite, car la personne ne sent pas que sa peau brûle ou gèle. On ne doit jamais utiliser un coussin chauffant électrique pendant le sommeil. L'IAA explique le risque, propose des mesures de confort plus sécuritaires et signale la douleur pour qu'elle soit réévaluée."
+    },
+    "references": [
+      {
+        "title": "Using Cold and Heat Therapies",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/using-cold-and-heat-therapies",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pain",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Symptoms+_+Health+Concerns/Pain.aspx",
+        "section": "Complementary therapies",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Diabetes: Taking Care of Your Feet",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/diabetes-taking-care-your-feet",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-048",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Wolfe, 66, has chronic low back pain and takes acetaminophen as ordered. He asks what else might help. Which non-pharmacological measures can the practical nurse suggest? Select all that apply.",
+      "fr": "M. Wolfe, 66 ans, a des douleurs lombaires chroniques et prend de l'acétaminophène tel que prescrit. Il demande ce qui pourrait l'aider davantage. Quelles mesures non pharmacologiques l'IAA peut-elle suggérer? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Listening to music he enjoys",
+          "fr": "Écouter de la musique qu'il aime"
+        },
+        "rationale": {
+          "en": "Correct. Music can relax the body and distract from pain.",
+          "fr": "Bonne réponse. La musique peut détendre le corps et détourner l'attention de la douleur."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Applying a cold pack wrapped in a thin cloth for 15 minutes",
+          "fr": "Appliquer un sac froid enveloppé d'un linge mince pendant 15 minutes"
+        },
+        "rationale": {
+          "en": "Correct. Short, protected cold applications can ease back pain.",
+          "fr": "Bonne réponse. De courtes applications de froid protégées peuvent soulager les douleurs lombaires."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Using a heating pad while he sleeps through the night",
+          "fr": "Utiliser un coussin chauffant pendant qu'il dort toute la nuit"
+        },
+        "rationale": {
+          "en": "Incorrect. Falling asleep on an electric heating pad can cause burns; heat is used 10 to 20 minutes at a time.",
+          "fr": "Incorrect. S'endormir sur un coussin chauffant électrique peut causer des brûlures; la chaleur s'utilise de 10 à 20 minutes à la fois."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Guided imagery of a calm, familiar place",
+          "fr": "L'imagerie guidée d'un endroit calme et familier"
+        },
+        "rationale": {
+          "en": "Correct. Guided imagery promotes relaxation and can help manage pain.",
+          "fr": "Bonne réponse. L'imagerie guidée favorise la détente et peut aider à gérer la douleur."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Progressive muscle relaxation",
+          "fr": "La relaxation musculaire progressive"
+        },
+        "rationale": {
+          "en": "Correct. Tensing and releasing muscle groups breaks the stress and muscle-tension cycle that can worsen pain.",
+          "fr": "Bonne réponse. Contracter puis relâcher les groupes musculaires brise le cercle stress-tension musculaire qui peut aggraver la douleur."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Taking an extra dose of acetaminophen whenever the pain increases",
+          "fr": "Prendre une dose supplémentaire d'acétaminophène chaque fois que la douleur augmente"
+        },
+        "rationale": {
+          "en": "Incorrect. This is a pharmacological measure, and exceeding the ordered dose risks liver injury.",
+          "fr": "Incorrect. C'est une mesure pharmacologique, et dépasser la dose prescrite présente un risque d'atteinte hépatique."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Non-drug pain measures work alongside medication and include guided imagery, progressive muscle relaxation, music, distraction, massage, TENS and cold or heat applied safely. Pain is multidimensional, so methods that reduce muscle tension and stress can lower pain perception. Clients should discuss complementary therapies with their care team.",
+      "fr": "Les mesures non médicamenteuses contre la douleur s'ajoutent aux médicaments et comprennent l'imagerie guidée, la relaxation musculaire progressive, la musique, la distraction, le massage, la neurostimulation transcutanée (TENS) et le froid ou la chaleur appliqués de façon sécuritaire. La douleur a plusieurs dimensions; les méthodes qui réduisent la tension musculaire et le stress peuvent atténuer la perception de la douleur. La personne devrait discuter des thérapies complémentaires avec son équipe de soins."
+    },
+    "references": [
+      {
+        "title": "Pain",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Symptoms+_+Health+Concerns/Pain.aspx",
+        "section": "Complementary therapies",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Guided Imagery",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/guided-imagery",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Progressive Muscle Relaxation",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/progressive-muscle-relaxation",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Music Therapy",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/music-therapy",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Using Cold and Heat Therapies",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/using-cold-and-heat-therapies",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-049",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client with chronic knee pain is starting to use a transcutaneous electrical nerve stimulation (TENS) unit. Which client statement shows correct understanding?",
+      "fr": "Un client atteint de douleur chronique au genou commence à utiliser un appareil de neurostimulation électrique transcutanée (TENS). Quel énoncé du client montre une bonne compréhension?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"The needles go just under the skin at specific points.\"",
+          "fr": "« Les aiguilles sont insérées juste sous la peau à des points précis. »"
+        },
+        "rationale": {
+          "en": "Incorrect. This describes acupuncture; TENS uses electrodes on the skin surface.",
+          "fr": "Incorrect. Cet énoncé décrit l'acupuncture; la TENS utilise des électrodes à la surface de la peau."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"It works by heating the deep tissues around the joint.\"",
+          "fr": "« Il fonctionne en réchauffant les tissus profonds autour de l'articulation. »"
+        },
+        "rationale": {
+          "en": "Incorrect. TENS does not work through heat; it uses mild electrical stimulation.",
+          "fr": "Incorrect. La TENS n'agit pas par la chaleur; elle utilise une légère stimulation électrique."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Once I use it, I can stop all my other pain treatments.\"",
+          "fr": "« Une fois que je l'utilise, je peux arrêter tous mes autres traitements contre la douleur. »"
+        },
+        "rationale": {
+          "en": "Incorrect. TENS is an adjunct; changes to other treatments are made with the care team.",
+          "fr": "Incorrect. La TENS est un traitement d'appoint; tout changement aux autres traitements se fait avec l'équipe de soins."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"The pads on my skin near the pain send a mild electrical current.\"",
+          "fr": "« Les électrodes posées sur ma peau près de la douleur envoient un léger courant électrique. »"
+        },
+        "rationale": {
+          "en": "Correct. This accurately describes how TENS is applied and how it works.",
+          "fr": "Bonne réponse. Cet énoncé décrit correctement l'application et le fonctionnement de la TENS."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "TENS delivers a mild electrical current through electrodes placed on the skin near the source of pain. It may relieve pain by stimulating nerves that \"scramble\" pain signals to the brain or by prompting the body to release endorphins. It is an adjunct to, not a replacement for, the overall pain plan.",
+      "fr": "La TENS administre un léger courant électrique au moyen d'électrodes placées sur la peau près de la source de la douleur. Elle pourrait soulager la douleur en stimulant des nerfs qui « brouillent » les signaux de douleur envoyés au cerveau ou en incitant le corps à libérer des endorphines. Elle complète le plan de gestion de la douleur, sans le remplacer."
+    },
+    "references": [
+      {
+        "title": "Transcutaneous electrical nerve stimulation (TENS)",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/transcutaneous-electrical-nerve-stimulation-tens",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-050",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Ms. Haddad, 70, takes warfarin for atrial fibrillation. She tells the practical nurse she has booked a deep tissue massage for her sore shoulders. What is the most appropriate response?",
+      "fr": "Mme Haddad, 70 ans, prend de la warfarine pour une fibrillation auriculaire. Elle dit à l'IAA qu'elle a réservé un massage des tissus profonds pour ses épaules douloureuses. Quelle est la réponse la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Deep tissue massage is the best choice for long-lasting muscle tension.\"",
+          "fr": "« Le massage des tissus profonds est le meilleur choix pour une tension musculaire de longue date. »"
+        },
+        "rationale": {
+          "en": "Incorrect. This ignores the bleeding risk from intense pressure while she takes warfarin.",
+          "fr": "Incorrect. Cette réponse ne tient pas compte du risque de saignement lié à une pression intense pendant la prise de warfarine."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Please check with your prescriber first and tell the therapist you take warfarin.\"",
+          "fr": "« Vérifiez d'abord avec votre prescripteur et dites à la massothérapeute que vous prenez de la warfarine. »"
+        },
+        "rationale": {
+          "en": "Correct. Anticoagulant use is a caution for massage; the prescriber and therapist need to know.",
+          "fr": "Bonne réponse. La prise d'anticoagulant est une précaution pour le massage; le prescripteur et la massothérapeute doivent le savoir."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Stop your warfarin for two days before the massage.\"",
+          "fr": "« Cessez votre warfarine deux jours avant le massage. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Stopping an anticoagulant without a prescriber's direction can cause a stroke.",
+          "fr": "Incorrect. Cesser un anticoagulant sans directive du prescripteur peut causer un AVC."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Massage is not regulated in Canada, so it is best to avoid it.\"",
+          "fr": "« Le massage n'est pas réglementé au Canada; il vaut mieux l'éviter. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Massage therapy is a regulated profession in several provinces; the issue here is her bleeding risk.",
+          "fr": "Incorrect. La massothérapie est une profession réglementée dans plusieurs provinces; le problème ici est son risque de saignement."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Massage is generally safe, but it is not advised for people with bleeding disorders, low platelets or who take blood thinners, because firm pressure can cause bruising or bleeding. Clients should tell their prescriber and the massage therapist about anticoagulant use before booking intense techniques.",
+      "fr": "Le massage est généralement sécuritaire, mais il n'est pas conseillé aux personnes ayant un trouble de la coagulation, des plaquettes basses ou qui prennent un anticoagulant, car une pression ferme peut causer des ecchymoses ou des saignements. La personne doit informer son prescripteur et la massothérapeute de la prise d'anticoagulant avant de réserver une technique intense."
+    },
+    "references": [
+      {
+        "title": "Massage Therapy",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/massage-therapy",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,2120 @@
+[
+  {
+    "id": "nclex-rn-psychosocial-026",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client in an Ontario emergency department is being held on a Form 1 (Application by Physician for Psychiatric Assessment) completed by the emergency physician. The client asks the RN, “How long can you keep me here?” Which reply is accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“Up to 2 weeks, while the team decides on treatment.”"
+        },
+        "rationale": {
+          "en": "Incorrect. Two weeks is the maximum length of a first certificate of involuntary admission (Form 3), not a Form 1."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“Until your family agrees that you can go home.”"
+        },
+        "rationale": {
+          "en": "Incorrect. Family agreement does not set the length of detention; the Act sets the time limit."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“Up to 24 hours, after which you can leave at any time.”"
+        },
+        "rationale": {
+          "en": "Incorrect. The Form 1 time limit is 72 hours; the client may be released, admitted voluntarily or made involuntary sooner."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“Up to 72 hours, so that a psychiatric assessment can be done.”"
+        },
+        "rationale": {
+          "en": "Correct. Under the Mental Health Act, a Form 1 authorizes detention in a psychiatric facility for up to 72 hours for a psychiatric assessment."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Under Ontario's Mental Health Act, a physician who has examined a person and believes the criteria are met may complete a Form 1, allowing the person to be detained for up to 72 hours for a psychiatric assessment. The person must be given written notice of the reasons (Form 42) and of the right to retain and instruct a lawyer."
+    },
+    "references": [
+      {
+        "title": "Mental Health Act, R.S.O. 1990, c. M.7",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/90m07",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: verify Ontario Mental Health Act form durations and rights against the current consolidated Act (e-Laws page is script-rendered and could not be read in full during drafting)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-027",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RN on an Ontario inpatient psychiatric unit is reviewing the legal status of several clients. For each Mental Health Act document, indicate the maximum period it authorizes."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Form 1: Application by Physician for Psychiatric Assessment"
+        },
+        "rationale": {
+          "en": "A Form 1 authorizes detention for up to 72 hours for a psychiatric assessment."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Form 3: Certificate of Involuntary Admission"
+        },
+        "rationale": {
+          "en": "A first certificate of involuntary admission is valid for up to 2 weeks."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Form 4: First Certificate of Renewal"
+        },
+        "rationale": {
+          "en": "The first renewal of involuntary status lasts up to 1 month."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Form 4: Second Certificate of Renewal"
+        },
+        "rationale": {
+          "en": "The second renewal lasts up to 2 months; later renewals last up to 3 months."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Up to 72 hours"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Up to 2 weeks"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Up to 1 month"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Up to 2 months"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4"
+    },
+    "rationale": {
+      "en": "Ontario's Mental Health Act sets time limits on each stage of involuntary care: Form 1 (up to 72 hours for assessment), Form 3 (up to 2 weeks), then renewals with Form 4 (1 month, 2 months, then 3 months). At each certificate, the client must be informed and a rights adviser notified, and the client may apply to the Consent and Capacity Board for a review."
+    },
+    "references": [
+      {
+        "title": "Mental Health Act, R.S.O. 1990, c. M.7",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/90m07",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: verify Ontario Mental Health Act form durations and rights against the current consolidated Act (e-Laws page is script-rendered and could not be read in full during drafting)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-028",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "An adult client on an Ontario psychiatric unit has just been placed on a certificate of involuntary admission (Form 3). The client says angrily, “So now you can force me to take any medication you want.” The psychiatrist has found the client capable of making treatment decisions. Which response by the RN is most accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“Admission and treatment are separate. Because you are capable, you still decide about medication, and a rights adviser will meet with you.”"
+        },
+        "rationale": {
+          "en": "Correct. Involuntary admission authorizes detention, not treatment. A capable person gives or refuses consent under the Health Care Consent Act, 1996, and a rights adviser must be notified."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“Yes. Once you are an involuntary patient, the treatment team decides which medications you take.”"
+        },
+        "rationale": {
+          "en": "Incorrect. Involuntary status does not remove a capable client's right to consent to or refuse treatment."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“Now that you are involuntary, your family will make your treatment decisions for you.”"
+        },
+        "rationale": {
+          "en": "Incorrect. A substitute decision-maker decides only if the client is found incapable for the specific treatment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“You can refuse medication for now, but only until a judge reviews your involuntary status.”"
+        },
+        "rationale": {
+          "en": "Incorrect. Reviews of involuntary status go to the Consent and Capacity Board, and a capable client's refusal is not limited in this way."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "In Ontario, admission status (Mental Health Act) and consent to treatment (Health Care Consent Act, 1996) are separate. An involuntary client who is capable can refuse treatment; if found incapable, a substitute decision-maker decides. When a certificate of involuntary admission is issued, the client is given written notice, a rights adviser is notified, and the client can apply to the Consent and Capacity Board."
+    },
+    "references": [
+      {
+        "title": "Mental Health Act, R.S.O. 1990, c. M.7",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/90m07",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: verify Ontario Mental Health Act form durations and rights against the current consolidated Act (e-Laws page is script-rendered and could not be read in full during drafting). Confirm rights adviser notification on Form 3."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-029",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 68-year-old client with advanced amyotrophic lateral sclerosis (ALS) asks the RN, “Can you tell me about medical assistance in dying? I don't want to keep going like this.” Which response is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“I'm sorry, but that's not something nurses are allowed to talk about with clients.”"
+        },
+        "rationale": {
+          "en": "Incorrect. Federal law allows health care providers to give information about lawful MAID; refusing to engage leaves the client without support."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“You must be suffering a lot. What's leading you to ask? I'll also let your NP or physician know you'd like information.”"
+        },
+        "rationale": {
+          "en": "Correct. The RN acknowledges the request, explores the client's suffering without judgment, and connects the client with the team members who assess and provide MAID."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“Let's try to stay positive for now. Things might look a lot better next week.”"
+        },
+        "rationale": {
+          "en": "Incorrect. False reassurance dismisses the client's suffering and request."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“You would need your family's permission before anyone on the team could discuss it with you.”"
+        },
+        "rationale": {
+          "en": "Incorrect. MAID is the capable client's own request; family consent is not required."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "In Canada, only physicians and nurse practitioners may assess and provide MAID. Other nurses respond to a request respectfully, explore the client's suffering (including needs for palliative care, pain relief and support), and make sure the request reaches the appropriate team member under employer policy. A nurse with a conscientious objection must still ensure the client is not abandoned."
+    },
+    "references": [
+      {
+        "title": "Medical assistance in dying: Overview",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/health-services-benefits/medical-assistance-dying.html",
+        "section": "Eligibility; Safeguards",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm RN role in responding to MAID requests against current CNO guidance on nurses' roles in MAID."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-030",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client asks the RN about the eligibility criteria for medical assistance in dying (MAID) under Canadian federal law. Which criteria should the RN include? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Be at least 18 years old and capable of making health care decisions"
+        },
+        "rationale": {
+          "en": "Correct. Both age (18+) and decision-making capacity are required."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Have a terminal illness with death expected within 6 months"
+        },
+        "rationale": {
+          "en": "Incorrect. A terminal diagnosis or prognosis is not required; when natural death is not reasonably foreseeable, extra safeguards apply."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Have a grievous and irremediable medical condition"
+        },
+        "rationale": {
+          "en": "Correct. This includes enduring, intolerable suffering that cannot be relieved in a way the person finds acceptable."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Have written consent from the family or substitute decision-maker"
+        },
+        "rationale": {
+          "en": "Incorrect. The request must come from the capable person; family consent is not a criterion."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Make a voluntary request that is not the result of outside pressure"
+        },
+        "rationale": {
+          "en": "Correct. The request must be voluntary."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Give informed consent after being told about other means to relieve suffering, including palliative care"
+        },
+        "rationale": {
+          "en": "Correct. Informed consent includes knowing the available options for relieving suffering."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Federal eligibility for MAID requires being eligible for publicly funded health services in Canada, being 18 or older and capable, having a grievous and irremediable medical condition, making a voluntary request, and giving informed consent. A mental illness as the sole underlying condition does not currently make a person eligible."
+    },
+    "references": [
+      {
+        "title": "Medical assistance in dying: Overview",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/health-services-benefits/medical-assistance-dying.html",
+        "section": "Eligibility; Safeguards",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-031",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client who meets the MAID eligibility criteria wants to sign a written request. Which safeguard applies to the written request?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "It must be approved by a judge before the assessments begin"
+        },
+        "rationale": {
+          "en": "Incorrect. Court approval is not part of the MAID process."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "It must be signed in front of two family members"
+        },
+        "rationale": {
+          "en": "Incorrect. Family members are not required as witnesses."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "It must be signed and dated before one independent witness"
+        },
+        "rationale": {
+          "en": "Correct. The written request must be signed and dated before one independent witness, who also signs and dates it."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "It must be signed by the client's employer or landlord as a witness"
+        },
+        "rationale": {
+          "en": "Incorrect. A witness must be independent; an owner or operator of the client's residence or care facility cannot act as witness."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "MAID safeguards include a written request signed before one independent witness, assessments by two independent practitioners, a minimum 90-day assessment period when natural death is not reasonably foreseeable, and the chance to withdraw and confirm consent immediately before MAID is provided (unless a valid waiver of final consent applies)."
+    },
+    "references": [
+      {
+        "title": "Medical assistance in dying: Overview",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/health-services-benefits/medical-assistance-dying.html",
+        "section": "Eligibility; Safeguards",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-032",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 74-year-old client whose spouse died 3 weeks ago tells the home care RN that she cries most days, sleeps poorly, keeps his coat by the door and often talks to his photograph. She is eating, sees friends at her place of worship and says she wants to “get through this.” How should the RN interpret these findings?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "As signs of complicated grief that need urgent referral"
+        },
+        "rationale": {
+          "en": "Incorrect. Complicated grief is prolonged and intense and keeps the person from functioning; it is not diagnosed 3 weeks after a loss with this level of function."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "As symptoms of clinical depression that need antidepressants"
+        },
+        "rationale": {
+          "en": "Incorrect. Sadness, crying and sleep changes are expected in grief and do not by themselves indicate a depressive disorder."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "As denial of the loss that the RN should gently correct"
+        },
+        "rationale": {
+          "en": "Incorrect. Keeping mementos and talking to a photograph are common ways of staying connected, not denial."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "As expected grief responses that call for continued support"
+        },
+        "rationale": {
+          "en": "Correct. Sadness, crying, sleep changes and ways of keeping a bond with the deceased are normal early in grief, especially with intact function and support."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Normal grief can include sadness, crying, sleep and appetite changes, guilt, anger and keeping connections with the deceased. Nurses accept varied expressions of grief, listen empathically and watch for prolonged, intense grief that prevents functioning (complicated grief) or for suicidal thinking."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/9-2-grief-and-loss",
+        "section": "9.2 Grief and Loss",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-033",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN on a palliative care unit hears these statements from clients. For each statement, indicate the Kübler-Ross stage it best reflects."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "“The scan must belong to someone else. I feel fine.”"
+        },
+        "rationale": {
+          "en": "Refusing to believe the diagnosis reflects denial."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "“Why is this happening to me? The doctors missed it for months.”"
+        },
+        "rationale": {
+          "en": "Blame and frustration directed at others reflect anger."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "“If I can just see my grandson graduate in June, I'll be ready.”"
+        },
+        "rationale": {
+          "en": "Trying to make a deal for more time reflects bargaining."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "“I don't want any visitors today. What's the point?”"
+        },
+        "rationale": {
+          "en": "Sadness and withdrawal reflect the depression stage of grief."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "“I've written letters to my children and chosen the music for my service.”"
+        },
+        "rationale": {
+          "en": "Making plans and coming to terms with death reflects acceptance."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Denial"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Anger"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Bargaining"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Depression"
+        }
+      },
+      {
+        "id": "c5",
+        "text": {
+          "en": "Acceptance"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4",
+      "r5": "c5"
+    },
+    "rationale": {
+      "en": "Kübler-Ross described five stages of grief: denial, anger, bargaining, depression and acceptance. People may move between stages in any order or skip some. The nurse supports each stage without judgment and does not push the client to the next one."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/9-2-grief-and-loss",
+        "section": "9.2 Grief and Loss",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-034",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client is actively dying on a palliative care unit, and several family members are at the bedside. Which actions by the RN are appropriate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep the room calm by controlling noise and lighting"
+        },
+        "rationale": {
+          "en": "Correct. A calm environment supports comfort for the client and family."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask the family to leave the room whenever care is given"
+        },
+        "rationale": {
+          "en": "Incorrect. Families can be invited to stay and help with care if they wish; routine exclusion is unnecessary."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Support the family in carrying out the client's cultural or spiritual practices"
+        },
+        "rationale": {
+          "en": "Correct. Spiritual and cultural practices can bring comfort and meaning at the end of life."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give clear, honest information about what is happening and what to expect"
+        },
+        "rationale": {
+          "en": "Correct. Open, honest communication helps families prepare and supports their grief."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Wake the client every 2 hours for a full set of vital signs"
+        },
+        "rationale": {
+          "en": "Incorrect. Care focuses on comfort; routine vital signs that disturb the client are not a priority."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Encourage the family to talk to and touch the client if they wish"
+        },
+        "rationale": {
+          "en": "Correct. Presence, touch and speaking to the client can comfort both the client and the family."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "End-of-life care focuses on comfort and quality of life: managing symptoms, keeping a calm environment, supporting the client's cultural and spiritual practices, and communicating openly and compassionately with the family."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/9-1-death-and-dying",
+        "section": "9.1 Death and Dying",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-035",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client receiving chemotherapy for metastatic cancer tells the RN, “I've prayed every day, and God has abandoned me.” Which response is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“It sounds like your faith feels shaken right now. Would you like me to contact spiritual care or your faith community?”"
+        },
+        "rationale": {
+          "en": "Correct. The RN reflects the client's feelings and offers spiritual support resources that respect the client's beliefs."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“God doesn't abandon anyone. If you keep praying, you'll start to feel better soon.”"
+        },
+        "rationale": {
+          "en": "Incorrect. This is false reassurance and imposes a belief instead of exploring the client's distress."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“Let's focus on your treatment plan for today instead of talking about religion.”"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the subject dismisses an important source of distress and meaning."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“Many people stop believing when they're sick. That's completely normal, so try not to worry.”"
+        },
+        "rationale": {
+          "en": "Incorrect. This generalizes and minimizes the client's experience rather than exploring it."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Spiritual distress can include questioning faith or meaning during serious illness. The nurse listens without judgment, does not impose personal beliefs, and offers access to spiritual care, faith leaders, prayer or sacred texts according to the client's wishes."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/9-1-death-and-dying",
+        "section": "9.1 Death and Dying",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/9-2-grief-and-loss",
+        "section": "9.2 Grief and Loss",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-036",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is admitting a client who recently immigrated to Canada and identifies as a practising member of a faith the RN is not familiar with. Which approach best supports culturally responsive care?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Look up a list of the faith's usual customs and add them all to the care plan"
+        },
+        "rationale": {
+          "en": "Incorrect. General lists can lead to stereotyping; individuals practise their faith in different ways."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask the client which beliefs and practices, such as diet, prayer or modesty, matter for their care"
+        },
+        "rationale": {
+          "en": "Correct. A cultural assessment asks the individual client what matters to them, which avoids assumptions."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Assume there are no special needs unless the client raises them during the stay"
+        },
+        "rationale": {
+          "en": "Incorrect. Clients may not raise needs unless asked; the nurse is responsible for including a cultural assessment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask a family member to describe the client's religious practices for the chart"
+        },
+        "rationale": {
+          "en": "Incorrect. The client, if able, is the best source of information about their own beliefs."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Every admission includes a cultural assessment, such as asking what the client thinks the problem is, what caused it, how they are coping and what concerns them. Cultural knowledge comes from the individual client, approached with humility and an open mind, rather than from generalizations."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/8-3-cultural-practice-in-nursing",
+        "section": "8.3 Cultural Practice in Nursing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-037",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN needs to complete an admission assessment, including questions about mood and safety, for a client who speaks Punjabi and has limited English. The client's 12-year-old daughter offers to interpret. What should the RN do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Accept the daughter's offer because she knows the client best"
+        },
+        "rationale": {
+          "en": "Incorrect. A child should not interpret; she may not know medical terms, and sensitive topics can harm both her and the client's privacy."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Speak slowly and simply in English and use gestures"
+        },
+        "rationale": {
+          "en": "Incorrect. This risks misunderstanding, especially for questions about mood and safety."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Arrange a professional interpreter in person, by phone or by video"
+        },
+        "rationale": {
+          "en": "Correct. A trained medical interpreter supports accurate communication, confidentiality and informed participation in care."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Use a translation app on the RN's personal phone"
+        },
+        "rationale": {
+          "en": "Incorrect. Consumer apps may be inaccurate and personal devices raise privacy concerns."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "The nurse records the client's preferred language and arranges a professional medical interpreter when needed. Children and family members should not interpret for sensitive health discussions, because accuracy, privacy and the client's willingness to disclose may be compromised."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/8-3-cultural-practice-in-nursing",
+        "section": "8.3 Cultural Practice in Nursing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-038",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with schizophrenia is being discharged to live with family. Which actions should the RN include in family teaching and support? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Teach the family about the illness and early warning signs of relapse"
+        },
+        "rationale": {
+          "en": "Correct. Family education helps them recognize relapse early and support treatment."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Advise the family to make all decisions for the client from now on"
+        },
+        "rationale": {
+          "en": "Incorrect. This undermines the client's autonomy and recovery; decisions are made with the client."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Encourage family members to share their feelings and seek support for themselves"
+        },
+        "rationale": {
+          "en": "Correct. Mental illness affects the whole family; caregiver support reduces strain."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Recommend that the family avoid talking about the illness to prevent stigma"
+        },
+        "rationale": {
+          "en": "Incorrect. Open communication, not silence, supports the client and family."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Involve the client and family together in setting goals for care after discharge"
+        },
+        "rationale": {
+          "en": "Correct. Collaborative planning with the client and family improves engagement and buy-in."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Mental illness affects the whole family. Nurses educate families about the illness and treatment, encourage open communication, let family members express feelings, connect them with support, and make decisions with (not for) the client and family."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/6-2-family-dynamics",
+        "section": "6.2 Family Dynamics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-039",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 40-year-old client comes to an urgent care centre the day after a house fire. The client is crying, says “I don't know what to do,” and cannot decide where to stay tonight. Which actions reflect crisis intervention principles? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Assess the client's immediate safety, including any thoughts of self-harm"
+        },
+        "rationale": {
+          "en": "Correct. Safety is assessed first in any crisis."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explore how childhood experiences shaped the client's reaction"
+        },
+        "rationale": {
+          "en": "Incorrect. Crisis intervention is short term and focused on the present, not on past history."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Focus on the immediate problem of shelter and basic needs"
+        },
+        "rationale": {
+          "en": "Correct. Crisis work addresses the here-and-now problem first."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Help the client identify family, friends and community resources such as emergency housing"
+        },
+        "rationale": {
+          "en": "Correct. Mobilizing supports and resources restores coping."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Take a more directive role in making a plan while the client is unable to decide"
+        },
+        "rationale": {
+          "en": "Correct. In acute crisis, the nurse may need to be more directive until the client can problem-solve again."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Tell the client to come back once they feel calmer"
+        },
+        "rationale": {
+          "en": "Incorrect. Delaying help in crisis leaves the client unsupported when they are most vulnerable."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Crisis intervention is short term and focused on the present. The nurse assesses safety, addresses the immediate problem, mobilizes supports and resources, and is more directive when the person's usual coping is overwhelmed, with the goal of returning the person to at least their pre-crisis level of functioning."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/17-1-stress-and-anxiety",
+        "section": "17.1 Stress and Anxiety",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/18-3-nursing-care-and-treatment-approaches",
+        "section": "18.3: Crisis/safety plan",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: cited OpenStax sections cover coping and crisis/safety plans but not a full crisis-intervention model; verify against a crisis intervention source."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-040",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is teaching a client about coping with stress. Complete the statement."
+    },
+    "template": {
+      "en": "When the stressor cannot be changed, such as waiting for biopsy results, [[b1]] coping is most useful, for example [[b2]]. When the stressor is within the person's control, such as an overdue work project, [[b3]] coping, such as making a schedule, is most useful."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "emotion-focused"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "problem-focused"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "avoidant"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Emotion-focused coping manages emotional reactions when the stressor is beyond the person's control."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "mindfulness practice"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "calling the laboratory every hour"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "drinking alcohol to relax"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Mindfulness and meditation are emotion-focused strategies; repeated calling and alcohol use are ineffective or harmful."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "problem-focused"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "emotion-focused"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "avoidant"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Problem-focused coping, such as time management, addresses the source of stress directly when it can be controlled."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Problem-focused coping changes the stressor itself and works best when the situation is controllable. Emotion-focused coping (social support, distraction, mindfulness) manages the emotional response and works best when the stressor cannot be changed."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/17-1-stress-and-anxiety",
+        "section": "17.1 Stress and Anxiety",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-041",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is teaching progressive muscle relaxation to a client with generalized anxiety. Which instruction is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“Picture a calm, safe place and imagine the sights and sounds there.”"
+        },
+        "rationale": {
+          "en": "Incorrect. This describes guided imagery."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“Breathe in for 4 counts, hold, then breathe out slowly for 6 counts.”"
+        },
+        "rationale": {
+          "en": "Incorrect. This describes a paced breathing exercise."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“Name 5 things you can see, 4 you can touch and 3 you can hear.”"
+        },
+        "rationale": {
+          "en": "Incorrect. This is the 5-4-3-2-1 grounding technique."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“Tense each muscle group for a few seconds, then release it and notice how it feels.”"
+        },
+        "rationale": {
+          "en": "Correct. Progressive muscle relaxation alternates tensing and releasing muscle groups in sequence."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Stress-management techniques include deep breathing, progressive muscle relaxation, guided imagery, mindfulness and meditation, grounding, exercise and problem-solving. Teaching several options lets clients choose what works for them."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/17-1-stress-and-anxiety",
+        "section": "17.1 Stress and Anxiety",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-042",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is orienting a new staff member to an inpatient mental health unit. Which features of a therapeutic milieu should the RN describe? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A predictable daily routine of meals, groups and rest"
+        },
+        "rationale": {
+          "en": "Correct. Structure and routine promote predictability and trust."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Staff who apply unit rules the same way for all clients"
+        },
+        "rationale": {
+          "en": "Correct. Consistency among staff supports safety and reduces conflict."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Clients encouraged to stay in their rooms to avoid conflict with others"
+        },
+        "rationale": {
+          "en": "Incorrect. The milieu uses interaction with staff and peers to practise coping and communication."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Regular checks of the environment for items that could be used for self-harm"
+        },
+        "rationale": {
+          "en": "Correct. Physical safety is a basic requirement of the milieu."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Rules changed for individual clients without informing the team"
+        },
+        "rationale": {
+          "en": "Incorrect. Inconsistent limits undermine trust and the treatment plan."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Community meetings in which clients take part in unit decisions"
+        },
+        "rationale": {
+          "en": "Correct. Client participation fosters responsibility and social skills."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "The therapeutic milieu is a structured, safe, supportive environment in which clients learn coping and communication through daily routines and relationships with staff and peers. Consistent limits, environmental safety and client participation are key features, and care is given in the least restrictive setting possible."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/5-1-psychiatric-mental-health-treatment-settings",
+        "section": "5.1 Psychiatric-Mental Health Treatment Settings",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3: Preventing Suicide in Care Settings",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-043",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client on a mental health unit is pacing, shouting and clenching their fists after a phone call, but has not hit anyone. What should the RN do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Approach calmly with a clear exit, speak in a low voice and acknowledge the client's frustration"
+        },
+        "rationale": {
+          "en": "Correct. Early verbal de-escalation with a calm tone, nonthreatening stance and validation is the least restrictive first step."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Call security to place the client in mechanical restraints right away for everyone's safety"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraints are a last resort when less restrictive measures fail and there is immediate danger."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the PRN intramuscular medication right away without discussing it with the client"
+        },
+        "rationale": {
+          "en": "Incorrect. Medication may be offered, but forcing it before trying de-escalation is not the least restrictive approach."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell the client loudly that privileges will be removed unless the shouting stops"
+        },
+        "rationale": {
+          "en": "Incorrect. Threats and a raised voice tend to escalate agitation."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "At early signs of agitation, the nurse uses de-escalation: a calm voice, nonthreatening body language, space and a clear exit, active listening, validation of feelings, offering choices and reducing stimulation. Seclusion and restraint are used only as a last resort when there is immediate risk and less restrictive measures have failed."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/9-3-anger-abuse-and-violence",
+        "section": "9.3 Anger, Abuse, and Violence",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/18-3-nursing-care-and-treatment-approaches",
+        "section": "18.3 Nursing Care and Treatment Approaches (personality disorders)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-044",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "Read the RN's note for a client on a surgical unit. Highlight the findings that require immediate follow-up."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Client admitted 2 days ago after a fall; reports drinking 1 L of vodka daily, last drink 3 days ago. "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Heart rate 124 beats/min. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Tachycardia is a sign of autonomic hyperactivity in severe alcohol withdrawal."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "Says he sees spiders on the wall. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Visual hallucinations suggest severe withdrawal and possible delirium tremens."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Ate half of his lunch. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Reduced intake is worth noting but is not an urgent finding."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Temperature 38.4 °C and diaphoretic. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Fever and sweating are autonomic signs that, with hallucinations and confusion, suggest delirium tremens."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Asked for his reading glasses. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A request for glasses is not a sign of deterioration."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Now oriented to person only; was fully oriented this morning. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A rapid decline in orientation is a hallmark of delirium and needs urgent assessment."
+        }
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "His spouse phoned to ask about visiting hours."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Family contact is not a clinical concern."
+        }
+      }
+    ],
+    "answer": [
+      "s2",
+      "s3",
+      "s5",
+      "s7"
+    ],
+    "rationale": {
+      "en": "Delirium tremens usually begins 48 to 96 hours after the last drink and is a medical emergency. It presents with a rapid-onset, fluctuating disturbance of attention and cognition, hallucinations and autonomic hyperactivity (fever, tachycardia, hypertension, sweating). The RN notifies the prescriber, treats per protocol and keeps the client safe."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-2-alcohol-use-disorder",
+        "section": "19.2 Alcohol Use Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-045",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client is to start buprenorphine-naloxone, ordered to be given once the Clinical Opiate Withdrawal Scale (COWS) score shows at least moderate withdrawal. The client last used fentanyl 4 hours ago and has a COWS score of 4. What should the RN do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the first dose now to prevent withdrawal symptoms from developing"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving buprenorphine while opioids still occupy receptors can cause precipitated withdrawal."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hold the first dose and reassess the COWS score at the ordered interval"
+        },
+        "rationale": {
+          "en": "Correct. A score of 4 does not meet the order; waiting for moderate withdrawal reduces the risk of precipitated withdrawal."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give intranasal naloxone to speed up the withdrawal"
+        },
+        "rationale": {
+          "en": "Incorrect. Naloxone is for overdose reversal; giving it would cause abrupt, severe withdrawal."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give a double dose of buprenorphine-naloxone to make up for the delay"
+        },
+        "rationale": {
+          "en": "Incorrect. Doses follow the order and the COWS score; doubling is unsafe."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "The COWS is scored at set intervals to rate opioid withdrawal, and scores guide medication. Buprenorphine is started once the client shows adequate withdrawal, because giving it too early can trigger precipitated withdrawal. Medication for opioid use disorder works best combined with counselling and harm-reduction support."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-4-opioid-use-disorder",
+        "section": "19.4 Opioid Use Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: verify COWS threshold wording and precipitated withdrawal teaching (not detailed in the cited OpenStax section); fentanyl may need a longer wait before induction."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-046",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client who uses opioids is being discharged after treatment for an abscess and says, “I'm not ready to stop using.” Which actions by the RN reflect a harm-reduction approach? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Offer a take-home naloxone kit and teach how to use it"
+        },
+        "rationale": {
+          "en": "Correct. Naloxone kits are available without a prescription and prevent overdose deaths."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell the client that help is available only after committing to abstinence"
+        },
+        "rationale": {
+          "en": "Incorrect. Harm reduction meets people where they are and does not require abstinence."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Explain that calling 9-1-1 during an overdose is protected from simple possession charges under the Good Samaritan Drug Overdose Act"
+        },
+        "rationale": {
+          "en": "Correct. Knowing this protection encourages people to call for help."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Advise the client not to use alone and to have someone nearby who can give naloxone"
+        },
+        "rationale": {
+          "en": "Correct. Using with someone present who can respond reduces the risk of a fatal overdose."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Teach that one dose of naloxone always lasts longer than the opioid"
+        },
+        "rationale": {
+          "en": "Incorrect. Naloxone can wear off before the opioid does, so repeat doses and emergency care may be needed."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Refer the client to local harm-reduction and treatment services"
+        },
+        "rationale": {
+          "en": "Correct. Referrals keep the door open to supplies, education and treatment when the client is ready."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Harm reduction focuses on meeting clients where they are, preventing overdose, reducing disease transmission and improving overall health. Take-home naloxone, overdose response teaching, not using alone and referral to harm-reduction and treatment services all reduce risk without requiring abstinence."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-4-opioid-use-disorder",
+        "section": "19.4 Opioid Use Disorder",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Naloxone",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/opioids/naloxone.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-047",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is assessing an 81-year-old client whose daughter says she has “just been getting old.” Which findings suggest depression rather than normal aging? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "No longer interested in gardening and baking, which she used to enjoy"
+        },
+        "rationale": {
+          "en": "Correct. Loss of interest (anhedonia) may be more prominent than sadness in older adults with depression."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Occasionally misplaces her glasses but always finds them"
+        },
+        "rationale": {
+          "en": "Incorrect. Occasional misplacing of objects with intact function is common with aging."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Memory and concentration problems that began with a low mood after her sister's death"
+        },
+        "rationale": {
+          "en": "Correct. Depression can cause cognitive changes that mimic dementia (pseudodementia) and improve with treatment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Has stopped attending her weekly card group and rarely phones friends"
+        },
+        "rationale": {
+          "en": "Correct. Social withdrawal after losses is a common sign of depression in older adults."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Takes a little longer to recall names but manages her finances independently"
+        },
+        "rationale": {
+          "en": "Incorrect. Slight slowing of recall with intact daily function is consistent with normal aging."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Depression is not a normal part of aging. In older adults it may present as loss of interest, withdrawal, fatigue, sleep or appetite changes, or memory problems (pseudodementia) rather than obvious sadness. The nurse screens for depression and assesses suicide risk directly."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/24-2-depression",
+        "section": "24.2 Depression (older adults)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-048",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client admitted with severe depression and suicidal ideation started sertraline 10 days ago. Today the client is cleaning their room, has more energy and says, “I've finally decided what to do.” What is the RN's priority action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Document the improvement and suggest the team consider discharge planning"
+        },
+        "rationale": {
+          "en": "Incorrect. Sudden energy with an ambiguous statement may indicate a suicide plan, not recovery."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Encourage the client to join more unit activities to keep the momentum going"
+        },
+        "rationale": {
+          "en": "Incorrect. Activity is helpful, but the statement must first be explored for suicide risk."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask directly about suicidal thoughts and plans, and review the observation level"
+        },
+        "rationale": {
+          "en": "Correct. Early in antidepressant treatment, energy can return before mood improves, raising the risk of acting on suicidal thoughts."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Reduce the observation level because the client is clearly improving"
+        },
+        "rationale": {
+          "en": "Incorrect. Lowering observation before reassessing could leave a high-risk client unsafe."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Early in antidepressant therapy, energy and motivation may increase before suicidal thinking decreases, which can raise the risk of an attempt; antidepressants also carry a warning about suicidality in adolescents and young adults. Any sudden change in mood or energy calls for a direct reassessment of suicide risk."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3 Self-Harm and Suicide",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-049",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is assessing a client who survived a serious highway collision 3 months ago. For each finding, indicate the PTSD symptom cluster it represents."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Has nightmares about the crash several times a week"
+        },
+        "rationale": {
+          "en": "Nightmares and flashbacks are intrusion symptoms."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Takes the bus to work so she does not have to drive on the highway"
+        },
+        "rationale": {
+          "en": "Avoiding places or activities linked to the trauma is an avoidance symptom."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Says, “It was my fault, and I can't feel close to anyone anymore.”"
+        },
+        "rationale": {
+          "en": "Self-blame and detachment are negative changes in thinking and mood."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Startles at sudden noises and has trouble falling asleep"
+        },
+        "rationale": {
+          "en": "An exaggerated startle response and sleep difficulty reflect hyperarousal."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Has a flashback whenever she hears an ambulance siren"
+        },
+        "rationale": {
+          "en": "Flashbacks triggered by reminders are intrusion symptoms."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Intrusion"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Avoidance"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Negative changes in thinking or mood"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Hyperarousal or reactivity"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4",
+      "r5": "c1"
+    },
+    "rationale": {
+      "en": "PTSD follows exposure to a traumatic event and includes intrusion, avoidance, negative changes in thinking and mood, and hyperarousal, lasting more than 1 month with significant impairment. Symptoms lasting 3 days to 1 month suggest acute stress disorder. Treatments include trauma-focused CBT, EMDR and SSRIs or SNRIs."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/17-4-trauma-induced-and-stress-related-disorders",
+        "section": "17.4 Trauma-Induced and Stress-Related Disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-050",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "On the second night after hip surgery, an 84-year-old client who was oriented on admission is suddenly confused, picking at the IV line and calling out for a family member. The client's glasses and hearing aids are in the bedside drawer. What should the RN do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Apply soft wrist restraints so that the client cannot pull out the IV line"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraints increase agitation and the risk of injury and worsen delirium; they are a last resort."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Turn off all the lights and close the door to help the client go back to sleep"
+        },
+        "rationale": {
+          "en": "Incorrect. A completely dark room increases misperception; a quiet, appropriately lit room is better."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the family to stop visiting at night so the client can get more rest"
+        },
+        "rationale": {
+          "en": "Incorrect. Family presence helps reorient and calm a client with delirium."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Put on the glasses and hearing aids, reorient calmly and report the change"
+        },
+        "rationale": {
+          "en": "Correct. Correcting sensory deficits and reorienting reduce misperception, and an acute change in cognition needs prompt evaluation for an underlying cause."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Delirium has a sudden onset and fluctuating course and signals an underlying medical problem (for example infection, medications, pain, dehydration or withdrawal). The nurse reports the change, makes sure glasses and hearing aids are in use, reorients with clocks and calendars, keeps the room quiet and well lit, involves family and avoids restraints."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/14-2-delirium",
+        "section": "14.2 Delirium",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

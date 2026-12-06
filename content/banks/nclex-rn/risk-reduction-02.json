@@ -1,0 +1,2482 @@
+[
+  {
+    "id": "nclex-rn-risk-reduction-026",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client taking warfarin for atrial fibrillation has an INR of 4.8 and reports bleeding gums when brushing. Which action should the nurse take?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Hold the warfarin dose and notify the prescriber"
+        },
+        "rationale": {
+          "en": "Correct. The INR is well above the usual therapeutic range and the client is bleeding, so the dose is held and the prescriber is notified for direction, which may include vitamin K."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the usual dose and recheck the INR in one week"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving warfarin with a supratherapeutic INR and active bleeding increases the risk of serious hemorrhage."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Prepare to give protamine sulfate as the antidote"
+        },
+        "rationale": {
+          "en": "Incorrect. Protamine reverses heparin; vitamin K is the reversal agent for warfarin."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage extra leafy green vegetables and give the dose"
+        },
+        "rationale": {
+          "en": "Incorrect. Abrupt diet changes make INR control unpredictable, and the dose should not be given with bleeding."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "A normal INR is about 0.8–1.2; for most warfarin indications the target is about 2.0–3.0 (higher for some, such as mechanical valves). Check the INR before giving warfarin, hold the dose and report a high INR or bleeding, and know that vitamin K reverses warfarin. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Nursing Pharmacology",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Pharmacology_(OpenRN)/06%3A_Cardiovascular_and_Renal_System/6.12%3A_Blood_Coagulation_Modifiers",
+        "section": "6.12 Blood Coagulation Modifiers",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax, Rice University, LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Clinical_Nursing_Skills_(OpenStax)/29%3A_Appendix_A-_Adult_Lab_Values",
+        "section": "Appendix A: Adult Lab Values",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-027",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client is receiving a continuous IV heparin infusion for a pulmonary embolism. The latest results are shown, and the client now has pink-tinged urine. Which action should the nurse take?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "Coagulation results"
+      },
+      "table": [
+        [
+          {
+            "en": "Test"
+          },
+          {
+            "en": "Result"
+          }
+        ],
+        [
+          {
+            "en": "aPTT"
+          },
+          {
+            "en": "98 seconds"
+          }
+        ],
+        [
+          {
+            "en": "Control aPTT"
+          },
+          {
+            "en": "30 seconds"
+          }
+        ],
+        [
+          {
+            "en": "Platelets"
+          },
+          {
+            "en": "210 × 10⁹/L"
+          }
+        ],
+        [
+          {
+            "en": "Hemoglobin"
+          },
+          {
+            "en": "124 g/L"
+          }
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Increase the infusion rate according to the weight-based protocol"
+        },
+        "rationale": {
+          "en": "Incorrect. The aPTT is already far above the target range; increasing the dose would raise bleeding risk."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Continue the infusion because the aPTT is in the therapeutic range"
+        },
+        "rationale": {
+          "en": "Incorrect. The usual target is about 1.5–2 times the control; 98 seconds against a 30-second control exceeds it."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Stop or reduce the infusion per protocol and notify the prescriber"
+        },
+        "rationale": {
+          "en": "Correct. The aPTT is more than three times the control value and the client shows bleeding, so the infusion is adjusted per protocol and the prescriber is notified."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give vitamin K IV to reverse the heparin effect"
+        },
+        "rationale": {
+          "en": "Incorrect. Vitamin K reverses warfarin; protamine sulfate is the antidote for heparin."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "IV heparin is titrated to the aPTT (usually about 1.5–2 times control) or to anti-Xa levels, depending on the agency protocol. A result above target, or any sign of bleeding, calls for protocol adjustment and prompt notification; protamine reverses heparin. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Nursing Pharmacology",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Pharmacology_(OpenRN)/06%3A_Cardiovascular_and_Renal_System/6.12%3A_Blood_Coagulation_Modifiers",
+        "section": "6.12 Blood Coagulation Modifiers",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax, Rice University, LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Clinical_Nursing_Skills_(OpenStax)/29%3A_Appendix_A-_Adult_Lab_Values",
+        "section": "Appendix A: Adult Lab Values",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Many Canadian hospitals titrate heparin by anti-Xa rather than aPTT; confirm the wording suits current practice."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-028",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client receiving subcutaneous heparin after a hip fracture repair has the platelet trend shown and a new swollen, painful left calf. Which actions should the nurse anticipate? Select all that apply."
+    },
+    "exhibit": {
+      "title": {
+        "en": "Platelet count trend"
+      },
+      "table": [
+        [
+          {
+            "en": "Day of heparin therapy"
+          },
+          {
+            "en": "Platelets"
+          }
+        ],
+        [
+          {
+            "en": "Day 0"
+          },
+          {
+            "en": "240 × 10⁹/L"
+          }
+        ],
+        [
+          {
+            "en": "Day 3"
+          },
+          {
+            "en": "225 × 10⁹/L"
+          }
+        ],
+        [
+          {
+            "en": "Day 6"
+          },
+          {
+            "en": "95 × 10⁹/L"
+          }
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Switch the client to subcutaneous enoxaparin instead"
+        },
+        "rationale": {
+          "en": "Incorrect. Low-molecular-weight heparin can cross-react with HIT antibodies; a non-heparin anticoagulant is used."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Notify the prescriber of the platelet trend and calf findings"
+        },
+        "rationale": {
+          "en": "Correct. Suspected HIT with possible thrombosis requires prompt medical evaluation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Begin warfarin today to prevent further clotting"
+        },
+        "rationale": {
+          "en": "Incorrect. Warfarin is avoided in the acute phase of HIT because of the risk of skin necrosis and limb gangrene."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Stop all heparin, including heparin flushes"
+        },
+        "rationale": {
+          "en": "Correct. The platelet fall during heparin therapy suggests heparin-induced thrombocytopenia (HIT); every heparin source must be stopped."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Assess for other signs of new clots, such as chest pain or dyspnea"
+        },
+        "rationale": {
+          "en": "Correct. The main danger in HIT is thrombosis (DVT, pulmonary embolism, stroke, MI), not bleeding."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "HIT is an immune reaction that typically appears 5–14 days after heparin exposure, with a marked platelet fall (about 30% or more from baseline) and a high risk of thrombosis. Stop all heparin, report promptly, assess for clots and expect a non-heparin anticoagulant (for example argatroban or fondaparinux). Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-4-thrombocytopenia",
+        "section": "16.4 Thrombocytopenia",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Pharmacology",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Pharmacology_(OpenRN)/06%3A_Cardiovascular_and_Renal_System/6.12%3A_Blood_Coagulation_Modifiers",
+        "section": "6.12 Blood Coagulation Modifiers",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Verify the statement that enoxaparin is contraindicated in suspected HIT and the onset window (5–14 days) against the reviewer's preferred source."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-029",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client is scheduled for an elective total knee arthroplasty tomorrow morning. For each preoperative result, indicate whether it is within the expected range or should be reported before surgery."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "INR 1.0"
+        },
+        "rationale": {
+          "en": "Within the typical range of about 0.8–1.2 for a client not on warfarin."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Potassium 3.0 mmol/L"
+        },
+        "rationale": {
+          "en": "Below the typical range of about 3.5–5.0 mmol/L; hypokalemia increases the risk of dysrhythmias under anaesthesia."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Hemoglobin 132 g/L"
+        },
+        "rationale": {
+          "en": "Within typical adult ranges (about 120–160 g/L in females; slightly higher in males)."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Platelets 62 × 10⁹/L"
+        },
+        "rationale": {
+          "en": "Well below the typical 150–400 × 10⁹/L; thrombocytopenia increases surgical bleeding risk."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Creatinine 76 µmol/L"
+        },
+        "rationale": {
+          "en": "Within a typical adult range; kidney function appears adequate."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Fasting glucose 5.3 mmol/L"
+        },
+        "rationale": {
+          "en": "Within the normal fasting range (below 6.1 mmol/L)."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Within expected range"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Report before surgery"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c1",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "Preoperative review includes coagulation (PT/INR, PTT), CBC, electrolytes, glucose, kidney function and liver tests. Abnormal values are reported to the surgeon or anaesthesia provider before surgery so they can be investigated or corrected. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/25-2-preoperative-nursing-priorities",
+        "section": "25.2 Preoperative Nursing Priorities",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax, Rice University, LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Clinical_Nursing_Skills_(OpenStax)/29%3A_Appendix_A-_Adult_Lab_Values",
+        "section": "Appendix A: Adult Lab Values",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-030",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "Two days after a bowel resection, a 70 kg client has the results shown. The client is receiving IV fluids and has an indwelling urinary catheter. Which action is the nurse's priority?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "Kidney function and output"
+      },
+      "table": [
+        [
+          {
+            "en": "Time"
+          },
+          {
+            "en": "Creatinine"
+          },
+          {
+            "en": "Urine output"
+          }
+        ],
+        [
+          {
+            "en": "Day 0 (preop)"
+          },
+          {
+            "en": "84 µmol/L"
+          },
+          {
+            "en": "—"
+          }
+        ],
+        [
+          {
+            "en": "Day 1"
+          },
+          {
+            "en": "121 µmol/L"
+          },
+          {
+            "en": "—"
+          }
+        ],
+        [
+          {
+            "en": "Day 2"
+          },
+          {
+            "en": "178 µmol/L"
+          },
+          {
+            "en": "20, 15 and 18 mL/h over the last 3 hours"
+          }
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage oral fluids and reassess at the end of the shift"
+        },
+        "rationale": {
+          "en": "Incorrect. Delaying escalation of a possible acute kidney injury risks fluid overload, hyperkalemia and further kidney damage."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Report the low urine output and rising creatinine to the prescriber now"
+        },
+        "rationale": {
+          "en": "Correct. Creatinine has more than doubled in 48 hours and urine output has stayed below 30 mL/h; this pattern suggests acute kidney injury and needs prompt medical review."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Document the findings as expected after bowel surgery"
+        },
+        "rationale": {
+          "en": "Incorrect. Falling urine output with a rapidly rising creatinine is not an expected postoperative finding."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give the scheduled oral ibuprofen for incisional pain"
+        },
+        "rationale": {
+          "en": "Incorrect. NSAIDs reduce renal blood flow and can worsen kidney injury; the dose should be questioned."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Decreasing urine output (oliguria, under about 30 mL/h in an adult) is often the earliest sign of kidney dysfunction, and a rising creatinine confirms reduced filtration. Track intake and output closely, avoid nephrotoxic drugs and report trends promptly. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/20-7-renal-function-and-chronic-kidney-disease",
+        "section": "20.7 Renal Function and Chronic Kidney Disease",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-3-hospitalized-postoperative-patient",
+        "section": "27.3 Hospitalized Postoperative Patient",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-031",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with type 2 diabetes who takes metformin is scheduled for a CT scan with IV iodinated contrast. Complete the statements."
+    },
+    "template": {
+      "en": "Before the scan, the nurse checks the client's most recent [[b1]]. Metformin is withheld if the eGFR is below [[b2]] mL/min/1.73 m² or if the client has acute kidney injury. When IV prophylaxis is ordered for a high-risk client, the preferred fluid is [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "hemoglobin A1C"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "estimated glomerular filtration rate (eGFR)"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "liver enzyme results"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Kidney function (eGFR from serum creatinine) is reviewed because severe kidney impairment increases the risk of contrast-associated kidney injury."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "30"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "60"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "90"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Metformin is withheld for an eGFR below 30 mL/min/1.73 m² or acute kidney injury because of the risk of lactic acidosis if kidney function worsens."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "5% dextrose in water"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "hypotonic 0.45% sodium chloride"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "isotonic 0.9% sodium chloride"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Isotonic saline is the preferred prophylactic fluid when hydration is indicated for a high-risk client."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Contrast-associated kidney injury risk rises as eGFR falls. Prophylaxis is generally indicated for an eGFR below 30 mL/min/1.73 m² (not on dialysis) or acute kidney injury, isotonic saline is preferred, and metformin is held at that eGFR level or with acute kidney injury."
+    },
+    "references": [
+      {
+        "title": "Use of Intravenous Iodinated Contrast Media in Patients With Kidney Disease: Consensus Statements from the American College of Radiology and the National Kidney Foundation",
+        "publisher": "Kidney Medicine (2020), via PubMed Central",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7525144",
+        "section": "Consensus statements: prophylaxis, eGFR thresholds and metformin",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Source is the ACR/NKF consensus; confirm alignment with the Canadian Association of Radiologists 2022 guidance on contrast-associated AKI (including the 48-hour metformin restart)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-032",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client is scheduled for a CT scan with IV iodinated contrast. Which actions should the nurse include in pre-procedure screening and teaching? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ask whether the client takes metformin"
+        },
+        "rationale": {
+          "en": "Correct. Metformin may need to be withheld if kidney function is severely reduced."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Advise the client to limit fluids for the rest of the day"
+        },
+        "rationale": {
+          "en": "Incorrect. Increased fluid intake is generally recommended after contrast unless restricted for another reason."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell the client that a cold, numb arm is the expected sensation"
+        },
+        "rationale": {
+          "en": "Incorrect. Iodinated contrast typically causes a brief warm, flushed feeling and a metallic taste."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask about allergies to foods, drugs and dyes"
+        },
+        "rationale": {
+          "en": "Correct. A history of other allergies is among the risk factors reported to the imaging team."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Review the client's recent kidney function results"
+        },
+        "rationale": {
+          "en": "Correct. Impaired kidney function needs special consideration before IV or intra-arterial iodinated contrast."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Ask about any previous reaction to contrast media"
+        },
+        "rationale": {
+          "en": "Correct. A prior contrast reaction is a key risk factor that the imaging team must know about."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "d",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Before iodinated contrast, screen for prior contrast reactions, other allergies, kidney disease, diabetes, heart and thyroid disease, and medications such as metformin. Teach the client to expect brief warmth and a metallic taste, and to report itching, hives or breathing difficulty."
+    },
+    "references": [
+      {
+        "title": "Contrast Materials",
+        "publisher": "RadiologyInfo.org (Radiological Society of North America and American College of Radiology)",
+        "url": "https://www.radiologyinfo.org/en/info/safety-contrast",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Use of Intravenous Iodinated Contrast Media in Patients With Kidney Disease: Consensus Statements from the American College of Radiology and the National Kidney Foundation",
+        "publisher": "Kidney Medicine (2020), via PubMed Central",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7525144",
+        "section": "Consensus statements: prophylaxis, eGFR thresholds and metformin",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-033",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "During a CT scan with IV iodinated contrast, a client says, \"I suddenly feel warm all over and have a metal taste in my mouth.\" Breathing is unlaboured and there is no rash. What is the nurse's best response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stop the scan and give intramuscular epinephrine immediately"
+        },
+        "rationale": {
+          "en": "Incorrect. There are no signs of anaphylaxis such as wheezing, throat swelling, hives or hypotension."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell the client this means the contrast has leaked into the tissue"
+        },
+        "rationale": {
+          "en": "Incorrect. Extravasation causes local swelling and pain at the IV site, not generalized warmth and taste changes."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Explain that the contrast must be flushed out with a diuretic"
+        },
+        "rationale": {
+          "en": "Incorrect. Diuretics are not given for these expected sensations; oral fluids afterward are usually encouraged."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Explain that brief warmth and a metallic taste are common and will pass"
+        },
+        "rationale": {
+          "en": "Correct. A warm, flushed feeling and a metallic taste lasting a few minutes are common, expected sensations with iodinated contrast."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Expected effects of iodinated contrast include brief warmth and a metallic taste. Allergic-type reactions range from hives and itching to wheezing, throat swelling and profound hypotension; monitor for these and respond according to the reaction protocol."
+    },
+    "references": [
+      {
+        "title": "Contrast Materials",
+        "publisher": "RadiologyInfo.org (Radiological Society of North America and American College of Radiology)",
+        "url": "https://www.radiologyinfo.org/en/info/safety-contrast",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-034",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is completing a safety screen for a client scheduled for an MRI. Which client statement requires the nurse to notify the MRI team before the client goes to the scanner?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"I had a total hip replacement five years ago.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Most orthopaedic implants pose no risk in MRI, although all implants are still recorded on the screening form."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"I had a brain aneurysm clipped about 20 years ago.\""
+        },
+        "rationale": {
+          "en": "Correct. Some older aneurysm clips are ferromagnetic and can move in the magnetic field, causing serious harm. The team must identify the exact device before scanning."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"I take metoprolol every morning for my blood pressure.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Routine oral medications do not create an MRI safety hazard and are usually continued."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"I am allergic to penicillin.\""
+        },
+        "rationale": {
+          "en": "Incorrect. A penicillin allergy does not affect MRI safety; contrast allergies are the relevant ones."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "MRI screening identifies ferromagnetic or electronic devices such as aneurysm clips, pacemakers and ICDs, cochlear implants, neurostimulators, medication pumps and metal fragments. Report them, with the device name and manufacturer, so the MRI team can decide whether scanning is safe."
+    },
+    "references": [
+      {
+        "title": "MRI Safety",
+        "publisher": "RadiologyInfo.org (Radiological Society of North America and American College of Radiology)",
+        "url": "https://www.radiologyinfo.org/en/info/safety-mr",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Magnetic Resonance Imaging (MRI) of the Body",
+        "publisher": "RadiologyInfo.org (Radiological Society of North America and American College of Radiology)",
+        "url": "https://www.radiologyinfo.org/en/info/bodymr",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-035",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse completes an MRI safety screen for a client scheduled for a brain MRI without contrast. Click to highlight the findings the nurse must report to the MRI team before the scan."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Screening notes: "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Uses an insulin pump. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Implanted or external medication pumps can malfunction or be damaged in the magnetic field; the team must know the device details."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "Had a total knee replacement in 2019. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Most orthopaedic implants pose no risk in MRI; it is recorded but is not a barrier to scanning."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Worked as a metal grinder and once had a metal sliver removed from an eye. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Metal fragments in or near the eye can move in the magnetic field and injure the eye; screening (such as an X-ray) may be needed."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Takes acetaminophen as needed for headaches. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Oral medications do not create an MRI hazard."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Has a cochlear implant on the left side. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Cochlear implants contain magnetic and electronic parts; only some models are acceptable for MRI under special procedures."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Allergic to penicillin."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A penicillin allergy is not relevant to a non-contrast MRI."
+        }
+      }
+    ],
+    "answer": [
+      "s2",
+      "s4",
+      "s6"
+    ],
+    "rationale": {
+      "en": "The MRI magnet attracts ferromagnetic metal with great force and can damage electronic devices. Screen for pumps, cochlear implants, pacemakers and ICDs, aneurysm clips, neurostimulators and metal fragments, and give the MRI team the device name and manufacturer."
+    },
+    "references": [
+      {
+        "title": "MRI Safety",
+        "publisher": "RadiologyInfo.org (Radiological Society of North America and American College of Radiology)",
+        "url": "https://www.radiologyinfo.org/en/info/safety-mr",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-036",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is preparing a client for a bedside thoracentesis. Unless contraindicated, how should the nurse position the client?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Sitting on the edge of the bed, leaning forward over an over-bed table"
+        },
+        "rationale": {
+          "en": "Correct. Sitting upright and leaning forward spreads the ribs on the back and lets fluid collect at the base of the pleural space, where the needle is inserted."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Supine with the head of the bed completely flat"
+        },
+        "rationale": {
+          "en": "Incorrect. Lying flat makes it harder to reach dependent pleural fluid and can worsen dyspnea."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Prone with a pillow under the abdomen"
+        },
+        "rationale": {
+          "en": "Incorrect. The prone position is not used for thoracentesis and limits breathing and access."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Side-lying with the knees drawn up to the chest"
+        },
+        "rationale": {
+          "en": "Incorrect. This curled position is used for a lumbar puncture, not a thoracentesis."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "For thoracentesis, the client usually sits on the edge of the bed or a chair, leaning forward with arms resting on a table. The client stays still and avoids coughing or deep breathing during needle insertion to prevent lung injury."
+    },
+    "references": [
+      {
+        "title": "Thoracentesis",
+        "publisher": "RadiologyInfo.org (Radiological Society of North America and American College of Radiology)",
+        "url": "https://www.radiologyinfo.org/en/info/thoracentesis",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-037",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client has just had a thoracentesis that removed 900 mL of pleural fluid. Which actions should the nurse include in post-procedure care? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ensure the ordered post-procedure chest X-ray is done"
+        },
+        "rationale": {
+          "en": "Correct. A chest X-ray may be ordered to check for pneumothorax and other complications."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Report it if the client feels faint"
+        },
+        "rationale": {
+          "en": "Correct. Faintness can indicate a vasovagal reaction or hypotension and should be reported."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep the client flat and supine for 6 hours"
+        },
+        "rationale": {
+          "en": "Incorrect. Prolonged flat positioning is not required after thoracentesis and may worsen breathing."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Assess for new shortness of breath or chest pain"
+        },
+        "rationale": {
+          "en": "Correct. These may indicate pneumothorax or re-expansion pulmonary edema."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Check the puncture-site dressing for bleeding"
+        },
+        "rationale": {
+          "en": "Correct. Bleeding is a recognized complication of the procedure."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Encourage vigorous coughing while the needle is still in place"
+        },
+        "rationale": {
+          "en": "Incorrect. Coughing or deep breathing during needle insertion can cause lung injury; the client should stay still."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Complications of thoracentesis include pneumothorax, bleeding, infection and pulmonary edema if fluid is removed too quickly. Monitor respiratory status, vital signs and the site, and report dyspnea, chest pain or faintness."
+    },
+    "references": [
+      {
+        "title": "Thoracentesis",
+        "publisher": "RadiologyInfo.org (Radiological Society of North America and American College of Radiology)",
+        "url": "https://www.radiologyinfo.org/en/info/thoracentesis",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-038",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client has returned from a cardiac catheterization performed through the right femoral artery. For each nursing action, indicate whether it is indicated or contraindicated in the first hours after the procedure."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Keep the client flat with the right leg straight for 4–6 hours"
+        },
+        "rationale": {
+          "en": "Indicated. Keeping the client flat with the leg straight reduces bleeding from the femoral puncture."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Compare right pedal pulses and capillary refill with the pre-procedure baseline"
+        },
+        "rationale": {
+          "en": "Indicated. Distal circulation checks detect arterial occlusion or a developing hematoma."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Inspect the puncture site for bleeding or swelling"
+        },
+        "rationale": {
+          "en": "Indicated. Bleeding and hematoma are the most common early complications."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Monitor urine output and kidney function after contrast"
+        },
+        "rationale": {
+          "en": "Indicated. Iodinated contrast can affect kidney function, especially in clients with pre-existing impairment."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Raise the head of the bed to 90 degrees for meals"
+        },
+        "rationale": {
+          "en": "Contraindicated. Sitting fully upright flexes the hip and increases pressure on the femoral puncture site."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Help the client walk to the bathroom 1 hour after return"
+        },
+        "rationale": {
+          "en": "Contraindicated. Early ambulation increases the risk of bleeding from the femoral artery."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Indicated"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Contraindicated"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "After femoral catheterization, keep the client flat with the leg straight for the ordered period (often 4–6 hours), check the site and distal pulses, colour and capillary refill against baseline, and monitor kidney function after contrast."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-5-myocardial-infarction",
+        "section": "12.5 Myocardial Infarction",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Contrast Materials",
+        "publisher": "RadiologyInfo.org (Radiological Society of North America and American College of Radiology)",
+        "url": "https://www.radiologyinfo.org/en/info/safety-contrast",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-039",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "Two hours after a femoral cardiac catheterization, a client says, \"My groin feels warm and wet.\" The nurse sees blood soaking through the dressing. What should the nurse do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Call the cardiologist and wait at the desk for instructions"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving active arterial bleeding uncontrolled while waiting for a call back risks rapid blood loss."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Raise the head of the bed so the site is easier to see"
+        },
+        "rationale": {
+          "en": "Incorrect. Sitting up flexes the hip and can increase bleeding from the femoral site."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Remove the dressing and apply a new pressure dressing"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the dressing delays control of bleeding; manual pressure comes first."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Apply firm, direct manual pressure over the arterial puncture site"
+        },
+        "rationale": {
+          "en": "Correct. Direct pressure controls arterial bleeding immediately; the nurse then calls for help and notifies the cardiologist while staying with the client."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "For postoperative or post-procedure hemorrhage, apply pressure to the site, call for help, notify the provider, stay with the client and monitor vital signs and distal circulation. Prepare for fluids or blood products as ordered."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-3-hospitalized-postoperative-patient",
+        "section": "27.3 Hospitalized Postoperative Patient",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-5-myocardial-infarction",
+        "section": "12.5 Myocardial Infarction",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Confirm agency teaching on exact pressure location (directly over versus just proximal to the arterial puncture)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-040",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse counts 8 QRS complexes on a 6-second rhythm strip. The rhythm is regular. What is the client's heart rate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "48/min"
+        },
+        "rationale": {
+          "en": "Incorrect. This multiplies by 6 rather than 10; a 6-second strip is one-tenth of a minute."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "60/min"
+        },
+        "rationale": {
+          "en": "Incorrect. This figure does not follow from the count; the correct multiplier is 10."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "80/min"
+        },
+        "rationale": {
+          "en": "Correct. Multiply the number of QRS complexes in a 6-second strip by 10: 8 × 10 = 80/min."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "100/min"
+        },
+        "rationale": {
+          "en": "Incorrect. That would require 10 QRS complexes in 6 seconds."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "The 6-second method estimates rate by counting R waves (or P waves for the atrial rate) in a 6-second strip (30 large boxes) and multiplying by 10. It works for both regular and irregular rhythms."
+    },
+    "references": [
+      {
+        "title": "Nursing Advanced Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Advanced_Skills_(OpenRN)/07%3A_Interpret_Basic_ECG/7.03%3A_A_Systematic_Approach_to_Interpreting_an_ECG",
+        "section": "7.3 A Systematic Approach to Interpreting an ECG",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-041",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "For each rhythm description, select the rhythm it describes."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Irregularly irregular rhythm with a wavy baseline and no identifiable P waves"
+        },
+        "rationale": {
+          "en": "Atrial fibrillation. Chaotic atrial activity produces no distinct P waves and an irregularly irregular ventricular response."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Sawtooth atrial waves at about 300/min"
+        },
+        "rationale": {
+          "en": "Atrial flutter. Flutter waves form a sawtooth pattern at an atrial rate of about 250–300/min."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Sinus rhythm with a constant PR interval of 0.26 seconds"
+        },
+        "rationale": {
+          "en": "First-degree AV block. Every P wave is conducted, but the PR interval is longer than 0.20 seconds and constant."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Regular wide-QRS rhythm at 170/min with no visible P waves"
+        },
+        "rationale": {
+          "en": "Ventricular tachycardia. A wide-complex rhythm faster than about 120/min without P waves originates in the ventricles."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Regular rhythm at 48/min with a normal P wave before every QRS"
+        },
+        "rationale": {
+          "en": "Sinus bradycardia. All components are normal but the rate is below 60/min."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Atrial fibrillation"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Atrial flutter"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "First-degree AV block"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Ventricular tachycardia"
+        }
+      },
+      {
+        "id": "c5",
+        "text": {
+          "en": "Sinus bradycardia"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4",
+      "r5": "c5"
+    },
+    "rationale": {
+      "en": "A systematic ECG approach (rate, regularity, P waves, PR interval, QRS width) distinguishes common rhythms. Always assess the client for signs of decreased cardiac output, since the same rhythm can be stable in one client and unstable in another."
+    },
+    "references": [
+      {
+        "title": "Nursing Advanced Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Advanced_Skills_(OpenRN)/07%3A_Interpret_Basic_ECG/7.04%3A_ECG_Patterns_and_Dysrhythmias",
+        "section": "7.4 ECG Patterns and Dysrhythmias",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Advanced Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Advanced_Skills_(OpenRN)/07%3A_Interpret_Basic_ECG/7.03%3A_A_Systematic_Approach_to_Interpreting_an_ECG",
+        "section": "7.3 A Systematic Approach to Interpreting an ECG",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-042",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "The telemetry monitor shows a regular wide-complex tachycardia at 180/min. The nurse finds the client unresponsive with no carotid pulse. Which action should the nurse take first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Prepare the client for synchronized cardioversion"
+        },
+        "rationale": {
+          "en": "Incorrect. Synchronized cardioversion is for ventricular tachycardia with a pulse; pulseless VT requires defibrillation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Obtain a 12-lead ECG to confirm the rhythm"
+        },
+        "rationale": {
+          "en": "Incorrect. A 12-lead ECG delays life-saving treatment in a pulseless client."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Check the electrode leads for artifact before acting"
+        },
+        "rationale": {
+          "en": "Incorrect. The client has been confirmed pulseless and unresponsive, so treatment must not be delayed."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Call for help and start CPR, defibrillating as soon as a defibrillator is available"
+        },
+        "rationale": {
+          "en": "Correct. Pulseless ventricular tachycardia is cardiac arrest; immediate CPR and early defibrillation give the best chance of survival."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Treat the client, not the monitor: confirm responsiveness and pulse. Ventricular tachycardia with a pulse may be treated with synchronized cardioversion or antidysrhythmics, but pulseless VT and ventricular fibrillation require CPR and defibrillation per resuscitation guidelines."
+    },
+    "references": [
+      {
+        "title": "Nursing Advanced Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Advanced_Skills_(OpenRN)/07%3A_Interpret_Basic_ECG/7.04%3A_ECG_Patterns_and_Dysrhythmias",
+        "section": "7.4 ECG Patterns and Dysrhythmias",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-043",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is measuring intervals on a client's rhythm strip. Complete the statement with normal adult values."
+    },
+    "template": {
+      "en": "On a normal ECG, the PR interval measures [[b1]], the QRS duration measures [[b2]], and the QT interval is generally [[b3]], which is why the rate-corrected QTc is monitored."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "0.12–0.20 seconds"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "0.04–0.10 seconds"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0.24–0.32 seconds"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "A normal PR interval is 0.12–0.20 seconds (3–5 small boxes); longer than 0.20 seconds suggests an AV block."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "0.20–0.28 seconds"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "0.04–0.12 seconds"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0.40–0.48 seconds"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "The QRS normally lasts 0.04–0.12 seconds (1–3 small boxes); a wider QRS suggests a ventricular origin or a bundle branch block."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "less than 0.12 seconds"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "more than 0.50 seconds"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "less than about 0.40–0.44 seconds"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "The QT interval is generally under about 0.40–0.44 seconds; heart rate and sex affect it, so the QTc is tracked."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Knowing normal intervals lets the nurse detect conduction problems: a long PR (AV block), a wide QRS (ventricular conduction delay) and a prolonged QTc (risk of dangerous ventricular dysrhythmias, for example from medications or electrolyte imbalance)."
+    },
+    "references": [
+      {
+        "title": "Nursing Advanced Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Advanced_Skills_(OpenRN)/07%3A_Interpret_Basic_ECG/7.03%3A_A_Systematic_Approach_to_Interpreting_an_ECG",
+        "section": "7.3 A Systematic Approach to Interpreting an ECG",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-044",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client on telemetry develops a new irregularly irregular rhythm with no visible P waves at 138/min. Click to highlight the assessment findings that suggest decreased cardiac output."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Assessment at 02:15: "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "BP 84/52 mmHg (baseline 126/78). "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Hypotension shows the rapid rhythm is reducing cardiac output."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "Reports feeling light-headed when sitting up. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Light-headedness reflects reduced cerebral perfusion."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Skin is cool and clammy. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Cool, clammy skin reflects peripheral vasoconstriction in response to low output."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Temperature 36.8 °C. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A normal temperature does not reflect cardiac output."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Oriented to person, place and time. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Normal orientation is reassuring and does not indicate decreased output."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Urine output 15 mL in the last hour."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Urine output below about 30 mL/h suggests reduced kidney perfusion from low cardiac output."
+        }
+      }
+    ],
+    "answer": [
+      "s2",
+      "s3",
+      "s4",
+      "s7"
+    ],
+    "rationale": {
+      "en": "New atrial fibrillation with a rapid ventricular rate can reduce cardiac output and increases stroke risk. Assess blood pressure, mental status, skin perfusion and urine output, and report the new rhythm and any signs of instability immediately. Automatic BP readings may be inaccurate in atrial fibrillation."
+    },
+    "references": [
+      {
+        "title": "Nursing Advanced Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Advanced_Skills_(OpenRN)/07%3A_Interpret_Basic_ECG/7.04%3A_ECG_Patterns_and_Dysrhythmias",
+        "section": "7.4 ECG Patterns and Dysrhythmias",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/03%3A_Blood_Pressure/3.02%3A_Blood_Pressure_Basics",
+        "section": "3.2 Blood Pressure Basics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-045",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 58-year-old client arrives at the emergency department with chest discomfort. Click to highlight the findings that require immediate escalation for a possible myocardial infarction."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Triage findings: "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Crushing chest pain that began 40 minutes ago and radiates to the jaw. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Ongoing ischemic-type pain needs immediate escalation; faster time to reperfusion improves outcomes."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "12-lead ECG shows ST-segment elevation in leads II, III and aVF. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "ST elevation indicates a STEMI, which requires prompt angiography and reperfusion."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "First troponin result is within the reference range. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A normal early troponin does not rule out MI because troponin may not rise for several hours; serial testing is needed."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Client is pale and diaphoretic. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Pallor and diaphoresis reflect sympathetic activation and possible reduced cardiac output with MI."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "SpO2 96% on room air. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Oxygen saturation above 92% is acceptable and is not itself a reason for escalation."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Has seasonal allergies."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Seasonal allergies are not relevant to the cardiac emergency."
+        }
+      }
+    ],
+    "answer": [
+      "s2",
+      "s3",
+      "s5"
+    ],
+    "rationale": {
+      "en": "ST-segment elevation with ongoing ischemic symptoms indicates a STEMI and is a time-critical emergency. Troponin is released when cardiac muscle is damaged but may be normal early, so a single normal value never rules out MI."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-5-myocardial-infarction",
+        "section": "12.5 Myocardial Infarction",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-046",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is caring for a client with suspected sepsis. Which elements of the first-hour sepsis bundle should the nurse anticipate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give broad-spectrum antibiotics"
+        },
+        "rationale": {
+          "en": "Correct. Early antibiotics reduce mortality; each hour of delay increases risk of death."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Draw blood cultures before giving antibiotics"
+        },
+        "rationale": {
+          "en": "Correct. Cultures obtained first give the best chance of identifying the organism."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Start vasopressors if MAP stays below 65 mmHg despite fluids"
+        },
+        "rationale": {
+          "en": "Correct. Norepinephrine is the usual first vasopressor, targeting a MAP of at least 65 mmHg."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wait for culture results before starting antibiotics"
+        },
+        "rationale": {
+          "en": "Incorrect. Cultures take days; antibiotics are started within the first hour."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Measure a serum lactate level"
+        },
+        "rationale": {
+          "en": "Correct. Lactate reflects tissue hypoperfusion and guides resuscitation."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Hold IV fluids until the lactate result is available"
+        },
+        "rationale": {
+          "en": "Incorrect. Volume resuscitation for hypotension or high lactate should not be delayed."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "The first-hour sepsis bundle includes measuring lactate, drawing blood cultures before antibiotics, giving broad-spectrum antibiotics, starting fluid resuscitation and adding vasopressors to keep the MAP at 65 mmHg or higher. Mortality rises with every hour of delay."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-3-septic-shock",
+        "section": "23.3 Septic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-047",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with pneumonia has the results shown. Which interpretation of the lactate result is accurate?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "Vital signs and laboratory results"
+      },
+      "table": [
+        [
+          {
+            "en": "Item"
+          },
+          {
+            "en": "Result"
+          }
+        ],
+        [
+          {
+            "en": "BP"
+          },
+          {
+            "en": "86/48 mmHg (MAP 61 mmHg)"
+          }
+        ],
+        [
+          {
+            "en": "Heart rate"
+          },
+          {
+            "en": "118/min"
+          }
+        ],
+        [
+          {
+            "en": "Temperature"
+          },
+          {
+            "en": "38.9 °C"
+          }
+        ],
+        [
+          {
+            "en": "Lactate"
+          },
+          {
+            "en": "4.6 mmol/L"
+          }
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "It is within the expected range during a respiratory infection"
+        },
+        "rationale": {
+          "en": "Incorrect. A typical lactate is below 2 mmol/L; 4.6 mmol/L is markedly elevated."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "It indicates the client has developed diabetic ketoacidosis"
+        },
+        "rationale": {
+          "en": "Incorrect. Lactate rises with tissue hypoxia; DKA is diagnosed by glucose, ketones and acid-base results."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "It reflects tissue hypoperfusion and calls for urgent fluid resuscitation"
+        },
+        "rationale": {
+          "en": "Correct. A lactate of 4 mmol/L or more indicates significant cellular hypoperfusion and is associated with high mortality; aggressive volume resuscitation is indicated."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "It is an expected result after blood cultures are drawn"
+        },
+        "rationale": {
+          "en": "Incorrect. Drawing cultures does not raise lactate."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Serum lactate rises when tissues shift to anaerobic metabolism because of poor perfusion. Below 2 mmol/L is acceptable, above 2 mmol/L is suspicious in sepsis, and 4 mmol/L or more calls for aggressive resuscitation and close monitoring of MAP, mental status and urine output. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-3-septic-shock",
+        "section": "23.3 Septic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-048",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "A nurse screens an older adult with pneumonia for sepsis using the quick SOFA (qSOFA) score. Complete the statement."
+    },
+    "template": {
+      "en": "qSOFA gives one point each for a respiratory rate of [[b1]], a systolic blood pressure of [[b2]], and [[b3]]. A score of 2 or more suggests sepsis and requires prompt escalation."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "16/min or higher"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "22/min or higher"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "30/min or higher"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "A respiratory rate of 22/min or higher scores one point."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "100 mmHg or lower"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "120 mmHg or lower"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "80 mmHg or lower"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "A systolic BP of 100 mmHg or lower scores one point."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a temperature above 38.3 °C"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a heart rate above 90/min"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "altered mental status"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Altered mentation scores one point; in older adults any change in mental status should prompt sepsis screening."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "qSOFA is a quick bedside screen: tachypnea, low systolic BP and altered mentation each score one point, and 2 or more suggests sepsis with a higher risk of poor outcomes. Escalate promptly so the first-hour bundle can begin."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-3-septic-shock",
+        "section": "23.3 Septic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: OpenStax describes the cut-offs as SBP <100 and RR >22; item uses the Sepsis-3 wording (SBP ≤100, RR ≥22). Confirm preferred wording."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-049",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client arrives 1 hour after chest pain began. The ECG shows no ST elevation, and the first troponin result is within the reference range. Which action does the nurse anticipate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Repeat troponin testing at the intervals in the chest pain protocol"
+        },
+        "rationale": {
+          "en": "Correct. Troponin may not be detectable for several hours after myocardial injury, so serial measurements are needed to rule MI in or out."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Discharge home because myocardial infarction has been ruled out"
+        },
+        "rationale": {
+          "en": "Incorrect. One early normal troponin does not exclude MI, particularly so soon after symptom onset."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Prepare for immediate thrombolytic therapy"
+        },
+        "rationale": {
+          "en": "Incorrect. Without ST elevation or a confirmed MI, immediate thrombolysis is not indicated."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Stop cardiac monitoring because the troponin is normal"
+        },
+        "rationale": {
+          "en": "Incorrect. The client still needs telemetry while an acute coronary syndrome is being ruled out."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Troponin is a protein released from damaged cardiac muscle and may take hours to rise, so chest-pain protocols use serial troponin levels with ECGs. A normal first result never rules out MI on its own. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-5-myocardial-infarction",
+        "section": "12.5 Myocardial Infarction",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: High-sensitivity troponin protocols in Canada often use shorter intervals (for example 0/1-h or 0/2-h); confirm the timing described in the rationale."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-050",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse reviews glucose and A1C results for several adults. Using Diabetes Canada criteria, classify each result."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Fasting plasma glucose 7.4 mmol/L"
+        },
+        "rationale": {
+          "en": "Diabetes range. A fasting plasma glucose of 7.0 mmol/L or higher meets the diabetes threshold (confirmed by a repeat test if there are no symptoms)."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "A1C 6.2%"
+        },
+        "rationale": {
+          "en": "Prediabetes range. An A1C of 6.0–6.4% indicates prediabetes in Diabetes Canada criteria."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Fasting plasma glucose 5.2 mmol/L"
+        },
+        "rationale": {
+          "en": "Normal. This is below the impaired fasting glucose range of 6.1–6.9 mmol/L."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "2-hour plasma glucose 8.9 mmol/L after a 75 g oral glucose tolerance test"
+        },
+        "rationale": {
+          "en": "Prediabetes range. A 2-hour value of 7.8–11.0 mmol/L indicates impaired glucose tolerance."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "A1C 6.8%"
+        },
+        "rationale": {
+          "en": "Diabetes range. An A1C of 6.5% or higher meets the diabetes threshold."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Random plasma glucose 12.4 mmol/L with thirst and frequent urination"
+        },
+        "rationale": {
+          "en": "Diabetes range. A random glucose of 11.1 mmol/L or higher with symptoms of hyperglycemia is diagnostic."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "In the diabetes range"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "In the prediabetes range"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Normal"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c2",
+      "r5": "c1",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "Diabetes Canada diagnostic thresholds: fasting plasma glucose 7.0 mmol/L or higher, A1C 6.5% or higher, 2-hour OGTT glucose 11.1 mmol/L or higher, or random glucose 11.1 mmol/L or higher with symptoms. Prediabetes: fasting glucose 6.1–6.9 mmol/L, 2-hour OGTT 7.8–11.0 mmol/L, or A1C 6.0–6.4%. Without symptoms, a result is confirmed by repeat testing."
+    },
+    "references": [
+      {
+        "title": "Diabetes Canada Clinical Practice Guidelines, Chapter 3: Definition, Classification and Diagnosis of Diabetes, Prediabetes and Metabolic Syndrome",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-3",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

@@ -11,8 +11,26 @@ module.exports = {
       fontFamily: {
         sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
         inter: ['var(--font-inter)', 'system-ui', 'sans-serif'],
+        pack: ['var(--font-pack)', 'var(--font-inter)', 'system-ui', 'sans-serif'],
       },
       colors: {
+        // Packs (exam prep and paid document builders): a quiet clinical-chart palette, deliberately unlike any
+        // government or regulator site. All text colours pass WCAG AA on white and on pack-paper.
+        pack: {
+          ink: '#17262A',
+          muted: '#4A5C5F',
+          teal: '#0B6B61',
+          tealDark: '#084F48',
+          tealWash: '#E6F2EF',
+          paper: '#F6F8F7',
+          rule: '#D3DEDB',
+          amber: '#8A4B00',
+          amberWash: '#FDF3E3',
+          ok: '#1D6B3A',
+          okWash: '#E7F4EC',
+          bad: '#B42318',
+          badWash: '#FDECEA',
+        },
         'canada-red': '#E31837',
         'canada-red-dark': '#8C031E',
         canada: {

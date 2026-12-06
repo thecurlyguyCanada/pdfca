@@ -1,0 +1,77 @@
+{
+  "review": { "status": "draft", "reviewerId": null, "reviewedAt": null, "notes": "Self-practice checklists. Steps follow common PSW lab teaching; reviewer to confirm against current Ontario PSW program teaching and PIDAC routine practices." },
+  "note": {
+    "en": "Self-practice checklists. Your program's skills checklist and your instructor's teaching come first; follow your employer's policies in practice.",
+    "fr": "Listes d'autopratique. La liste d'habiletés de votre programme et l'enseignement de votre formatrice ou formateur ont priorité; suivez les politiques de votre employeur en milieu de travail."
+  },
+  "sources": [
+    { "title": "Routine Practices and Additional Precautions in All Health Care Settings (PIDAC)", "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf" },
+    { "title": "Personal Support Worker Program Standard (Ontario)", "url": "https://www.ontario.ca/page/personal-support-worker-program-standard" }
+  ],
+  "skills": [
+    {
+      "title": { "en": "Hand hygiene with alcohol-based hand rub", "fr": "Hygiène des mains avec un désinfectant à base d'alcool" },
+      "steps": [
+        { "en": "Check hands are not visibly soiled (if soiled, wash with soap and water instead).", "fr": "Vérifier que les mains ne sont pas visiblement souillées (sinon, laver à l'eau et au savon)." },
+        { "en": "Remove hand and wrist jewellery; keep nails short.", "fr": "Retirer les bijoux des mains et des poignets; garder les ongles courts." },
+        { "en": "Apply enough rub to cover all surfaces of both hands.", "fr": "Appliquer assez de produit pour couvrir toutes les surfaces des deux mains." },
+        { "en": "Rub palms, backs, between fingers, backs of fingers, thumbs and fingertips.", "fr": "Frotter les paumes, le dos des mains, entre les doigts, le dos des doigts, les pouces et le bout des doigts." },
+        { "en": "Keep rubbing until hands are dry (about 15 to 20 seconds).", "fr": "Frotter jusqu'à ce que les mains soient sèches (environ 15 à 20 secondes)." }
+      ]
+    },
+    {
+      "title": { "en": "Putting on and taking off gown and gloves", "fr": "Mettre et retirer la blouse et les gants" },
+      "steps": [
+        { "en": "Do a point-of-care risk assessment to choose the PPE you need.", "fr": "Faire une évaluation des risques au point de service pour choisir l'ÉPI nécessaire." },
+        { "en": "Clean hands. Put on the gown, tie at neck and waist.", "fr": "Se laver les mains. Mettre la blouse et l'attacher au cou et à la taille." },
+        { "en": "Put on gloves last, pulling cuffs over the gown sleeves.", "fr": "Mettre les gants en dernier, en recouvrant les poignets de la blouse." },
+        { "en": "To take off: remove gloves first without touching the outside with bare skin.", "fr": "Pour retirer : enlever les gants d'abord, sans toucher l'extérieur avec la peau nue." },
+        { "en": "Clean hands. Untie and remove the gown by rolling it inside out, away from your body.", "fr": "Se laver les mains. Détacher et retirer la blouse en l'enroulant vers l'intérieur, loin du corps." },
+        { "en": "Discard in the correct container and clean hands again.", "fr": "Jeter dans le bon contenant et se laver les mains de nouveau." }
+      ]
+    },
+    {
+      "title": { "en": "Assisting with a transfer using a gait belt", "fr": "Aider à un transfert avec une ceinture de marche" },
+      "steps": [
+        { "en": "Check the care plan for transfer method and number of staff; introduce yourself and explain.", "fr": "Vérifier le plan de soins (méthode de transfert et nombre de membres du personnel); se présenter et expliquer." },
+        { "en": "Clean hands. Lock the bed and wheelchair brakes; place the chair at the client's stronger side.", "fr": "Se laver les mains. Bloquer les freins du lit et du fauteuil; placer le fauteuil du côté le plus fort de la personne." },
+        { "en": "Help the client put on non-slip footwear and sit at the edge of the bed with feet flat.", "fr": "Aider la personne à mettre des chaussures antidérapantes et à s'asseoir au bord du lit, pieds à plat." },
+        { "en": "Apply the gait belt snugly over clothing at the waist; check for comfort.", "fr": "Installer la ceinture de marche bien ajustée par-dessus les vêtements, à la taille; vérifier le confort." },
+        { "en": "Use a wide base of support, bend at hips and knees, and agree on a count.", "fr": "Garder une base d'appui large, plier les hanches et les genoux et convenir d'un décompte." },
+        { "en": "Pivot with the client; do not twist your back. Lower the client into the chair.", "fr": "Pivoter avec la personne sans se tordre le dos. L'abaisser dans le fauteuil." },
+        { "en": "Remove the belt, position for comfort, call bell within reach; report any change in ability.", "fr": "Retirer la ceinture, installer confortablement, sonnette à portée; signaler tout changement de capacité." }
+      ]
+    },
+    {
+      "title": { "en": "Mouth care for a client who is not responsive", "fr": "Soins de bouche pour une personne qui ne répond pas" },
+      "steps": [
+        { "en": "Explain what you are doing even if the client does not respond. Clean hands and put on gloves.", "fr": "Expliquer ce que l'on fait même si la personne ne répond pas. Se laver les mains et mettre des gants." },
+        { "en": "Position the client on their side with the head turned to the side to prevent choking.", "fr": "Installer la personne sur le côté, tête tournée, pour prévenir l'étouffement." },
+        { "en": "Place a towel under the chin and an emesis basin by the mouth.", "fr": "Placer une serviette sous le menton et un bassin réniforme près de la bouche." },
+        { "en": "Use a soft toothbrush or swab barely moistened; never put fingers between the teeth.", "fr": "Utiliser une brosse souple ou un écouvillon à peine humecté; ne jamais mettre les doigts entre les dents." },
+        { "en": "Clean teeth, gums, tongue and inside of cheeks; apply lip moisturizer.", "fr": "Nettoyer les dents, les gencives, la langue et l'intérieur des joues; hydrater les lèvres." },
+        { "en": "Report sores, bleeding or white patches to the nurse; document.", "fr": "Signaler les plaies, saignements ou plaques blanches à l'infirmière; documenter." }
+      ]
+    },
+    {
+      "title": { "en": "Measuring an oral temperature, pulse and respirations", "fr": "Mesurer la température buccale, le pouls et la respiration" },
+      "steps": [
+        { "en": "Check the client has not eaten, drunk or smoked in the last 15 minutes.", "fr": "Vérifier que la personne n'a ni mangé, ni bu, ni fumé dans les 15 dernières minutes." },
+        { "en": "Clean hands; cover the thermometer probe; place it under the tongue to one side.", "fr": "Se laver les mains; couvrir la sonde du thermomètre; la placer sous la langue, sur le côté." },
+        { "en": "Count the radial pulse for a full minute if irregular (30 seconds x 2 if regular, per your program).", "fr": "Compter le pouls radial une minute complète s'il est irrégulier (30 secondes x 2 s'il est régulier, selon votre programme)." },
+        { "en": "Count respirations without telling the client, for 30 to 60 seconds.", "fr": "Compter la respiration sans le dire à la personne, de 30 à 60 secondes." },
+        { "en": "Record values and report anything outside the client's usual range right away.", "fr": "Noter les valeurs et signaler immédiatement tout écart par rapport aux valeurs habituelles de la personne." }
+      ]
+    },
+    {
+      "title": { "en": "Indwelling catheter care", "fr": "Soins de la sonde urinaire à demeure" },
+      "steps": [
+        { "en": "Clean hands, explain, provide privacy and put on gloves.", "fr": "Se laver les mains, expliquer, assurer l'intimité et mettre des gants." },
+        { "en": "Wash the perineum, then clean the catheter from the meatus outward, about 10 cm, using a new part of the cloth each stroke.", "fr": "Laver le périnée, puis nettoyer la sonde du méat vers l'extérieur sur environ 10 cm, avec une partie propre de la débarbouillette à chaque mouvement." },
+        { "en": "Check tubing has no kinks and is secured to the thigh.", "fr": "Vérifier que la tubulure n'est pas pliée et qu'elle est fixée à la cuisse." },
+        { "en": "Keep the drainage bag below the bladder and off the floor.", "fr": "Garder le sac collecteur sous le niveau de la vessie et hors du plancher." },
+        { "en": "Report low output, cloudy or bloody urine, pain or leaking.", "fr": "Signaler un faible débit, une urine trouble ou sanglante, de la douleur ou une fuite." }
+      ]
+    }
+  ]
+}

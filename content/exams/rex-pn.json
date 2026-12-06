@@ -1,0 +1,23 @@
+{
+  "id": "rex-pn",
+  "name": { "en": "REx-PN", "fr": "REx-PN" },
+  "longName": { "en": "Regulatory Exam – Practical Nurse (REx-PN)", "fr": "Examen d'admission à la profession d'infirmière auxiliaire (REx-PN)" },
+  "slug": { "en": "rex-pn", "fr": "rex-pn" },
+  "blueprint": "rex-pn",
+  "product": "exam:rex-pn",
+  "itemTypes": ["mcq", "sata", "calc"],
+  "requiredLocales": ["en", "fr"],
+  "frStatus": "required",
+  "scoring": { "sata": "plus-minus" },
+  "mock": {
+    "items": 120,
+    "minutes": 240,
+    "adaptive": true,
+    "note": {
+      "en": "The real REx-PN is a computer adaptive test of 90 to 150 items (30 unscored) in up to 4 hours. Our mock uses an adaptive-style difficulty ramp over 120 items; it is not the real CAT algorithm.",
+      "fr": "Le vrai REx-PN est un test adaptatif informatisé de 90 à 150 questions (dont 30 non notées) d'une durée maximale de 4 heures. Notre examen simulé applique une progression de difficulté de type adaptatif sur 120 questions; ce n'est pas l'algorithme réel."
+    }
+  },
+  "diagnostic": { "items": 25 },
+  "launch": { "targetItems": 600, "minApprovedItems": 600 }
+}

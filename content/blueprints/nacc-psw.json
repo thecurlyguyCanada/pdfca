@@ -1,0 +1,30 @@
+{
+  "exam": "nacc-psw",
+  "title": "Ontario Personal Support Worker Training Standard (January 2022): 14 vocational learning outcomes",
+  "publisher": "Ontario Ministry of Colleges and Universities; exam delivered by the National Association of Career Colleges (NACC)",
+  "effective": "2022-01-01",
+  "sources": [
+    { "title": "NACC Personal Support Worker curriculum", "url": "https://nacc.ca/curriculum/personal-support-worker/" },
+    { "title": "NACC FAQ for students", "url": "https://nacc.ca/faqs/for-students/" },
+    { "title": "Personal Support Worker Training Standard (Ontario, Jan 2022, PDF)", "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf" }
+  ],
+  "checked": "2026-12-05",
+  "weightSource": "pdfcanada",
+  "note": "NACC bases its PSW program on the January 2022 Ontario PSW Training Standard but publishes no category weightings, question count or pass mark for its final theory exam (2.5 hours per the NACC student FAQ). The weights below are pdfcanada's own practice weighting, not NACC's.",
+  "categories": [
+    { "id": "role-legislation", "name": { "en": "PSW role, legislation and policies", "fr": "Rôle du PSSP, lois et politiques" }, "vlo": 1, "weight": 6 },
+    { "id": "professional-practice", "name": { "en": "Professional and accountable practice", "fr": "Pratique professionnelle et responsable" }, "vlo": 2, "weight": 5 },
+    { "id": "interprofessional-team", "name": { "en": "Working on the interprofessional team", "fr": "Travail au sein de l'équipe interprofessionnelle" }, "vlo": 3, "weight": 4 },
+    { "id": "person-centred-care", "name": { "en": "Person-centred, ethical, culturally safe care", "fr": "Soins centrés sur la personne, éthiques et culturellement sécuritaires" }, "vlo": 4, "weight": 8 },
+    { "id": "communication", "name": { "en": "Communication, relationships, privacy", "fr": "Communication, relations et confidentialité" }, "vlo": 5, "weight": 9 },
+    { "id": "observe-report-document", "name": { "en": "Observing, reporting and documenting", "fr": "Observer, signaler et documenter" }, "vlo": 6, "weight": 8 },
+    { "id": "safety-ipac", "name": { "en": "Safety, infection prevention and control, emergencies", "fr": "Sécurité, prévention et contrôle des infections, urgences" }, "vlo": 7, "weight": 13 },
+    { "id": "adl-assistance", "name": { "en": "Assisting with activities of daily living", "fr": "Aide aux activités de la vie quotidienne" }, "vlo": 8, "weight": 14 },
+    { "id": "medication-assistance", "name": { "en": "Assisting with medications", "fr": "Aide à la prise de médicaments" }, "vlo": 9, "weight": 6 },
+    { "id": "household-iadl", "name": { "en": "Household management and IADLs", "fr": "Gestion du ménage et AIVQ" }, "vlo": 10, "weight": 4 },
+    { "id": "supporting-caregivers", "name": { "en": "Supporting family caregivers", "fr": "Soutien aux proches aidants" }, "vlo": 11, "weight": 3 },
+    { "id": "abuse-neglect", "name": { "en": "Recognizing and reporting abuse and neglect", "fr": "Reconnaître et signaler la maltraitance et la négligence" }, "vlo": 12, "weight": 6 },
+    { "id": "palliative-eol", "name": { "en": "Palliative and end-of-life care", "fr": "Soins palliatifs et de fin de vie" }, "vlo": 13, "weight": 6 },
+    { "id": "mental-health-cognition", "name": { "en": "Mental health, dementia and responsive behaviours", "fr": "Santé mentale, démence et comportements réactifs" }, "vlo": 14, "weight": 8 }
+  ]
+}

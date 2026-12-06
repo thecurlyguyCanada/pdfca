@@ -1,0 +1,522 @@
+[
+  {
+    "id": "nacc-psw-mental-health-cognition-026",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 3,
+    "stem": {
+      "en": "Ms. Nakamura, who lives with schizophrenia, tells the PSW, \"The voices are telling me to hurt myself.\" What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ask what else the voices are saying and record it at the end of the shift"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW does not assess hallucinations, and delaying the report puts her at risk."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stay with her, keep her safe, and report the voices to the nurse immediately"
+        },
+        "rationale": {
+          "en": "Correct. Voices telling a person to do something (command hallucinations) increase the risk of self-harm; she must not be left alone, and the nurse needs to know at once."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell her the voices are not real and carry on with her care"
+        },
+        "rationale": {
+          "en": "Incorrect. Arguing does not reduce the danger, and continuing routine care ignores a safety risk."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage her to rest alone in her room until the voices stop"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving her alone when she may act on the voices is unsafe."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Command hallucinations can lead to suicidal or violent actions. A PSW who hears about them stays with the person, removes obvious hazards if safe to do so, and reports immediately so the nurse can assess and act."
+    },
+    "references": [
+      {
+        "title": "11.4: Applying the Nursing Process to Schizophrenia",
+        "publisher": "Open RN, Chippewa Valley Technical College (Nursing: Mental Health and Community Concepts), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing%3A_Mental_Health_and_Community_Concepts_(OpenRN)/11%3A_Psychosis_and_Schizophrenia/11.04%3A_Applying_the_Nursing_Process_to_Schizophrenia",
+        "section": "Assessment",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychosis",
+        "publisher": "Centre for Addiction and Mental Health (CAMH)",
+        "url": "https://www.camh.ca/en/health-info/mental-illness-and-addiction-index/psychosis",
+        "section": "How to support someone",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-027",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 3,
+    "stem": {
+      "en": "On a home visit, the PSW finds Mr. Bouchard unresponsive, with very slow, shallow breathing, pinpoint pupils and blue lips. Used needles are on the table. What should the PSW do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tidy away the used needles before the paramedics arrive"
+        },
+        "rationale": {
+          "en": "Incorrect. The priority is the person's breathing and emergency help, not the environment."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Let him sleep it off and check on him again in an hour"
+        },
+        "rationale": {
+          "en": "Incorrect. Opioid overdose can stop breathing; waiting can be fatal."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Put him in a cold shower to try to wake him up"
+        },
+        "rationale": {
+          "en": "Incorrect. This wastes time and risks injury or drowning; it does not treat the overdose."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Call 9-1-1, then give naloxone if available and trained, and stay with him"
+        },
+        "rationale": {
+          "en": "Correct. These are signs of opioid overdose; emergency help is called right away, naloxone can reverse opioid effects, and he needs emergency care even if he responds."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "The typical signs of opioid overdose are pinpoint pupils, slow or stopped breathing and decreased consciousness. Call 9-1-1, give naloxone if available (it works within about 2 minutes but wears off), and stay. The Good Samaritan Drug Overdose Act protects people who call for help from simple possession charges."
+    },
+    "references": [
+      {
+        "title": "14.4: Substances: Use, Intoxication and Overdose",
+        "publisher": "Open RN, Chippewa Valley Technical College (Nursing: Mental Health and Community Concepts), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing%3A_Mental_Health_and_Community_Concepts_(OpenRN)/14%3A_Substance_Use_Disorders/14.04%3A_Substances-_Use_Intoxication_and_Overdose",
+        "section": "Opioid use and intoxication",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Naloxone",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/opioids/naloxone.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm employer policy language on PSW administration of naloxone nasal spray."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-028",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which statement uses respectful, person-first language when the team discusses a client?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Mr. Patel is the mentally ill man in room 12.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Identifying him by illness and room number is depersonalizing and stigmatizing."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Mr. Patel is a person living with schizophrenia.\""
+        },
+        "rationale": {
+          "en": "Correct. Person-first language puts the person before the illness and helps reduce stigma."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Mr. Patel is a schizophrenic.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Labelling a person by their illness reduces them to a diagnosis and reinforces stigma."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Mr. Patel is one of our psych patients.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This label is informal and stigmatizing and does not describe him as a person."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Stigma is a set of negative attitudes and beliefs that leads people to fear, avoid and discriminate against people with mental illness, and it keeps many from seeking help. Respectful, person-first language and awareness of one's own attitudes help reduce stigma."
+    },
+    "references": [
+      {
+        "title": "1.4: Stigma",
+        "publisher": "Open RN, Chippewa Valley Technical College (Nursing: Mental Health and Community Concepts), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing%3A_Mental_Health_and_Community_Concepts_(OpenRN)/01%3A_Foundational_Mental_Health_Concepts/1.04%3A_Stigma",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Stigma against dementia",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/about-dementia/stigma-against-dementia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-029",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Kowalski had a traumatic brain injury. He becomes angry and yells when his care is rushed in a noisy, bright room. Which approach should the PSW use?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Point out each mistake he makes so that he can learn from it"
+        },
+        "rationale": {
+          "en": "Incorrect. Being corrected or told what to do is a common trigger of anger after brain injury."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Finish his care as fast as possible to shorten his distress"
+        },
+        "rationale": {
+          "en": "Incorrect. Rushing is itself a trigger and adds to confusion and frustration."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Turn on the television to distract him during his care"
+        },
+        "rationale": {
+          "en": "Incorrect. Extra noise adds stimulation, which can increase irritability."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Explain each step before doing it and keep noise and lighting low"
+        },
+        "rationale": {
+          "en": "Correct. Explaining care beforehand and lowering stimulation are recommended ways to reduce triggers of anger and aggression after brain injury."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "After an acquired brain injury, anger and aggression can be triggered by too much stimulation, frustration with tasks, and being told what to do. Explain care before doing it, reduce light and noise, identify triggers, and redirect to calming activities."
+    },
+    "references": [
+      {
+        "title": "Behavioural effects (effects of brain injury)",
+        "publisher": "Brain Injury Canada",
+        "url": "https://braininjurycanada.ca/en/effects-brain-injury/behavioural",
+        "section": "Aggression; Anger and irritability",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 14, Element C",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-030",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 1,
+    "stem": {
+      "en": "After a brain injury, Ms. Grant can explain how to make a sandwich but does not start the task unless someone prompts her. The PSW should understand this as:"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A sign that she does not want help and should be left alone"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving her alone means the task may not get done; she needs prompts, not withdrawal of support."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "An initiation problem caused by the brain injury, which may need prompts and cues"
+        },
+        "rationale": {
+          "en": "Correct. Initiation impairments are a direct result of injury to specific brain areas; the person may know what to do but have trouble starting."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Laziness that will improve if the PSW is firm with her"
+        },
+        "rationale": {
+          "en": "Incorrect. Calling initiation problems laziness is a harmful stigma; firmness will not fix a brain-based problem."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Proof that her memory has fully recovered from the injury"
+        },
+        "rationale": {
+          "en": "Incorrect. Remembering the steps does not show full recovery; starting tasks is a separate ability."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Initiation (motivational) impairments after brain injury have been described as a gap between knowing and doing. They are not laziness. Prompts, cues and routines from the care plan help the person begin tasks."
+    },
+    "references": [
+      {
+        "title": "Behavioural effects (effects of brain injury)",
+        "publisher": "Brain Injury Canada",
+        "url": "https://braininjurycanada.ca/en/effects-brain-injury/behavioural",
+        "section": "Initiation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-031",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 2,
+    "stem": {
+      "en": "Jordan, 34, has an intellectual disability and goes to a medical appointment with the PSW. The doctor turns to the PSW and asks, \"Does he have any pain?\" What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Answer for Jordan because he may not understand the question"
+        },
+        "rationale": {
+          "en": "Incorrect. Answering for him removes his voice and may give inaccurate information about his own body."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell the doctor that Jordan is not able to communicate"
+        },
+        "rationale": {
+          "en": "Incorrect. This is an assumption; many people with intellectual disabilities communicate well with support."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Suggest that the doctor phone Jordan's parents instead"
+        },
+        "rationale": {
+          "en": "Incorrect. Jordan is an adult; others are involved only with his consent or if he is not capable of the decision."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Suggest the doctor ask Jordan directly in plain language, and support Jordan to answer"
+        },
+        "rationale": {
+          "en": "Correct. Jordan has the right to speak for himself; plain language and support help him take part in his own care."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Client-centred, client-directed care means supporting people with cognitive and intellectual impairments to communicate and make choices. Use plain language, allow time, speak to the person rather than about them, and offer choice and collaboration."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 14, Element B",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Trauma and violence-informed approaches to policy and practice",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/health-risks-safety/trauma-violence-informed-approaches-policy-practice.html",
+        "section": "Foster opportunities for choice, collaboration, and connection",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the reviewer is comfortable citing the general client-directed care and choice principles for this intellectual disability scenario."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-mental-health-cognition-032",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "mental-health-cognition",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Nolan has a history of trauma. She tenses and pulls away when the PSW begins to help with perineal care. Which trauma-informed action is best?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Pause, explain what will happen, ask permission before touching, and offer her choices"
+        },
+        "rationale": {
+          "en": "Correct. Explaining care, asking before touching and giving choices restore a sense of safety and control, which are core to trauma-informed care."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Skip perineal care for this shift and not mention it to anyone"
+        },
+        "rationale": {
+          "en": "Incorrect. Care needs and her reaction should be reported so the care plan can be adapted."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask another PSW to hold her hands still during the care"
+        },
+        "rationale": {
+          "en": "Incorrect. Holding her still is a form of restraint and is likely to be retraumatizing."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Finish quickly so that the uncomfortable part is over sooner"
+        },
+        "rationale": {
+          "en": "Incorrect. Continuing touch she is resisting can trigger a fight, flight or freeze response and retraumatize her."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Trauma-informed care assumes that past trauma can shape a person's reactions to care. Introduce yourself, explain what to expect, ask before touching, protect privacy, and offer choice and control. Report reactions so the team can adapt the plan."
+    },
+    "references": [
+      {
+        "title": "15.3: Trauma-Informed Care",
+        "publisher": "Open RN, Chippewa Valley Technical College (Nursing: Mental Health and Community Concepts), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing%3A_Mental_Health_and_Community_Concepts_(OpenRN)/15%3A_Trauma_Abuse_and_Violence/15.03%3A_Trauma-Informed_Care",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Trauma and violence-informed approaches to policy and practice",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/health-risks-safety/trauma-violence-informed-approaches-policy-practice.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

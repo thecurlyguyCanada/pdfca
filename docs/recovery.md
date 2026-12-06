@@ -7,6 +7,16 @@ an algorithmic spam demotion, not a technical fault (see the header of `lib/reti
 Dec 2026: the Portuguese tree, thin and doorway guides, off-core tools and, last, the Quran download pages were
 retired (410) or folded into one page per intent (308).
 
+## 2026-12-06: freeze lifted by the owner
+
+- The owner ended the freeze early to launch Packs (`/en/packs`, `/en/exam-prep/...`, `/fr/forfaits`,
+  `/fr/preparation-examens/...`). The 94-URL sitemap cap was removed from `scripts/check-build.mjs`; the live-link
+  check stays.
+- Pack content pages (hubs, exam landings, keyword landings, free diagnostics) are indexable and in the sitemap.
+  Utility screens (study app, printables, checkout success, restore, manage) are `noindex` and not in the sitemap:
+  they are tools for buyers, not pages we want ranked.
+- Keep logging Search Console and Bing numbers in the table below so the effect of the new pages can be measured.
+
 ## 2026-12-02: clean-up finished, freeze starts
 
 - Last off-topic pages to 410: `/{en,fr}/surah-yasin-pdf`, `/{en,fr}/surah-baqarah-pdf` (and unprefixed), the two

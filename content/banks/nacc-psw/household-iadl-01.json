@@ -1,0 +1,1150 @@
+[
+  {
+    "id": "nacc-psw-household-iadl-001",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "household-iadl",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW is helping a client plan dinner using Canada's Food Guide plate. How should the plate be divided?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Half whole grain foods, one quarter vegetables and fruits, one quarter protein foods"
+        },
+        "rationale": {
+          "en": "Incorrect. Whole grain foods fill one quarter of the plate; vegetables and fruits fill half."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Equal thirds of vegetables and fruits, grain foods and protein foods"
+        },
+        "rationale": {
+          "en": "Incorrect. The plate is not divided into thirds; vegetables and fruits make up the largest share."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Half vegetables and fruits, one quarter whole grain foods, one quarter protein foods"
+        },
+        "rationale": {
+          "en": "Correct. Canada's Food Guide plate fills half the plate with vegetables and fruits, a quarter with whole grain foods and a quarter with protein foods."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Half protein foods, one quarter vegetables and fruits, one quarter grain foods"
+        },
+        "rationale": {
+          "en": "Incorrect. Protein foods fill one quarter of the plate, not half."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Canada's Food Guide plate: half vegetables and fruits, one quarter whole grain foods, one quarter protein foods (choosing plant-based proteins more often), with water as the drink of choice. The proportions apply to any meal or snack."
+    },
+    "references": [
+      {
+        "title": "Make healthy meals with Canada's food guide plate",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/food-guide/eating-support/cooking/make-healthy-meals-plate.html",
+        "section": "Plate proportions",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Healthy eating recommendations (Canada's Food Guide)",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/food-guide/explore/healthy-eating-recommendations.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-household-iadl-002",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "household-iadl",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Reyes enjoys the Filipino dishes he grew up with. His care plan asks the PSW to help him plan meals informed by Canada's Food Guide. What is the best approach?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Replace his usual dishes with the foods shown in the Food Guide"
+        },
+        "rationale": {
+          "en": "Incorrect. The foods pictured are examples only. Replacing his cultural foods ignores his preferences and is not required by the guide."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Plan familiar dishes he enjoys and balance them using the Food Guide plate"
+        },
+        "rationale": {
+          "en": "Correct. Canada's Food Guide encourages people to honour their culture and food traditions; the plate proportions can be applied to any cuisine."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Let him choose any dishes and set the care plan aside"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW respects his choices while still following the plan of care; both can be met together."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Plan meals the PSW knows how to cook so preparation is faster"
+        },
+        "rationale": {
+          "en": "Incorrect. Meal planning should reflect the client's preferences and culture, not the worker's convenience."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "PSWs help clients plan meals that respect their culture, preferences, budget and dietary needs, informed by Canada's Food Guide. The guide itself recommends honouring culture and food traditions."
+    },
+    "references": [
+      {
+        "title": "Healthy eating recommendations (Canada's Food Guide)",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/food-guide/explore/healthy-eating-recommendations.html",
+        "section": "Enjoy your food: culture and food traditions",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 10, element G",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-household-iadl-003",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "household-iadl",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Kowalski likes to buy her groceries at a small shop near her home on Tuesday mornings. The PSW thinks a large supermarket would be cheaper and faster. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Shop at her preferred store and time, following her list"
+        },
+        "rationale": {
+          "en": "Correct. PSWs help with shopping without taking excess control, respecting the client's preferences about time and location."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Buy store brands in place of her usual items to save money"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing her choices without asking does not respect her wishes."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Go to the large supermarket, since it will save her money"
+        },
+        "rationale": {
+          "en": "Incorrect. Overriding her choice takes control away from her, even if the PSW means well."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Change her list to healthier items without asking her"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW can offer information, but the client decides what to buy."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "When assisting with shopping, PSWs respect the client's preferences, including time, location and items, and do not take excess control. Concerns can be discussed with the client or reported to the supervisor."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 10, element H",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-household-iadl-004",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "household-iadl",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW has bought groceries for a client using the client's cash. What should the PSW do when returning?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Throw out the receipt to keep the kitchen tidy"
+        },
+        "rationale": {
+          "en": "Incorrect. The receipt is the record of the purchase and protects both the client and the PSW."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the client the receipt and exact change, and record the transaction per employer policy"
+        },
+        "rationale": {
+          "en": "Correct. Client money is handled safely and ethically, with records of every transaction kept according to employer guidelines."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep the change to cover the bus fare to the store"
+        },
+        "rationale": {
+          "en": "Incorrect. Taking client money for the worker's own costs without authorization is financial misconduct."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Round the change to the nearest dollar to keep it simple"
+        },
+        "rationale": {
+          "en": "Incorrect. All of the client's change must be returned and accounted for."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "PSWs who handle money as part of the plan of care must do so safely and ethically, following employer guidelines, and keep records of all transactions (receipts, change returned)."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 10, element H",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-household-iadl-005",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "household-iadl",
+    "difficulty": 2,
+    "stem": {
+      "en": "While planning the week's groceries with Mr. Haddad, the PSW sees that the money he has set aside will not cover the food he needs. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Skip buying food until his next cheque arrives"
+        },
+        "rationale": {
+          "en": "Incorrect. Going without food puts his health at risk; the shortfall must be reported."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Help him prioritize within his budget and report the shortfall to the supervisor"
+        },
+        "rationale": {
+          "en": "Correct. The PSW supports the client to plan within his means and reports to the supervisor if the budget is not enough, so the team can look at resources."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Pay the difference with the PSW's own money"
+        },
+        "rationale": {
+          "en": "Incorrect. Using personal money creates a financial relationship and crosses professional boundaries."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask his neighbour to lend him money for groceries"
+        },
+        "rationale": {
+          "en": "Incorrect. Involving a neighbour shares the client's private information and is not the PSW's role."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "The PSW Program Standard directs PSWs to report to the supervisor if food is unavailable or the budget is insufficient. PSWs support budgeting but do not lend or give clients money."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 10, element I",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-household-iadl-006",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "household-iadl",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW checks the thermometer in a client's refrigerator. Which reading shows that food is being stored at a safe temperature?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "3 °C"
+        },
+        "rationale": {
+          "en": "Correct. The refrigerator should be at 4 °C or lower, so 3 °C is safe."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "7 °C"
+        },
+        "rationale": {
+          "en": "Incorrect. 7 °C is above 4 °C and is in the temperature danger zone where bacteria grow quickly."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "15 °C"
+        },
+        "rationale": {
+          "en": "Incorrect. 15 °C is close to room temperature; food would spoil and bacteria would grow quickly."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "10 °C"
+        },
+        "rationale": {
+          "en": "Incorrect. 10 °C is well above the safe refrigerator temperature of 4 °C or lower."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Keep the refrigerator at 4 °C or lower and the freezer at -18 °C or lower. The temperature danger zone, where bacteria grow quickly, is between 4 °C and 60 °C."
+    },
+    "references": [
+      {
+        "title": "Safe food storage",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-food-storage.html",
+        "section": "Key temperatures",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-household-iadl-007",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "household-iadl",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW plans to cook frozen chicken thighs for a client's dinner tomorrow. What is the safest way to thaw them?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "In the microwave tonight, then cook it tomorrow"
+        },
+        "rationale": {
+          "en": "Incorrect. Food thawed in the microwave must be cooked right away, not stored until the next day."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "On the kitchen counter overnight"
+        },
+        "rationale": {
+          "en": "Incorrect. Thawing at room temperature lets bacteria grow on the outer layers of the food."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "In a container on the bottom shelf of the refrigerator overnight"
+        },
+        "rationale": {
+          "en": "Correct. Thawing in the refrigerator is the safest method; the container and bottom shelf stop juices dripping onto other food."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "In a sink of warm water for the afternoon"
+        },
+        "rationale": {
+          "en": "Incorrect. Warm water puts the food in the danger zone; cold water, changed every 30 minutes, is the only safe water method."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Safe ways to thaw: in the refrigerator (safest), in cold water in leak-proof packaging changed every 30 minutes, or in the microwave if cooked right away. Never thaw on the counter."
+    },
+    "references": [
+      {
+        "title": "Safely defrosting foods",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/defrosting-safety.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Safe food storage",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-food-storage.html",
+        "section": "Raw meat, poultry, fish and seafood",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-household-iadl-008",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "household-iadl",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW is cooking chicken breasts for a client and checks them with a digital food thermometer. What is the minimum safe internal temperature?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "71 °C"
+        },
+        "rationale": {
+          "en": "Incorrect. 71 °C is the safe temperature for pork; poultry pieces need 74 °C."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "60 °C"
+        },
+        "rationale": {
+          "en": "Incorrect. 60 °C is the top of the temperature danger zone and is too low for poultry."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "74 °C"
+        },
+        "rationale": {
+          "en": "Correct. Poultry pieces such as breasts, legs, thighs and wings must reach an internal temperature of 74 °C."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "65 °C"
+        },
+        "rationale": {
+          "en": "Incorrect. 65 °C is below the safe internal temperature for poultry pieces."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Use a digital food thermometer. Safe internal temperatures (Health Canada): whole poultry 82 °C; poultry pieces, ground poultry, egg dishes and leftovers 74 °C; pork 71 °C; fish 70 °C."
+    },
+    "references": [
+      {
+        "title": "Safe internal cooking temperatures",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/safe-internal-cooking-temperatures.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-household-iadl-009",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "household-iadl",
+    "difficulty": 2,
+    "stem": {
+      "en": "When the PSW arrives in the morning, a pot of stew the client's son cooked last evening has been left on the stove overnight. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Smell and taste the stew to see if it is still good"
+        },
+        "rationale": {
+          "en": "Incorrect. You cannot judge food safety by smell, look or taste."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Refrigerate it now and serve it tomorrow"
+        },
+        "rationale": {
+          "en": "Incorrect. Refrigerating it now does not undo the hours spent at room temperature."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Bring the stew to a boil, then serve it for lunch"
+        },
+        "rationale": {
+          "en": "Incorrect. Reheating does not make food safe once it has been left in the danger zone for hours."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Throw the stew out and explain why to the client"
+        },
+        "rationale": {
+          "en": "Correct. Cooked food left at room temperature for more than two hours should be thrown away."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Refrigerate leftovers promptly in shallow containers, eat within 2 to 3 days, and reheat to 74 °C. Discard cooked food left at room temperature for more than two hours. Never use smell, sight or taste to judge safety: when in doubt, throw it out."
+    },
+    "references": [
+      {
+        "title": "Food safety tips for leftovers",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/food-safety-tips-leftovers.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "How to read food date labels and packaging",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/how-read-food-date-labels-packaging.html",
+        "section": "After opening",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-household-iadl-010",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "household-iadl",
+    "difficulty": 3,
+    "stem": {
+      "en": "The care plan says Mrs. Nowak drinks a meal-replacement supplement each afternoon. The PSW notices the expiration date on today's bottle passed three days ago. The bottle looks and smells normal. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Serve it, because the date only shows when freshness may decline"
+        },
+        "rationale": {
+          "en": "Incorrect. That describes a best-before date. An expiration date on a supplement means it should not be used after that date."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Serve half the bottle to limit any risk"
+        },
+        "rationale": {
+          "en": "Incorrect. A smaller amount of an expired product is still not safe or effective, and it changes the care plan."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Serve it, since it looks and smells normal"
+        },
+        "rationale": {
+          "en": "Incorrect. Food safety cannot be judged by look or smell."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Not serve it, and report so a new supply can be obtained"
+        },
+        "rationale": {
+          "en": "Correct. Meal replacements and nutritional supplements carry expiration dates; once that date has passed the product should be thrown away."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Best-before dates show the freshness of unopened food; they are not a safety date. Expiration dates appear on formulated liquid diets, meal replacements, nutritional supplements and infant formula; discard these once the date has passed."
+    },
+    "references": [
+      {
+        "title": "How to read food date labels and packaging",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/how-read-food-date-labels-packaging.html",
+        "section": "Best before vs. expiration dates",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 10, element I",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-household-iadl-011",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "household-iadl",
+    "difficulty": 2,
+    "stem": {
+      "en": "In a long-term care home, a resident's sheets are soiled with stool. How should the PSW handle the linen?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Carry the sheets against the uniform to the laundry room"
+        },
+        "rationale": {
+          "en": "Incorrect. Holding soiled linen against the uniform contaminates it; linen should be bagged at the bedside."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Shake out the sheets to remove loose stool before bagging them"
+        },
+        "rationale": {
+          "en": "Incorrect. Shaking spreads microorganisms into the air and onto surfaces and people."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Rinse the sheets under the shower so stool does not stain them"
+        },
+        "rationale": {
+          "en": "Incorrect. Soiled laundry should not be pre-rinsed in care areas, and stool must not be removed by spraying with water."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "With gloves on, put the solid stool in the toilet, roll the linen up and bag it at the bedside"
+        },
+        "rationale": {
+          "en": "Correct. Gross soil is removed with a gloved hand into the toilet, and linen is handled with minimal agitation and contained at the point of care."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Handle all soiled linen the same way: remove gross soil with a gloved hand into the toilet, roll linen with minimal agitation, bag it at the point of care, do not sort or pre-rinse in care areas, and do not over-fill bags."
+    },
+    "references": [
+      {
+        "title": "Best Practices for Environmental Cleaning for Prevention and Control of Infections in All Health Care Settings, 3rd edition (April 2018)",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2018/bp-environmental-cleaning.pdf",
+        "section": "7.1.2 Soiled linen",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd edition (revised June 2025)",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Linen",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-household-iadl-012",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "household-iadl",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW is cleaning a client's bathroom. In what order should the PSW clean?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wash the floor first, then the counters and mirror"
+        },
+        "rationale": {
+          "en": "Incorrect. Clean high to low so dirt does not fall onto areas already cleaned."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Use one cloth for the toilet first, then for the sink"
+        },
+        "rationale": {
+          "en": "Incorrect. A cloth used on the toilet carries microorganisms to the sink."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Start with the toilet, then clean the sink and counter"
+        },
+        "rationale": {
+          "en": "Incorrect. Starting with the dirtiest area spreads microorganisms to cleaner surfaces."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "From the cleanest areas to the dirtiest, finishing with the toilet"
+        },
+        "rationale": {
+          "en": "Correct. Working from clean to dirty avoids moving dirt and microorganisms from dirty areas to cleaner ones."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Clean from clean to dirty and from high to low. This avoids moving dirt and microorganisms from dirty areas to cleaner areas."
+    },
+    "references": [
+      {
+        "title": "Best Practices for Environmental Cleaning for Prevention and Control of Infections in All Health Care Settings, 3rd edition (April 2018)",
+        "publisher": "Provincial Infectious Diseases Advisory Committee (PIDAC), Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2018/bp-environmental-cleaning.pdf",
+        "section": "Cleaning procedures: clean to dirty, high to low",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-household-iadl-013",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "household-iadl",
+    "difficulty": 3,
+    "stem": {
+      "en": "While the PSW is frying eggs for a client, the oil in the pan catches fire. What should the PSW do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Cover the pan with a metal lid and turn off the burner if it is safe to do so"
+        },
+        "rationale": {
+          "en": "Correct. Covering the pan cuts off oxygen to the fire. If the fire does not go out, get everyone out and call 911."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Fan the flames with a towel"
+        },
+        "rationale": {
+          "en": "Incorrect. Fanning adds oxygen and the towel can catch fire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Carry the burning pan outside"
+        },
+        "rationale": {
+          "en": "Incorrect. Moving a burning pan can spill hot oil, spread the fire and cause burns."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Pour a glass of water on the pan"
+        },
+        "rationale": {
+          "en": "Incorrect. Never use water on an oil fire; it can make burning oil splatter and spread the fire."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "For a grease fire: cover the pot with a metal lid or use a kitchen fire extinguisher, never use water, get everyone to safety and call 911 if it is not out. Never leave cooking unattended."
+    },
+    "references": [
+      {
+        "title": "Cooking safety",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/general-food-safety-tips/cooking-safety.html",
+        "section": "Grease fires",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-household-iadl-014",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "household-iadl",
+    "difficulty": 2,
+    "stem": {
+      "en": "While making tea for a client, the PSW notices the kettle's cord is frayed and sparks when plugged in. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stop using it, unplug it if safe, tell the client, and report and document it"
+        },
+        "rationale": {
+          "en": "Correct. Faulty household equipment must not be used. The PSW notifies the client and reports and documents it per employer policy."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Throw it away without mentioning it to the client"
+        },
+        "rationale": {
+          "en": "Incorrect. The kettle belongs to the client. The PSW must tell the client and report rather than dispose of property."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep using it carefully until the client buys a new one"
+        },
+        "rationale": {
+          "en": "Incorrect. Using equipment known to be faulty is a fire and shock hazard."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wrap the frayed part in tape and keep using it"
+        },
+        "rationale": {
+          "en": "Incorrect. A temporary repair does not make damaged electrical equipment safe."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "PSWs safely operate household equipment according to the manufacturer's guidelines and employer policy, and report and document faulty equipment and notify the appropriate person."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 10, elements A and D",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-household-iadl-015",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "household-iadl",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Osei has arthritis and wants to fold her own laundry, although it takes her about 20 minutes. Her care plan encourages independence. The PSW has a lot to do during the visit. What is the best approach?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Fold the laundry quickly for her to save time"
+        },
+        "rationale": {
+          "en": "Incorrect. Taking over the task goes against her wishes and the care plan's goal of independence."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Set up the laundry within her reach so she folds it while the PSW does another task"
+        },
+        "rationale": {
+          "en": "Correct. This respects her wishes and independence while the PSW uses time management to finish other work. If time is often short, the PSW reports it."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Leave the laundry in the basket for her to deal with later"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving the task without setting it up or discussing it does not meet her needs or the care plan."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell her she is too slow and the PSW will do it today"
+        },
+        "rationale": {
+          "en": "Incorrect. This is disrespectful and discourages her involvement in her own household."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "PSWs support clients' involvement in household activities according to their wishes and the plan of care, using organizational and time-management skills. Concerns about time are reported to the supervisor so the plan can be updated."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 10, elements B and C",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-household-iadl-016",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "household-iadl",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Ali, 80, lives alone and recently stopped driving. He tells the PSW he has missed two medical appointments because he had no way to get there. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Call his doctor's office to cancel his future appointments"
+        },
+        "rationale": {
+          "en": "Incorrect. Cancelling appointments is not the PSW's decision and could harm his health."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell him to ask his neighbours to drive him from now on"
+        },
+        "rationale": {
+          "en": "Incorrect. This puts the problem back on him and does not get him the services he may be eligible for."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Report this to the supervisor so the care team can link him with transportation services"
+        },
+        "rationale": {
+          "en": "Correct. The PSW shares the client's needs with the team. In Ontario, care coordinators help clients find community services such as transportation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Drive him to his appointments in the PSW's own car on days off"
+        },
+        "rationale": {
+          "en": "Incorrect. Providing private services outside the agency crosses boundaries and may break employer policy and insurance rules."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "PSWs contribute to the plan of care by communicating clients' needs to the team. Ontario Health atHome care coordinators help people find home and community services, including transportation and other community supports."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 10, element C",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Ontario Health atHome",
+        "publisher": "Ontario Health atHome",
+        "url": "https://ontariohealthathome.ca/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm how agencies route referrals to community transportation (for example, through Ontario Health atHome or Community Support Services)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

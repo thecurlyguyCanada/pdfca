@@ -1,0 +1,1820 @@
+[
+  {
+    "id": "nacc-psw-person-centred-care-001",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW student is learning the difference between person-centred and person-directed care. Which example best shows person-directed care?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The care team picks a bath schedule that suits staffing and then informs the client"
+        },
+        "rationale": {
+          "en": "Incorrect. A schedule set by the team for staff convenience is task-centred; the client is told, not asked."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The client decides the time and type of bath, and the PSW follows that direction within the plan of care"
+        },
+        "rationale": {
+          "en": "Correct. In person-directed care the client directs their own supportive care, according to their abilities, and the PSW supports those choices within the plan of care."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The PSW chooses the client's clothes each morning so that care is finished on time"
+        },
+        "rationale": {
+          "en": "Incorrect. Choosing for the client removes their control over a decision they can make themselves."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The family sets the client's daily routine without asking the client what they want"
+        },
+        "rationale": {
+          "en": "Incorrect. Family input matters, but the client's own choices come first when the client is able to make them."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Person-centred care puts the person's needs and preferences at the centre of care; person-directed care goes further, with the person directing their own supportive care according to their abilities. The Ontario PSW Program Standard (VLO 4, element D) asks PSWs to tell the two apart and to respect the person's right to make choices and direct their care."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 4, element D",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing: 6.2 Foundations for Providing Person-Centered Care",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/6-2-foundations-for-providing-person-centered-care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-002",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Okafor, 82, lives in a long-term care home. A PSW is helping him wash at the sink when a housekeeper knocks and opens the door to ask a question. What should the PSW do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep washing Mr. Okafor so the care is finished before the housekeeper starts talking"
+        },
+        "rationale": {
+          "en": "Incorrect. Carrying on while the door is open leaves Mr. Okafor exposed and ignores his right to privacy."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Answer the housekeeper's question quickly and then close the door to continue care"
+        },
+        "rationale": {
+          "en": "Incorrect. Stopping to talk while Mr. Okafor is exposed puts the conversation ahead of his dignity."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Cover Mr. Okafor and ask the housekeeper to wait outside until care is finished"
+        },
+        "rationale": {
+          "en": "Correct. Covering him right away and keeping others out protects his privacy and dignity during personal care."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Explain to Mr. Okafor that staff often need to come in while care is being given"
+        },
+        "rationale": {
+          "en": "Incorrect. This treats a privacy breach as normal; residents have a legal right to privacy in personal care."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Under the Residents' Bill of Rights in the Fixing Long-Term Care Act, 2021, every resident has the right to be afforded privacy in treatment and in caring for their personal needs, and to be treated in a way that recognizes their dignity. Close doors and curtains, keep the person covered, and keep others out during care."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 3 (1), paras. 1 and 18 (Residents' Bill of Rights)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-003",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ms. Ramírez, a capable resident in a long-term care home, likes to sleep until 10:00 and skip the 08:00 breakfast. Her plan of care lists breakfast at 08:00. What is the PSW's best response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wake her at 07:30 every day because the plan of care lists breakfast at 08:00"
+        },
+        "rationale": {
+          "en": "Incorrect. Following the routine over her clear wishes ignores her right to have her lifestyle and choices respected."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell her that she will miss breakfast completely if she does not get up on time"
+        },
+        "rationale": {
+          "en": "Incorrect. This pressures her and does not look for a way to meet both her preference and her nutrition needs."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Let her sleep in each morning and not mention her preference to the care team"
+        },
+        "rationale": {
+          "en": "Incorrect. Respecting her choice is right, but the team needs to know so her plan of care and meals can be adjusted."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Respect her choice and tell the nurse, so the plan can be updated and a later meal arranged"
+        },
+        "rationale": {
+          "en": "Correct. This respects her choice and passes on the information so the plan of care reflects her preference and her nutrition is still met."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Residents have the right to have their lifestyle and choices respected, and the plan of care must be based on the resident's needs and preferences. When a preference differs from the plan, the PSW respects it and reports it so the plan can be reviewed."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 3 (1), para. 2; s. 6 (2) and (10)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-004",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Chen had a stroke and can now slowly button her blouse with her left hand. Her plan of care says to encourage self-care. The PSW is running behind schedule. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give her the time she needs to do up the buttons, helping only with what she cannot do"
+        },
+        "rationale": {
+          "en": "Correct. Letting her do what she can, even slowly, promotes independence and follows the restorative approach in her plan of care."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Do up the buttons for her today and let her practise again when there is more time"
+        },
+        "rationale": {
+          "en": "Incorrect. Doing the task for her to save time builds dependence and goes against her plan of care."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Choose a pullover top for her so that buttons are no longer a problem, without asking her"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing her clothing without asking takes away her choice and her chance to practise."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask her family to help her dress in future so the PSW can keep on schedule"
+        },
+        "rationale": {
+          "en": "Incorrect. This shifts the work to the family and does not support her independence."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Residents have the right to care and assistance towards independence based on a restorative care philosophy. PSWs promote independence by letting clients do as much as they safely can for themselves and helping only with the rest."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 3 (1), para. 23",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 4, element B",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-005",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which example best describes interdependence?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client who relies on staff for bathing, dressing, eating and moving"
+        },
+        "rationale": {
+          "en": "Incorrect. Needing others for most activities describes dependence."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client who manages every activity alone and never accepts help from anyone"
+        },
+        "rationale": {
+          "en": "Incorrect. Doing everything without help describes independence in its strictest sense."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client who needs help with bathing but helps a grandchild with homework every evening"
+        },
+        "rationale": {
+          "en": "Correct. Interdependence means people rely on each other: the client receives help with some needs and also gives support to others."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client who refuses all help in order to stay in control of their daily routine"
+        },
+        "rationale": {
+          "en": "Incorrect. Refusing help is a choice the client may make, but it does not describe mutual reliance."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "The Ontario PSW Program Standard asks PSWs to tell dependence, independence and interdependence apart. Most people are interdependent: they rely on others for some things and contribute to others' lives in return. Recognizing this supports the client's dignity and sense of worth."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 4, element B",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-006",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Under the Residents' Bill of Rights in Ontario's Fixing Long-Term Care Act, 2021, what right does a resident have about their plan of care?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "To see their plan of care only if the physician agrees to share it"
+        },
+        "rationale": {
+          "en": "Incorrect. Residents have a right of access to their records, including the plan of care, under PHIPA; it does not depend on a physician's approval."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "To participate fully in the development, implementation, review and revision of the plan"
+        },
+        "rationale": {
+          "en": "Correct. This is set out in the Residents' Bill of Rights, and the home must give the resident and their SDM a chance to take part fully."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "To have the plan written by their family when the resident is not present"
+        },
+        "rationale": {
+          "en": "Incorrect. The resident's own participation is a right; family or an SDM take part as the resident or the law allows."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "To have their plan of care reviewed no more than once a year"
+        },
+        "rationale": {
+          "en": "Incorrect. The Act requires reassessment and review at least every six months and whenever needs change."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Residents have the right to participate fully in developing, implementing, reviewing and revising their plan of care. The licensee must reassess the resident and review the plan at least every six months, and sooner when care needs change or care is not effective."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 3 (1), para. 19; s. 6 (5) and (10)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Residents' Bill of Rights: Your rights if you live in a long-term care home",
+        "publisher": "Community Legal Education Ontario (CLEO)",
+        "url": "https://www.cleo.on.ca/en/publications/everyres/all",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-007",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A resident's plan of care says to walk him to the dining room with his walker. Over the past week the PSW has noticed that he becomes short of breath and must stop several times on the way. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Start taking him to the dining room in a wheelchair for every meal"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the plan of care on your own is outside the PSW role, even when the intent is to help."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep following the plan exactly and say nothing, because only the nurse can change it"
+        },
+        "rationale": {
+          "en": "Incorrect. Only the team can change the plan, but the PSW must report changes they observe so the team can act."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Stop walking him and arrange for his meals to be served in his room"
+        },
+        "rationale": {
+          "en": "Incorrect. This changes his care, reduces his activity and social contact, and leaves the change unreported."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Report what was observed to the nurse so he can be reassessed and the plan reviewed"
+        },
+        "rationale": {
+          "en": "Correct. A change in the resident's condition must be reported; the plan is reviewed when care needs change."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "PSWs follow the plan of care and report changes in the client's condition to the nurse or supervisor. The Fixing Long-Term Care Act, 2021 requires reassessment and revision of the plan of care when a resident's care needs change or the care is not effective."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 6 (10)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 4, element C",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-008",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Singh, who is capable, refuses his scheduled shower, saying he is cold and tired. What is the PSW's best action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Respect the refusal, ask what would make care more comfortable, offer another time, and report it"
+        },
+        "rationale": {
+          "en": "Correct. A capable person may refuse care. Exploring the reason, offering choices and reporting the refusal respects his rights and keeps the team informed."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell him the shower is part of his plan of care and must be done now"
+        },
+        "rationale": {
+          "en": "Incorrect. The plan of care does not override a capable person's right to refuse care."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask a coworker to help shower him quickly before he becomes more upset"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving care after a clear refusal ignores his consent and could be considered abuse."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Skip the shower and record that it was given to avoid a gap in the record"
+        },
+        "rationale": {
+          "en": "Incorrect. Recording care that was not given is false documentation."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Residents have the right to give or refuse consent to care and to be told the consequences. When a client refuses care, the PSW respects the refusal, tries to find and address the reason, offers alternatives, and reports and documents the refusal accurately."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 3 (1), para. 19",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 4, element D",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-009",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "In home care, a PSW assists Mrs. Dube, who is capable, with her medications from a pharmacy blister pack as set out in the care plan. Mrs. Dube says she no longer wants to take her evening pill. Her son asks the PSW to crush it into her applesauce so she will not notice. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Crush the pill into the applesauce as the son asks, because he knows her best"
+        },
+        "rationale": {
+          "en": "Incorrect. Hiding a medication from a capable person ignores her refusal and obtains her 'consent' through deception."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell Mrs. Dube that she must take the pill or the PSW will have to call her doctor"
+        },
+        "rationale": {
+          "en": "Incorrect. Pressuring or threatening her makes any agreement involuntary and does not respect her right to refuse."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Not hide the pill, respect her refusal, and report it promptly to the supervisor or nurse"
+        },
+        "rationale": {
+          "en": "Correct. A capable client may refuse; the PSW respects this and reports so the nurse or prescriber can follow up with her."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Leave the pill on the table and ask the son to give it to her later"
+        },
+        "rationale": {
+          "en": "Incorrect. This passes the problem on, leaves a medication unsecured and does not report the refusal."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Consent must be given voluntarily and must not be obtained through misrepresentation or fraud, so giving medication covertly to a capable person is never acceptable. Home care clients have the right to give or refuse consent to any home and community care service. The PSW's role is to respect the refusal and report it."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 11 (1), Elements of consent",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "O. Reg. 187/22: Home and Community Care Services (Connecting Care Act, 2019)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/220187",
+        "section": "s. 9 (1), para. 11 (Patient Bill of Rights)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-010",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Under Ontario's Health Care Consent Act, 1996, which statement describes a required element of consent to treatment?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The consent must always be given in writing"
+        },
+        "rationale": {
+          "en": "Incorrect. The Act says consent may be express or implied; it does not have to be written."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The consent must be informed and given voluntarily"
+        },
+        "rationale": {
+          "en": "Correct. The Act lists the elements: consent must relate to the treatment, be informed, be voluntary, and not be obtained through misrepresentation or fraud."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The consent must be witnessed by a family member"
+        },
+        "rationale": {
+          "en": "Incorrect. The Act does not require a family witness for consent."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The consent must be renewed every day of treatment"
+        },
+        "rationale": {
+          "en": "Incorrect. Consent stays valid unless it is withdrawn or the treatment changes significantly."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "The Health Care Consent Act, 1996 sets out four elements of consent: it must relate to the treatment, be informed, be given voluntarily, and not be obtained through misrepresentation or fraud. Consent may be express or implied."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 11 (1) and (4)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-011",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW explains to Mr. Novak that she would like to help him put on his compression stockings. He nods and stretches his leg toward her. What type of consent has he given?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Written consent"
+        },
+        "rationale": {
+          "en": "Incorrect. He has not signed anything; written consent is one form of express consent."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Substitute consent"
+        },
+        "rationale": {
+          "en": "Incorrect. Substitute consent is given by an SDM for a person who is incapable, not by the person himself."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Informed refusal"
+        },
+        "rationale": {
+          "en": "Incorrect. Stretching his leg toward her signals agreement, not refusal."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Implied consent"
+        },
+        "rationale": {
+          "en": "Correct. His actions after the explanation (nodding and offering his leg) show agreement without words, which is implied consent."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Consent may be express (spoken or written) or implied by the person's actions. Before any care, the PSW explains what they plan to do and watches for the person's agreement; if the person pulls away or says no, care stops."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 11 (4), Express or implied",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-012",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Lavoie has mild dementia. Today she clearly tells the PSW that she does not want to go to the afternoon bingo and would rather rest. A coworker says, \"She has dementia, so her choices don't count.\" Which response is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Capacity depends on the decision and the time, so her choice should be respected"
+        },
+        "rationale": {
+          "en": "Correct. A diagnosis does not remove capacity. People are presumed capable, and capacity is specific to each decision and can change over time."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "People with a diagnosis of dementia are legally incapable of making any decisions"
+        },
+        "rationale": {
+          "en": "Incorrect. Ontario law presumes capacity; a diagnosis alone does not make a person incapable."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The PSW should phone her daughter and let the daughter decide about bingo"
+        },
+        "rationale": {
+          "en": "Incorrect. An SDM decides only when the person is incapable of that decision; Mrs. Lavoie is clearly able to make this choice."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "She must attend because recreation activities are listed in her plan of care"
+        },
+        "rationale": {
+          "en": "Incorrect. Activities in a plan of care are offered, not forced; residents have the right to have their choices respected."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Under the Health Care Consent Act, 1996, a person is presumed capable, and a person may be capable for some decisions and not others, and at some times and not others. A diagnosis such as dementia does not by itself make a person incapable. Respect the person's choices and report concerns about decision-making to the nurse."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 4 (2) and (3); s. 15",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 3 (1), para. 2",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-013",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A home care client who usually directs his own care seems confused today and cannot follow a conversation about his bath. What is the PSW's most appropriate action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Decide that he is now incapable and phone his daughter to give consent for him"
+        },
+        "rationale": {
+          "en": "Incorrect. PSWs do not assess capacity or choose an SDM; that is done by the appropriate health practitioner."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Write \"client is incapable\" in the visit record and continue the visit as planned"
+        },
+        "rationale": {
+          "en": "Incorrect. This records a conclusion the PSW is not able to make instead of the facts observed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Make sure he is safe, and report the sudden change in his thinking to the supervisor or nurse"
+        },
+        "rationale": {
+          "en": "Correct. A sudden change in thinking is an important observation. The PSW keeps him safe and reports it promptly so it can be assessed."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give him the bath anyway, since he usually agrees to it"
+        },
+        "rationale": {
+          "en": "Incorrect. Past agreement does not replace consent today, and the sudden change needs to be reported first."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Assessing capacity is outside the PSW role. A sudden change in a client's thinking or behaviour is a significant observation that the PSW reports promptly, describing exactly what was seen and heard, while keeping the client safe."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 4, Capacity",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 4, element C",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-014",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Ahmed is incapable of making a treatment decision. He has no court-appointed guardian, but in a valid power of attorney for personal care he named his friend Daniel, who is available and willing to decide. His wife and adult son are also at the bedside. Under the Health Care Consent Act, 1996, who ranks first as his substitute decision-maker?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "His wife, because a spouse always ranks first"
+        },
+        "rationale": {
+          "en": "Incorrect. A spouse ranks below a guardian, an attorney for personal care and a Board-appointed representative."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "His adult son, because he is the closest blood relative"
+        },
+        "rationale": {
+          "en": "Incorrect. Children rank below a spouse and below an attorney for personal care."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The Public Guardian and Trustee, because family members disagree"
+        },
+        "rationale": {
+          "en": "Incorrect. The Public Guardian and Trustee decides only when no one in the list is able and willing, or when equally ranked people disagree."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Daniel, his attorney for personal care"
+        },
+        "rationale": {
+          "en": "Correct. An attorney for personal care whose power of attorney covers the decision ranks above a spouse and children."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "The Health Care Consent Act, 1996 ranks substitute decision-makers: guardian of the person; attorney for personal care; representative appointed by the Consent and Capacity Board; spouse or partner; child or parent; parent with access only; brother or sister; any other relative; and finally the Public Guardian and Trustee."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 20 (1) to (5)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Substitute Decisions Act, 1992, S.O. 1992, c. 30",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/92s30",
+        "section": "s. 46 (1), Power of attorney for personal care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-015",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "While she was capable, Ms. Thompson told a PSW several times that she never wanted a feeding tube \"under any circumstances.\" She is now incapable, and her substitute decision-maker (SDM) is being asked about a feeding tube. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell the SDM directly that consenting to a feeding tube would be against the law"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW should not give legal advice; the PSW's role is to share what was heard through the proper channel."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell the nurse what Ms. Thompson said, so her known wishes can be considered"
+        },
+        "rationale": {
+          "en": "Correct. An SDM must follow wishes the person expressed while capable that apply to the situation, so this information must reach the team and the SDM."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Stay silent, because decisions about consent are not part of the PSW role"
+        },
+        "rationale": {
+          "en": "Incorrect. PSWs do not make the decision, but they must report information that affects it."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the SDM to sign a form refusing the feeding tube before the meeting"
+        },
+        "rationale": {
+          "en": "Incorrect. Getting consent or refusal for treatment is the role of the health practitioner, not the PSW."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "An SDM must give or refuse consent according to any wish the person expressed while capable (and at age 16 or older) that applies to the circumstances; only if there is no applicable wish does the SDM act in the person's best interests. PSWs often hear these wishes and must pass them on to the nurse."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 5 and s. 21 (1)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-016",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A resident who cannot make decisions about her personal care has named her niece as her attorney for personal care. The niece has asked that the resident's long hair not be cut. The resident's son visits and tells the PSW to book a haircut for today. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Not book the haircut, and refer the disagreement to the nurse or supervisor"
+        },
+        "rationale": {
+          "en": "Correct. The PSW does not settle conflicts between family members and an SDM; the PSW follows the plan of care and seeks direction."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Book the haircut, because a son is a closer relative than a niece"
+        },
+        "rationale": {
+          "en": "Incorrect. A valid attorney for personal care ranks above children; closeness of relation does not decide this."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the resident's roommate what the resident would probably want"
+        },
+        "rationale": {
+          "en": "Incorrect. Asking a roommate breaches privacy and does not resolve who has authority."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Trim the resident's hair a little so that both relatives are satisfied"
+        },
+        "rationale": {
+          "en": "Incorrect. A compromise made by the PSW goes against the attorney's instructions and avoids the real issue."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "An attorney for personal care may make personal care decisions, such as hygiene and grooming, for a person who is incapable of them. The Ontario PSW Program Standard tells PSWs to seek direction from the supervisor when there are conflicts involving family and substitute decision-makers."
+    },
+    "references": [
+      {
+        "title": "Substitute Decisions Act, 1992, S.O. 1992, c. 30",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/92s30",
+        "section": "s. 46 (1) and s. 49 (1)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 4, element D",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-017",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A capable client decides not to use the walker the team recommended at home, even after the risks have been explained to him. Which ethical principle supports respecting his choice?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Justice"
+        },
+        "rationale": {
+          "en": "Incorrect. Justice is about fairness and applying the same standards to everyone."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Veracity"
+        },
+        "rationale": {
+          "en": "Incorrect. Veracity is about telling the truth."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Autonomy"
+        },
+        "rationale": {
+          "en": "Correct. Autonomy is the person's right to make decisions about their own care, including choices others disagree with."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Fidelity"
+        },
+        "rationale": {
+          "en": "Incorrect. Fidelity is about faithfulness and keeping promises."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Autonomy means respecting a capable person's right to make their own decisions after they have the information they need. The PSW respects the choice and reports safety concerns to the supervisor so the team can discuss options with the client."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing: 16.2 Ethics in Nursing Practice",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/16-2-ethics-in-nursing-practice",
+        "section": "Ethical principles",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 4, element A",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-018",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Before a transfer, a PSW notices that the bed brakes are not locked and locks them before moving the resident. Which ethical principle does this most directly show?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Autonomy"
+        },
+        "rationale": {
+          "en": "Incorrect. Autonomy is about the person's right to make their own decisions."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Justice"
+        },
+        "rationale": {
+          "en": "Incorrect. Justice is about treating people fairly and equally."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Veracity"
+        },
+        "rationale": {
+          "en": "Incorrect. Veracity is about honesty."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Nonmaleficence"
+        },
+        "rationale": {
+          "en": "Correct. Nonmaleficence means avoiding harm; locking the brakes prevents a fall during the transfer."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Nonmaleficence is the duty to avoid causing harm, intentionally or unintentionally, and to protect people who cannot protect themselves. Routine safety checks before care are a practical example."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing: 16.2 Ethics in Nursing Practice",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/16-2-ethics-in-nursing-practice",
+        "section": "Ethical principles",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-019",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW tells Mrs. Brown, \"I'll be back in 10 minutes to take you to the washroom.\" The PSW is then called to help another resident who has fallen. What action best shows the ethical principle of fidelity?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Assume Mrs. Brown will forget about the promise and help her at the next round"
+        },
+        "rationale": {
+          "en": "Incorrect. Ignoring the promise breaks trust and may leave her waiting in discomfort."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask a coworker to help Mrs. Brown, or let her know about the delay and when help will come"
+        },
+        "rationale": {
+          "en": "Correct. Fidelity means keeping commitments. Arranging help or telling her about the delay honours the promise and her trust."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell Mrs. Brown later that she should not ask for help at busy times"
+        },
+        "rationale": {
+          "en": "Incorrect. This discourages her from asking for care she needs and blames her for the delay."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Return an hour later and record that she was helped to the washroom on time"
+        },
+        "rationale": {
+          "en": "Incorrect. Recording care inaccurately breaks both fidelity and veracity."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Fidelity means faithfulness: keeping promises and commitments to clients. When plans change, the PSW still makes sure the need is met and keeps the client informed."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing: 16.2 Ethics in Nursing Practice",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/16-2-ethics-in-nursing-practice",
+        "section": "Ethical principles",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-020",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Fraser, 79, is capable and walks with a cane. He wants to walk to the corner store alone each afternoon. His daughter asks the PSW to stop him because she worries he will fall. What is the PSW's best action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Lock the door during the visit so that he cannot leave the house alone"
+        },
+        "rationale": {
+          "en": "Incorrect. Preventing a capable person from leaving is a restraint and violates his rights."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell Mr. Fraser that his daughter has forbidden him to go on the walks"
+        },
+        "rationale": {
+          "en": "Incorrect. His daughter is not his decision-maker while he is capable; this ignores his autonomy."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Respect his right to take reasonable risks, and share the daughter's concern with the supervisor"
+        },
+        "rationale": {
+          "en": "Correct. A capable client may take reasonable risks; the PSW raises the safety concern with the supervisor so the team can discuss options with him."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Walk with him every afternoon without telling the supervisor about the change"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the visit without direction is outside the care plan, and the concern is not reported."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "The PSW Program Standard asks PSWs to tell reasonable risk-taking apart from unsafe activities and to clarify concerns with the supervisor. A capable person's right to make choices and take risks is closely tied to their sense of self and dignity."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 4, element D",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing: 16.2 Ethics in Nursing Practice",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/16-2-ethics-in-nursing-practice",
+        "section": "Ethical principles",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-021",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which statement best describes cultural humility?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A lifelong process of reflecting on one's own biases and being open to learning from each client"
+        },
+        "rationale": {
+          "en": "Correct. Cultural humility involves ongoing self-reflection about personal and systemic biases and treating the client as the expert on their own culture."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Memorizing the customs of each cultural group so the PSW can predict a client's needs"
+        },
+        "rationale": {
+          "en": "Incorrect. Relying on group customs can lead to stereotyping; each person's practices are individual."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Treating every client in exactly the same way, whatever their background"
+        },
+        "rationale": {
+          "en": "Incorrect. Identical treatment can ignore real differences in needs, beliefs and experiences."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Asking family members to explain the client's culture instead of asking the client"
+        },
+        "rationale": {
+          "en": "Incorrect. The client is the best source of their own beliefs and preferences."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Health Canada's common definitions describe cultural humility as a process of self-reflection to understand personal and systemic biases. It is a way of practising that supports cultural safety: approach each client with openness and ask rather than assume."
+    },
+    "references": [
+      {
+        "title": "Common Definitions on Cultural Safety: Chief Public Health Officer Health Professional Forum",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/publications/health-system-services/chief-public-health-officer-health-professional-forum-common-definitions-cultural-safety.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills: 5.2 Ethical Practice in Culture and Diversity",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/5-2-ethical-practice-in-culture-and-diversity",
+        "section": "Cultural humility",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-022",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A First Nations man in hospital tells a PSW that staff \"don't listen\" and that he does not feel safe asking for help. All unit staff have completed cultural awareness training. Which statement about cultural safety is most accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Care is culturally safe once all staff have completed cultural training"
+        },
+        "rationale": {
+          "en": "Incorrect. Training supports cultural safety, but what matters most is the client's experience."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Cultural safety means giving every client exactly the same care in the same way"
+        },
+        "rationale": {
+          "en": "Incorrect. Cultural safety responds to each person's experience and to power imbalances; it is not identical treatment."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Whether care is culturally safe is decided by the team, based on hospital policy"
+        },
+        "rationale": {
+          "en": "Incorrect. Providers and policies do not decide whether care feels safe to the client."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Cultural safety is judged by the client's experience, so the PSW listens and reports his concern"
+        },
+        "rationale": {
+          "en": "Correct. Cultural safety is about the patient's experience. The PSW acknowledges his concern without defending staff and reports it so it can be addressed."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Cultural safety is about the patient's experience of care: the person receiving care decides whether it feels safe. Many Indigenous people have experienced racism and discrimination in health care, so listening, believing and acting on concerns is essential."
+    },
+    "references": [
+      {
+        "title": "Common Definitions on Cultural Safety: Chief Public Health Officer Health Professional Forum",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/publications/health-system-services/chief-public-health-officer-health-professional-forum-common-definitions-cultural-safety.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-023",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Cardinal, a Cree resident of a long-term care home, asks a PSW whether she can smudge in her room because she feels unsettled after her sister's death. What is the most appropriate response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell her that burning anything is never allowed in long-term care"
+        },
+        "rationale": {
+          "en": "Incorrect. A blanket refusal ignores her right to pursue spiritual practices; only serious, proven safety risks can limit them, and alternatives must be sought."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Recognize how important this is to her, and promptly involve the nurse to arrange smudging under the home's process"
+        },
+        "rationale": {
+          "en": "Correct. The PSW supports the request and involves the nurse or supervisor so it can be arranged quickly and safely, for example in a designated space."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Light the smudge for her right away in her room so she does not have to wait"
+        },
+        "rationale": {
+          "en": "Incorrect. Acting without following the home's fire-safety process can put others at risk; the request should be arranged properly and promptly."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Suggest that she wait to smudge until she can go home for a visit"
+        },
+        "rationale": {
+          "en": "Incorrect. Smudging may be needed at times of distress; delaying it does not meet her spiritual needs."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Indigenous spiritual practices such as smudging are protected under the Human Rights Code ground of creed, and residents have the right to pursue spiritual and cultural interests. The OHRC notes that smudging may be needed without warning, for example at a death, and that only serious and substantiated health and safety risks can limit it."
+    },
+    "references": [
+      {
+        "title": "Policy on preventing discrimination based on creed: 11. Indigenous spiritual practices",
+        "publisher": "Ontario Human Rights Commission",
+        "url": "https://www.ohrc.on.ca/en/policy-preventing-discrimination-based-creed/11-indigenous-spiritual-practices",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 3 (1), para. 10",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-024",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Under the home and community care Patient Bill of Rights (O. Reg. 187/22 under the Connecting Care Act, 2019), what right is set out for a patient who is First Nations, Métis or Inuk?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "To receive services only from staff who are themselves Indigenous"
+        },
+        "rationale": {
+          "en": "Incorrect. The regulation does not require that staff be Indigenous."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "To receive home care without a care plan being developed"
+        },
+        "rationale": {
+          "en": "Incorrect. Every patient has the right to take part in developing their care plan; it is not waived."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "To receive home and community care services in a culturally safe manner"
+        },
+        "rationale": {
+          "en": "Correct. The Patient Bill of Rights states this right for patients who are First Nations, Métis or Inuk."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "To have all care visits scheduled outside regular business hours"
+        },
+        "rationale": {
+          "en": "Incorrect. The regulation contains no such scheduling right."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "The Patient Bill of Rights for home and community care includes the right of First Nations, Métis and Inuit patients to receive services in a culturally safe manner, along with the rights to be free from discrimination and to have care that responds to ethnic, spiritual, linguistic, familial and cultural preferences."
+    },
+    "references": [
+      {
+        "title": "O. Reg. 187/22: Home and Community Care Services (Connecting Care Act, 2019)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/220187",
+        "section": "s. 9 (1), paras. 3 to 5 (Patient Bill of Rights)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-025",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Haddad, who has advanced heart failure, tells the PSW, \"Why is God doing this to me? I don't see the point anymore.\" What is the best response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Listen, acknowledge his feelings, offer a spiritual care visit, and report his words to the nurse"
+        },
+        "rationale": {
+          "en": "Correct. This responds to his spiritual distress, connects him with support he chooses, and reports statements that the nurse needs to assess."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell him that everything happens for a reason and he should stay positive"
+        },
+        "rationale": {
+          "en": "Incorrect. This dismisses his feelings and closes the conversation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Change the subject to something cheerful so he stops dwelling on it"
+        },
+        "rationale": {
+          "en": "Incorrect. Avoiding the topic leaves his distress unaddressed."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Share the PSW's own religious beliefs to give him hope"
+        },
+        "rationale": {
+          "en": "Incorrect. PSWs must not impose their own beliefs; the focus stays on the client's beliefs."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Questioning meaning and expressing hopelessness can be signs of spiritual distress. Listen, validate feelings, ask what support the person wants (such as a chaplain or faith leader), and report statements like \"I don't see the point\" to the nurse, who can assess further."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing: 35.2 Applications of Spirituality to Health Care",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/35-2-applications-of-spirituality-to-health-care",
+        "section": "Signs of spiritual distress; supporting religious practices",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

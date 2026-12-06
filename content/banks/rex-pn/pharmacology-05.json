@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "rex-pn-pharmacology-077",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client is prescribed psyllium powder once daily for chronic constipation. Which instruction is most important for the RPN to reinforce?",
+      "fr": "Une cliente reçoit une ordonnance de psyllium en poudre une fois par jour pour une constipation chronique. Quelle consigne est la plus importante à renforcer pour l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Take it at the same time as your other medications",
+          "fr": "Le prendre en même temps que les autres médicaments"
+        },
+        "rationale": {
+          "en": "Incorrect. Bulk-forming agents can bind or delay absorption of other drugs; they are usually separated from other medications.",
+          "fr": "Incorrect. Les agents de masse peuvent lier d'autres médicaments ou en retarder l'absorption; on les sépare habituellement des autres médicaments."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Mix it in a small sip of water so it is easier to swallow",
+          "fr": "Le mélanger à une petite gorgée d'eau pour l'avaler plus facilement"
+        },
+        "rationale": {
+          "en": "Incorrect. Too little fluid lets the product swell and can block the throat, esophagus or bowel.",
+          "fr": "Incorrect. Trop peu de liquide fait gonfler le produit, qui peut obstruer la gorge, l'œsophage ou l'intestin."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Mix it in a full glass of fluid, drink it right away, and keep up fluid intake",
+          "fr": "Le mélanger à un grand verre de liquide, le boire immédiatement et maintenir un bon apport liquidien"
+        },
+        "rationale": {
+          "en": "Correct. Psyllium absorbs water to soften and bulk the stool; adequate fluid prevents choking and obstruction.",
+          "fr": "Bonne réponse. Le psyllium absorbe l'eau pour ramollir les selles et en augmenter le volume; un apport liquidien suffisant prévient l'étouffement et l'obstruction."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Expect a bowel movement within 30 minutes",
+          "fr": "S'attendre à une selle dans les 30 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Bulk-forming laxatives usually take 12 to 72 hours to work.",
+          "fr": "Incorrect. Les laxatifs de masse agissent habituellement en 12 à 72 heures."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Bulk-forming laxatives (psyllium, methylcellulose) must be taken with plenty of fluid to avoid esophageal or bowel obstruction. They act over 12–72 hours and are the most physiologic choice for long-term use.",
+      "fr": "Les laxatifs de masse (psyllium, méthylcellulose) doivent être pris avec beaucoup de liquide pour éviter une obstruction de l'œsophage ou de l'intestin. Ils agissent en 12 à 72 heures et constituent le choix le plus physiologique à long terme."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/30-3-laxatives-and-stool-softeners",
+        "section": "30.3 Laxatives and Stool Softeners",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-078",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client on regular opioid therapy has senna ordered at bedtime. Tonight the client reports cramping abdominal pain, has vomited twice, and has had no bowel movement or flatus for 4 days. The abdomen is distended. What should the RPN do?",
+      "fr": "Un client sous opioïdes réguliers a une ordonnance de séné au coucher. Ce soir, il signale des douleurs abdominales en crampes, a vomi deux fois et n'a eu ni selle ni gaz depuis 4 jours. L'abdomen est distendu. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the senna and add a second laxative from the PRN orders",
+          "fr": "Administrer le séné et ajouter un deuxième laxatif parmi les ordonnances au besoin"
+        },
+        "rationale": {
+          "en": "Incorrect. Stimulating the bowel when obstruction is possible can cause harm, including perforation.",
+          "fr": "Incorrect. Stimuler l'intestin quand une obstruction est possible peut causer du tort, y compris une perforation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hold the senna and report the findings to the prescriber",
+          "fr": "Retenir le séné et signaler les constatations au prescripteur"
+        },
+        "rationale": {
+          "en": "Correct. Pain, vomiting, distension and no stool or flatus suggest impaction or bowel obstruction, which contraindicate laxatives until assessed.",
+          "fr": "Bonne réponse. La douleur, les vomissements, la distension et l'absence de selles et de gaz évoquent un fécalome ou une occlusion intestinale, qui contre-indiquent les laxatifs jusqu'à l'évaluation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the senna with a large glass of warm water",
+          "fr": "Administrer le séné avec un grand verre d'eau tiède"
+        },
+        "rationale": {
+          "en": "Incorrect. Extra fluid does not make a stimulant laxative safe when obstruction is suspected.",
+          "fr": "Incorrect. Plus de liquide ne rend pas un laxatif stimulant sécuritaire en cas d'occlusion soupçonnée."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hold the opioid and give the senna",
+          "fr": "Retenir l'opioïde et administrer le séné"
+        },
+        "rationale": {
+          "en": "Incorrect. Withholding analgesia without an order is inappropriate, and the senna is still contraindicated.",
+          "fr": "Incorrect. Retenir l'analgésie sans ordonnance est inapproprié, et le séné demeure contre-indiqué."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Laxatives are contraindicated when bowel obstruction, impaction or acute abdominal pathology is suspected. Abdominal pain, vomiting, distension and absent stool or flatus require assessment before any laxative is given.",
+      "fr": "Les laxatifs sont contre-indiqués en cas d'occlusion intestinale, de fécalome ou d'affection abdominale aiguë soupçonnés. La douleur abdominale, les vomissements, la distension et l'absence de selles ou de gaz exigent une évaluation avant tout laxatif."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/30-3-laxatives-and-stool-softeners",
+        "section": "30.3 Laxatives and Stool Softeners",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-079",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "Two hours after receiving prochlorperazine for nausea, a young adult client has a stiff, twisted neck and eyes rolled upward and is frightened. How should the RPN interpret this?",
+      "fr": "Deux heures après avoir reçu de la prochlorpérazine pour des nausées, un jeune adulte a le cou raide et tordu, les yeux révulsés vers le haut, et il a peur. Comment l'IAA doit-elle interpréter cette situation?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "An expected sedative effect that needs no action",
+          "fr": "Un effet sédatif attendu qui ne nécessite aucune action"
+        },
+        "rationale": {
+          "en": "Incorrect. Muscle spasms are not sedation and require prompt reporting.",
+          "fr": "Incorrect. Les spasmes musculaires ne relèvent pas de la sédation et doivent être signalés rapidement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A seizure that requires a benzodiazepine",
+          "fr": "Une crise épileptique nécessitant une benzodiazépine"
+        },
+        "rationale": {
+          "en": "Incorrect. The client is awake with sustained muscle spasm; this pattern fits a drug-induced dystonic reaction.",
+          "fr": "Incorrect. Le client est éveillé avec un spasme musculaire soutenu; ce tableau correspond à une réaction dystonique médicamenteuse."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Anxiety about the nausea that will settle with reassurance",
+          "fr": "De l'anxiété liée aux nausées qui se calmera avec du réconfort"
+        },
+        "rationale": {
+          "en": "Incorrect. Reassurance alone misses an adverse drug reaction that can be treated.",
+          "fr": "Incorrect. Le réconfort seul passe à côté d'une réaction indésirable traitable."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "An acute dystonic reaction that should be reported right away",
+          "fr": "Une réaction dystonique aiguë qui doit être signalée immédiatement"
+        },
+        "rationale": {
+          "en": "Correct. Phenothiazine antiemetics block dopamine and can cause extrapyramidal effects such as acute dystonia. Stay with the client, keep them safe and notify the prescriber.",
+          "fr": "Bonne réponse. Les antiémétiques de la famille des phénothiazines bloquent la dopamine et peuvent causer des effets extrapyramidaux comme la dystonie aiguë. Rester avec la personne, assurer sa sécurité et aviser le prescripteur."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Dopamine-blocking antiemetics (phenothiazines such as prochlorperazine, and metoclopramide) can cause extrapyramidal effects, including acute dystonia, akathisia and, with long-term use, tardive dyskinesia. Monitor and report abnormal movements promptly.",
+      "fr": "Les antiémétiques qui bloquent la dopamine (phénothiazines comme la prochlorpérazine, et le métoclopramide) peuvent causer des effets extrapyramidaux, dont la dystonie aiguë, l'acathisie et, à long terme, la dyskinésie tardive. Surveiller et signaler rapidement tout mouvement anormal."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/30-1-antiemetics",
+        "section": "30.1 Antiemetics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: The cited OpenStax section discusses EPS for phenothiazine antiemetics generally (chlorpromazine); confirm prochlorperazine example is acceptable."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-080",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client started sertraline for depression 8 days ago and says, \"This pill isn't working. I still feel the same.\" What is the best response by the RPN?",
+      "fr": "Une cliente a commencé à prendre de la sertraline pour une dépression il y a 8 jours et dit : « Ce médicament ne fonctionne pas. Je me sens pareil. » Quelle est la meilleure réponse de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"It can take 3 to 4 weeks or longer to feel better, so keep taking it, and tell us if you have thoughts of harming yourself.\"",
+          "fr": "« Il peut falloir 3 à 4 semaines ou plus pour se sentir mieux; continuez de le prendre et dites-nous si vous avez des idées de vous faire du mal. »"
+        },
+        "rationale": {
+          "en": "Correct. SSRIs take several weeks for full effect. The client should continue and report worsening mood or suicidal thoughts, which require close monitoring early in therapy.",
+          "fr": "Bonne réponse. Les ISRS prennent plusieurs semaines pour produire leur plein effet. La personne doit continuer et signaler toute aggravation de l'humeur ou idée suicidaire, qui exige une surveillance étroite en début de traitement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"You should ask your prescriber to double the dose.\"",
+          "fr": "« Vous devriez demander au prescripteur de doubler la dose. »"
+        },
+        "rationale": {
+          "en": "Incorrect. A lack of effect after one week is expected; increasing the dose early is not indicated.",
+          "fr": "Incorrect. L'absence d'effet après une semaine est attendue; augmenter la dose si tôt n'est pas indiqué."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"If it is not helping, you can stop it today.\"",
+          "fr": "« S'il ne vous aide pas, vous pouvez l'arrêter aujourd'hui. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Stopping suddenly can cause discontinuation syndrome and leaves depression untreated.",
+          "fr": "Incorrect. Un arrêt brusque peut causer un syndrome d'arrêt et laisse la dépression non traitée."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Most people feel better within 2 days, so something is wrong.\"",
+          "fr": "« La plupart des gens se sentent mieux en 2 jours; quelque chose ne va pas. »"
+        },
+        "rationale": {
+          "en": "Incorrect. This is inaccurate and may discourage the client from continuing therapy.",
+          "fr": "Incorrect. C'est inexact et cela pourrait décourager la cliente de poursuivre le traitement."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "SSRIs need several weeks for full antidepressant effect. Encourage adherence, monitor for suicidal thoughts (especially in young people and early in therapy), and teach not to stop abruptly because of discontinuation syndrome.",
+      "fr": "Les ISRS nécessitent plusieurs semaines pour produire leur plein effet antidépresseur. Encourager l'adhésion, surveiller les idées suicidaires (surtout chez les jeunes et en début de traitement) et enseigner à ne pas cesser brusquement en raison du syndrome d'arrêt."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/4-2-psychopharmacology",
+        "section": "4.2 Psychopharmacology",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-081",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client who takes fluoxetine was recently started on a second serotonergic medication. Which findings should the RPN recognize as possible serotonin syndrome? Select all that apply.",
+      "fr": "Un client qui prend de la fluoxétine a récemment commencé un deuxième médicament sérotoninergique. Quelles constatations l'IAA doit-elle reconnaître comme un possible syndrome sérotoninergique? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Agitation and confusion",
+          "fr": "Agitation et confusion"
+        },
+        "rationale": {
+          "en": "Correct. Mental status changes are a key feature of serotonin syndrome.",
+          "fr": "Bonne réponse. Les changements de l'état mental sont une caractéristique clé du syndrome sérotoninergique."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Heart rate 124 beats/min",
+          "fr": "Fréquence cardiaque de 124 battements/min"
+        },
+        "rationale": {
+          "en": "Correct. Autonomic instability causes tachycardia.",
+          "fr": "Bonne réponse. L'instabilité autonome cause de la tachycardie."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Heavy sweating and shivering",
+          "fr": "Transpiration abondante et frissons"
+        },
+        "rationale": {
+          "en": "Correct. Diaphoresis and shivering are autonomic signs of serotonin excess.",
+          "fr": "Bonne réponse. La diaphorèse et les frissons sont des signes autonomes d'excès de sérotonine."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Muscle rigidity and twitching",
+          "fr": "Rigidité musculaire et secousses"
+        },
+        "rationale": {
+          "en": "Correct. Neuromuscular hyperactivity, including rigidity, is characteristic.",
+          "fr": "Bonne réponse. L'hyperactivité neuromusculaire, y compris la rigidité, est caractéristique."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Pinpoint pupils",
+          "fr": "Pupilles en tête d'épingle"
+        },
+        "rationale": {
+          "en": "Incorrect. Serotonin syndrome causes dilated pupils; pinpoint pupils suggest opioid effect.",
+          "fr": "Incorrect. Le syndrome sérotoninergique cause une dilatation des pupilles; des pupilles en tête d'épingle évoquent un effet opioïde."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Slow, shallow breathing with drowsiness",
+          "fr": "Respiration lente et superficielle avec somnolence"
+        },
+        "rationale": {
+          "en": "Incorrect. Respiratory depression with sedation is not typical; serotonin syndrome causes agitation and hyperactivity.",
+          "fr": "Incorrect. La dépression respiratoire avec sédation n'est pas typique; le syndrome sérotoninergique cause de l'agitation et de l'hyperactivité."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Serotonin syndrome is a potentially life-threatening interaction, usually after adding a serotonergic drug or increasing a dose. Look for agitation, confusion, tachycardia, hypertension, sweating, dilated pupils, diarrhea, shivering and muscle rigidity; report urgently.",
+      "fr": "Le syndrome sérotoninergique est une interaction potentiellement mortelle, survenant surtout après l'ajout d'un médicament sérotoninergique ou une hausse de dose. Rechercher agitation, confusion, tachycardie, hypertension, transpiration, mydriase, diarrhée, frissons et rigidité musculaire; signaler d'urgence."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/4-2-psychopharmacology",
+        "section": "4.2 Psychopharmacology",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-082",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client on lithium for bipolar disorder has had vomiting and diarrhea for 2 days. The client has a coarse hand tremor and is drowsy. The lithium level drawn this morning is 1.8 mmol/L. What should the RPN do?",
+      "fr": "Une cliente qui prend du lithium pour un trouble bipolaire a des vomissements et de la diarrhée depuis 2 jours. Elle présente un tremblement grossier des mains et est somnolente. Sa lithémie de ce matin est de 1,8 mmol/L. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the dose with extra fluids and recheck the level next week",
+          "fr": "Administrer la dose avec plus de liquides et revérifier le taux la semaine prochaine"
+        },
+        "rationale": {
+          "en": "Incorrect. The level is in the toxic range; giving more lithium is unsafe.",
+          "fr": "Incorrect. Le taux est dans la zone toxique; administrer plus de lithium n'est pas sécuritaire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the dose because tremor is a common side effect",
+          "fr": "Administrer la dose, car le tremblement est un effet secondaire fréquent"
+        },
+        "rationale": {
+          "en": "Incorrect. A fine tremor can be common, but a coarse tremor with drowsiness and a high level indicates toxicity.",
+          "fr": "Incorrect. Un tremblement fin peut être fréquent, mais un tremblement grossier avec somnolence et un taux élevé indique une toxicité."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hold the lithium and report the level and symptoms immediately",
+          "fr": "Retenir le lithium et signaler immédiatement le taux et les symptômes"
+        },
+        "rationale": {
+          "en": "Correct. Toxicity can begin at about 1.5 mmol/L. Vomiting and diarrhea cause dehydration and sodium loss, which raise lithium levels.",
+          "fr": "Bonne réponse. La toxicité peut commencer vers 1,5 mmol/L. Les vomissements et la diarrhée causent une déshydratation et une perte de sodium qui font augmenter la lithémie."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Restrict salt to reduce fluid retention",
+          "fr": "Restreindre le sel pour réduire la rétention liquidienne"
+        },
+        "rationale": {
+          "en": "Incorrect. Lowering sodium intake increases lithium reabsorption and worsens toxicity.",
+          "fr": "Incorrect. Diminuer l'apport en sodium augmente la réabsorption du lithium et aggrave la toxicité."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Lithium has a narrow therapeutic range (about 0.6–1.2 mmol/L); toxicity can start near 1.5 mmol/L. Dehydration, vomiting, diarrhea, low sodium intake, diuretics, NSAIDs and ACE inhibitors raise levels. Hold and report signs of toxicity.",
+      "fr": "Le lithium a une marge thérapeutique étroite (environ 0,6 à 1,2 mmol/L); la toxicité peut débuter vers 1,5 mmol/L. La déshydratation, les vomissements, la diarrhée, un faible apport en sodium, les diurétiques, les AINS et les IECA augmentent la lithémie. Retenir et signaler les signes de toxicité."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/13-3-mood-stabilizers",
+        "section": "13.3 Mood Stabilizers",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/4-2-psychopharmacology",
+        "section": "4.2 Psychopharmacology",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-083",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN is reinforcing teaching with a client starting lithium. Which statements are accurate? Select all that apply.",
+      "fr": "Une IAA renforce l'enseignement auprès d'un client qui commence à prendre du lithium. Quels énoncés sont exacts? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep your salt intake about the same from day to day",
+          "fr": "Garder un apport en sel à peu près constant d'un jour à l'autre"
+        },
+        "rationale": {
+          "en": "Correct. Lithium follows sodium in the kidney; less salt raises levels and more salt lowers them.",
+          "fr": "Bonne réponse. Le lithium suit le sodium dans le rein; moins de sel augmente le taux et plus de sel le diminue."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Drink plenty of fluids, about 8 to 12 glasses a day",
+          "fr": "Boire beaucoup de liquides, environ 8 à 12 verres par jour"
+        },
+        "rationale": {
+          "en": "Correct. Dehydration concentrates lithium and can cause toxicity.",
+          "fr": "Bonne réponse. La déshydratation concentre le lithium et peut causer une toxicité."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Check with your prescriber or pharmacist before taking ibuprofen",
+          "fr": "Consulter le prescripteur ou le pharmacien avant de prendre de l'ibuprofène"
+        },
+        "rationale": {
+          "en": "Correct. NSAIDs can raise lithium levels.",
+          "fr": "Bonne réponse. Les AINS peuvent augmenter la lithémie."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "On the morning of a blood test, wait to take your dose until after the blood is drawn",
+          "fr": "Le matin d'une prise de sang, attendre après le prélèvement pour prendre la dose"
+        },
+        "rationale": {
+          "en": "Correct. Levels are drawn about 12 hours after the last dose, before the morning dose, to give an accurate trough.",
+          "fr": "Bonne réponse. Le taux est mesuré environ 12 heures après la dernière dose, avant la dose du matin, pour obtenir une valeur résiduelle exacte."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Follow a low-salt diet to protect your heart",
+          "fr": "Suivre une diète faible en sel pour protéger le cœur"
+        },
+        "rationale": {
+          "en": "Incorrect. Cutting sodium can raise lithium to toxic levels; any diet change needs the prescriber's input.",
+          "fr": "Incorrect. Réduire le sodium peut élever le lithium à un taux toxique; tout changement alimentaire exige l'avis du prescripteur."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Exercise hard in hot weather to stay active",
+          "fr": "Faire de l'exercice intense par temps chaud pour rester actif"
+        },
+        "rationale": {
+          "en": "Incorrect. Heavy sweating in the heat causes fluid and sodium loss and increases toxicity risk.",
+          "fr": "Incorrect. La transpiration abondante par temps chaud entraîne une perte de liquide et de sodium et augmente le risque de toxicité."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Lithium teaching: steady sodium intake, generous fluids, avoid dehydration and heavy sweating, check before using NSAIDs or diuretics, keep blood level appointments (trough about 12 hours after the last dose), and report vomiting, diarrhea, coarse tremor or confusion.",
+      "fr": "Enseignement sur le lithium : apport en sodium stable, hydratation abondante, éviter la déshydratation et la transpiration excessive, consulter avant de prendre des AINS ou des diurétiques, respecter les prises de sang (taux résiduel environ 12 heures après la dernière dose) et signaler vomissements, diarrhée, tremblement grossier ou confusion."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/13-3-mood-stabilizers",
+        "section": "13.3 Mood Stabilizers",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-084",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client started haloperidol 4 days ago. The client paces the hallway, says \"I can't sit still,\" and keeps shifting from foot to foot. Which adverse effect does the RPN recognize?",
+      "fr": "Un client a commencé à prendre de l'halopéridol il y a 4 jours. Il fait les cent pas dans le corridor, dit « Je ne peux pas rester assis » et se balance d'un pied à l'autre. Quel effet indésirable l'IAA reconnaît-elle?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tardive dyskinesia",
+          "fr": "Dyskinésie tardive"
+        },
+        "rationale": {
+          "en": "Incorrect. Tardive dyskinesia involves involuntary facial and tongue movements and develops after months or years of use.",
+          "fr": "Incorrect. La dyskinésie tardive comporte des mouvements involontaires du visage et de la langue et apparaît après des mois ou des années d'utilisation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Akathisia",
+          "fr": "Acathisie"
+        },
+        "rationale": {
+          "en": "Correct. Akathisia is an extrapyramidal effect marked by inner restlessness and an inability to sit still; it should be reported, as it can be mistaken for worsening agitation.",
+          "fr": "Bonne réponse. L'acathisie est un effet extrapyramidal caractérisé par une agitation intérieure et une incapacité à rester assis; elle doit être signalée, car on peut la confondre avec une aggravation de l'agitation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Pseudoparkinsonism",
+          "fr": "Pseudoparkinsonisme"
+        },
+        "rationale": {
+          "en": "Incorrect. Pseudoparkinsonism causes tremor, rigidity, a shuffling gait and slowed movement.",
+          "fr": "Incorrect. Le pseudoparkinsonisme cause des tremblements, de la rigidité, une démarche traînante et un ralentissement des mouvements."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Neuroleptic malignant syndrome",
+          "fr": "Syndrome malin des neuroleptiques"
+        },
+        "rationale": {
+          "en": "Incorrect. NMS presents with high fever, severe rigidity and unstable vital signs.",
+          "fr": "Incorrect. Le SMN se manifeste par une forte fièvre, une rigidité grave et des signes vitaux instables."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "First-generation antipsychotics commonly cause extrapyramidal symptoms: acute dystonia, akathisia, pseudoparkinsonism and, later, tardive dyskinesia. Assess regularly (for example with the AIMS), keep the client safe and report.",
+      "fr": "Les antipsychotiques de première génération causent souvent des symptômes extrapyramidaux : dystonie aiguë, acathisie, pseudoparkinsonisme et, plus tard, dyskinésie tardive. Évaluer régulièrement (par exemple avec l'échelle AIMS), assurer la sécurité et signaler."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/13-2-antipsychotics",
+        "section": "13.2 Antipsychotics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-085",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client receiving haloperidol has a temperature of 39.8 °C, \"lead-pipe\" muscle rigidity, heavy sweating, a heart rate of 128 beats/min and blood pressure swinging between 92/50 and 168/96 mm Hg. What is the priority action?",
+      "fr": "Une cliente qui reçoit de l'halopéridol a une température de 39,8 °C, une rigidité musculaire « en tuyau de plomb », une transpiration abondante, une fréquence cardiaque de 128 battements/min et une pression artérielle qui oscille entre 92/50 et 168/96 mm Hg. Quelle est l'action prioritaire?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give acetaminophen and reassess the temperature in 4 hours",
+          "fr": "Administrer de l'acétaminophène et réévaluer la température dans 4 heures"
+        },
+        "rationale": {
+          "en": "Incorrect. This treats only the fever and delays emergency care.",
+          "fr": "Incorrect. Cela ne traite que la fièvre et retarde les soins d'urgence."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the next haloperidol dose to reduce agitation",
+          "fr": "Administrer la prochaine dose d'halopéridol pour réduire l'agitation"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving more of the causative drug worsens the condition.",
+          "fr": "Incorrect. Donner davantage du médicament en cause aggrave la situation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Encourage oral fluids and a cool shower",
+          "fr": "Encourager les liquides oraux et une douche fraîche"
+        },
+        "rationale": {
+          "en": "Incorrect. Comfort measures alone are inadequate for a medical emergency.",
+          "fr": "Incorrect. Les mesures de confort seules sont insuffisantes en cas d'urgence médicale."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hold the antipsychotic and get emergency medical help immediately",
+          "fr": "Retenir l'antipsychotique et obtenir immédiatement une aide médicale d'urgence"
+        },
+        "rationale": {
+          "en": "Correct. High fever, severe rigidity and unstable vital signs suggest neuroleptic malignant syndrome, a potentially fatal emergency that needs immediate supportive care.",
+          "fr": "Bonne réponse. Une forte fièvre, une rigidité grave et des signes vitaux instables évoquent un syndrome malin des neuroleptiques, une urgence potentiellement mortelle qui exige des soins de soutien immédiats."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Neuroleptic malignant syndrome is a rare, potentially fatal reaction to antipsychotics: high fever, severe muscle rigidity, unstable blood pressure, tachycardia and altered consciousness. Stop the drug and obtain emergency care.",
+      "fr": "Le syndrome malin des neuroleptiques est une réaction rare et potentiellement mortelle aux antipsychotiques : forte fièvre, rigidité musculaire grave, pression artérielle instable, tachycardie et altération de la conscience. Cesser le médicament et obtenir des soins d'urgence."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/13-2-antipsychotics",
+        "section": "13.2 Antipsychotics",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/4-2-psychopharmacology",
+        "section": "4.2 Psychopharmacology",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-086",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client is starting olanzapine for schizophrenia. Which monitoring is most important to include in the plan of care?",
+      "fr": "Un client commence à prendre de l'olanzapine pour une schizophrénie. Quelle surveillance est la plus importante à inclure dans le plan de soins?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Weight, blood glucose and lipid levels",
+          "fr": "Poids, glycémie et bilan lipidique"
+        },
+        "rationale": {
+          "en": "Correct. Second-generation antipsychotics commonly cause weight gain, hyperglycemia and dyslipidemia; baseline and ongoing monitoring are needed.",
+          "fr": "Bonne réponse. Les antipsychotiques de deuxième génération causent souvent un gain de poids, une hyperglycémie et une dyslipidémie; une surveillance initiale et continue est nécessaire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Serum drug levels every week",
+          "fr": "Dosage sérique du médicament chaque semaine"
+        },
+        "rationale": {
+          "en": "Incorrect. Routine weekly drug levels are not required for olanzapine.",
+          "fr": "Incorrect. Un dosage sérique hebdomadaire n'est pas requis pour l'olanzapine."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Daily peak expiratory flow",
+          "fr": "Débit expiratoire de pointe quotidien"
+        },
+        "rationale": {
+          "en": "Incorrect. This is used in asthma, not antipsychotic therapy.",
+          "fr": "Incorrect. Cette mesure sert à l'asthme, non au traitement antipsychotique."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Thyroid function every month",
+          "fr": "Fonction thyroïdienne chaque mois"
+        },
+        "rationale": {
+          "en": "Incorrect. Monthly thyroid testing is associated with lithium, not olanzapine.",
+          "fr": "Incorrect. Un suivi thyroïdien est associé au lithium, non à l'olanzapine."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Second-generation antipsychotics cause fewer extrapyramidal effects but more metabolic effects. Obtain baseline weight, glucose and lipids and monitor them over time; support healthy eating and activity.",
+      "fr": "Les antipsychotiques de deuxième génération causent moins d'effets extrapyramidaux, mais plus d'effets métaboliques. Obtenir le poids, la glycémie et le bilan lipidique de base, les surveiller au fil du temps et soutenir une saine alimentation et l'activité physique."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/13-2-antipsychotics",
+        "section": "13.2 Antipsychotics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-087",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An 84-year-old client in long-term care has a new order for lorazepam 0.5 mg PO at bedtime for anxiety. What is the priority nursing action after the first dose?",
+      "fr": "Une cliente de 84 ans en soins de longue durée a une nouvelle ordonnance de lorazépam 0,5 mg PO au coucher pour l'anxiété. Quelle est l'action infirmière prioritaire après la première dose?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage a glass of wine to help her relax",
+          "fr": "Encourager un verre de vin pour l'aider à se détendre"
+        },
+        "rationale": {
+          "en": "Incorrect. Alcohol adds to CNS depression and is unsafe with benzodiazepines.",
+          "fr": "Incorrect. L'alcool accroît la dépression du SNC et n'est pas sécuritaire avec les benzodiazépines."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Teach her to stop the drug if she feels drowsy in the morning",
+          "fr": "Lui enseigner à cesser le médicament si elle est somnolente le matin"
+        },
+        "rationale": {
+          "en": "Incorrect. Drowsiness should be reported, and stopping on her own is not appropriate.",
+          "fr": "Incorrect. La somnolence doit être signalée, et cesser le médicament de son propre chef n'est pas approprié."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Put fall precautions in place and check on her during the night",
+          "fr": "Mettre en place des mesures de prévention des chutes et la surveiller pendant la nuit"
+        },
+        "rationale": {
+          "en": "Correct. Benzodiazepines cause sedation, dizziness and confusion; older adults clear them more slowly and are at high risk of falls.",
+          "fr": "Bonne réponse. Les benzodiazépines causent sédation, étourdissements et confusion; les personnes âgées les éliminent plus lentement et ont un risque élevé de chute."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give a second dose if she wakes during the night",
+          "fr": "Administrer une deuxième dose si elle se réveille la nuit"
+        },
+        "rationale": {
+          "en": "Incorrect. Extra doses require an order and increase sedation and fall risk.",
+          "fr": "Incorrect. Toute dose supplémentaire exige une ordonnance et augmente la sédation et le risque de chute."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Benzodiazepines in older adults increase sedation, confusion and falls. Use lowest doses, put fall precautions in place, avoid alcohol and other CNS depressants, and taper rather than stop abruptly after long-term use.",
+      "fr": "Chez la personne âgée, les benzodiazépines augmentent la sédation, la confusion et les chutes. Utiliser les plus faibles doses, mettre en place la prévention des chutes, éviter l'alcool et les autres dépresseurs du SNC, et réduire graduellement plutôt que cesser brusquement après un usage prolongé."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/4-2-psychopharmacology",
+        "section": "4.2 Psychopharmacology",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-088",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client who takes phenytoin for seizures has new unsteady gait, slurred speech and nystagmus. What should the RPN do?",
+      "fr": "Un client qui prend de la phénytoïne pour des crises épileptiques présente une nouvelle démarche instable, une élocution pâteuse et un nystagmus. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage more walking to improve balance",
+          "fr": "Encourager la marche pour améliorer l'équilibre"
+        },
+        "rationale": {
+          "en": "Incorrect. Ataxia increases fall risk; the cause must be reported first.",
+          "fr": "Incorrect. L'ataxie augmente le risque de chute; il faut d'abord en signaler la cause."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hold the next dose, keep the client safe and report possible toxicity",
+          "fr": "Retenir la prochaine dose, assurer la sécurité du client et signaler une possible toxicité"
+        },
+        "rationale": {
+          "en": "Correct. Nystagmus, ataxia and slurred speech are signs of phenytoin toxicity. The prescriber may order a serum level.",
+          "fr": "Bonne réponse. Le nystagmus, l'ataxie et l'élocution pâteuse sont des signes de toxicité à la phénytoïne. Le prescripteur pourrait prescrire un dosage sérique."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Explain these are expected effects that fade in a few days",
+          "fr": "Expliquer que ce sont des effets attendus qui disparaîtront en quelques jours"
+        },
+        "rationale": {
+          "en": "Incorrect. These are dose-related toxic effects, not expected adjustment effects.",
+          "fr": "Incorrect. Ce sont des effets toxiques liés à la dose, non des effets d'adaptation attendus."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give an extra dose because these may be signs of a seizure",
+          "fr": "Donner une dose supplémentaire, car ce pourraient être des signes de crise"
+        },
+        "rationale": {
+          "en": "Incorrect. More phenytoin would worsen toxicity.",
+          "fr": "Incorrect. Plus de phénytoïne aggraverait la toxicité."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Phenytoin toxicity causes nystagmus, ataxia, slurred speech, poor coordination, drowsiness and confusion. Serum levels guide dosing. Long-term effects include gingival hyperplasia and bone loss.",
+      "fr": "La toxicité à la phénytoïne cause nystagmus, ataxie, élocution pâteuse, mauvaise coordination, somnolence et confusion. Les dosages sériques guident la posologie. Les effets à long terme comprennent l'hyperplasie gingivale et la perte osseuse."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/12-1-epilepsy-and-anticonvulsant-drugs",
+        "section": "12.1 Epilepsy and Anticonvulsant Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-089",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN reinforces teaching with a client newly prescribed an anticonvulsant. Which points are appropriate? Select all that apply.",
+      "fr": "Une IAA renforce l'enseignement auprès d'une cliente à qui l'on vient de prescrire un anticonvulsivant. Quels points sont appropriés? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Do not stop the medication suddenly, even if you have had no seizures",
+          "fr": "Ne pas cesser brusquement le médicament, même sans crise"
+        },
+        "rationale": {
+          "en": "Correct. Abrupt withdrawal can trigger seizures, including status epilepticus.",
+          "fr": "Bonne réponse. Un arrêt brusque peut déclencher des crises, y compris un état de mal épileptique."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Report any new rash right away",
+          "fr": "Signaler immédiatement toute nouvelle éruption cutanée"
+        },
+        "rationale": {
+          "en": "Correct. Several anticonvulsants (for example lamotrigine and carbamazepine) can cause serious skin reactions such as Stevens-Johnson syndrome.",
+          "fr": "Bonne réponse. Plusieurs anticonvulsivants (par exemple la lamotrigine et la carbamazépine) peuvent causer des réactions cutanées graves comme le syndrome de Stevens-Johnson."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Avoid alcohol",
+          "fr": "Éviter l'alcool"
+        },
+        "rationale": {
+          "en": "Correct. Alcohol adds to CNS depression and can lower the seizure threshold.",
+          "fr": "Bonne réponse. L'alcool accroît la dépression du SNC et peut abaisser le seuil épileptogène."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell your prescriber if you are planning a pregnancy",
+          "fr": "Aviser le prescripteur si vous planifiez une grossesse"
+        },
+        "rationale": {
+          "en": "Correct. Some anticonvulsants, such as valproic acid, can harm the fetus, and some reduce hormonal contraceptive effectiveness.",
+          "fr": "Bonne réponse. Certains anticonvulsivants, comme l'acide valproïque, peuvent nuire au fœtus, et certains réduisent l'efficacité des contraceptifs hormonaux."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Take a double dose if you miss one",
+          "fr": "Prendre une double dose en cas d'oubli"
+        },
+        "rationale": {
+          "en": "Incorrect. Doubling a dose increases the risk of toxicity; follow the prescriber's instructions for missed doses.",
+          "fr": "Incorrect. Doubler une dose augmente le risque de toxicité; suivre les consignes du prescripteur en cas d'oubli."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Anticonvulsant teaching: take exactly as prescribed, never stop abruptly, keep lab appointments, avoid alcohol, report rash, bleeding or mood changes, and discuss pregnancy plans and contraception with the prescriber.",
+      "fr": "Enseignement sur les anticonvulsivants : prendre exactement comme prescrit, ne jamais cesser brusquement, respecter les analyses de laboratoire, éviter l'alcool, signaler éruptions cutanées, saignements ou changements d'humeur, et discuter de grossesse et de contraception avec le prescripteur."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/12-1-epilepsy-and-anticonvulsant-drugs",
+        "section": "12.1 Epilepsy and Anticonvulsant Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: The OpenStax section does not explicitly address contraceptive interactions for all anticonvulsants (carbamazepine interaction is in 13.3); confirm wording of option d rationale."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-090",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "An adult client at home with a cold has taken 2 tablets of acetaminophen 500 mg at 0600 and again at 1200, plus 2 capsules of a cold-and-flu product that each contain 325 mg of acetaminophen at 0900. Using Health Canada's adult maximum of 4000 mg in 24 hours, how many more milligrams of acetaminophen could the client take today?",
+      "fr": "Un adulte enrhumé à domicile a pris 2 comprimés d'acétaminophène à 500 mg à 6 h et de nouveau à 12 h, ainsi que 2 capsules d'un produit contre le rhume et la grippe contenant chacune 325 mg d'acétaminophène à 9 h. Selon le maximum de Santé Canada de 4000 mg par 24 heures chez l'adulte, combien de milligrammes d'acétaminophène pourrait-il encore prendre aujourd'hui?"
+    },
+    "answer": {
+      "value": 1350,
+      "tolerance": 0,
+      "unit": "mg"
+    },
+    "rationale": {
+      "en": "Taken so far: (2 × 500 mg) × 2 = 2000 mg, plus 2 × 325 mg = 650 mg, for 2650 mg. Remaining: 4000 − 2650 = 1350 mg. Count every source, including combination products; the safe limit may be lower with liver disease or regular alcohol use.",
+      "fr": "Pris jusqu'ici : (2 × 500 mg) × 2 = 2000 mg, plus 2 × 325 mg = 650 mg, soit 2650 mg. Reste : 4000 − 2650 = 1350 mg. Il faut compter toutes les sources, y compris les produits combinés; la limite sécuritaire peut être plus basse en cas de maladie du foie ou de consommation régulière d'alcool."
+    },
+    "references": [
+      {
+        "title": "Acetaminophen",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/drugs-medical-devices/acetaminophen.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/14-2-nonopioid-analgesics",
+        "section": "14.2 Nonopioid Analgesics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-091",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A child weighing 18 kg is prescribed acetaminophen 15 mg/kg PO every 6 hours as needed for fever. The suspension available is 160 mg/5 mL. How many millilitres should the RPN give per dose? Round to one decimal place.",
+      "fr": "Un enfant de 18 kg a une ordonnance d'acétaminophène 15 mg/kg PO toutes les 6 heures au besoin pour la fièvre. La suspension disponible est de 160 mg/5 mL. Combien de millilitres l'IAA doit-elle administrer par dose? Arrondir à une décimale."
+    },
+    "answer": {
+      "value": 8.4,
+      "tolerance": 0.05,
+      "unit": "mL"
+    },
+    "rationale": {
+      "en": "Dose = 15 mg/kg × 18 kg = 270 mg. Volume = 270 mg ÷ 160 mg × 5 mL = 8.44 mL, rounded to 8.4 mL. Children's daily maximum is weight-based (75 mg/kg/day, never more than 4000 mg); use an oral syringe for accuracy.",
+      "fr": "Dose = 15 mg/kg × 18 kg = 270 mg. Volume = 270 mg ÷ 160 mg × 5 mL = 8,44 mL, arrondi à 8,4 mL. Le maximum quotidien chez l'enfant est calculé selon le poids (75 mg/kg/jour, jamais plus de 4000 mg); utiliser une seringue orale pour la précision."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/14-2-nonopioid-analgesics",
+        "section": "14.2 Nonopioid Analgesics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-092",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 76-year-old client is starting naproxen for osteoarthritis pain. Which teaching points should the RPN reinforce? Select all that apply.",
+      "fr": "Un client de 76 ans commence à prendre du naproxène pour la douleur liée à l'arthrose. Quels points d'enseignement l'IAA doit-elle renforcer? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Take it with food or milk",
+          "fr": "Le prendre avec de la nourriture ou du lait"
+        },
+        "rationale": {
+          "en": "Correct. Taking NSAIDs with food can reduce stomach upset.",
+          "fr": "Bonne réponse. Prendre les AINS avec de la nourriture peut réduire les malaises gastriques."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Report black, tarry stools or vomit that looks like coffee grounds",
+          "fr": "Signaler des selles noires et goudronneuses ou des vomissements ressemblant à du marc de café"
+        },
+        "rationale": {
+          "en": "Correct. NSAIDs can cause GI ulcers and bleeding without warning; older adults are at higher risk.",
+          "fr": "Bonne réponse. Les AINS peuvent causer des ulcères et des saignements digestifs sans avertissement; les personnes âgées sont plus à risque."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Check with your prescriber before taking it with a blood thinner such as warfarin",
+          "fr": "Consulter le prescripteur avant de le prendre avec un anticoagulant comme la warfarine"
+        },
+        "rationale": {
+          "en": "Correct. NSAIDs with anticoagulants increase bleeding risk.",
+          "fr": "Bonne réponse. Les AINS pris avec des anticoagulants augmentent le risque de saignement."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Seek care right away for chest pain or weakness on one side of the body",
+          "fr": "Consulter immédiatement en cas de douleur thoracique ou de faiblesse d'un côté du corps"
+        },
+        "rationale": {
+          "en": "Correct. NSAIDs carry a warning for serious cardiovascular thrombotic events such as myocardial infarction and stroke.",
+          "fr": "Bonne réponse. Les AINS comportent une mise en garde contre les événements thrombotiques cardiovasculaires graves comme l'infarctus et l'AVC."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Add ibuprofen for extra relief on bad days",
+          "fr": "Ajouter de l'ibuprofène pour un soulagement supplémentaire les mauvais jours"
+        },
+        "rationale": {
+          "en": "Incorrect. Combining two NSAIDs adds GI, kidney and cardiovascular risk without added benefit.",
+          "fr": "Incorrect. Associer deux AINS augmente les risques digestifs, rénaux et cardiovasculaires sans bénéfice supplémentaire."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "NSAIDs can cause GI bleeding, kidney injury (especially in older adults and chronic kidney disease) and cardiovascular events. Use the lowest effective dose, take with food, avoid combining NSAIDs, and report bleeding, chest pain or stroke signs.",
+      "fr": "Les AINS peuvent causer des saignements digestifs, une atteinte rénale (surtout chez les personnes âgées et en cas de maladie rénale chronique) et des événements cardiovasculaires. Utiliser la plus faible dose efficace, prendre avec de la nourriture, ne pas combiner les AINS et signaler saignements, douleur thoracique ou signes d'AVC."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/14-2-nonopioid-analgesics",
+        "section": "14.2 Nonopioid Analgesics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-093",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client is prescribed levothyroxine 100 mcg PO daily. The client also takes a calcium carbonate supplement. Which schedule should the RPN reinforce?",
+      "fr": "Une cliente reçoit une ordonnance de lévothyroxine 100 mcg PO par jour. Elle prend aussi un supplément de carbonate de calcium. Quel horaire l'IAA doit-elle renforcer?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Take both together with breakfast and coffee",
+          "fr": "Prendre les deux ensemble au déjeuner avec le café"
+        },
+        "rationale": {
+          "en": "Incorrect. Food, coffee and calcium all reduce levothyroxine absorption.",
+          "fr": "Incorrect. La nourriture, le café et le calcium réduisent tous l'absorption de la lévothyroxine."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Take levothyroxine at bedtime with a snack",
+          "fr": "Prendre la lévothyroxine au coucher avec une collation"
+        },
+        "rationale": {
+          "en": "Incorrect. Taking it with food reduces absorption.",
+          "fr": "Incorrect. La prendre avec de la nourriture en réduit l'absorption."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Take levothyroxine only when feeling tired",
+          "fr": "Prendre la lévothyroxine seulement en cas de fatigue"
+        },
+        "rationale": {
+          "en": "Incorrect. Thyroid replacement is taken every day, usually for life.",
+          "fr": "Incorrect. Le remplacement thyroïdien se prend tous les jours, habituellement à vie."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Take levothyroxine on an empty stomach in the morning and take calcium at least 4 hours later",
+          "fr": "Prendre la lévothyroxine à jeun le matin et le calcium au moins 4 heures plus tard"
+        },
+        "rationale": {
+          "en": "Correct. Levothyroxine is best absorbed on an empty stomach 30–60 minutes before breakfast, separated from calcium, iron and antacids.",
+          "fr": "Bonne réponse. La lévothyroxine est mieux absorbée à jeun, 30 à 60 minutes avant le déjeuner, à distance du calcium, du fer et des antiacides."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Give levothyroxine in the morning on an empty stomach, 30–60 minutes before food or caffeine, and separate it from calcium, iron and antacids. It is lifelong therapy; report palpitations, insomnia, heat intolerance or weight loss (signs of excess dose).",
+      "fr": "Administrer la lévothyroxine le matin à jeun, 30 à 60 minutes avant la nourriture ou la caféine, et la séparer du calcium, du fer et des antiacides. C'est un traitement à vie; signaler palpitations, insomnie, intolérance à la chaleur ou perte de poids (signes de dose excessive)."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/27-2-thyroid-and-antithyroid-drugs",
+        "section": "27.2 Thyroid and Antithyroid Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-094",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client is prescribed levothyroxine 0.1 mg PO daily. The tablets available are 50 mcg each. How many tablets should the RPN give?",
+      "fr": "Un client reçoit une ordonnance de lévothyroxine 0,1 mg PO par jour. Les comprimés disponibles sont de 50 mcg chacun. Combien de comprimés l'IAA doit-elle administrer?"
+    },
+    "answer": {
+      "value": 2,
+      "tolerance": 0,
+      "unit": "tablets"
+    },
+    "rationale": {
+      "en": "Convert to the same unit: 0.1 mg = 100 mcg. 100 mcg ÷ 50 mcg per tablet = 2 tablets. Levothyroxine has a narrow therapeutic index, so unit conversions must be double-checked.",
+      "fr": "Convertir dans la même unité : 0,1 mg = 100 mcg. 100 mcg ÷ 50 mcg par comprimé = 2 comprimés. La lévothyroxine a un index thérapeutique étroit; les conversions d'unités doivent être revérifiées."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/27-2-thyroid-and-antithyroid-drugs",
+        "section": "27.2 Thyroid and Antithyroid Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-095",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client who has taken prednisone 20 mg daily for 3 months says, \"My breathing is better, so I am going to stop the prednisone tomorrow.\" What is the best response by the RPN?",
+      "fr": "Un client qui prend de la prednisone 20 mg par jour depuis 3 mois dit : « Je respire mieux; je vais arrêter la prednisone demain. » Quelle est la meilleure réponse de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Stopping suddenly can cause adrenal insufficiency; the dose needs to be tapered by your prescriber.\"",
+          "fr": "« Un arrêt brusque peut causer une insuffisance surrénalienne; votre prescripteur doit réduire la dose graduellement. »"
+        },
+        "rationale": {
+          "en": "Correct. Long-term corticosteroids suppress the body's own cortisol production; stopping abruptly can cause adrenal insufficiency, so a gradual taper is needed.",
+          "fr": "Bonne réponse. Les corticostéroïdes à long terme suppriment la production naturelle de cortisol; un arrêt brusque peut causer une insuffisance surrénalienne, d'où la nécessité d'une réduction graduelle."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"That is fine, since your symptoms have improved.\"",
+          "fr": "« C'est correct, puisque vos symptômes se sont améliorés. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Improvement does not make abrupt withdrawal safe.",
+          "fr": "Incorrect. L'amélioration ne rend pas l'arrêt brusque sécuritaire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Take it every other day for a week, then stop.\"",
+          "fr": "« Prenez-la un jour sur deux pendant une semaine, puis arrêtez. »"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse cannot create a tapering schedule; that is the prescriber's decision.",
+          "fr": "Incorrect. L'infirmière ne peut pas établir de calendrier de réduction; c'est la décision du prescripteur."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Stop it, but call if your breathing gets worse.\"",
+          "fr": "« Arrêtez-la, mais appelez si votre respiration s'aggrave. »"
+        },
+        "rationale": {
+          "en": "Incorrect. This ignores the risk of adrenal crisis after long-term use.",
+          "fr": "Incorrect. Cela ignore le risque de crise surrénalienne après un usage prolongé."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "After long-term systemic corticosteroid therapy, never stop abruptly; the prescriber tapers the dose to allow adrenal recovery. Teach clients to report weakness, dizziness, nausea or low blood pressure during a taper.",
+      "fr": "Après une corticothérapie systémique prolongée, ne jamais cesser brusquement; le prescripteur réduit la dose graduellement pour permettre la récupération surrénalienne. Enseigner à signaler faiblesse, étourdissements, nausées ou hypotension pendant la réduction."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/25-2-corticosteroids",
+        "section": "25.2 Corticosteroids",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-096",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with type 2 diabetes is receiving a 2-week course of prednisone 40 mg daily for a COPD exacerbation. Which actions should the RPN include in the plan of care? Select all that apply.",
+      "fr": "Une cliente atteinte de diabète de type 2 reçoit une cure de 2 semaines de prednisone 40 mg par jour pour une exacerbation de MPOC. Quelles actions l'IAA doit-elle inclure dans le plan de soins? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Monitor capillary blood glucose more often",
+          "fr": "Surveiller la glycémie capillaire plus souvent"
+        },
+        "rationale": {
+          "en": "Correct. Corticosteroids raise blood glucose, especially in clients with diabetes.",
+          "fr": "Bonne réponse. Les corticostéroïdes augmentent la glycémie, surtout chez les personnes diabétiques."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Teach her to report fever, sore throat or other signs of infection",
+          "fr": "Lui enseigner à signaler fièvre, mal de gorge ou autres signes d'infection"
+        },
+        "rationale": {
+          "en": "Correct. Corticosteroids suppress the immune response and can mask infection.",
+          "fr": "Bonne réponse. Les corticostéroïdes suppriment la réponse immunitaire et peuvent masquer une infection."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the dose in the morning with food",
+          "fr": "Administrer la dose le matin avec de la nourriture"
+        },
+        "rationale": {
+          "en": "Correct. Morning dosing matches the body's natural cortisol rhythm and reduces insomnia; food lessens GI upset.",
+          "fr": "Bonne réponse. Une dose le matin suit le rythme naturel du cortisol et réduit l'insomnie; la nourriture diminue les malaises digestifs."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Monitor weight and blood pressure",
+          "fr": "Surveiller le poids et la pression artérielle"
+        },
+        "rationale": {
+          "en": "Correct. Sodium and fluid retention can raise weight and blood pressure.",
+          "fr": "Bonne réponse. La rétention de sodium et de liquide peut augmenter le poids et la pression artérielle."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Hold the dose if her blood glucose is above 10 mmol/L",
+          "fr": "Retenir la dose si sa glycémie dépasse 10 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. Steroid-related hyperglycemia is reported and managed; the nurse does not withhold the steroid on their own.",
+          "fr": "Incorrect. L'hyperglycémie liée aux corticostéroïdes est signalée et prise en charge; l'infirmière ne retient pas le corticostéroïde de sa propre initiative."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Systemic corticosteroids can cause hyperglycemia, infection risk, fluid retention, hypertension, mood and sleep changes, and GI upset. Monitor glucose, weight, blood pressure and signs of infection, and give the dose in the morning with food.",
+      "fr": "Les corticostéroïdes systémiques peuvent causer hyperglycémie, risque d'infection, rétention liquidienne, hypertension, troubles de l'humeur et du sommeil, et malaises digestifs. Surveiller la glycémie, le poids, la pression artérielle et les signes d'infection, et administrer la dose le matin avec de la nourriture."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/25-2-corticosteroids",
+        "section": "25.2 Corticosteroids",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Morning dosing with food is standard practice but is not stated explicitly in the cited OpenStax section; add a supporting reference if needed."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-097",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN checks a client's peripheral IV in the left forearm. Which findings suggest infiltration? Select all that apply.",
+      "fr": "Une IAA vérifie le cathéter IV périphérique dans l'avant-bras gauche d'un client. Quelles constatations évoquent une infiltration? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Swelling around the insertion site",
+          "fr": "Enflure autour du point d'insertion"
+        },
+        "rationale": {
+          "en": "Correct. Fluid leaking into surrounding tissue causes swelling.",
+          "fr": "Bonne réponse. Le liquide qui fuit dans les tissus environnants cause de l'enflure."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Skin that is cool and pale at the site",
+          "fr": "Peau froide et pâle au site"
+        },
+        "rationale": {
+          "en": "Correct. Room-temperature IV fluid in the tissue makes the skin feel cool.",
+          "fr": "Bonne réponse. Le soluté à la température ambiante dans les tissus rend la peau froide au toucher."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tight skin and discomfort at the site",
+          "fr": "Peau tendue et inconfort au site"
+        },
+        "rationale": {
+          "en": "Correct. Pressure from fluid in the tissue causes tightness and pain.",
+          "fr": "Bonne réponse. La pression du liquide dans les tissus cause tension et douleur."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A red streak and a warm, hard cord along the vein",
+          "fr": "Une traînée rouge et un cordon chaud et dur le long de la veine"
+        },
+        "rationale": {
+          "en": "Incorrect. Redness, warmth and a palpable cord along the vein indicate phlebitis.",
+          "fr": "Incorrect. La rougeur, la chaleur et un cordon palpable le long de la veine indiquent une phlébite."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A slowed infusion or repeated pump occlusion alarms",
+          "fr": "Une perfusion ralentie ou des alarmes répétées d'occlusion de la pompe"
+        },
+        "rationale": {
+          "en": "Correct. Changes in flow and frequent alarms can signal that the catheter is no longer in the vein.",
+          "fr": "Bonne réponse. Une modification du débit et des alarmes fréquentes peuvent signaler que le cathéter n'est plus dans la veine."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Purulent drainage at the site with fever",
+          "fr": "Écoulement purulent au site avec fièvre"
+        },
+        "rationale": {
+          "en": "Incorrect. Pus and fever suggest infection, not infiltration.",
+          "fr": "Incorrect. Du pus et de la fièvre évoquent une infection, non une infiltration."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Infiltration is leakage of non-vesicant IV fluid into tissue: swelling, coolness, pallor, tight skin, discomfort and slowed flow or alarms. Stop the infusion, remove the catheter, elevate the limb, apply a compress per agency protocol and document.",
+      "fr": "L'infiltration est la fuite d'un soluté non vésicant dans les tissus : enflure, froideur, pâleur, peau tendue, inconfort et débit ralenti ou alarmes. Arrêter la perfusion, retirer le cathéter, surélever le membre, appliquer une compresse selon le protocole et consigner."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-1-principles-of-intravenous-therapy",
+        "section": "13.1 Principles of Intravenous Therapy",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion",
+        "section": "13.3 Intravenous Infusion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-098",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client's peripheral IV has been in place for 3 days. The RPN notes redness, warmth and tenderness along the vein above the site, and a palpable cord. The client still needs IV fluids. What should the RPN do?",
+      "fr": "Le cathéter IV périphérique d'une cliente est en place depuis 3 jours. L'IAA note une rougeur, de la chaleur et une sensibilité le long de la veine au-dessus du site, ainsi qu'un cordon palpable. La cliente a toujours besoin de solutés. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Slow the infusion and reassess in 4 hours",
+          "fr": "Ralentir la perfusion et réévaluer dans 4 heures"
+        },
+        "rationale": {
+          "en": "Incorrect. Continuing to use an inflamed vein worsens phlebitis and risks infection or clotting.",
+          "fr": "Incorrect. Continuer d'utiliser une veine enflammée aggrave la phlébite et expose à l'infection ou à la thrombose."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Flush the catheter forcefully to clear it",
+          "fr": "Rincer le cathéter avec force pour le dégager"
+        },
+        "rationale": {
+          "en": "Incorrect. Forceful flushing can damage the vein further and dislodge a clot.",
+          "fr": "Incorrect. Un rinçage forcé peut endommager davantage la veine et déloger un caillot."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Stop the infusion, remove the catheter and restart the IV in another site, preferably the other arm",
+          "fr": "Arrêter la perfusion, retirer le cathéter et réinstaller l'IV à un autre site, de préférence l'autre bras"
+        },
+        "rationale": {
+          "en": "Correct. Phlebitis requires removing the catheter and inserting a new one at a different site; apply a warm compress per protocol, document and report.",
+          "fr": "Bonne réponse. La phlébite exige le retrait du cathéter et la pose d'un nouveau à un autre site; appliquer une compresse chaude selon le protocole, consigner et signaler."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Cover the site with more gauze so the client is not worried",
+          "fr": "Couvrir le site de plus de gaze pour ne pas inquiéter la cliente"
+        },
+        "rationale": {
+          "en": "Incorrect. Extra gauze hides the site and delays detection of complications.",
+          "fr": "Incorrect. Plus de gaze masque le site et retarde la détection des complications."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Phlebitis (redness, warmth, tenderness and a palpable cord along the vein) needs prompt catheter removal and a new site. Assess IV sites regularly, keep them visible, and document and report complications.",
+      "fr": "La phlébite (rougeur, chaleur, sensibilité et cordon palpable le long de la veine) exige le retrait rapide du cathéter et un nouveau site. Évaluer régulièrement les sites IV, les garder visibles, et consigner et signaler les complications."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-1-principles-of-intravenous-therapy",
+        "section": "13.1 Principles of Intravenous Therapy",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion",
+        "section": "13.3 Intravenous Infusion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-099",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client is to receive 1000 mL of 0.9% sodium chloride over 8 hours by gravity. The tubing drop factor is 15 gtt/mL. At how many drops per minute should the RPN set the infusion? Round to the nearest whole drop.",
+      "fr": "Un client doit recevoir 1000 mL de chlorure de sodium à 0,9 % en 8 heures par gravité. Le facteur d'égouttement de la tubulure est de 15 gtt/mL. À combien de gouttes par minute l'IAA doit-elle régler la perfusion? Arrondir à la goutte entière la plus proche."
+    },
+    "answer": {
+      "value": 31,
+      "tolerance": 0,
+      "unit": "gtt/min"
+    },
+    "rationale": {
+      "en": "gtt/min = volume × drop factor ÷ time in minutes = 1000 mL × 15 gtt/mL ÷ 480 min = 31.25, rounded to 31 gtt/min. Count drops for a full minute and recheck the rate regularly; electronic pumps are preferred where available.",
+      "fr": "gtt/min = volume × facteur d'égouttement ÷ temps en minutes = 1000 mL × 15 gtt/mL ÷ 480 min = 31,25, arrondi à 31 gtt/min. Compter les gouttes pendant une minute complète et revérifier régulièrement le débit; les pompes électroniques sont à privilégier lorsqu'elles sont disponibles."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion",
+        "section": "13.3 Intravenous Infusion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-100",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "Ten minutes into a unit of packed red blood cells, the client reports lower back pain and chills. The temperature has risen from 36.9 °C to 38.4 °C and the heart rate is 118 beats/min. What should the RPN do first?",
+      "fr": "Dix minutes après le début d'une unité de culot globulaire, la cliente signale une douleur au bas du dos et des frissons. Sa température est passée de 36,9 °C à 38,4 °C et sa fréquence cardiaque est de 118 battements/min. Que doit faire l'IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Slow the transfusion and give acetaminophen",
+          "fr": "Ralentir la transfusion et administrer de l'acétaminophène"
+        },
+        "rationale": {
+          "en": "Incorrect. Slowing does not stop exposure to an incompatible product; the transfusion must be stopped.",
+          "fr": "Incorrect. Ralentir n'arrête pas l'exposition à un produit incompatible; la transfusion doit être arrêtée."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stop the transfusion and keep the IV open with normal saline through new tubing",
+          "fr": "Arrêter la transfusion et garder la voie IV ouverte avec du sérum physiologique par une nouvelle tubulure"
+        },
+        "rationale": {
+          "en": "Correct. Back pain, chills, fever and tachycardia early in a transfusion suggest an acute hemolytic reaction. Stop the blood immediately, keep IV access with saline, then notify the prescriber and blood bank.",
+          "fr": "Bonne réponse. Une douleur lombaire, des frissons, de la fièvre et une tachycardie en début de transfusion évoquent une réaction hémolytique aiguë. Arrêter le sang immédiatement, maintenir l'accès IV avec du sérum physiologique, puis aviser le prescripteur et la banque de sang."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Flush the blood tubing with normal saline and continue",
+          "fr": "Rincer la tubulure de sang avec du sérum physiologique et continuer"
+        },
+        "rationale": {
+          "en": "Incorrect. Flushing the blood line pushes more of the reacting product into the client.",
+          "fr": "Incorrect. Rincer la tubulure de sang pousse davantage de produit en cause dans la circulation de la cliente."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Remove the IV catheter and apply pressure",
+          "fr": "Retirer le cathéter IV et appliquer une pression"
+        },
+        "rationale": {
+          "en": "Incorrect. IV access is needed for fluids and emergency medications.",
+          "fr": "Incorrect. L'accès IV est nécessaire pour les solutés et les médicaments d'urgence."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "For any suspected transfusion reaction, stop the transfusion immediately, keep the vein open with normal saline through new tubing, stay with the client, monitor vital signs, notify the prescriber and blood bank, and recheck identification and labels.",
+      "fr": "Pour toute réaction transfusionnelle soupçonnée, arrêter immédiatement la transfusion, garder la veine ouverte avec du sérum physiologique par une nouvelle tubulure, rester auprès de la personne, surveiller les signes vitaux, aviser le prescripteur et la banque de sang, et revérifier l'identification et les étiquettes."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-4-blood-transfusions",
+        "section": "13.4 Blood Transfusions",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Guide to Transfusion, Chapter 10: Transfusion Reactions",
+        "publisher": "Canadian Blood Services",
+        "url": "https://profedu.blood.ca/en/node/991032224",
+        "section": "Chapter 10",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-101",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN is monitoring a client during a red blood cell transfusion. Which findings should the RPN recognize as possible transfusion reactions? Select all that apply.",
+      "fr": "Une IAA surveille un client pendant une transfusion de globules rouges. Quelles constatations l'IAA doit-elle reconnaître comme de possibles réactions transfusionnelles? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Hives and itching",
+          "fr": "Urticaire et démangeaisons"
+        },
+        "rationale": {
+          "en": "Correct. These are signs of an allergic reaction.",
+          "fr": "Bonne réponse. Ce sont des signes de réaction allergique."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Temperature rising from 37.0 °C to 38.3 °C with chills",
+          "fr": "Température passant de 37,0 °C à 38,3 °C avec frissons"
+        },
+        "rationale": {
+          "en": "Correct. A temperature above 38 °C or a rise of more than 1 °C during transfusion suggests a febrile, hemolytic or septic reaction.",
+          "fr": "Bonne réponse. Une température supérieure à 38 °C ou une hausse de plus de 1 °C pendant la transfusion évoque une réaction fébrile, hémolytique ou septique."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "New shortness of breath, crackles and rising blood pressure",
+          "fr": "Essoufflement nouveau, crépitants et hausse de la pression artérielle"
+        },
+        "rationale": {
+          "en": "Correct. These suggest transfusion-associated circulatory overload.",
+          "fr": "Bonne réponse. Ces signes évoquent une surcharge circulatoire associée à la transfusion."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Dark red or brown urine",
+          "fr": "Urine rouge foncé ou brune"
+        },
+        "rationale": {
+          "en": "Correct. Hemoglobinuria is a sign of an acute hemolytic reaction.",
+          "fr": "Bonne réponse. L'hémoglobinurie est un signe de réaction hémolytique aiguë."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Stable vital signs and the client resting comfortably",
+          "fr": "Signes vitaux stables et client qui se repose confortablement"
+        },
+        "rationale": {
+          "en": "Incorrect. This is the expected, reaction-free finding.",
+          "fr": "Incorrect. C'est la constatation attendue, sans réaction."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Transfusion reactions include allergic (hives, itching, wheeze), febrile (fever, chills), acute hemolytic (back pain, fever, hypotension, dark urine), circulatory overload (dyspnea, crackles, hypertension) and septic reactions. Most acute reactions start early, so stay with the client for the first 15 minutes.",
+      "fr": "Les réactions transfusionnelles comprennent les réactions allergiques (urticaire, démangeaisons, sibilances), fébriles (fièvre, frissons), hémolytiques aiguës (douleur lombaire, fièvre, hypotension, urine foncée), la surcharge circulatoire (dyspnée, crépitants, hypertension) et les réactions septiques. La plupart des réactions aiguës surviennent tôt; il faut donc rester auprès de la personne pendant les 15 premières minutes."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-4-blood-transfusions",
+        "section": "13.4 Blood Transfusions",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Guide to Transfusion, Chapter 10: Transfusion Reactions",
+        "publisher": "Canadian Blood Services",
+        "url": "https://profedu.blood.ca/en/node/991032224",
+        "section": "Chapter 10",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

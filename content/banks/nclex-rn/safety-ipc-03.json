@@ -1,0 +1,2120 @@
+[
+  {
+    "id": "nclex-rn-safety-ipc-051",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "The parents of a 2-year-old ask a community health RN how to prevent poisoning at home. Which teaching is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Store cleaning products under the kitchen sink as long as the cupboard door is closed"
+        },
+        "rationale": {
+          "en": "Incorrect. A closed, unlocked cupboard at floor level is easy for a toddler to open."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Pour cleaning products into empty drink bottles, as long as they are clearly labelled"
+        },
+        "rationale": {
+          "en": "Incorrect. Drink containers invite ingestion, and a young child cannot read labels."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Store medications, cleaning products and laundry pods in their labelled containers, locked or out of the child's reach, and keep the poison centre number handy"
+        },
+        "rationale": {
+          "en": "Correct. Toxic products stay in their labelled containers and are stored away from children, and the poison centre number is kept nearby for emergencies."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep medications in a purse on the floor so they are always within reach"
+        },
+        "rationale": {
+          "en": "Incorrect. Bags and purses left within a child's reach are a common source of medication poisoning."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Poisoning prevention focuses on education: know which household products are toxic, keep them in labelled containers stored away from children and pets, and keep the poison centre number close by."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "9.1 Safety: Individual and Environmental — Risk for Poisoning",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-052",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is teaching new parents how to reduce the risk of suffocation during infant sleep. Which instructions should the RN include? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Place the baby on their back for every sleep"
+        },
+        "rationale": {
+          "en": "Correct. Back sleeping reduces the risk of suffocation and sudden infant death."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Use a firm mattress with a fitted sheet"
+        },
+        "rationale": {
+          "en": "Correct. A firm, flat surface lowers suffocation risk."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep pillows, bumper pads and soft toys out of the sleep area"
+        },
+        "rationale": {
+          "en": "Correct. Soft and loose objects can block the infant's airway."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Let the baby sleep in the adult bed to make night feeds easier"
+        },
+        "rationale": {
+          "en": "Incorrect. Sharing an adult bed (co-sleeping) increases the risk of suffocation."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Keep the room at a comfortable temperature without overbundling"
+        },
+        "rationale": {
+          "en": "Correct. Overheating is a risk; a comfortable temperature is advised."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Put the baby to sleep on the stomach after feeds to prevent choking"
+        },
+        "rationale": {
+          "en": "Incorrect. Infants should be placed on their backs to sleep."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Safe infant sleep: on the back, on a firm mattress, with no pillows, bumpers or loose bedding, not in an adult bed, and at a comfortable temperature."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "9.1 Safety: Individual and Environmental — Risk for Suffocation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-053",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "A home care RN visits Gordon MacLeod, 76, who lives alone, smokes, and often dozes in his recliner in the evening. Which teaching is the priority to reduce his risk of fire?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep a space heater close to the recliner to stay warm"
+        },
+        "rationale": {
+          "en": "Incorrect. Unattended or nearby space heaters are a fire hazard near furniture."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Leave food cooking on the stove while resting for a few minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Unattended cooking is a major cause of kitchen fires."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Empty ashtrays into the kitchen wastebasket right after smoking"
+        },
+        "rationale": {
+          "en": "Incorrect. Hot ashes can ignite wastebasket contents; smoking materials must be fully extinguished before disposal."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Never smoke when drowsy or lying down, and keep working smoke alarms on every level of the home"
+        },
+        "rationale": {
+          "en": "Correct. Falling asleep while smoking is a leading cause of home fire; working smoke alarms give early warning."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Home fire risks include unattended cooking, smoking in bed or when drowsy, improper disposal of smoking materials, and space heaters, fireplaces and candles. Working smoke alarms and safe habits reduce the risk."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "9.1 Safety: Individual and Environmental — Risk for Fires",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: smoke alarm placement wording (every level, outside sleeping areas) is general practice; confirm with the local fire code or fire service guidance."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-054",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "During a home visit to a family with an 18-month-old, the RN notes the following. Highlight the findings that are safety hazards for the toddler."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Laundry pods are kept in an open bowl on top of the dryer."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. Laundry pods are toxic and attractive to toddlers; they must be stored out of reach."
+        }
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Medications are kept in a locked box on a high shelf."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. This is safe storage."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "The toddler sleeps in a crib with a firm mattress and no pillows."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. This is a safe sleep environment."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "The toddler wears a hooded sweater with drawstrings to the playground."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. Strings and cords on clothing can catch on equipment and cause strangulation."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Small toy parts from an older sibling's set are on the living room floor."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. Small objects are choking hazards for young children."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "The poison centre phone number is posted on the fridge."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. Keeping the number visible is recommended."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Bleach is kept in its labelled bottle under the unlocked bathroom sink."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. Cleaning products in an unlocked low cupboard are within a toddler's reach."
+        }
+      }
+    ],
+    "answer": [
+      "s1",
+      "s4",
+      "s5",
+      "s7"
+    ],
+    "rationale": {
+      "en": "Home safety for young children targets poisoning (store toxic products locked and out of reach), choking (small objects), strangulation (strings and cords) and safe sleep."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "9.1 Safety: Individual and Environmental — Risk for Poisoning; Risk for Suffocation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-055",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "Only one bed is free on a medical unit, in a semi-private room. A client colonized with MRSA needs admission and no single rooms are available. Which current client is the most appropriate roommate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client with a large open surgical wound"
+        },
+        "rationale": {
+          "en": "Incorrect. A large wound is a portal of entry, so this client is at higher risk of acquiring MRSA."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client who is also colonized with MRSA"
+        },
+        "rationale": {
+          "en": "Correct. When single rooms are unavailable, clients may be cohorted with others infected or colonized with the same organism."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client receiving chemotherapy who is neutropenic"
+        },
+        "rationale": {
+          "en": "Incorrect. Immunocompromised clients are highly susceptible and should not share with a colonized client."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client with C. difficile diarrhea"
+        },
+        "rationale": {
+          "en": "Incorrect. Cohorting is with the same organism; this would expose each client to a different pathogen."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "For contact precautions in acute care, a single room with a dedicated toilet is preferred. If none is available, cohort clients infected or colonized with the same microorganism, considering roommates' risk."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Contact Precautions — Accommodation; Cohorting",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-056",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "An acute care client is on contact precautions, and staff wear gloves on entering the room. For each activity, indicate whether the RN must also wear a gown."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Delivering a meal tray"
+        },
+        "rationale": {
+          "en": "Not required. Placing a tray without contacting the client or environment does not need a gown."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Giving a bed bath"
+        },
+        "rationale": {
+          "en": "Required. Bathing involves skin and clothing contact with the client."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Doing a visual check of the sleeping client at night"
+        },
+        "rationale": {
+          "en": "Not required. A visual check involves no contact."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Changing the dressing on an open wound"
+        },
+        "rationale": {
+          "en": "Required. Wound care is direct care with contamination risk."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Talking with the client without touching anything"
+        },
+        "rationale": {
+          "en": "Not required. Conversation without contact does not need a gown."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Providing incontinence care"
+        },
+        "rationale": {
+          "en": "Required. Continence care brings the nurse's clothing into contact with the client and bedding."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Gown required"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Gown not required"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c2",
+      "r2": "c1",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "In acute care, contact precautions require gloves on entering the room and a gown whenever skin or clothing will contact the client or environment (for example, examination, vital signs, bathing, turning, continence care, dressing changes). A gown is not needed for tasks without contact."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Contact Precautions — PPE",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-057",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "On a medical unit, an RN enters the room of a client on contact precautions wearing gloves only, to drop off a water jug. The client then asks for help to turn in bed. What should the RN do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Help the client turn right away, then change gloves before leaving"
+        },
+        "rationale": {
+          "en": "Incorrect. Turning involves clothing contact, so a gown is required first."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Remove the gloves, clean hands, put on a gown and new gloves, then help the client turn"
+        },
+        "rationale": {
+          "en": "Correct. If a gown becomes necessary after entry, the nurse removes gloves, performs hand hygiene, puts on a gown and fresh gloves before giving care."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Put a gown on over the current gloves and help the client"
+        },
+        "rationale": {
+          "en": "Incorrect. The gloves are already contaminated; they must be removed and hands cleaned before donning the gown."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell the client to wait and come back later in full PPE"
+        },
+        "rationale": {
+          "en": "Incorrect. The client's need can be met safely now with the correct PPE sequence; delaying care is unnecessary."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "PPE matches the planned task. If care changes after entering a contact precautions room, remove gloves, perform hand hygiene, put on a gown and new gloves, then continue."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Contact Precautions — PPE",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-058",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client on droplet precautions needs to go to the imaging department. Which measure should the RN put in place for the transport?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The client wears a fit-tested N95 respirator"
+        },
+        "rationale": {
+          "en": "Incorrect. N95 respirators are never put on clients."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The client wears an isolation gown and gloves"
+        },
+        "rationale": {
+          "en": "Incorrect. Clients do not wear gowns or gloves outside their room."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Transport staff wear N95 respirators instead of masks"
+        },
+        "rationale": {
+          "en": "Incorrect. N95 respirators are for airborne precautions; droplet precautions use a mask and eye protection."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The client wears a procedure mask during transport, if tolerated"
+        },
+        "rationale": {
+          "en": "Correct. Masking the client contains droplets during transport; if the client cannot tolerate a mask, transport staff wear a mask and eye protection."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "For droplet precautions, limit transport to what is necessary, have the client wear a mask if tolerated, notify the receiving area, and clean and disinfect transport equipment afterward."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Droplet Precautions — Transport",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-059",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "A child with suspected measles is placed in an airborne infection isolation room. Which RN should the charge nurse assign to provide care?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "An RN who is pregnant and unsure of her immunity, wearing an N95 respirator"
+        },
+        "rationale": {
+          "en": "Incorrect. Non-immune or unsure staff should not be assigned when immune staff are available, especially in pregnancy."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "An RN with documented immunity to measles"
+        },
+        "rationale": {
+          "en": "Correct. Only staff who are immune to measles should enter the room; immune staff do not need an N95 respirator."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "An RN who is not immune, wearing a fit-tested N95 respirator"
+        },
+        "rationale": {
+          "en": "Incorrect. Non-immune staff wear an N95 only when no immune staff are available and care cannot wait."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Any RN on the unit, as long as the door stays closed"
+        },
+        "rationale": {
+          "en": "Incorrect. A closed door protects others outside the room, not the staff member who enters."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "For measles and varicella, immunization of staff is the primary prevention. Only immune staff enter the room; an N95 respirator is required only if non-immune staff must enter because no immune staff are available."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Airborne Transmission and Airborne Precautions; Table 5",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-060",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "Ravi Iyer, 45, has suspected active pulmonary tuberculosis and is in an airborne infection isolation room. Which measures should the RN maintain? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep the room door closed at all times, whether or not the client is in the room"
+        },
+        "rationale": {
+          "en": "Correct. A closed door maintains the negative-pressure airflow into the room."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep the windows closed"
+        },
+        "rationale": {
+          "en": "Correct. Opening windows can reverse the airflow depending on wind and temperature."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Check that the room's negative-pressure monitor or alarm is functioning"
+        },
+        "rationale": {
+          "en": "Correct. Negative pressure is monitored at least daily while the room is in use, with an alarm if it fails."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Have Mr. Iyer wear an N95 respirator when he leaves the room for a test"
+        },
+        "rationale": {
+          "en": "Incorrect. The client wears a procedure mask for transport; N95 respirators are never put on clients."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Prop the door open during care so staff can hear the call bell"
+        },
+        "rationale": {
+          "en": "Incorrect. An open door defeats the negative-pressure airflow."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Wear a fit-tested, seal-checked N95 respirator when entering the room"
+        },
+        "rationale": {
+          "en": "Correct. Staff need an N95 respirator for suspected or confirmed active pulmonary tuberculosis."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "Airborne precautions for TB: an airborne infection isolation room with negative pressure, door and windows closed, pressure monitoring, fit-tested and seal-checked N95 respirators for staff, a procedure mask for the client during necessary transport, and limited transport."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Airborne Precautions; Box 11; Box 12",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-061",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN's hands are visibly soiled. Place the steps for hand washing with soap and running water in the correct order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Rinse the soap off thoroughly with a rubbing motion"
+        },
+        "rationale": {
+          "en": "Fourth. Residual soap dries and cracks the skin."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wet hands with warm water"
+        },
+        "rationale": {
+          "en": "First. Warm (not hot) water is used to wet the hands before soap is applied."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Turn off the tap with the paper towel"
+        },
+        "rationale": {
+          "en": "Last. Using the towel avoids recontaminating clean hands on the tap."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Lather all surfaces of the hands vigorously for at least 15 seconds"
+        },
+        "rationale": {
+          "en": "Third. At least 15 seconds of friction removes transient bacteria; fingertips, between fingers, backs of hands and thumbs are most often missed."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Blot hands dry with a paper towel"
+        },
+        "rationale": {
+          "en": "Fifth. Gentle blotting dries hands without damaging the skin."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Apply liquid or foam soap"
+        },
+        "rationale": {
+          "en": "Second. Soap goes on wet hands."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "f",
+      "d",
+      "a",
+      "e",
+      "c"
+    ],
+    "rationale": {
+      "en": "Hand washing: wet with warm water, apply soap, lather all surfaces for at least 15 seconds, rinse, blot dry, and turn off the tap with the paper towel. Soap and water are used when hands are visibly soiled; otherwise ABHR is preferred."
+    },
+    "references": [
+      {
+        "title": "Best Practices for Hand Hygiene in All Health Care Settings, 4th edition",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2014/bp-hand-hygiene.pdf",
+        "section": "Technique for Hand Washing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-062",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RN observes a colleague during morning care. Highlight the actions that do not follow infection prevention best practice."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Cleans hands with alcohol-based hand rub before entering the client's room."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. This is the correct first moment of hand hygiene."
+        }
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Keeps the same pair of gloves on to help the second client in the room."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. The same gloves must never be used for more than one client."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "Rubs hand rub for about 5 seconds and touches the client while hands are still wet."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. ABHR is rubbed until dry, at least 15 seconds; wet hands reduce effectiveness."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Removes gloves and performs hand hygiene immediately afterward."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. Hand hygiene right after glove removal is correct."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Wears a single smooth wedding band, as allowed by the hospital policy."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. A single smooth band without stones is acceptable where policy allows."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Rubs hand rub over gloved hands between tasks instead of changing gloves."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. Gloves must not be washed or reused; remove them and clean hands."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Has acrylic nail extensions."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. Artificial nails harbour more microorganisms and are not worn by staff giving direct care."
+        }
+      }
+    ],
+    "answer": [
+      "s2",
+      "s3",
+      "s6",
+      "s7"
+    ],
+    "rationale": {
+      "en": "Gloves are single use, are not washed or reused, and never replace hand hygiene. ABHR is rubbed until dry (at least 15 seconds). Natural nails are short; artificial nails are not worn in direct care; jewellery is limited to a plain band if policy permits."
+    },
+    "references": [
+      {
+        "title": "Best Practices for Hand Hygiene in All Health Care Settings, 4th edition",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2014/bp-hand-hygiene.pdf",
+        "section": "Technique for Using ABHR; Nails; Hand and Arm Adornments",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Gloves",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-063",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "While giving a bed bath, an RN finishes perineal care with gloves on and is about to provide mouth care to the same client. What should the RN do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Remove the gloves, perform hand hygiene and put on new gloves"
+        },
+        "rationale": {
+          "en": "Correct. Gloves are changed and hands cleaned when moving from a contaminated body site to a clean site on the same client."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Continue with the same gloves, since it is the same client"
+        },
+        "rationale": {
+          "en": "Incorrect. This carries organisms from the perineum to the mouth."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Rub hand rub over the gloves, then do mouth care"
+        },
+        "rationale": {
+          "en": "Incorrect. Gloves are not to be washed or reused."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Put a second pair of gloves over the first pair"
+        },
+        "rationale": {
+          "en": "Incorrect. The contaminated inner gloves remain, and hand hygiene is skipped."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Change gloves and clean hands when moving from a contaminated to a clean body site on the same client, after touching a contaminated site and before touching the environment, and between clients."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Gloves",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-064",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client arrives at a primary care clinic with fever, cough and sneezing and is sitting in the crowded waiting room. What should the RN do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Remind the client to cough into their hands"
+        },
+        "rationale": {
+          "en": "Incorrect. Coughing into hands contaminates them; tissues (or the elbow) and hand hygiene are recommended."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the client a mask and hand rub, and move them to a separate room or at least two metres from others"
+        },
+        "rationale": {
+          "en": "Correct. Symptomatic clients are given a mask and hand hygiene and respiratory etiquette instruction, and are separated from others as soon as possible."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the client to wait outside until the appointment"
+        },
+        "rationale": {
+          "en": "Incorrect. This delays assessment; the client should be masked and separated inside."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give the client an N95 respirator to wear"
+        },
+        "rationale": {
+          "en": "Incorrect. N95 respirators are for staff protection and are not put on clients."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "For clients with symptoms of acute respiratory infection: provide a mask, hand hygiene and respiratory etiquette instruction, move them out of the waiting area or keep at least two metres apart, and assess them promptly."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Respiratory Etiquette; clients with symptoms of acute respiratory infection",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-065",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is teaching respiratory etiquette to clients and visitors. Which practices should the RN include? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Turn your head away and cover your nose and mouth with a tissue when coughing or sneezing"
+        },
+        "rationale": {
+          "en": "Correct. These measures reduce droplet spread."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Throw used tissues into the garbage right away"
+        },
+        "rationale": {
+          "en": "Correct. Tissues are disposed of immediately after use."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Clean your hands after throwing away the tissue"
+        },
+        "rationale": {
+          "en": "Correct. Hand hygiene follows tissue disposal."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Do not visit the hospital while you have an acute respiratory infection"
+        },
+        "rationale": {
+          "en": "Correct. Staying away when ill protects clients."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Keep a used tissue in your pocket to use again later"
+        },
+        "rationale": {
+          "en": "Incorrect. Reusing tissues contaminates hands and clothing."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Stand close to others so you can speak quietly when you have a cough"
+        },
+        "rationale": {
+          "en": "Incorrect. Keeping two metres away from others when coughing is recommended."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Respiratory etiquette: do not visit when ill, turn away and cover coughs and sneezes with a tissue, dispose of tissues immediately, clean hands, and keep two metres from others."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Respiratory Etiquette",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-066",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "At 0200, an RN finds that Mateus Silva, admitted to a semi-private room for pneumonia, has had three episodes of watery diarrhea since midnight. There is no order for precautions. Hospital policy allows regulated health professionals to initiate Additional Precautions. What is the best action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Start contact precautions now, arrange a single room with a dedicated toilet if possible, and notify Infection Prevention and Control and the physician"
+        },
+        "rationale": {
+          "en": "Correct. Precautions start at symptom onset based on the syndrome; IPAC is informed so the precautions can be verified, and the physician is notified."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wait for the physician's order in the morning before starting precautions"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting allows transmission to the roommate and staff; policy authorizes the nurse to initiate precautions."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Send a stool sample and start precautions only if the result is positive"
+        },
+        "rationale": {
+          "en": "Incorrect. Precautions are maintained until results confirm or rule out the diagnosis, not started after results."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep him in the shared room and give him hand rub after each episode"
+        },
+        "rationale": {
+          "en": "Incorrect. Diarrhea of suspected infectious cause needs contact precautions and a single room where possible."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Any regulated health care professional should be able to initiate Additional Precautions at symptom onset under facility policy and maintain them until results are available. The infection control professional must be informed and is consulted before discontinuation."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Initiation and Discontinuation of Additional Precautions; Table 2",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Annex C: Testing, Surveillance and Management of Clostridioides difficile in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/C/2013/cdiff-testing-surveillance-management.pdf",
+        "section": "Accommodation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-067",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "For each nursing procedure, select whether it requires medical asepsis (clean technique) or surgical asepsis (sterile technique)."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Inserting an indwelling urinary catheter"
+        },
+        "rationale": {
+          "en": "Surgical asepsis. Catheterization enters a sterile body cavity."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Giving a tube feeding"
+        },
+        "rationale": {
+          "en": "Medical asepsis. Tube feedings use clean technique."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Changing a central venous catheter dressing"
+        },
+        "rationale": {
+          "en": "Surgical asepsis. Dressing changes on invasive sites require sterile technique."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Giving oral medications"
+        },
+        "rationale": {
+          "en": "Medical asepsis. Oral medication administration uses clean technique."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Giving a cleansing enema"
+        },
+        "rationale": {
+          "en": "Medical asepsis. Enemas are given with clean technique."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Assisting with a surgical procedure"
+        },
+        "rationale": {
+          "en": "Surgical asepsis. Surgery requires the elimination of all microorganisms from the field."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Medical asepsis (clean technique)"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Surgical asepsis (sterile technique)"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c2",
+      "r2": "c1",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c1",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Medical asepsis (clean technique) reduces the number of pathogens and is used for medications, enemas, tube feedings and hygiene. Surgical asepsis (sterile technique) eliminates all microorganisms and is used for catheterization, dressing changes on invasive sites and surgery."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/10-2-asepsis-and-ppe",
+        "section": "10.2 Asepsis and PPE",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-068",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which item requires sterilization, rather than disinfection, before it is used on another client?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A blood pressure cuff"
+        },
+        "rationale": {
+          "en": "Incorrect. A blood pressure cuff is a noncritical item that touches intact skin and needs disinfection."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A stethoscope"
+        },
+        "rationale": {
+          "en": "Incorrect. A stethoscope is noncritical and is cleaned and disinfected between clients."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A surgical instrument"
+        },
+        "rationale": {
+          "en": "Correct. Critical items that enter sterile tissue, such as surgical instruments, needles and catheters, must be sterilized."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A respiratory therapy face mask"
+        },
+        "rationale": {
+          "en": "Incorrect. Items contacting mucous membranes are semicritical and need high-level disinfection rather than sterilization."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Critical items (entering sterile tissue) are sterilized; semicritical items (mucous membranes or non-intact skin) need high-level disinfection; noncritical items (intact skin) need cleaning and disinfection. All items are cleaned before disinfection or sterilization."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/10-3-sterile-technique",
+        "section": "10.3 Sterile Technique",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-069",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is cleaning a client's bed space and equipment after a procedure. Which practices follow best practice for environmental cleaning? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Clean from cleaner areas toward dirtier areas"
+        },
+        "rationale": {
+          "en": "Correct. Moving from clean to dirty avoids spreading contamination."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Clean and disinfect high-touch surfaces such as bed rails and call bells"
+        },
+        "rationale": {
+          "en": "Correct. Surfaces touched often by hands carry the greatest transmission risk."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep the surface wet with disinfectant for the manufacturer's contact time"
+        },
+        "rationale": {
+          "en": "Correct. Disinfectants work only if the contact time is met."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wipe the toilet first, then the bedside table with the same cloth"
+        },
+        "rationale": {
+          "en": "Incorrect. This moves contamination from a dirty area to a clean one."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Skip disinfecting shared equipment between clients if it looks clean"
+        },
+        "rationale": {
+          "en": "Incorrect. Shared equipment must be cleaned and disinfected between clients regardless of appearance."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Environmental cleaning moves from cleaner to dirtier areas, focuses on high-touch surfaces, follows the disinfectant's contact time, and includes cleaning and disinfecting shared equipment between clients."
+    },
+    "references": [
+      {
+        "title": "Best Practices for Environmental Cleaning for Infection Prevention and Control in All Health Care Settings, 3rd edition",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2018/bp-environmental-cleaning.pdf",
+        "section": "Category A recommendations; 3.2.1 High- and Low-Touch Surfaces",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/10-4-infection-control-and-patient-safety",
+        "section": "10.4 Infection Control and Patient Safety — Contact Precautions",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-070",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is cleaning electronic equipment, including an infusion pump and a vital signs monitor, between clients. Which actions are appropriate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Follow the manufacturer's instructions for cleaning and disinfecting the device"
+        },
+        "rationale": {
+          "en": "Correct. Manufacturer labelling gives compatible products and methods."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Check the labelling for warnings about wetting or immersing the device"
+        },
+        "rationale": {
+          "en": "Correct. Liquid entering electronics can cause fires, damage or malfunction."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Use a disinfectant that is compatible with the equipment"
+        },
+        "rationale": {
+          "en": "Correct. Incompatible products can damage the device."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Soak the monitor's keypad in disinfectant to be thorough"
+        },
+        "rationale": {
+          "en": "Incorrect. Soaking electronics can cause malfunction, burns or fire."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Keep using a pump with a cracked casing until the end of the shift"
+        },
+        "rationale": {
+          "en": "Incorrect. Cracked or malfunctioning items are removed and replaced."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Remove a malfunctioning infusion pump from use and report it according to policy"
+        },
+        "rationale": {
+          "en": "Correct. A malfunctioning pump can cause over-infusion or loss of therapy, so it is taken out of service."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "Inappropriate use of liquids on electronic medical equipment can cause fires, malfunctions and burns, and malfunctioning equipment such as infusion pumps can cause life-threatening events. Follow the manufacturer's instructions and remove broken or malfunctioning equipment from service."
+    },
+    "references": [
+      {
+        "title": "Best Practices for Environmental Cleaning for Infection Prevention and Control in All Health Care Settings, 3rd edition",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2018/bp-environmental-cleaning.pdf",
+        "section": "10.2.4.2 Electronic Equipment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the reporting/tagging step for malfunctioning equipment with agency biomedical engineering policy."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-071",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is putting on sterile gloves (open-glove technique) before a sterile procedure. Place the steps in the correct order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Slip the gloved fingers under the cuff of the second glove and lift it up"
+        },
+        "rationale": {
+          "en": "Fifth. The sterile glove touches only the sterile outside of the second glove."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Open the glove package on a clean, dry surface with the cuffs toward the RN"
+        },
+        "rationale": {
+          "en": "Second. Only the outer border is touched to open the package."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Slide the nondominant hand into the second glove, keeping the gloved thumb back"
+        },
+        "rationale": {
+          "en": "Last. Keeping the gloved thumb up and back prevents contact with bare skin."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Perform hand hygiene"
+        },
+        "rationale": {
+          "en": "First. Hand hygiene comes before any sterile procedure."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Slide the dominant hand into the glove, keeping the hands above the waist"
+        },
+        "rationale": {
+          "en": "Fourth. Hands stay above the waist and in view."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "With the nondominant hand, pick up the dominant-hand glove by its folded inner cuff"
+        },
+        "rationale": {
+          "en": "Third. Bare hands touch only the inner cuff, the part that will touch skin."
+        }
+      }
+    ],
+    "answer": [
+      "d",
+      "b",
+      "f",
+      "e",
+      "a",
+      "c"
+    ],
+    "rationale": {
+      "en": "Sterile gloving: hand hygiene, open the package on a clean dry surface, touch only the inner cuff with a bare hand, glove the dominant hand, use the gloved fingers under the cuff of the second glove, and keep hands above the waist and in sight."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/10-3-sterile-technique",
+        "section": "10.3 Sterile Technique",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-072",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RN is reviewing medication incidents for a unit safety huddle. Classify each event."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "A pharmacist catches a look-alike drug mix-up before the medication leaves the pharmacy"
+        },
+        "rationale": {
+          "en": "Near miss. The error was caught before it reached the client."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "A client receives an extra dose of acetaminophen and has no ill effects"
+        },
+        "rationale": {
+          "en": "No-harm event. The error reached the client, but no injury occurred."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "A client receives a double dose of insulin and develops severe hypoglycemia requiring ICU transfer"
+        },
+        "rationale": {
+          "en": "Incident that caused harm. The error reached the client and caused serious harm."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "An RN notices the wrong client's name on a blood product label before hanging it"
+        },
+        "rationale": {
+          "en": "Near miss. Timely intervention stopped the error before it reached the client."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "A client's scheduled antibiotic is given two hours late, with no change in condition"
+        },
+        "rationale": {
+          "en": "No-harm event. The incident reached the client without resulting harm."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Near miss"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "No-harm event"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Incident that caused harm"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c1",
+      "r5": "c2"
+    },
+    "rationale": {
+      "en": "A near miss does not reach the client (caught by chance or timely intervention); a no-harm event reaches the client without injury; a harmful incident causes temporary or permanent impairment. All types are reported so system causes can be fixed."
+    },
+    "references": [
+      {
+        "title": "Definitions of Terms",
+        "publisher": "Institute for Safe Medication Practices Canada (ISMP Canada)",
+        "url": "https://ismpcanada.ca/resource/definitions-of-terms/",
+        "section": "Near Miss or Close Call; No Harm Event; Harm; Critical Incident",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-073",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "After a near miss in which concentrated potassium chloride was almost given by IV push, a hospital safety committee wants the most reliable way to prevent a recurrence. According to the hierarchy of intervention effectiveness, which strategy is strongest?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Remove concentrated potassium chloride vials from unit stock and supply premixed IV bags"
+        },
+        "rationale": {
+          "en": "Correct. Removing the hazardous product acts as a forcing function, which does not depend on human memory or vigilance."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Re-educate all nurses on the dangers of IV potassium"
+        },
+        "rationale": {
+          "en": "Incorrect. Education is useful but ranks low because it relies on human performance."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Post a warning sign above the medication cart"
+        },
+        "rationale": {
+          "en": "Incorrect. Warnings and reminders rank low and are easily overlooked."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Add a reminder about potassium to the policy manual"
+        },
+        "rationale": {
+          "en": "Incorrect. Policies rely on staff reading and remembering them, a low-leverage strategy."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "The hierarchy of intervention effectiveness ranks system-level strategies such as forcing functions and automation above human-behaviour strategies such as education, reminders and policies. Medication-safety culture focuses on fixing systems."
+    },
+    "references": [
+      {
+        "title": "Definitions of Terms",
+        "publisher": "Institute for Safe Medication Practices Canada (ISMP Canada)",
+        "url": "https://ismpcanada.ca/resource/definitions-of-terms/",
+        "section": "Hierarchy of Intervention Effectiveness; High-Alert Medications",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: the potassium chloride example is illustrative; source supports the hierarchy principle generally."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-074",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN begins medication reconciliation when admitting Grace Kim, 70, who takes several medications at home. Which approach is required to obtain a best possible medication history (BPMH)?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Copy the medication list from her most recent discharge summary"
+        },
+        "rationale": {
+          "en": "Incorrect. A single old document may not reflect current use."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Use at least two sources of information, including an interview with the client or family"
+        },
+        "rationale": {
+          "en": "Correct. A BPMH is a complete, accurate list created from at least two sources, including a client and/or family interview."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask her to list her medications from memory only"
+        },
+        "rationale": {
+          "en": "Incorrect. One source is not enough, and recall is often incomplete."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Rely on the community pharmacy dispensing record alone"
+        },
+        "rationale": {
+          "en": "Incorrect. Dispensing records do not show how the client actually takes the medications or non-prescription products."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Medication reconciliation is a formal process to ensure accurate medication information is communicated across transitions of care. It starts with a BPMH from at least two sources, including the client or family."
+    },
+    "references": [
+      {
+        "title": "Definitions of Terms",
+        "publisher": "Institute for Safe Medication Practices Canada (ISMP Canada)",
+        "url": "https://ismpcanada.ca/resource/definitions-of-terms/",
+        "section": "Best Possible Medication History; Medication Reconciliation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-075",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "A new graduate RN asks about hand hygiene requirements for direct care. Which statements are accurate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep natural nails short and clean"
+        },
+        "rationale": {
+          "en": "Correct. Long nails are hard to clean, can tear gloves and harbour more microorganisms."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Do not wear artificial nails or nail enhancements"
+        },
+        "rationale": {
+          "en": "Correct. Artificial nails have been linked to outbreaks and are not worn by staff with direct client contact."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "If jewellery is allowed by policy, wear only a single smooth band without stones"
+        },
+        "rationale": {
+          "en": "Correct. Rings increase microorganisms on hands; a plain band is the only exception."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Chipped nail polish is acceptable if gloves are worn"
+        },
+        "rationale": {
+          "en": "Incorrect. Chipped polish harbours microorganisms, and gloves do not replace hand hygiene."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Rings may be worn under gloves because the gloves cover them"
+        },
+        "rationale": {
+          "en": "Incorrect. Rings impede hand hygiene and increase the risk of glove tears."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Rub alcohol-based hand rub over all surfaces until dry, at least 15 seconds"
+        },
+        "rationale": {
+          "en": "Correct. Rubbing until dry is required for ABHR to be effective."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "Effective hand hygiene needs short natural nails, no artificial nails, minimal or no jewellery, and correct technique: ABHR rubbed over all surfaces until dry (at least 15 seconds)."
+    },
+    "references": [
+      {
+        "title": "Best Practices for Hand Hygiene in All Health Care Settings, 4th edition",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2014/bp-hand-hygiene.pdf",
+        "section": "Nails; Nail Polish; Artificial Nails; Hand and Arm Adornments; Technique for Using ABHR",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

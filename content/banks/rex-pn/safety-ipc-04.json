@@ -1,0 +1,266 @@
+[
+  {
+    "id": "rex-pn-safety-ipc-076",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with suspected active pulmonary tuberculosis in an airborne infection isolation room must go to the diagnostic imaging department for a CT scan. What should the client wear during transport?",
+      "fr": "Un client chez qui on soupçonne une tuberculose pulmonaire active, hospitalisé dans une chambre d'isolement pour infections aéroportées, doit se rendre au service d'imagerie pour une tomodensitométrie. Que doit porter le client pendant le transport?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A medical mask, if tolerated",
+          "fr": "Un masque médical, s'il le tolère"
+        },
+        "rationale": {
+          "en": "Correct. Clients with suspected or confirmed airborne infections wear a medical mask, if tolerated, whenever they leave the negative pressure room; the mask traps large particles expelled by coughing.",
+          "fr": "Bonne réponse. Les clients atteints ou soupçonnés d'être atteints d'une infection transmise par voie aérienne portent un masque médical, s'ils le tolèrent, chaque fois qu'ils quittent la chambre à pression négative; le masque retient les grosses particules expulsées par la toux."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A fit-tested N95 respirator",
+          "fr": "Un respirateur N95 ajusté"
+        },
+        "rationale": {
+          "en": "Incorrect. There is never an indication for a client to wear an N95 respirator; N95s protect the wearer from inhaling particles and are worn by staff.",
+          "fr": "Incorrect. Il n'est jamais indiqué qu'un client porte un respirateur N95; le N95 protège celui qui le porte contre l'inhalation de particules et est porté par le personnel."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "No mask, because the transport will be brief",
+          "fr": "Aucun masque, puisque le transport sera bref"
+        },
+        "rationale": {
+          "en": "Incorrect. Even a short trip through hallways and elevators can expose others to airborne particles.",
+          "fr": "Incorrect. Même un court trajet dans les corridors et les ascenseurs peut exposer d'autres personnes aux particules aéroportées."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A face shield without a mask",
+          "fr": "Un écran facial sans masque"
+        },
+        "rationale": {
+          "en": "Incorrect. A face shield does not contain the client's respiratory particles the way a mask does.",
+          "fr": "Incorrect. Un écran facial ne retient pas les particules respiratoires du client comme le fait un masque."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Clients on airborne precautions stay in the airborne infection isolation room unless they must leave for medical reasons. When they leave, they wear a medical mask if tolerated (source control), the receiving department is notified, and staff who transport or care for the client wear a fit-tested, seal-checked N95 respirator.",
+      "fr": "Les clients sous précautions contre la transmission aérienne restent dans la chambre d'isolement pour infections aéroportées, sauf s'ils doivent en sortir pour des raisons médicales. Lorsqu'ils en sortent, ils portent un masque médical s'ils le tolèrent (contrôle à la source), le service receveur est avisé, et le personnel qui transporte le client ou le soigne porte un respirateur N95 ajusté et dont l'étanchéité a été vérifiée."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings, 3rd ed. (revised June 2025)",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Section 2.B Airborne Precautions: Client/Patient/Resident Controls; N95 Respirators",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-077",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "On a medical unit, a client with acute delirium suddenly begins swinging an IV pole at a roommate. Verbal de-escalation, removing the roommate and calling for help have not stopped the behaviour, and there is a serious threat of harm. The team applies a physical restraint according to policy. Which statement by the RPN shows correct understanding of emergency restraint use?",
+      "fr": "Dans une unité de médecine, un client en délirium aigu se met soudainement à brandir une tige à soluté vers son voisin de chambre. La désescalade verbale, le retrait du voisin et l'appel à l'aide n'ont pas mis fin au comportement, et il existe une menace grave de préjudice. L'équipe applique une contention physique selon la politique. Quel énoncé de l'IAA démontre une bonne compréhension de l'utilisation d'une contention en situation d'urgence?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Now that the restraint is on, it can stay until the client's delirium has fully cleared.\"",
+          "fr": "« Maintenant que la contention est en place, elle peut rester jusqu'à ce que le délirium soit complètement résolu. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraints are used for the shortest time possible and are reduced or removed as soon as the threat of harm has passed.",
+          "fr": "Incorrect. La contention s'utilise pour la plus courte durée possible et est réduite ou retirée dès que la menace de préjudice est passée."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"We could restrain without consent because of the serious risk of harm, but we must monitor the client closely, remove the restraint as soon as possible and debrief with the client and family.\"",
+          "fr": "« Nous pouvions appliquer la contention sans consentement en raison du risque grave de préjudice, mais nous devons surveiller le client de près, retirer la contention dès que possible et faire un retour avec le client et sa famille. »"
+        },
+        "rationale": {
+          "en": "Correct. Emergency restraint without consent is permitted only for a serious threat of harm after alternatives fail; it requires close monitoring, the shortest possible duration, documentation and a debrief with the client and family or SDM.",
+          "fr": "Bonne réponse. La contention d'urgence sans consentement n'est permise qu'en cas de menace grave de préjudice, après l'échec des solutions de rechange; elle exige une surveillance étroite, la plus courte durée possible, une documentation et un retour avec le client et sa famille ou son mandataire spécial."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"We need written consent from the substitute decision-maker before the restraint can be applied.\"",
+          "fr": "« Il nous faut le consentement écrit du mandataire spécial avant de pouvoir appliquer la contention. »"
+        },
+        "rationale": {
+          "en": "Incorrect. In an emergency involving a serious threat of harm, a restraint may be applied without consent; delaying would put people at risk.",
+          "fr": "Incorrect. Dans une situation d'urgence comportant une menace grave de préjudice, une contention peut être appliquée sans consentement; attendre mettrait des personnes en danger."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Documentation is not required for an emergency restraint because it was not planned.\"",
+          "fr": "« La documentation n'est pas requise pour une contention d'urgence, puisqu'elle n'était pas planifiée. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Nurses document all restraint use, including the assessment, alternatives tried, application, monitoring and evaluation.",
+          "fr": "Incorrect. Les infirmières documentent toute utilisation de contention, y compris l'évaluation, les solutions essayées, l'application, la surveillance et la réévaluation."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Nurses may restrain without consent only in an emergency, when there is a serious threat of harm to the client or others and alternatives have failed. The restraint is monitored continually, removed as soon as possible and fully documented, and the team debriefs with the client and family or SDM afterward.",
+      "fr": "Les infirmières ne peuvent appliquer une contention sans consentement qu'en situation d'urgence, lorsqu'il existe une menace grave de préjudice pour le client ou autrui et que les solutions de rechange ont échoué. La contention est surveillée de façon continue, retirée dès que possible et documentée en entier, et l'équipe fait ensuite un retour avec le client et sa famille ou son mandataire spécial."
+    },
+    "references": [
+      {
+        "title": "Understanding Restraints",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/en/learn-about-standards-guidelines/educational-tools/restraints/",
+        "section": "Emergency use of restraints; monitoring; documentation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-safety-ipc-078",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RPN is helping the infection prevention and control lead prepare the outbreak line list for a respiratory outbreak in a congregate living setting. Which information should be recorded for each ill client or staff member? Select all that apply.",
+      "fr": "Une IAA aide la responsable de la prévention et du contrôle des infections à préparer la liste linéaire d'une éclosion d'infection respiratoire dans un milieu de vie collectif. Quels renseignements faut-il consigner pour chaque client ou membre du personnel malade? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The date symptoms started",
+          "fr": "La date d'apparition des symptômes"
+        },
+        "rationale": {
+          "en": "Correct. Symptom onset dates show how the outbreak is progressing and help define the outbreak period.",
+          "fr": "Bonne réponse. Les dates d'apparition des symptômes montrent l'évolution de l'éclosion et aident à en définir la période."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Influenza, COVID-19 and RSV vaccination status, if applicable",
+          "fr": "Le statut vaccinal contre l'influenza, la COVID-19 et le VRS, s'il y a lieu"
+        },
+        "rationale": {
+          "en": "Correct. Vaccination status is collected on the line list and helps public health assess risk and plan control measures.",
+          "fr": "Bonne réponse. Le statut vaccinal est recueilli dans la liste linéaire et aide la santé publique à évaluer le risque et à planifier les mesures de contrôle."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Whether the person was tested, the type of test and the result",
+          "fr": "Si la personne a été testée, le type de test et le résultat"
+        },
+        "rationale": {
+          "en": "Correct. Testing information (rapid antigen, molecular or both) helps identify the causative organism.",
+          "fr": "Bonne réponse. L'information sur les tests (antigénique rapide, moléculaire ou les deux) aide à déterminer le microorganisme en cause."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The person's income and financial information",
+          "fr": "Le revenu et les renseignements financiers de la personne"
+        },
+        "rationale": {
+          "en": "Incorrect. Financial information is not relevant to outbreak management and collecting it would be an unnecessary privacy intrusion.",
+          "fr": "Incorrect. Les renseignements financiers ne sont pas pertinents pour la gestion de l'éclosion, et les recueillir constituerait une atteinte inutile à la vie privée."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "When the person was last in the setting and whether they remain there",
+          "fr": "La dernière présence de la personne dans le milieu et si elle s'y trouve toujours"
+        },
+        "rationale": {
+          "en": "Correct. Location information helps define the outbreak area and identify exposures.",
+          "fr": "Bonne réponse. Les renseignements sur la présence aident à délimiter la zone touchée et à repérer les expositions."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "The staff member's most recent performance appraisal",
+          "fr": "La plus récente évaluation du rendement du membre du personnel"
+        },
+        "rationale": {
+          "en": "Incorrect. Performance appraisals have no role in outbreak surveillance.",
+          "fr": "Incorrect. L'évaluation du rendement n'a aucun rôle dans la surveillance d'une éclosion."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "The outbreak line list is a key surveillance tool shared with the local public health unit. For each ill client, staff member or visitor it records symptom onset, vaccination status, testing and results, and when the person was last in the setting. Only information needed for outbreak management is collected.",
+      "fr": "La liste linéaire est un outil de surveillance clé transmis au bureau de santé publique local. Pour chaque client, membre du personnel ou visiteur malade, on y consigne la date d'apparition des symptômes, le statut vaccinal, les tests et leurs résultats ainsi que la dernière présence de la personne dans le milieu. Seule l'information nécessaire à la gestion de l'éclosion est recueillie."
+    },
+    "references": [
+      {
+        "title": "Outbreak Preparedness, Prevention and Management in Congregate Living Settings (checklist, 2nd revision March 2025)",
+        "publisher": "Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/O/2023/outbreak-preparedness-prevention-management-congregate-living.pdf",
+        "section": "Part B: 1.2 Information to Collect; Appendix A: Outbreak Line List",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

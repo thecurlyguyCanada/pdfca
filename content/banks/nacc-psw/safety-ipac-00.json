@@ -1,0 +1,24 @@
+[
+  {
+    "id": "nacc-psw-safety-ipac-000",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 1,
+    "stem": { "en": "A PSW has just finished helping a client with a bed bath and removed their gloves. Which action should the PSW take next?", "fr": "Une PSSP vient d'aider une cliente à faire sa toilette au lit et a retiré ses gants. Quelle action doit-elle poser ensuite?" },
+    "options": [
+      { "id": "a", "text": { "en": "Perform hand hygiene", "fr": "Pratiquer l'hygiène des mains" }, "rationale": { "en": "Correct. Hand hygiene is required after removing gloves (after body fluid exposure risk and after client contact), because gloves can have micro-tears and hands can be contaminated during removal.", "fr": "Bonne réponse. L'hygiène des mains est requise après le retrait des gants, car ceux-ci peuvent avoir des microperforations et les mains peuvent être contaminées pendant le retrait." } },
+      { "id": "b", "text": { "en": "Put on a new pair of gloves to tidy the room", "fr": "Mettre une nouvelle paire de gants pour ranger la chambre" }, "rationale": { "en": "Incorrect. New gloves do not replace hand hygiene; hands must be cleaned before putting on new gloves.", "fr": "Incorrect. De nouveaux gants ne remplacent pas l'hygiène des mains; il faut se laver les mains avant d'enfiler de nouveaux gants." } },
+      { "id": "c", "text": { "en": "Document the bath in the flow sheet", "fr": "Consigner la toilette dans la feuille de suivi" }, "rationale": { "en": "Incorrect. Documentation matters, but touching the chart or device with contaminated hands spreads microorganisms; clean hands first.", "fr": "Incorrect. La documentation est importante, mais toucher le dossier avec des mains contaminées propage les microorganismes; il faut d'abord se laver les mains." } },
+      { "id": "d", "text": { "en": "Help the next client with breakfast", "fr": "Aider le client suivant à déjeuner" }, "rationale": { "en": "Incorrect. Moving to another client without hand hygiene risks transmitting organisms between clients.", "fr": "Incorrect. Passer à un autre client sans hygiène des mains risque de transmettre des microorganismes d'un client à l'autre." } }
+    ],
+    "answer": "a",
+    "rationale": { "en": "Ontario's 4 Moments for Hand Hygiene include after body fluid exposure risk and after contact with the client or their environment. Glove use never replaces hand hygiene.", "fr": "Les 4 moments de l'hygiène des mains en Ontario comprennent après un risque d'exposition à des liquides organiques et après un contact avec le client ou son environnement. Le port de gants ne remplace jamais l'hygiène des mains." },
+    "references": [
+      { "title": "Just Clean Your Hands: 4 Moments for Hand Hygiene", "publisher": "Public Health Ontario", "url": "https://www.publichealthontario.ca/en/health-topics/infection-prevention-control/hand-hygiene", "accessed": "2026-12-05" }
+    ],
+    "review": { "status": "draft", "reviewerId": null, "reviewedAt": null, "notes": null },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

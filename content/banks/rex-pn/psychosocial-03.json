@@ -1,0 +1,1490 @@
+[
+  {
+    "id": "rex-pn-psychosocial-051",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client on a mental health unit is standing in the hallway shouting that staff are ignoring him. His fists are clenched and his face is flushed, but he has not threatened anyone. What should the practical nurse do first?",
+      "fr": "Dans une unité de santé mentale, un client crie dans le corridor que le personnel l’ignore. Il serre les poings et a le visage rouge, mais il n’a menacé personne. Que doit faire l’IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Approach calmly, keep a safe distance and acknowledge his frustration",
+          "fr": "S’approcher calmement, garder une distance sécuritaire et reconnaître sa frustration"
+        },
+        "rationale": {
+          "en": "Correct. Early de-escalation uses a calm presence, nonthreatening body language, safe positioning and validation of feelings to reduce tension.",
+          "fr": "Bonne réponse. La désescalade précoce repose sur une présence calme, un langage corporel non menaçant, un positionnement sécuritaire et la validation des émotions pour réduire la tension."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Call security to place him in seclusion right away",
+          "fr": "Appeler la sécurité pour le placer immédiatement en isolement"
+        },
+        "rationale": {
+          "en": "Incorrect. Seclusion is a last resort when less restrictive measures have failed and there is imminent danger.",
+          "fr": "Incorrect. L’isolement est un dernier recours lorsque des mesures moins restrictives ont échoué et qu’il y a un danger imminent."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell him firmly that shouting is not allowed and he will lose privileges",
+          "fr": "Lui dire fermement que crier est interdit et qu’il perdra des privilèges"
+        },
+        "rationale": {
+          "en": "Incorrect. Threats and power struggles tend to escalate agitation.",
+          "fr": "Incorrect. Les menaces et les luttes de pouvoir tendent à accroître l’agitation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Place a hand on his shoulder to help him feel supported",
+          "fr": "Lui mettre la main sur l’épaule pour qu’il se sente soutenu"
+        },
+        "rationale": {
+          "en": "Incorrect. Touch can be perceived as a threat by an agitated person and may provoke aggression.",
+          "fr": "Incorrect. Le toucher peut être perçu comme une menace par une personne agitée et provoquer de l’agressivité."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "De-escalation starts early: recognize signs of agitation, stay calm, keep a safe distance and exit, listen actively, validate feelings, reduce stimuli and offer choices. Restrictive measures are a last resort.",
+      "fr": "La désescalade commence tôt : reconnaître les signes d’agitation, rester calme, garder une distance sécuritaire et une sortie, écouter activement, valider les émotions, réduire les stimuli et offrir des choix. Les mesures restrictives sont un dernier recours."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/9-3-anger-abuse-and-violence",
+        "section": "9.3 Anger, Abuse, and Violence",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/11-2-violence-and-safety",
+        "section": "11.2 Violence and Safety",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-052",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A visitor in the emergency waiting room is becoming increasingly angry about the wait time. Which actions by the practical nurse are appropriate de-escalation techniques? Select all that apply.",
+      "fr": "Un visiteur de la salle d’attente de l’urgence s’impatiente de plus en plus en raison du temps d’attente. Quelles actions de l’IAA sont des techniques de désescalade appropriées? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stand between the visitor and the exit to keep him in the area",
+          "fr": "Se placer entre le visiteur et la sortie pour le garder sur place"
+        },
+        "rationale": {
+          "en": "Incorrect. Blocking an exit can feel threatening and trap both the nurse and the visitor.",
+          "fr": "Incorrect. Bloquer une sortie peut paraître menaçant et coincer à la fois l’IAA et le visiteur."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Offer a choice, such as a quieter place to sit while waiting",
+          "fr": "Offrir un choix, par exemple un endroit plus calme où attendre"
+        },
+        "rationale": {
+          "en": "Correct. Offering choices restores a sense of control.",
+          "fr": "Bonne réponse. Offrir des choix redonne un sentiment de contrôle."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Acknowledge the frustration: “Waiting this long is really hard.”",
+          "fr": "Reconnaître la frustration : « Attendre aussi longtemps, c’est vraiment difficile. »"
+        },
+        "rationale": {
+          "en": "Correct. Validating feelings helps the person feel heard and lowers tension.",
+          "fr": "Bonne réponse. Valider les émotions aide la personne à se sentir entendue et réduit la tension."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Explain in detail why other clients are being seen first",
+          "fr": "Expliquer en détail pourquoi d’autres clients passent avant"
+        },
+        "rationale": {
+          "en": "Incorrect. Long explanations and debate are hard to process when angry; agitation is driven by emotion, not logic.",
+          "fr": "Incorrect. Les longues explications et les débats sont difficiles à assimiler sous le coup de la colère; l’agitation relève de l’émotion, et non de la logique."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Speak in a calm, low tone and use simple sentences",
+          "fr": "Parler d’un ton calme et bas en utilisant des phrases simples"
+        },
+        "rationale": {
+          "en": "Correct. A calm voice models self-control and is easier to process when someone is upset.",
+          "fr": "Bonne réponse. Une voix calme sert de modèle de maîtrise de soi et est plus facile à comprendre pour une personne contrariée."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Keep an open posture and stay out of arm’s reach",
+          "fr": "Garder une posture ouverte et rester hors de portée de bras"
+        },
+        "rationale": {
+          "en": "Correct. Nonthreatening body language and personal space support safety.",
+          "fr": "Bonne réponse. Un langage corporel non menaçant et le respect de l’espace personnel favorisent la sécurité."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "c",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Effective de-escalation addresses emotion rather than arguing facts. It uses a calm tone, validation, choices, personal space and an open exit, and calls for help early if risk rises.",
+      "fr": "Une désescalade efficace s’adresse à l’émotion plutôt que de débattre des faits. Elle repose sur un ton calme, la validation, l’offre de choix, le respect de l’espace personnel et une sortie dégagée, et on demande de l’aide tôt si le risque augmente."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/9-3-anger-abuse-and-violence",
+        "section": "9.3 Anger, Abuse, and Violence",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/11-2-violence-and-safety",
+        "section": "11.2 Violence and Safety",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-053",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A First Nations client in a BC hospital asks whether an Elder can come to perform a smudging ceremony before her surgery. What is the most appropriate response by the practical nurse?",
+      "fr": "Une cliente des Premières Nations hospitalisée en Colombie-Britannique demande si une aînée peut venir faire une cérémonie de purification par la fumée (smudging) avant sa chirurgie. Quelle est la réponse la plus appropriée de l’IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Explain that smoke is never permitted in the hospital",
+          "fr": "Expliquer que la fumée n’est jamais permise à l’hôpital"
+        },
+        "rationale": {
+          "en": "Incorrect. Many facilities have policies to accommodate smudging safely; refusing outright is not culturally safe.",
+          "fr": "Incorrect. De nombreux établissements ont des politiques permettant le smudging de façon sécuritaire; refuser d’emblée ne respecte pas la sécurisation culturelle."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Suggest she wait until after discharge to hold the ceremony at home",
+          "fr": "Lui suggérer d’attendre son congé pour faire la cérémonie à la maison"
+        },
+        "rationale": {
+          "en": "Incorrect. This dismisses the importance of the ceremony to her care now.",
+          "fr": "Incorrect. Cela nie l’importance que revêt la cérémonie pour ses soins dès maintenant."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Offer to have the hospital chaplain visit instead",
+          "fr": "Lui proposer plutôt la visite de l’aumônier de l’hôpital"
+        },
+        "rationale": {
+          "en": "Incorrect. Substituting a different spiritual service does not respect the client’s identified practice.",
+          "fr": "Incorrect. Remplacer la pratique demandée par un autre service spirituel ne respecte pas le choix de la cliente."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Welcome the request and work with the team to arrange the ceremony",
+          "fr": "Accueillir la demande et collaborer avec l’équipe pour organiser la cérémonie"
+        },
+        "rationale": {
+          "en": "Correct. Cultural safety includes incorporating ceremonies into the plan of care and involving Elders and Indigenous cultural navigators as the client requests.",
+          "fr": "Bonne réponse. La sécurisation culturelle comprend l’intégration des cérémonies au plan de soins et la participation des aînés et des intervenants-pivots autochtones, selon les souhaits de la cliente."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "BCCNM’s Indigenous cultural safety standard asks nurses to incorporate Indigenous cultural rights, values and practices, including ceremonies, into care where possible, and to involve Elders and Indigenous navigators as requested.",
+      "fr": "La norme de sécurisation culturelle autochtone du BCCNM demande aux infirmières d’intégrer aux soins, dans la mesure du possible, les droits, les valeurs et les pratiques culturelles autochtones, y compris les cérémonies, et de faire participer les aînés et les intervenants-pivots autochtones à la demande de la personne."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Indigenous Cultural Safety, Cultural Humility, and Anti-racism",
+        "publisher": "BC College of Nurses and Midwives",
+        "url": "https://www.bccnm.ca/Documents/cultural_safety_humility/All_PS_cultural_safety_humility.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: smudging accommodation depends on facility policy; confirm wording is consistent with BC health authority practice."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-054",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "An older Inuk client tells the practical nurse that hospitals remind him of the residential school he was sent to as a child. The nurse needs to complete a skin assessment. Which approach best reflects culturally safe, trauma-informed care?",
+      "fr": "Un client inuk âgé confie à l’IAA que les hôpitaux lui rappellent le pensionnat où on l’a envoyé enfant. L’IAA doit faire une évaluation de la peau. Quelle approche reflète le mieux des soins culturellement sécuritaires et tenant compte des traumatismes?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Complete the assessment quickly so the experience is over sooner",
+          "fr": "Faire l’évaluation rapidement pour que l’expérience se termine plus vite"
+        },
+        "rationale": {
+          "en": "Incorrect. Rushing without consent can re-create a loss of control and retraumatize the client.",
+          "fr": "Incorrect. Se presser sans consentement peut recréer une perte de contrôle et retraumatiser le client."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask him to describe his experiences at the school in detail so the team understands",
+          "fr": "Lui demander de décrire en détail son expérience au pensionnat pour que l’équipe comprenne"
+        },
+        "rationale": {
+          "en": "Incorrect. Requiring a person to retell trauma is not necessary for care and can cause harm.",
+          "fr": "Incorrect. Exiger qu’une personne raconte son traumatisme n’est pas nécessaire aux soins et peut lui nuire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Explain the assessment, ask his permission and let him set the pace",
+          "fr": "Expliquer l’évaluation, lui demander sa permission et le laisser fixer le rythme"
+        },
+        "rationale": {
+          "en": "Correct. Recognizing intergenerational and personal trauma, seeking permission and sharing control are core to cultural safety and trauma-informed care.",
+          "fr": "Bonne réponse. Reconnaître les traumatismes personnels et intergénérationnels, demander la permission et partager le contrôle sont au cœur de la sécurisation culturelle et des soins tenant compte des traumatismes."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Reassure him that hospitals today are nothing like residential schools",
+          "fr": "Lui assurer que les hôpitaux d’aujourd’hui n’ont rien à voir avec les pensionnats"
+        },
+        "rationale": {
+          "en": "Incorrect. This dismisses his lived experience and the documented impacts of colonialism on health care.",
+          "fr": "Incorrect. Cela nie son vécu et les effets documentés du colonialisme sur les soins de santé."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Culturally safe, trauma-informed care recognizes how colonialism and personal or intergenerational trauma shape health care experiences. The nurse explains, seeks permission before assessments, shares control and builds on the client’s strengths.",
+      "fr": "Des soins culturellement sécuritaires et tenant compte des traumatismes reconnaissent comment le colonialisme et les traumatismes personnels ou intergénérationnels façonnent l’expérience des soins. L’infirmière explique, demande la permission avant les évaluations, partage le contrôle et s’appuie sur les forces de la personne."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Indigenous Cultural Safety, Cultural Humility, and Anti-racism",
+        "publisher": "BC College of Nurses and Midwives",
+        "url": "https://www.bccnm.ca/Documents/cultural_safety_humility/All_PS_cultural_safety_humility.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/6-5-trauma-informed-care",
+        "section": "6.5 Trauma-Informed Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-055",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A practical nurse is helping her unit adopt a trauma-informed approach. Which practices reflect the principles of trauma-informed care? Select all that apply.",
+      "fr": "Une IAA aide son unité à adopter une approche tenant compte des traumatismes. Quelles pratiques reflètent les principes des soins tenant compte des traumatismes? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Involving clients in planning their care",
+          "fr": "Faire participer les clients à la planification de leurs soins"
+        },
+        "rationale": {
+          "en": "Correct. Collaboration and mutuality reduce power differences.",
+          "fr": "Bonne réponse. La collaboration et la réciprocité réduisent les écarts de pouvoir."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Asking every client to describe their past trauma in detail at admission",
+          "fr": "Demander à chaque client de décrire en détail ses traumatismes passés à l’admission"
+        },
+        "rationale": {
+          "en": "Incorrect. Trauma-informed care does not require disclosure and avoids retraumatizing questioning.",
+          "fr": "Incorrect. Les soins tenant compte des traumatismes n’exigent pas de divulgation et évitent les questions qui retraumatisent."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Using restraint early so staff feel safe",
+          "fr": "Recourir tôt à la contention pour que le personnel se sente en sécurité"
+        },
+        "rationale": {
+          "en": "Incorrect. Coercive measures can retraumatize and are used only as a last resort.",
+          "fr": "Incorrect. Les mesures coercitives peuvent retraumatiser et ne sont utilisées qu’en dernier recours."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Recognizing and building on clients’ strengths",
+          "fr": "Reconnaître les forces des clients et s’appuyer sur elles"
+        },
+        "rationale": {
+          "en": "Correct. A strengths-based focus supports resilience and healing.",
+          "fr": "Bonne réponse. Une approche axée sur les forces soutient la résilience et la guérison."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Explaining each step of care before doing it",
+          "fr": "Expliquer chaque étape des soins avant de l’effectuer"
+        },
+        "rationale": {
+          "en": "Correct. Transparency builds trustworthiness and a sense of safety.",
+          "fr": "Bonne réponse. La transparence renforce la confiance et le sentiment de sécurité."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Offering choices about how and when care is provided when possible",
+          "fr": "Offrir, si possible, des choix sur la façon et le moment de prodiguer les soins"
+        },
+        "rationale": {
+          "en": "Correct. Voice and choice support empowerment.",
+          "fr": "Bonne réponse. Donner voix au chapitre et offrir des choix favorise l’autonomisation."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "d",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Trauma-informed care is built on safety, trustworthiness and transparency, peer support, collaboration and mutuality, empowerment with voice and choice, and attention to cultural, historical and gender issues. It assumes trauma may be present without requiring disclosure.",
+      "fr": "Les soins tenant compte des traumatismes reposent sur la sécurité, la confiance et la transparence, le soutien par les pairs, la collaboration et la réciprocité, l’autonomisation (voix et choix) et l’attention aux enjeux culturels, historiques et de genre. Ils tiennent pour acquis qu’un traumatisme peut être présent sans exiger sa divulgation."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/6-5-trauma-informed-care",
+        "section": "6.5 Trauma-Informed Care",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Professional Boundaries and Nurse-Client Relationships",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41033_therapeutic.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-056",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A francophone client in an Ontario hospital speaks limited English and becomes distressed during admission questions about mood and substance use. The client’s 12-year-old son offers to interpret. What should the practical nurse do?",
+      "fr": "Un client francophone hospitalisé en Ontario parle peu l’anglais et devient anxieux pendant les questions d’admission sur l’humeur et la consommation de substances. Son fils de 12 ans propose de servir d’interprète. Que doit faire l’IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Accept the son’s offer, since he speaks both languages well",
+          "fr": "Accepter l’offre du fils, puisqu’il parle bien les deux langues"
+        },
+        "rationale": {
+          "en": "Incorrect. Children should not interpret sensitive health information; it burdens the child and can distort or censor answers.",
+          "fr": "Incorrect. Un enfant ne devrait pas interpréter des renseignements de santé délicats; cela lui impose un fardeau et peut déformer ou censurer les réponses."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Continue in English, speaking slowly and loudly",
+          "fr": "Poursuivre en anglais en parlant lentement et fort"
+        },
+        "rationale": {
+          "en": "Incorrect. Speaking louder does not overcome a language barrier and may increase distress.",
+          "fr": "Incorrect. Parler plus fort ne surmonte pas la barrière linguistique et peut accroître la détresse."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Arrange for a qualified interpreter or French-speaking staff member",
+          "fr": "Faire appel à un interprète qualifié ou à un membre du personnel francophone"
+        },
+        "rationale": {
+          "en": "Correct. A qualified interpreter or French-speaking provider protects accuracy, confidentiality and the client’s right to care in their language.",
+          "fr": "Bonne réponse. Un interprète qualifié ou un intervenant francophone assure l’exactitude, la confidentialité et le droit du client à recevoir des soins dans sa langue."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Skip the mood and substance-use questions",
+          "fr": "Sauter les questions sur l’humeur et la consommation de substances"
+        },
+        "rationale": {
+          "en": "Incorrect. Omitting key assessment data can lead to unsafe care.",
+          "fr": "Incorrect. Omettre des données d’évaluation essentielles peut mener à des soins non sécuritaires."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Document the client’s preferred language and use a qualified interpreter or provider who speaks the client’s language for health assessments. Avoid using family members, especially children, for sensitive topics. Respecting francophone clients’ language rights supports safe, culturally responsive care.",
+      "fr": "Il faut consigner la langue préférée du client et recourir à un interprète qualifié ou à un intervenant qui parle sa langue pour les évaluations de santé. On évite de faire appel aux membres de la famille, surtout aux enfants, pour les sujets délicats. Respecter les droits linguistiques des clients francophones favorise des soins sécuritaires et adaptés à la culture."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/8-3-cultural-practice-in-nursing",
+        "section": "8.3 Cultural Practice in Nursing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: consider adding an Ontario French Language Services Act / hospital policy reference."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-057",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "The adult children of a client who has had a severe stroke are arguing loudly at the bedside about whether their father should go home or to long-term care. What is the practical nurse’s most appropriate action?",
+      "fr": "Les enfants adultes d’un client ayant subi un AVC grave se disputent bruyamment au chevet de leur père pour savoir s’il devrait rentrer à la maison ou aller en soins de longue durée. Quelle est l’action la plus appropriée de l’IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell the family which option the nurse thinks is best",
+          "fr": "Dire à la famille quelle option l’IAA juge la meilleure"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving personal opinions takes sides and does not respect the client’s and family’s decision-making.",
+          "fr": "Incorrect. Donner son opinion personnelle revient à prendre parti et ne respecte pas le processus décisionnel du client et de la famille."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask the family to leave until they can agree",
+          "fr": "Demander à la famille de partir jusqu’à ce qu’elle s’entende"
+        },
+        "rationale": {
+          "en": "Incorrect. Excluding the family removes important supports and does not resolve the conflict.",
+          "fr": "Incorrect. Exclure la famille la prive d’un rôle de soutien important et ne règle pas le conflit."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Avoid the room until the family has finished visiting",
+          "fr": "Éviter la chambre jusqu’à ce que la famille ait terminé sa visite"
+        },
+        "rationale": {
+          "en": "Incorrect. Avoidance leaves the client exposed to conflict and misses a chance to support the family.",
+          "fr": "Incorrect. L’évitement laisse le client exposé au conflit et fait rater une occasion de soutenir la famille."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Acknowledge their concern and arrange a family meeting with the team",
+          "fr": "Reconnaître leur inquiétude et organiser une rencontre familiale avec l’équipe"
+        },
+        "rationale": {
+          "en": "Correct. This protects the client’s comfort, validates the family’s stress and creates a structured forum to plan care with the team, the client and the substitute decision-maker if needed.",
+          "fr": "Bonne réponse. Cette approche protège le confort du client, reconnaît le stress de la famille et crée un cadre structuré pour planifier les soins avec l’équipe, le client et, au besoin, le mandataire spécial."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Families function as systems, and illness changes roles and stress levels. Nurses support families by acknowledging feelings, protecting the client, facilitating communication and involving the interprofessional team in shared planning.",
+      "fr": "La famille fonctionne comme un système, et la maladie modifie les rôles et le niveau de stress. L’infirmière soutient la famille en reconnaissant ses émotions, en protégeant le client, en facilitant la communication et en faisant participer l’équipe interprofessionnelle à une planification commune."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/6-2-family-dynamics",
+        "section": "6.2 Family Dynamics",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/5-4-family-support-systems",
+        "section": "5.4 Family Support Systems",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-058",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "The daughter of a man with dementia tells the practical nurse she is exhausted, has stopped seeing friends and feels guilty when she gets impatient with her father. Which actions by the nurse are appropriate? Select all that apply.",
+      "fr": "La fille d’un homme atteint de démence confie à l’IAA qu’elle est épuisée, qu’elle ne voit plus ses amis et qu’elle se sent coupable lorsqu’elle s’impatiente avec son père. Quelles actions de l’IAA sont appropriées? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell her she needs to try harder to be patient with her father",
+          "fr": "Lui dire qu’elle doit faire plus d’efforts pour être patiente avec son père"
+        },
+        "rationale": {
+          "en": "Incorrect. This adds blame and ignores signs of caregiver strain.",
+          "fr": "Incorrect. Cela ajoute du blâme et ne tient pas compte des signes d’épuisement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Report her signs of caregiver strain to the team for follow-up",
+          "fr": "Signaler à l’équipe ses signes d’épuisement d’aidante pour un suivi"
+        },
+        "rationale": {
+          "en": "Correct. The team, including social work, can assess needs and connect her with services.",
+          "fr": "Bonne réponse. L’équipe, y compris le travail social, peut évaluer ses besoins et l’orienter vers des services."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Acknowledge that caregiving is demanding and her feelings are understandable",
+          "fr": "Reconnaître que le rôle d’aidante est exigeant et que ses sentiments sont compréhensibles"
+        },
+        "rationale": {
+          "en": "Correct. Validation reduces guilt and opens discussion of her needs.",
+          "fr": "Bonne réponse. La validation réduit la culpabilité et ouvre la discussion sur ses besoins."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Advise her to cut back on visits from friends so she can focus on caregiving",
+          "fr": "Lui conseiller de réduire les visites de ses amis pour se consacrer aux soins"
+        },
+        "rationale": {
+          "en": "Incorrect. Social isolation worsens caregiver stress; support systems should be strengthened.",
+          "fr": "Incorrect. L’isolement social aggrave le stress de l’aidante; il faut au contraire renforcer son réseau de soutien."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Suggest a caregiver support group, such as those offered through the Alzheimer Society",
+          "fr": "Suggérer un groupe de soutien pour aidants, comme ceux offerts par la Société Alzheimer"
+        },
+        "rationale": {
+          "en": "Correct. Peer support reduces isolation and builds coping skills.",
+          "fr": "Bonne réponse. Le soutien par les pairs réduit l’isolement et renforce les capacités d’adaptation."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Provide information about respite care options",
+          "fr": "Fournir de l’information sur les options de répit"
+        },
+        "rationale": {
+          "en": "Correct. Respite gives caregivers planned breaks and helps prevent burnout.",
+          "fr": "Bonne réponse. Le répit offre des pauses planifiées aux aidants et aide à prévenir l’épuisement."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "c",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Family caregivers are at risk of strain and burnout. Nurses validate feelings, assess support systems and connect caregivers with respite, education and support groups.",
+      "fr": "Les aidants naturels sont à risque d’épuisement. L’infirmière valide leurs émotions, évalue leur réseau de soutien et les oriente vers des services de répit, de la formation et des groupes de soutien."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/24-1-healthcare-concerns-and-decisions-of-older-adults",
+        "section": "24.1 Healthcare Concerns and Decisions of Older Adults",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/5-4-family-support-systems",
+        "section": "5.4 Family Support Systems",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Alzheimer Society caregiver support groups mentioned as an example; confirm availability in the reviewer's province."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-059",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 78-year-old client with cataracts and hearing loss has been in a private isolation room for five days. Today he is disoriented and says he sees people in the corner of the dim room. Which intervention should the practical nurse implement?",
+      "fr": "Un client de 78 ans atteint de cataractes et de perte auditive est dans une chambre d’isolement privée depuis cinq jours. Aujourd’hui, il est désorienté et dit voir des gens dans un coin de la chambre peu éclairée. Quelle intervention l’IAA doit-elle mettre en œuvre?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep the room dark and quiet to help him rest",
+          "fr": "Garder la chambre sombre et silencieuse pour qu’il se repose"
+        },
+        "rationale": {
+          "en": "Incorrect. Reducing stimulation further would worsen sensory deprivation.",
+          "fr": "Incorrect. Réduire encore les stimulations aggraverait la privation sensorielle."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Close the door and limit staff entry to reduce infection risk",
+          "fr": "Fermer la porte et limiter les entrées du personnel pour réduire le risque d’infection"
+        },
+        "rationale": {
+          "en": "Incorrect. Isolation precautions can be maintained while still providing contact and stimulation.",
+          "fr": "Incorrect. On peut maintenir les précautions d’isolement tout en offrant des contacts et des stimulations."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell him firmly that no one is in the corner",
+          "fr": "Lui dire fermement qu’il n’y a personne dans le coin"
+        },
+        "rationale": {
+          "en": "Incorrect. Arguing does not correct the underlying cause of the misperception.",
+          "fr": "Incorrect. Le contredire ne corrige pas la cause sous-jacente de l’erreur de perception."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Increase lighting and make sure his glasses and hearing aids are in use",
+          "fr": "Augmenter l’éclairage et s’assurer qu’il porte ses lunettes et ses appareils auditifs"
+        },
+        "rationale": {
+          "en": "Correct. These findings suggest sensory deprivation. Restoring sensory input and meaningful interaction reduces disorientation and misperceptions; the change is also reported.",
+          "fr": "Bonne réponse. Ces constats évoquent une privation sensorielle. Rétablir les stimulations sensorielles et des échanges significatifs réduit la désorientation et les erreurs de perception; le changement est aussi signalé."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Sensory deprivation (from isolation, vision or hearing loss, or a monotonous environment) can cause disorientation, anxiety and misperceptions. Nurses restore sensory input with aids, lighting, orientation cues and regular contact, and report acute changes.",
+      "fr": "La privation sensorielle (isolement, perte de vision ou d’audition, environnement monotone) peut causer de la désorientation, de l’anxiété et des erreurs de perception. L’infirmière rétablit les stimulations au moyen d’aides sensorielles, d’éclairage, de repères d’orientation et de contacts réguliers, et signale les changements aigus."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/29-2-impaired-sensory-function",
+        "section": "29.2 Impaired Sensory Function",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/29-3-factors-affecting-sensory-function",
+        "section": "29.3 Factors Affecting Sensory Function",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-060",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client in a busy step-down unit is irritable, cannot concentrate and says the constant alarms and lights are making him feel overwhelmed. Which interventions help reduce sensory overload? Select all that apply.",
+      "fr": "Un client d’une unité de soins intermédiaires très achalandée est irritable, n’arrive pas à se concentrer et dit que les alarmes et les lumières constantes le dépassent. Quelles interventions aident à réduire la surcharge sensorielle? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Offer earplugs or an eye mask if the client wishes",
+          "fr": "Offrir des bouchons d’oreilles ou un masque de nuit si le client le souhaite"
+        },
+        "rationale": {
+          "en": "Correct. These simple aids reduce unwanted input.",
+          "fr": "Bonne réponse. Ces aides simples réduisent les stimulations indésirables."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Cluster care to allow uninterrupted rest periods",
+          "fr": "Regrouper les soins pour permettre des périodes de repos sans interruption"
+        },
+        "rationale": {
+          "en": "Correct. Fewer interruptions reduce stimulation and support sleep.",
+          "fr": "Bonne réponse. Moins d’interruptions réduisent les stimulations et favorisent le sommeil."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Dim the lights and lower alarm volumes at night as policy allows",
+          "fr": "Tamiser l’éclairage et baisser le volume des alarmes la nuit selon la politique"
+        },
+        "rationale": {
+          "en": "Correct. Reducing light and noise at night supports normal sleep patterns.",
+          "fr": "Bonne réponse. Réduire la lumière et le bruit la nuit favorise un sommeil normal."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Perform assessments hourly through the night regardless of condition",
+          "fr": "Faire des évaluations toutes les heures pendant la nuit, quel que soit l’état du client"
+        },
+        "rationale": {
+          "en": "Incorrect. Unnecessary interruptions worsen overload; frequency should match the client’s condition and orders.",
+          "fr": "Incorrect. Les interruptions inutiles aggravent la surcharge; leur fréquence doit correspondre à l’état du client et aux ordonnances."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Explain the purpose of the equipment and the sounds it makes",
+          "fr": "Expliquer le rôle de l’équipement et les bruits qu’il fait"
+        },
+        "rationale": {
+          "en": "Correct. Understanding unfamiliar stimuli makes them less threatening.",
+          "fr": "Bonne réponse. Comprendre des stimuli inconnus les rend moins menaçants."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Keep the television on continuously for distraction",
+          "fr": "Laisser la télévision allumée en continu pour le distraire"
+        },
+        "rationale": {
+          "en": "Incorrect. Constant background noise adds to overload.",
+          "fr": "Incorrect. Un bruit de fond constant accentue la surcharge."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Sensory overload occurs when stimuli exceed a person’s ability to process them, causing irritability, anxiety and poor concentration. Nurses reduce noise and light, cluster care, explain the environment and protect sleep.",
+      "fr": "La surcharge sensorielle survient lorsque les stimuli dépassent la capacité de traitement de la personne, ce qui cause irritabilité, anxiété et difficultés de concentration. L’infirmière réduit le bruit et la lumière, regroupe les soins, explique l’environnement et protège le sommeil."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/29-2-impaired-sensory-function",
+        "section": "29.2 Impaired Sensory Function",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-061",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client recovering from a myocardial infarction says that work deadlines make his heart race and keep him awake at night. Which stress-management strategy should the practical nurse reinforce?",
+      "fr": "Un client qui se remet d’un infarctus du myocarde dit que les échéances au travail font battre son cœur très vite et l’empêchent de dormir. Quelle stratégie de gestion du stress l’IAA doit-elle renforcer?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Practising slow, deep breathing or progressive muscle relaxation each day",
+          "fr": "Pratiquer chaque jour la respiration lente et profonde ou la relaxation musculaire progressive"
+        },
+        "rationale": {
+          "en": "Correct. Relaxation techniques reduce the physiological stress response and can be used regularly and in the moment.",
+          "fr": "Bonne réponse. Les techniques de relaxation réduisent la réponse physiologique au stress et peuvent être utilisées régulièrement et sur le moment."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Having a few alcoholic drinks in the evening to unwind",
+          "fr": "Prendre quelques verres d’alcool le soir pour décompresser"
+        },
+        "rationale": {
+          "en": "Incorrect. Alcohol is a maladaptive coping strategy and disrupts sleep.",
+          "fr": "Incorrect. L’alcool est une stratégie d’adaptation inefficace et perturbe le sommeil."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Working through lunch to finish tasks sooner",
+          "fr": "Travailler pendant le dîner pour terminer ses tâches plus vite"
+        },
+        "rationale": {
+          "en": "Incorrect. Skipping breaks increases stress over time.",
+          "fr": "Incorrect. Sauter les pauses accroît le stress à la longue."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Avoiding physical activity until the stress passes",
+          "fr": "Éviter l’activité physique jusqu’à ce que le stress passe"
+        },
+        "rationale": {
+          "en": "Incorrect. Appropriate, prescribed physical activity helps manage stress.",
+          "fr": "Incorrect. Une activité physique adaptée et prescrite aide à gérer le stress."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Chronic stress harms physical health (for example, hypertension and heart disease). Adaptive coping includes relaxation breathing, progressive muscle relaxation, regular activity, sleep and social support; substances are maladaptive coping.",
+      "fr": "Le stress chronique nuit à la santé physique (par exemple, hypertension et maladies du cœur). Les stratégies d’adaptation efficaces comprennent la respiration de relaxation, la relaxation musculaire progressive, l’activité régulière, le sommeil et le soutien social; les substances sont des stratégies inefficaces."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/34-1-stress-and-adaptation",
+        "section": "34.1 Stress and Adaptation",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/17-1-stress-and-anxiety",
+        "section": "17.1 Stress and Anxiety",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-062",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client is brought to a Schedule 1 psychiatric facility in Ontario on a Form 1 (Application by Physician for Psychiatric Assessment). For how long can the client be held for the psychiatric assessment?",
+      "fr": "Un client est amené dans un établissement psychiatrique de l’annexe 1, en Ontario, en vertu d’un formulaire 1 (demande d’évaluation psychiatrique présentée par un médecin). Pendant combien de temps peut-il être retenu pour l’évaluation psychiatrique?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Up to 24 hours",
+          "fr": "Jusqu’à 24 heures"
+        },
+        "rationale": {
+          "en": "Incorrect. The assessment period under a Form 1 is longer than 24 hours.",
+          "fr": "Incorrect. La période d’évaluation prévue par le formulaire 1 dépasse 24 heures."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Up to 72 hours",
+          "fr": "Jusqu’à 72 heures"
+        },
+        "rationale": {
+          "en": "Correct. A Form 1 allows a person to be held in a Schedule 1 facility for up to 72 hours for a psychiatric assessment.",
+          "fr": "Bonne réponse. Le formulaire 1 permet de retenir une personne dans un établissement de l’annexe 1 pendant au plus 72 heures pour une évaluation psychiatrique."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Up to 7 days",
+          "fr": "Jusqu’à 7 jours"
+        },
+        "rationale": {
+          "en": "Incorrect. Seven days is how long the signed form remains valid for bringing the person to hospital, not the length of detention.",
+          "fr": "Incorrect. Sept jours correspondent à la durée de validité du formulaire signé pour amener la personne à l’hôpital, et non à la durée de la détention."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Up to 30 days",
+          "fr": "Jusqu’à 30 jours"
+        },
+        "rationale": {
+          "en": "Incorrect. Longer involuntary stays require a different certificate after assessment.",
+          "fr": "Incorrect. Un séjour involontaire plus long exige un autre certificat après l’évaluation."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "In Ontario, a physician may sign a Form 1 if criteria are met; the form is valid for 7 days and allows detention in a Schedule 1 facility for up to 72 hours for psychiatric assessment. After the assessment, the person is released, admitted voluntarily or admitted involuntarily on a Form 3.",
+      "fr": "En Ontario, un médecin peut signer un formulaire 1 si les critères sont remplis; le formulaire est valide 7 jours et permet de retenir la personne dans un établissement de l’annexe 1 pendant au plus 72 heures pour une évaluation psychiatrique. Après l’évaluation, la personne reçoit son congé, est admise volontairement ou est admise en cure obligatoire au moyen d’un formulaire 3."
+    },
+    "references": [
+      {
+        "title": "Information Guide: Application for Psychiatric Assessment (Form 1)",
+        "publisher": "Ontario Ministry of Health",
+        "url": "https://www.ontario.ca/files/2024-05/moh-information-guide-application-for-psychiatric-assessment-form-1-en-2024-05-21.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-063",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client held on a Form 1 in an Ontario hospital refuses an oral antipsychotic that was ordered. The client is calm and not a danger to anyone at the moment. Which statement by the practical nurse to a colleague is accurate?",
+      "fr": "Un client retenu en vertu d’un formulaire 1 dans un hôpital ontarien refuse un antipsychotique oral prescrit. Il est calme et ne représente un danger pour personne pour le moment. Quel énoncé de l’IAA à une collègue est exact?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“Because he is on a Form 1, we can give the medication without his consent.”",
+          "fr": "« Comme il est sous formulaire 1, nous pouvons lui donner le médicament sans son consentement. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Being detained does not remove the requirement for consent to treatment.",
+          "fr": "Incorrect. La détention ne supprime pas l’exigence du consentement au traitement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“We should hide the medication in his food so he still gets it.”",
+          "fr": "« Nous devrions cacher le médicament dans sa nourriture pour qu’il le prenne quand même. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Covert administration without valid consent is unethical and unlawful.",
+          "fr": "Incorrect. L’administration dissimulée sans consentement valide est contraire à l’éthique et illégale."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“A Form 1 allows him to be held for assessment, but it does not give consent to treatment.”",
+          "fr": "« Le formulaire 1 permet de le retenir pour évaluation, mais ne constitue pas un consentement au traitement. »"
+        },
+        "rationale": {
+          "en": "Correct. A Form 1 authorizes detention for psychiatric assessment only. Consent to treatment is governed separately by the Health Care Consent Act, 1996; the refusal is reported to the prescriber.",
+          "fr": "Bonne réponse. Le formulaire 1 autorise seulement la détention pour une évaluation psychiatrique. Le consentement au traitement relève séparément de la Loi de 1996 sur le consentement aux soins de santé; le refus est signalé au prescripteur."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“He can appeal the Form 1 to the Consent and Capacity Board right away.”",
+          "fr": "« Il peut contester le formulaire 1 immédiatement devant la Commission du consentement et de la capacité. »"
+        },
+        "rationale": {
+          "en": "Incorrect. A Form 1 cannot be appealed to the Consent and Capacity Board, although the person has the right to speak to a lawyer.",
+          "fr": "Incorrect. Le formulaire 1 ne peut pas être contesté devant la Commission du consentement et de la capacité, mais la personne a le droit de parler à un avocat."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "A Form 1 permits detention for psychiatric assessment, not treatment. Treatment requires consent from the capable client or, if the client is incapable, the substitute decision-maker under the Health Care Consent Act, 1996.",
+      "fr": "Le formulaire 1 permet la détention pour une évaluation psychiatrique, et non le traitement. Le traitement exige le consentement du client apte ou, s’il est inapte, celui du mandataire spécial, conformément à la Loi de 1996 sur le consentement aux soins de santé."
+    },
+    "references": [
+      {
+        "title": "Information Guide: Application for Psychiatric Assessment (Form 1)",
+        "publisher": "Ontario Ministry of Health",
+        "url": "https://www.ontario.ca/files/2024-05/moh-information-guide-application-for-psychiatric-assessment-form-1-en-2024-05-21.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: verify HCCA emergency-treatment exception wording if reviewer wants it mentioned; Form 1 guide confirms no CCB challenge and right to counsel."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-064",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A practical nurse new to an Ontario Schedule 1 facility is reviewing the Form 1 process. Which statements are accurate? Select all that apply.",
+      "fr": "Une IAA nouvellement arrivée dans un établissement de l’annexe 1 de l’Ontario revoit le processus du formulaire 1. Quels énoncés sont exacts? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "On arrival at the Schedule 1 facility, the person must promptly receive a Form 42 notice",
+          "fr": "À son arrivée à l’établissement de l’annexe 1, la personne doit recevoir rapidement l’avis du formulaire 42"
+        },
+        "rationale": {
+          "en": "Correct. Form 42 sets out the reasons for detention and the right to retain a lawyer without delay.",
+          "fr": "Bonne réponse. Le formulaire 42 énonce les motifs de la détention et le droit de consulter un avocat sans délai."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The form authorizes treatment with psychiatric medications",
+          "fr": "Le formulaire autorise le traitement par médicaments psychiatriques"
+        },
+        "rationale": {
+          "en": "Incorrect. A Form 1 authorizes detention for assessment, not treatment.",
+          "fr": "Incorrect. Le formulaire 1 autorise la détention pour évaluation, et non le traitement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The person has the right to speak to a lawyer",
+          "fr": "La personne a le droit de parler à un avocat"
+        },
+        "rationale": {
+          "en": "Correct. A person on a Form 1 cannot appeal it, but may retain and instruct counsel.",
+          "fr": "Bonne réponse. La personne sous formulaire 1 ne peut pas le contester, mais elle peut retenir les services d’un avocat."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The person receives formal rights advice as soon as the Form 1 is signed",
+          "fr": "La personne reçoit des conseils officiels sur ses droits dès la signature du formulaire 1"
+        },
+        "rationale": {
+          "en": "Incorrect. Rights advice is not given for a Form 1; it is given if the person is later admitted involuntarily.",
+          "fr": "Incorrect. Aucun conseil sur les droits n’est donné pour un formulaire 1; il est donné si la personne est ensuite admise en cure obligatoire."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Once signed, the form is valid for seven days",
+          "fr": "Une fois signé, le formulaire est valide sept jours"
+        },
+        "rationale": {
+          "en": "Correct. The form remains in effect for seven days.",
+          "fr": "Bonne réponse. Le formulaire demeure en vigueur pendant sept jours."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "The physician who signs it does not have to be a psychiatrist",
+          "fr": "Le médecin qui le signe n’a pas à être psychiatre"
+        },
+        "rationale": {
+          "en": "Correct. Any physician who meets the criteria may complete a Form 1.",
+          "fr": "Bonne réponse. Tout médecin qui remplit les critères peut remplir un formulaire 1."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Ontario Form 1: signed by any physician who examined the person within the past seven days; valid seven days; allows up to 72 hours of detention in a Schedule 1 facility for assessment; Form 42 informs the person of the reasons and the right to counsel. It does not authorize treatment.",
+      "fr": "Formulaire 1 en Ontario : signé par tout médecin ayant examiné la personne au cours des sept derniers jours; valide sept jours; permet une détention d’au plus 72 heures dans un établissement de l’annexe 1 pour évaluation; le formulaire 42 informe la personne des motifs et de son droit à un avocat. Il n’autorise pas le traitement."
+    },
+    "references": [
+      {
+        "title": "Information Guide: Application for Psychiatric Assessment (Form 1)",
+        "publisher": "Ontario Ministry of Health",
+        "url": "https://www.ontario.ca/files/2024-05/moh-information-guide-application-for-psychiatric-assessment-form-1-en-2024-05-21.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: 7-day examination requirement is from the Form 1 form text (MHA s.15); confirm against current statute."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-065",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client certified as an involuntary patient under BC’s Mental Health Act tells the practical nurse, “I don’t belong here. How can I fight this?” Which response is accurate?",
+      "fr": "Un client admis en cure obligatoire en vertu de la Mental Health Act de la Colombie-Britannique dit à l’IAA : « Je n’ai rien à faire ici. Comment puis-je contester? » Quelle réponse est exacte?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“You can apply for a review panel hearing, and a rights advisor can help.”",
+          "fr": "« Vous pouvez demander une audience devant un comité d’examen; un conseiller en droits peut vous aider. »"
+        },
+        "rationale": {
+          "en": "Correct. Involuntary patients in BC can apply for a review panel hearing (Form 7) and can meet with an independent rights advisor and speak to a lawyer.",
+          "fr": "Bonne réponse. En Colombie-Britannique, les patients en cure obligatoire peuvent demander une audience devant un comité d’examen (formulaire 7), rencontrer un conseiller en droits indépendant et parler à un avocat."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“There is no way to challenge it until the doctor discharges you.”",
+          "fr": "« Il n’y a aucun moyen de contester tant que le médecin ne vous donne pas congé. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Involuntary patients have several rights to challenge their certification.",
+          "fr": "Incorrect. Les patients en cure obligatoire ont plusieurs droits leur permettant de contester leur certification."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“You can leave whenever you want if you sign a form refusing care.”",
+          "fr": "« Vous pouvez partir quand vous voulez en signant un formulaire de refus de soins. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Involuntary patients may leave only with the physician’s permission.",
+          "fr": "Incorrect. Les patients en cure obligatoire ne peuvent partir qu’avec la permission du médecin."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“Only your family can ask for your certificate to be reviewed.”",
+          "fr": "« Seule votre famille peut demander la révision de votre certificat. »"
+        },
+        "rationale": {
+          "en": "Incorrect. The patient may apply personally; a family member or supporter may also apply on their behalf.",
+          "fr": "Incorrect. Le patient peut présenter la demande lui-même; un membre de la famille ou une personne de soutien peut aussi le faire en son nom."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Under BC’s Mental Health Act, a first medical certificate (Form 4.1) allows detention for up to 48 hours, and a second (Form 4.2) extends it up to one month. Involuntary patients must be told their rights, including the right to a review panel hearing, a second medical opinion, a lawyer and a rights advisor.",
+      "fr": "En vertu de la Mental Health Act de la Colombie-Britannique, un premier certificat médical (formulaire 4.1) permet une détention d’au plus 48 heures, et un second (formulaire 4.2) la prolonge jusqu’à un mois. Les patients en cure obligatoire doivent être informés de leurs droits, notamment le droit à une audience devant un comité d’examen, à un deuxième avis médical, à un avocat et à un conseiller en droits."
+    },
+    "references": [
+      {
+        "title": "Your rights and options under BC's Mental Health Act: Information for involuntary patients",
+        "publisher": "Government of British Columbia",
+        "url": "https://www2.gov.bc.ca/assets/gov/health/managing-your-health/mental-health-substance-use/brochure_-_involuntary_patients_all_ages.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Your Rights under BC's Mental Health Act",
+        "publisher": "HeretoHelp (BC Partners for Mental Health and Substance Use Information)",
+        "url": "https://www.heretohelp.bc.ca/infosheet/your-rights-under-bcs-mental-health-act",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm current BC form numbers (4.1/4.2 since 2024, Form 7, Form 11) and French rendering of BC-specific terms."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-066",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A veteran with post-traumatic stress disorder is admitted to a medical unit. He startles easily, sleeps poorly and sits facing the door. Which approaches should the practical nurse use? Select all that apply.",
+      "fr": "Un ancien combattant atteint d’un trouble de stress post-traumatique est admis dans une unité de médecine. Il sursaute facilement, dort mal et s’assoit face à la porte. Quelles approches l’IAA doit-elle utiliser? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Knock and identify yourself before entering the room",
+          "fr": "Frapper et se présenter avant d’entrer dans la chambre"
+        },
+        "rationale": {
+          "en": "Correct. Predictable, announced entry reduces startle responses and builds a sense of safety.",
+          "fr": "Bonne réponse. Une entrée prévisible et annoncée réduit les réactions de sursaut et favorise le sentiment de sécurité."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain procedures before touching him",
+          "fr": "Expliquer les interventions avant de le toucher"
+        },
+        "rationale": {
+          "en": "Correct. Explaining care first prevents surprise and supports trust.",
+          "fr": "Bonne réponse. Expliquer les soins au préalable évite les surprises et favorise la confiance."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Move his bed so his back is to the door to help him relax",
+          "fr": "Déplacer son lit pour qu’il ait le dos à la porte afin de l’aider à se détendre"
+        },
+        "rationale": {
+          "en": "Incorrect. Removing his view of the door may increase hypervigilance and distress.",
+          "fr": "Incorrect. Lui enlever la vue sur la porte peut accroître son hypervigilance et sa détresse."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Teach and encourage grounding or breathing strategies when he feels on edge",
+          "fr": "Enseigner et encourager des stratégies d’ancrage ou de respiration lorsqu’il se sent tendu"
+        },
+        "rationale": {
+          "en": "Correct. Coping skills help manage hyperarousal.",
+          "fr": "Bonne réponse. Les stratégies d’adaptation aident à gérer l’hypervigilance."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Ask about his preferences, such as bed position or lighting at night",
+          "fr": "Lui demander ses préférences, par exemple la position du lit ou l’éclairage la nuit"
+        },
+        "rationale": {
+          "en": "Correct. Offering choice and control is central to trauma-informed care.",
+          "fr": "Bonne réponse. Offrir des choix et du contrôle est au cœur des soins tenant compte des traumatismes."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Encourage him to describe his combat experiences in detail during care",
+          "fr": "L’encourager à décrire en détail ses expériences de combat pendant les soins"
+        },
+        "rationale": {
+          "en": "Incorrect. Pushing for trauma details outside therapy can retraumatize him.",
+          "fr": "Incorrect. Insister sur les détails du traumatisme en dehors d’une thérapie peut le retraumatiser."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "PTSD involves intrusive memories, avoidance, negative mood and hyperarousal (startle, hypervigilance, poor sleep). Trauma-informed care offers predictability, explanation, choice and coping strategies, and does not push for trauma disclosure.",
+      "fr": "Le TSPT comprend des souvenirs intrusifs, de l’évitement, une humeur négative et de l’hyperéveil (sursauts, hypervigilance, mauvais sommeil). Les soins tenant compte des traumatismes misent sur la prévisibilité, les explications, les choix et les stratégies d’adaptation, sans pousser à la divulgation du traumatisme."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/17-4-trauma-induced-and-stress-related-disorders",
+        "section": "17.4 Trauma-Induced and Stress-Related Disorders",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/6-5-trauma-informed-care",
+        "section": "6.5 Trauma-Informed Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

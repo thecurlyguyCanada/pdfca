@@ -1,0 +1,2074 @@
+[
+  {
+    "id": "rex-pn-pharmacology-052",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN is preparing the 0800 dose of metoprolol 50 mg PO for a client with hypertension. The client's apical pulse is 52 beats/min and blood pressure is 118/72 mm Hg. What is the most appropriate action?",
+      "fr": "Une infirmière auxiliaire autorisée (IAA) prépare la dose de 8 h de métoprolol 50 mg PO pour une cliente atteinte d'hypertension. Le pouls apical est de 52 battements/min et la pression artérielle de 118/72 mm Hg. Quelle est l'action la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the dose and recheck the pulse in one hour",
+          "fr": "Administrer la dose et revérifier le pouls dans une heure"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving a beta blocker when the heart rate is already below 60 beats/min can worsen bradycardia; rechecking afterward does not prevent harm.",
+          "fr": "Incorrect. Administrer un bêtabloquant alors que la fréquence cardiaque est déjà sous 60 battements/min peut aggraver la bradycardie; revérifier après ne prévient pas le préjudice."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give half of the dose and document the pulse",
+          "fr": "Administrer la moitié de la dose et consigner le pouls"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse cannot change a prescribed dose; altering the dose without an order is a medication error.",
+          "fr": "Incorrect. L'infirmière ne peut pas modifier une dose prescrite; changer la dose sans ordonnance constitue une erreur de médicament."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hold the dose and report the pulse to the prescriber",
+          "fr": "Retenir la dose et signaler le pouls au prescripteur"
+        },
+        "rationale": {
+          "en": "Correct. Beta blockers slow the heart rate; a common hold parameter is a heart rate below 60 beats/min. The nurse withholds the dose, documents and notifies the prescriber.",
+          "fr": "Bonne réponse. Les bêtabloquants ralentissent la fréquence cardiaque; un paramètre courant pour retenir la dose est une fréquence sous 60 battements/min. L'infirmière retient la dose, consigne et avise le prescripteur."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give the dose because the blood pressure is normal",
+          "fr": "Administrer la dose, car la pression artérielle est normale"
+        },
+        "rationale": {
+          "en": "Incorrect. A normal blood pressure does not cancel the risk of bradycardia; both pulse and blood pressure must be within parameters.",
+          "fr": "Incorrect. Une pression artérielle normale n'élimine pas le risque de bradycardie; le pouls et la pression doivent tous deux respecter les paramètres."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Check the apical pulse and blood pressure before every beta blocker dose. Hold the dose and notify the prescriber when the heart rate is below 60 beats/min or the client is hypotensive, unless the order states other parameters.",
+      "fr": "Vérifier le pouls apical et la pression artérielle avant chaque dose de bêtabloquant. Retenir la dose et aviser le prescripteur si la fréquence cardiaque est inférieure à 60 battements/min ou si la personne est hypotendue, sauf si l'ordonnance précise d'autres paramètres."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/18-4-beta-adrenergic-blockers",
+        "section": "18.4 Beta-Adrenergic Blockers",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-053",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN is reinforcing teaching with a client who has type 2 diabetes and was started on metoprolol for hypertension. Which points should the RPN include? Select all that apply.",
+      "fr": "Une IAA renforce l'enseignement auprès d'un client atteint de diabète de type 2 qui a commencé à prendre du métoprolol pour l'hypertension. Quels points l'IAA doit-elle inclure? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Do not stop the medication suddenly; talk to your prescriber first",
+          "fr": "Ne pas cesser le médicament brusquement; en parler d'abord au prescripteur"
+        },
+        "rationale": {
+          "en": "Correct. Stopping a beta blocker abruptly can worsen angina or trigger a myocardial infarction; the dose must be tapered.",
+          "fr": "Bonne réponse. L'arrêt brusque d'un bêtabloquant peut aggraver l'angine ou déclencher un infarctus; la dose doit être réduite graduellement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Check your blood glucose more often, because shakiness and a fast heartbeat may not warn you of a low",
+          "fr": "Vérifier la glycémie plus souvent, car les tremblements et un cœur rapide pourraient ne pas signaler une hypoglycémie"
+        },
+        "rationale": {
+          "en": "Correct. Beta blockers can mask the adrenergic warning signs of hypoglycemia, such as tremor and tachycardia.",
+          "fr": "Bonne réponse. Les bêtabloquants peuvent masquer les signes adrénergiques de l'hypoglycémie, comme les tremblements et la tachycardie."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Get up slowly from lying or sitting",
+          "fr": "Se lever lentement de la position couchée ou assise"
+        },
+        "rationale": {
+          "en": "Correct. Dizziness and hypotension are adverse effects; changing position slowly lowers the risk of falls.",
+          "fr": "Bonne réponse. Les étourdissements et l'hypotension sont des effets indésirables; changer de position lentement réduit le risque de chute."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Take the tablet only on days your blood pressure reading is high",
+          "fr": "Prendre le comprimé seulement les jours où la pression artérielle est élevée"
+        },
+        "rationale": {
+          "en": "Incorrect. Antihypertensives are taken every day as prescribed; intermittent use causes rebound effects and poor control.",
+          "fr": "Incorrect. Les antihypertenseurs se prennent tous les jours comme prescrit; une prise intermittente entraîne un effet rebond et un mauvais contrôle."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Report a pulse below 60 beats/min, dizziness or fainting",
+          "fr": "Signaler un pouls inférieur à 60 battements/min, des étourdissements ou un évanouissement"
+        },
+        "rationale": {
+          "en": "Correct. These suggest bradycardia or hypotension, which are serious adverse effects of beta blockers.",
+          "fr": "Bonne réponse. Ces signes évoquent une bradycardie ou une hypotension, des effets indésirables graves des bêtabloquants."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Use an over-the-counter decongestant freely for colds",
+          "fr": "Utiliser librement un décongestionnant en vente libre en cas de rhume"
+        },
+        "rationale": {
+          "en": "Incorrect. Clients should check with the prescriber or pharmacist before starting OTC products or herbal supplements, which may interact.",
+          "fr": "Incorrect. La personne doit consulter le prescripteur ou le pharmacien avant de prendre des produits en vente libre ou des produits naturels, qui peuvent interagir."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Beta-blocker teaching: take daily, never stop abruptly, monitor pulse and report bradycardia or dizziness, rise slowly, and (for clients with diabetes) monitor glucose closely because hypoglycemia warning signs may be masked.",
+      "fr": "Enseignement sur les bêtabloquants : prise quotidienne, ne jamais cesser brusquement, surveiller le pouls et signaler bradycardie ou étourdissements, se lever lentement et, chez la personne diabétique, surveiller étroitement la glycémie, car les signes d'alerte de l'hypoglycémie peuvent être masqués."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/18-4-beta-adrenergic-blockers",
+        "section": "18.4 Beta-Adrenergic Blockers",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-054",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client who started lisinopril 3 weeks ago calls the RPN to the bedside and says, \"My lips and tongue feel swollen.\" The RPN notes mild hoarseness. What is the priority action?",
+      "fr": "Un client qui a commencé à prendre du lisinopril il y a 3 semaines appelle l'IAA à son chevet et dit : « J'ai les lèvres et la langue enflées. » L'IAA note un léger enrouement. Quelle est l'action prioritaire?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stay with the client, call for urgent help and hold further lisinopril",
+          "fr": "Rester avec le client, demander de l'aide d'urgence et retenir le lisinopril"
+        },
+        "rationale": {
+          "en": "Correct. Swelling of the lips and tongue with hoarseness suggests ACE-inhibitor angioedema, which can obstruct the airway. The client needs urgent assessment and the drug must not be given again.",
+          "fr": "Bonne réponse. Une enflure des lèvres et de la langue avec enrouement évoque un angiœdème lié à l'IECA, qui peut obstruer les voies respiratoires. Le client a besoin d'une évaluation urgente et le médicament ne doit plus être administré."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain that a dry cough and swelling are expected and will pass",
+          "fr": "Expliquer qu'une toux sèche et une enflure sont attendues et passeront"
+        },
+        "rationale": {
+          "en": "Incorrect. A dry cough is common, but facial or tongue swelling is a serious reaction, not an expected one.",
+          "fr": "Incorrect. Une toux sèche est fréquente, mais l'enflure du visage ou de la langue est une réaction grave, non attendue."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Apply a cold compress to the lips and reassess in 30 minutes",
+          "fr": "Appliquer une compresse froide sur les lèvres et réévaluer dans 30 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting delays care for a possible airway emergency.",
+          "fr": "Incorrect. Attendre retarde les soins d'une possible urgence des voies respiratoires."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give the next dose with food to reduce the reaction",
+          "fr": "Administrer la prochaine dose avec de la nourriture pour réduire la réaction"
+        },
+        "rationale": {
+          "en": "Incorrect. Food does not affect angioedema; a history of ACE-inhibitor angioedema is a contraindication to further doses.",
+          "fr": "Incorrect. La nourriture n'a aucun effet sur l'angiœdème; des antécédents d'angiœdème lié à un IECA contre-indiquent toute nouvelle dose."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Angioedema is a rare but life-threatening adverse effect of ACE inhibitors that can occur at any time during therapy. Airway comes first: get urgent help, stay with the client, withhold the drug and report.",
+      "fr": "L'angiœdème est un effet indésirable rare mais potentiellement mortel des IECA, qui peut survenir à tout moment du traitement. Les voies respiratoires d'abord : obtenir de l'aide d'urgence, rester avec la personne, retenir le médicament et signaler."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/18-2-angiotensin-converting-enzyme-ace-inhibitors",
+        "section": "18.2 Angiotensin-Converting Enzyme (ACE) Inhibitors",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-055",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN reinforces teaching for a client newly prescribed ramipril. Which client statement shows that more teaching is needed?",
+      "fr": "Une IAA renforce l'enseignement auprès d'une cliente à qui l'on vient de prescrire du ramipril. Quel énoncé de la cliente montre qu'un enseignement supplémentaire est nécessaire?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"I will tell my provider if I have a cough that won't go away.\"",
+          "fr": "« J'aviserai mon prescripteur si j'ai une toux qui ne disparaît pas. »"
+        },
+        "rationale": {
+          "en": "Incorrect. This is accurate; a persistent dry cough is a common ACE-inhibitor effect that the client should report.",
+          "fr": "Incorrect. Cet énoncé est exact; une toux sèche persistante est un effet fréquent des IECA que la personne doit signaler."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"I will get up slowly when I first start this pill.\"",
+          "fr": "« Je me lèverai lentement au début du traitement. »"
+        },
+        "rationale": {
+          "en": "Incorrect. This is accurate; hypotension and dizziness can occur, especially early in therapy.",
+          "fr": "Incorrect. Cet énoncé est exact; l'hypotension et les étourdissements peuvent survenir, surtout en début de traitement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"I will tell my provider if I become pregnant.\"",
+          "fr": "« J'aviserai mon prescripteur si je deviens enceinte. »"
+        },
+        "rationale": {
+          "en": "Incorrect. This is accurate; ACE inhibitors should not be taken during pregnancy because of fetal harm.",
+          "fr": "Incorrect. Cet énoncé est exact; les IECA ne doivent pas être pris pendant la grossesse en raison du risque pour le fœtus."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"I will use a salt substitute instead of regular salt.\"",
+          "fr": "« J'utiliserai un substitut de sel au lieu du sel ordinaire. »"
+        },
+        "rationale": {
+          "en": "Correct. Most salt substitutes contain potassium chloride. ACE inhibitors raise serum potassium, so this combination increases the risk of hyperkalemia.",
+          "fr": "Bonne réponse. La plupart des substituts de sel contiennent du chlorure de potassium. Les IECA augmentent la kaliémie; cette association accroît donc le risque d'hyperkaliémie."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "ACE inhibitors and ARBs reduce aldosterone and can raise serum potassium. Teach clients to avoid potassium-based salt substitutes and large amounts of high-potassium foods unless approved, and to report cough, dizziness, swelling or pregnancy.",
+      "fr": "Les IECA et les ARA diminuent l'aldostérone et peuvent faire augmenter la kaliémie. Enseigner à éviter les substituts de sel à base de potassium et les grandes quantités d'aliments riches en potassium, sauf approbation, et à signaler la toux, les étourdissements, l'enflure ou une grossesse."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/18-2-angiotensin-converting-enzyme-ace-inhibitors",
+        "section": "18.2 Angiotensin-Converting Enzyme (ACE) Inhibitors",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-056",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client is prescribed furosemide 40 mg PO once daily. The pharmacy supplies furosemide oral solution 10 mg/mL. How many millilitres should the RPN give?",
+      "fr": "Un client reçoit une ordonnance de furosémide 40 mg PO une fois par jour. La pharmacie fournit une solution orale de furosémide à 10 mg/mL. Combien de millilitres l'IAA doit-elle administrer?"
+    },
+    "answer": {
+      "value": 4,
+      "tolerance": 0,
+      "unit": "mL"
+    },
+    "rationale": {
+      "en": "Desired ÷ have × volume: 40 mg ÷ 10 mg/mL = 4 mL. Give a once-daily diuretic in the morning so diuresis does not disturb sleep, and check weight, blood pressure and potassium.",
+      "fr": "Dose prescrite ÷ concentration : 40 mg ÷ 10 mg/mL = 4 mL. Donner un diurétique uniquotidien le matin pour que la diurèse ne nuise pas au sommeil, et surveiller le poids, la pression artérielle et le potassium."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/34-2-loop-diuretics",
+        "section": "34.2 Loop Diuretics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-057",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with heart failure is receiving furosemide 40 mg PO daily. Which actions should the RPN include in the plan of care? Select all that apply.",
+      "fr": "Une cliente atteinte d'insuffisance cardiaque reçoit du furosémide 40 mg PO par jour. Quelles actions l'IAA doit-elle inclure dans le plan de soins? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Weigh the client daily at the same time on the same scale",
+          "fr": "Peser la cliente chaque jour à la même heure sur la même balance"
+        },
+        "rationale": {
+          "en": "Correct. Daily weight is the best indicator of fluid loss or retention.",
+          "fr": "Bonne réponse. Le poids quotidien est le meilleur indicateur de la perte ou de la rétention de liquide."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Review serum potassium results",
+          "fr": "Vérifier les résultats de la kaliémie"
+        },
+        "rationale": {
+          "en": "Correct. Loop diuretics block potassium reabsorption and commonly cause hypokalemia.",
+          "fr": "Bonne réponse. Les diurétiques de l'anse bloquent la réabsorption du potassium et causent souvent une hypokaliémie."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the dose at bedtime",
+          "fr": "Administrer la dose au coucher"
+        },
+        "rationale": {
+          "en": "Incorrect. Bedtime dosing causes nocturia, disturbed sleep and a higher fall risk; give it in the morning.",
+          "fr": "Incorrect. Une dose au coucher cause de la nycturie, des troubles du sommeil et un risque accru de chute; il faut la donner le matin."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Check blood pressure lying and standing",
+          "fr": "Mesurer la pression artérielle en position couchée et debout"
+        },
+        "rationale": {
+          "en": "Correct. Diuresis can cause hypovolemia and orthostatic hypotension.",
+          "fr": "Bonne réponse. La diurèse peut causer une hypovolémie et de l'hypotension orthostatique."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Monitor urine output",
+          "fr": "Surveiller le débit urinaire"
+        },
+        "rationale": {
+          "en": "Correct. Urine output helps evaluate the drug's effectiveness.",
+          "fr": "Bonne réponse. Le débit urinaire aide à évaluer l'efficacité du médicament."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Teach the client to avoid all foods that contain potassium",
+          "fr": "Enseigner à la cliente à éviter tous les aliments contenant du potassium"
+        },
+        "rationale": {
+          "en": "Incorrect. Furosemide causes potassium loss; moderate intake of potassium-rich foods is usually encouraged.",
+          "fr": "Incorrect. Le furosémide fait perdre du potassium; on encourage habituellement un apport modéré d'aliments riches en potassium."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "For loop diuretics, monitor daily weight, intake and output, blood pressure (including orthostatic changes) and electrolytes, especially potassium. Give once-daily doses in the morning.",
+      "fr": "Pour les diurétiques de l'anse, surveiller le poids quotidien, les ingesta et excreta, la pression artérielle (y compris l'hypotension orthostatique) et les électrolytes, surtout le potassium. Donner les doses uniquotidiennes le matin."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/34-2-loop-diuretics",
+        "section": "34.2 Loop Diuretics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-058",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with heart failure takes spironolactone and ramipril. Which morning laboratory result should the RPN report to the prescriber first?",
+      "fr": "Un client atteint d'insuffisance cardiaque prend de la spironolactone et du ramipril. Quel résultat de laboratoire du matin l'IAA doit-elle signaler en premier au prescripteur?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Sodium 137 mmol/L",
+          "fr": "Sodium 137 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This sodium value is within the normal range.",
+          "fr": "Incorrect. Cette valeur de sodium est dans les limites normales."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Potassium 5.9 mmol/L",
+          "fr": "Potassium 5,9 mmol/L"
+        },
+        "rationale": {
+          "en": "Correct. Spironolactone is potassium-sparing and ramipril also raises potassium. Hyperkalemia can cause dangerous arrhythmias and must be reported promptly.",
+          "fr": "Bonne réponse. La spironolactone épargne le potassium et le ramipril l'augmente aussi. L'hyperkaliémie peut causer des arythmies dangereuses et doit être signalée sans délai."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Fasting glucose 5.8 mmol/L",
+          "fr": "Glycémie à jeun 5,8 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This value is close to normal and is not related to the drug combination.",
+          "fr": "Incorrect. Cette valeur est presque normale et n'est pas liée à cette association de médicaments."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hemoglobin 132 g/L",
+          "fr": "Hémoglobine 132 g/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This hemoglobin is within normal limits for an adult.",
+          "fr": "Incorrect. Ce taux d'hémoglobine est normal chez l'adulte."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Potassium-sparing diuretics combined with ACE inhibitors, ARBs or potassium supplements increase the risk of hyperkalemia. Monitor potassium and the heart rhythm, and teach the client to avoid potassium salt substitutes.",
+      "fr": "Les diurétiques épargneurs de potassium associés aux IECA, aux ARA ou aux suppléments de potassium augmentent le risque d'hyperkaliémie. Surveiller la kaliémie et le rythme cardiaque, et enseigner à éviter les substituts de sel à base de potassium."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/34-4-potassium-sparing-diuretics",
+        "section": "34.4 Potassium-Sparing Diuretics",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/18-2-angiotensin-converting-enzyme-ace-inhibitors",
+        "section": "18.2 Angiotensin-Converting Enzyme (ACE) Inhibitors",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-059",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "An older adult takes digoxin 0.125 mg and furosemide 40 mg each morning. Today's serum potassium is 3.1 mmol/L and the apical pulse is 68 beats/min. What should the RPN do before giving the morning medications?",
+      "fr": "Une personne âgée prend chaque matin de la digoxine 0,125 mg et du furosémide 40 mg. Sa kaliémie d'aujourd'hui est de 3,1 mmol/L et son pouls apical, de 68 battements/min. Que doit faire l'IAA avant d'administrer les médicaments du matin?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Report the potassium result to the prescriber before giving the doses",
+          "fr": "Signaler la kaliémie au prescripteur avant d'administrer les doses"
+        },
+        "rationale": {
+          "en": "Correct. Hypokalemia increases the risk of digoxin toxicity, and furosemide will lower potassium further. The prescriber needs this result before these drugs are given.",
+          "fr": "Bonne réponse. L'hypokaliémie accroît le risque de toxicité de la digoxine, et le furosémide abaissera encore le potassium. Le prescripteur doit connaître ce résultat avant l'administration."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give both drugs because the pulse is above 60 beats/min",
+          "fr": "Administrer les deux médicaments, car le pouls dépasse 60 battements/min"
+        },
+        "rationale": {
+          "en": "Incorrect. The pulse is acceptable, but the low potassium is a separate safety concern that must be reported.",
+          "fr": "Incorrect. Le pouls est acceptable, mais la kaliémie basse est un problème de sécurité distinct qui doit être signalé."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the digoxin and hold only the furosemide",
+          "fr": "Administrer la digoxine et retenir seulement le furosémide"
+        },
+        "rationale": {
+          "en": "Incorrect. Hypokalemia makes digoxin more dangerous; the nurse should not decide alone which drug to give.",
+          "fr": "Incorrect. L'hypokaliémie rend la digoxine plus dangereuse; l'infirmière ne doit pas décider seule quel médicament administrer."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Offer a banana and give both drugs as ordered",
+          "fr": "Offrir une banane et administrer les deux médicaments comme prescrit"
+        },
+        "rationale": {
+          "en": "Incorrect. Dietary potassium will not correct this level quickly and does not replace reporting.",
+          "fr": "Incorrect. Le potassium alimentaire ne corrigera pas rapidement ce taux et ne remplace pas le signalement."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Low potassium (for example, from loop diuretics) increases the risk of digoxin toxicity. Check the potassium result and apical pulse before digoxin, and report abnormal values before giving it.",
+      "fr": "Une kaliémie basse (par exemple causée par les diurétiques de l'anse) accroît le risque de toxicité de la digoxine. Vérifier la kaliémie et le pouls apical avant la digoxine, et signaler toute valeur anormale avant l'administration."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/19-6-adjunct-medications-used-in-heart-failure",
+        "section": "19.6 Adjunct Medications Used in Heart Failure",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/34-2-loop-diuretics",
+        "section": "34.2 Loop Diuretics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-060",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client taking digoxin tells the RPN, \"I have no appetite, I feel sick to my stomach, and the lights have yellow rings around them.\" What is the most appropriate action?",
+      "fr": "Une cliente qui prend de la digoxine dit à l'IAA : « Je n'ai pas d'appétit, j'ai mal au cœur et je vois des halos jaunes autour des lumières. » Quelle est l'action la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the dose with crackers to settle the stomach",
+          "fr": "Administrer la dose avec des biscuits soda pour calmer l'estomac"
+        },
+        "rationale": {
+          "en": "Incorrect. These are signs of toxicity; giving more digoxin could cause a dangerous arrhythmia.",
+          "fr": "Incorrect. Ce sont des signes de toxicité; donner plus de digoxine pourrait causer une arythmie dangereuse."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Suggest an eye examination at the next clinic visit",
+          "fr": "Suggérer un examen de la vue à la prochaine visite"
+        },
+        "rationale": {
+          "en": "Incorrect. Yellow or green halos are a classic sign of digoxin toxicity, not a routine vision problem.",
+          "fr": "Incorrect. Les halos jaunes ou verts sont un signe classique de toxicité à la digoxine, non un simple problème de vision."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hold the dose, check the apical pulse and report the findings",
+          "fr": "Retenir la dose, mesurer le pouls apical et signaler les constatations"
+        },
+        "rationale": {
+          "en": "Correct. Anorexia, nausea and visual halos suggest digoxin toxicity. The nurse withholds the drug, assesses the apical pulse and notifies the prescriber, who may order a serum digoxin level.",
+          "fr": "Bonne réponse. L'anorexie, les nausées et les halos visuels évoquent une toxicité à la digoxine. L'infirmière retient le médicament, mesure le pouls apical et avise le prescripteur, qui pourra prescrire un dosage de digoxine."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give an antiemetic and the digoxin as scheduled",
+          "fr": "Administrer un antiémétique et la digoxine comme prévu"
+        },
+        "rationale": {
+          "en": "Incorrect. Treating the nausea hides a sign of toxicity and continuing the drug is unsafe.",
+          "fr": "Incorrect. Traiter les nausées masque un signe de toxicité, et poursuivre le médicament n'est pas sécuritaire."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Digoxin has a narrow therapeutic index. Early toxicity shows as anorexia, nausea, vomiting, visual changes (yellow-green halos) and arrhythmias. Hold the dose and report; risk rises with hypokalemia and reduced kidney function.",
+      "fr": "La digoxine a un index thérapeutique étroit. La toxicité se manifeste d'abord par l'anorexie, des nausées, des vomissements, des troubles visuels (halos jaune-vert) et des arythmies. Retenir la dose et signaler; le risque augmente avec l'hypokaliémie et une fonction rénale réduite."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/19-6-adjunct-medications-used-in-heart-failure",
+        "section": "19.6 Adjunct Medications Used in Heart Failure",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-061",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN reinforces teaching with a client who has stable angina and a new prescription for sublingual nitroglycerin. Which instructions are appropriate? Select all that apply.",
+      "fr": "Une IAA renforce l'enseignement auprès d'un client atteint d'angine stable qui a une nouvelle ordonnance de nitroglycérine sublinguale. Quelles consignes sont appropriées? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Sit or lie down before taking a dose",
+          "fr": "S'asseoir ou s'allonger avant de prendre une dose"
+        },
+        "rationale": {
+          "en": "Correct. Nitroglycerin dilates blood vessels and can cause sudden hypotension and dizziness.",
+          "fr": "Bonne réponse. La nitroglycérine dilate les vaisseaux sanguins et peut causer une hypotension soudaine et des étourdissements."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Place the tablet under the tongue and let it dissolve; do not swallow it",
+          "fr": "Placer le comprimé sous la langue et le laisser fondre; ne pas l'avaler"
+        },
+        "rationale": {
+          "en": "Correct. The sublingual route gives rapid absorption and avoids first-pass metabolism in the liver.",
+          "fr": "Bonne réponse. La voie sublinguale permet une absorption rapide et évite le premier passage hépatique."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Call 9-1-1 if the pain is not relieved 5 minutes after the first dose",
+          "fr": "Composer le 9-1-1 si la douleur n'est pas soulagée 5 minutes après la première dose"
+        },
+        "rationale": {
+          "en": "Correct. Pain that persists after one dose may be a heart attack; Canadian public guidance advises calling 9-1-1 rather than waiting.",
+          "fr": "Bonne réponse. Une douleur qui persiste après une dose peut être une crise cardiaque; les conseils publics canadiens recommandent de composer le 9-1-1 plutôt que d'attendre."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep the tablets in their original dark container",
+          "fr": "Conserver les comprimés dans leur contenant foncé d'origine"
+        },
+        "rationale": {
+          "en": "Correct. Nitroglycerin tablets lose potency with exposure to light, heat and moisture.",
+          "fr": "Bonne réponse. Les comprimés de nitroglycérine perdent leur efficacité s'ils sont exposés à la lumière, à la chaleur et à l'humidité."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "It is safe to take sildenafil on the same day",
+          "fr": "Il est sécuritaire de prendre du sildénafil le même jour"
+        },
+        "rationale": {
+          "en": "Incorrect. PDE5 inhibitors such as sildenafil or tadalafil with nitrates can cause severe, life-threatening hypotension.",
+          "fr": "Incorrect. Les inhibiteurs de la PDE5, comme le sildénafil ou le tadalafil, pris avec des nitrates peuvent causer une hypotension grave et potentiellement mortelle."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "A headache means you should stop using the medication",
+          "fr": "Un mal de tête signifie qu'il faut cesser le médicament"
+        },
+        "rationale": {
+          "en": "Incorrect. Headache is a common, expected effect of vasodilation and can often be relieved with acetaminophen.",
+          "fr": "Incorrect. Le mal de tête est un effet fréquent et attendu de la vasodilatation et peut souvent être soulagé par l'acétaminophène."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Sublingual nitroglycerin: sit down, dissolve the tablet under the tongue, call 9-1-1 if pain is not relieved within 5 minutes of the first dose, store in the original container, expect headache, and never combine with PDE5 inhibitors.",
+      "fr": "Nitroglycérine sublinguale : s'asseoir, laisser fondre le comprimé sous la langue, composer le 9-1-1 si la douleur n'est pas soulagée dans les 5 minutes suivant la première dose, conserver dans le contenant d'origine, s'attendre à des maux de tête et ne jamais l'associer aux inhibiteurs de la PDE5."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/18-7-nitrates",
+        "section": "18.7 Nitrates",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Heart Attack and Unstable Angina",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/heart-attack-and-unstable-angina",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Canadian sources vary on when to call 9-1-1 (HealthLink BC: after 1 dose not relieved in 5 minutes; OpenStax: up to 3 doses 5 minutes apart). Confirm the timing the item should teach."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-062",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client uses a transdermal nitroglycerin patch for angina prevention. The order states \"apply at 0800, remove at 2000.\" The client asks why the patch is taken off at night. What is the best response?",
+      "fr": "Un client utilise un timbre transdermique de nitroglycérine pour prévenir l'angine. L'ordonnance indique « appliquer à 8 h, retirer à 20 h ». Le client demande pourquoi on retire le timbre la nuit. Quelle est la meilleure réponse?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"It prevents the patch from irritating your skin while you sleep.\"",
+          "fr": "« Cela empêche le timbre d'irriter votre peau pendant le sommeil. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Rotating sites prevents skin irritation; the nightly removal has a different purpose.",
+          "fr": "Incorrect. La rotation des sites prévient l'irritation; le retrait nocturne a un autre but."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Angina never happens at night, so the patch is not needed.\"",
+          "fr": "« L'angine ne survient jamais la nuit, donc le timbre est inutile. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Angina can occur at any time; this statement is inaccurate.",
+          "fr": "Incorrect. L'angine peut survenir à tout moment; cet énoncé est inexact."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"It lowers the chance of headaches from the medication.\"",
+          "fr": "« Cela diminue le risque de maux de tête causés par le médicament. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Headache may lessen, but that is not the reason for the scheduled patch-free period.",
+          "fr": "Incorrect. Les maux de tête peuvent diminuer, mais ce n'est pas la raison de la période sans timbre."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"A daily patch-free period keeps the medication working by preventing tolerance.\"",
+          "fr": "« Une période quotidienne sans timbre maintient l'efficacité du médicament en prévenant la tolérance. »"
+        },
+        "rationale": {
+          "en": "Correct. Continuous nitrate exposure leads to tolerance. A nitrate-free interval of about 10–12 hours each day preserves the effect.",
+          "fr": "Bonne réponse. Une exposition continue aux nitrates entraîne une tolérance. Une période sans nitrate d'environ 10 à 12 heures par jour en préserve l'effet."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Long-acting nitrates such as patches need a daily nitrate-free interval (about 10–12 hours) to prevent tolerance. Rotate sites, avoid hairy areas, and remember that the patch does not treat acute chest pain.",
+      "fr": "Les nitrates à action prolongée, comme les timbres, exigent une période quotidienne sans nitrate (environ 10 à 12 heures) pour prévenir la tolérance. Alterner les sites, éviter les zones poilues et se rappeler que le timbre ne traite pas la douleur thoracique aiguë."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/18-7-nitrates",
+        "section": "18.7 Nitrates",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-063",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client who takes atorvastatin tells the RPN about new aching and weakness in both thighs over the past week and urine that looks \"like cola.\" What is the most appropriate action?",
+      "fr": "Une cliente qui prend de l'atorvastatine signale à l'IAA des courbatures et une faiblesse nouvelles dans les deux cuisses depuis une semaine et une urine « couleur cola ». Quelle est l'action la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage stretching and more fluids, and recheck next week",
+          "fr": "Encourager les étirements et une hydratation accrue, puis réévaluer la semaine prochaine"
+        },
+        "rationale": {
+          "en": "Incorrect. These symptoms may signal rhabdomyolysis; delaying report is unsafe.",
+          "fr": "Incorrect. Ces symptômes peuvent signaler une rhabdomyolyse; retarder le signalement n'est pas sécuritaire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hold the next dose and report the findings to the prescriber promptly",
+          "fr": "Retenir la prochaine dose et signaler rapidement les constatations au prescripteur"
+        },
+        "rationale": {
+          "en": "Correct. Muscle pain or weakness with dark urine suggests statin-related rhabdomyolysis, the most severe muscle adverse effect. It needs prompt medical assessment.",
+          "fr": "Bonne réponse. Une douleur ou faiblesse musculaire avec une urine foncée évoque une rhabdomyolyse liée à la statine, l'effet musculaire le plus grave. Une évaluation médicale rapide est nécessaire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Explain that muscle aches are normal when cholesterol drops",
+          "fr": "Expliquer que les douleurs musculaires sont normales lorsque le cholestérol baisse"
+        },
+        "rationale": {
+          "en": "Incorrect. Muscle symptoms are not a sign of lower cholesterol and must be reported.",
+          "fr": "Incorrect. Les symptômes musculaires ne témoignent pas d'une baisse du cholestérol et doivent être signalés."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Suggest taking the dose in the morning instead of the evening",
+          "fr": "Suggérer de prendre la dose le matin plutôt que le soir"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the time of day does not address a possible serious muscle reaction.",
+          "fr": "Incorrect. Changer l'heure de la prise ne règle pas une possible réaction musculaire grave."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Teach clients on statins to report unexplained muscle pain, tenderness or weakness and dark urine, which can indicate myopathy or rhabdomyolysis. Also review for interactions such as grapefruit juice with atorvastatin.",
+      "fr": "Enseigner aux personnes sous statine à signaler toute douleur, sensibilité ou faiblesse musculaire inexpliquée et une urine foncée, qui peuvent indiquer une myopathie ou une rhabdomyolyse. Vérifier aussi les interactions, comme le jus de pamplemousse avec l'atorvastatine."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors",
+        "section": "21.2 Statins (HMG-CoA Reductase Inhibitors) and PCSK9 Inhibitors",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-064",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with asthma has morning orders for salbutamol 2 puffs and fluticasone 2 puffs by metered-dose inhaler. In what order should the RPN have the client take them?",
+      "fr": "Une cliente asthmatique a, le matin, des ordonnances de salbutamol 2 bouffées et de fluticasone 2 bouffées par aérosol-doseur. Dans quel ordre l'IAA doit-elle faire prendre ces médicaments?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Salbutamol first, then fluticasone, then rinse the mouth",
+          "fr": "Le salbutamol d'abord, puis la fluticasone, puis rincer la bouche"
+        },
+        "rationale": {
+          "en": "Correct. The bronchodilator opens the airways first so the inhaled corticosteroid reaches deeper. Rinsing after the steroid lowers the risk of thrush.",
+          "fr": "Bonne réponse. Le bronchodilatateur ouvre d'abord les voies respiratoires pour que le corticostéroïde inhalé pénètre plus profondément. Rincer après le corticostéroïde réduit le risque de muguet."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Fluticasone first, then salbutamol",
+          "fr": "La fluticasone d'abord, puis le salbutamol"
+        },
+        "rationale": {
+          "en": "Incorrect. Steroids are given last so they can reach airways already opened by the bronchodilator.",
+          "fr": "Incorrect. Les corticostéroïdes sont donnés en dernier pour atteindre des voies déjà dilatées par le bronchodilatateur."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Both together, alternating one puff of each",
+          "fr": "Les deux ensemble, en alternant une bouffée de chacun"
+        },
+        "rationale": {
+          "en": "Incorrect. Alternating does not allow the bronchodilator to open the airways before the steroid.",
+          "fr": "Incorrect. L'alternance ne permet pas au bronchodilatateur d'ouvrir les voies avant le corticostéroïde."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Fluticasone in the morning and salbutamol only at bedtime",
+          "fr": "La fluticasone le matin et le salbutamol seulement au coucher"
+        },
+        "rationale": {
+          "en": "Incorrect. This changes the prescribed schedule, which the nurse cannot do.",
+          "fr": "Incorrect. Cela modifie l'horaire prescrit, ce que l'infirmière ne peut pas faire."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "When several inhaled medications are due, give the bronchodilator first and the inhaled corticosteroid last; then have the client rinse the mouth and spit, without swallowing.",
+      "fr": "Lorsque plusieurs médicaments inhalés sont prévus, donner le bronchodilatateur en premier et le corticostéroïde inhalé en dernier; la personne se rince ensuite la bouche et recrache, sans avaler."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/14-4-administering-inhaled-medications",
+        "section": "14.4 Administering Inhaled Medications",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-065",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN is reinforcing how to use a metered-dose inhaler with a spacer. Which steps are correct? Select all that apply.",
+      "fr": "Une IAA renforce l'enseignement sur l'utilisation d'un aérosol-doseur avec chambre d'espacement. Quelles étapes sont correctes? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Shake the inhaler and attach it to the spacer",
+          "fr": "Agiter l'inhalateur et le fixer à la chambre d'espacement"
+        },
+        "rationale": {
+          "en": "Correct. Shaking mixes the medication; the spacer holds it so it can be inhaled slowly.",
+          "fr": "Bonne réponse. Agiter mélange le médicament; la chambre le retient pour qu'il soit inhalé lentement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Breathe out fully before pressing the canister",
+          "fr": "Expirer complètement avant d'appuyer sur la cartouche"
+        },
+        "rationale": {
+          "en": "Correct. Emptying the lungs allows a full, deep inhalation of the medication.",
+          "fr": "Bonne réponse. Vider les poumons permet une inspiration profonde et complète du médicament."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Breathe in slowly and deeply, then hold the breath for 5 to 10 seconds",
+          "fr": "Inspirer lentement et profondément, puis retenir son souffle de 5 à 10 secondes"
+        },
+        "rationale": {
+          "en": "Correct. A slow breath carries medication to the lungs instead of the throat, and breath-holding lets it settle in the airways.",
+          "fr": "Bonne réponse. Une inspiration lente amène le médicament aux poumons plutôt qu'à la gorge, et l'apnée lui permet de se déposer dans les voies respiratoires."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Press the canister twice into the spacer before each breath",
+          "fr": "Appuyer deux fois sur la cartouche dans la chambre avant chaque inspiration"
+        },
+        "rationale": {
+          "en": "Incorrect. One puff is given per inhalation; two puffs at once reduce the dose reaching the lungs.",
+          "fr": "Incorrect. On donne une bouffée par inspiration; deux bouffées à la fois réduisent la dose qui atteint les poumons."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Inhale as fast and hard as possible",
+          "fr": "Inspirer aussi vite et fort que possible"
+        },
+        "rationale": {
+          "en": "Incorrect. A fast, forceful breath is used for dry powder inhalers, not for a metered-dose inhaler; it deposits drug in the throat.",
+          "fr": "Incorrect. Une inspiration rapide et forte convient aux inhalateurs de poudre sèche, non à l'aérosol-doseur; elle dépose le médicament dans la gorge."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "MDI with spacer: shake, attach, breathe out, press once, inhale slowly and deeply, hold the breath 5–10 seconds, and wait before the next puff. Rinse and spit after an inhaled corticosteroid.",
+      "fr": "Aérosol-doseur avec chambre : agiter, fixer, expirer, appuyer une fois, inspirer lentement et profondément, retenir son souffle de 5 à 10 secondes et attendre avant la bouffée suivante. Se rincer la bouche et recracher après un corticostéroïde inhalé."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/14-4-administering-inhaled-medications",
+        "section": "14.4 Administering Inhaled Medications",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/25-1-adrenergics-and-anticholinergics",
+        "section": "25.1 Adrenergics and Anticholinergics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-066",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client who uses an inhaled corticosteroid twice daily has white patches on the tongue and inner cheeks. Which teaching point should the RPN reinforce?",
+      "fr": "Un client qui utilise un corticostéroïde inhalé deux fois par jour présente des plaques blanches sur la langue et à l'intérieur des joues. Quel point d'enseignement l'IAA doit-elle renforcer?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use the inhaler only when short of breath",
+          "fr": "Utiliser l'inhalateur seulement en cas d'essoufflement"
+        },
+        "rationale": {
+          "en": "Incorrect. Inhaled corticosteroids are controllers taken on a regular schedule, not rescue medication.",
+          "fr": "Incorrect. Les corticostéroïdes inhalés sont des médicaments de contrôle pris régulièrement, non des médicaments de secours."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Swallow a glass of water after each dose",
+          "fr": "Avaler un verre d'eau après chaque dose"
+        },
+        "rationale": {
+          "en": "Incorrect. Swallowing the rinse water carries the drug to the throat; the client should rinse and spit.",
+          "fr": "Incorrect. Avaler l'eau de rinçage amène le médicament dans la gorge; il faut se rincer et recracher."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Rinse the mouth with water and spit after each dose",
+          "fr": "Se rincer la bouche avec de l'eau et recracher après chaque dose"
+        },
+        "rationale": {
+          "en": "Correct. White patches suggest oral candidiasis (thrush). Rinsing and spitting after each dose removes drug left in the mouth; the findings should also be reported.",
+          "fr": "Bonne réponse. Les plaques blanches évoquent une candidose buccale (muguet). Se rincer et recracher après chaque dose enlève le médicament resté dans la bouche; les constatations doivent aussi être signalées."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Stop the inhaler until the patches are gone",
+          "fr": "Cesser l'inhalateur jusqu'à la disparition des plaques"
+        },
+        "rationale": {
+          "en": "Incorrect. Stopping a controller can trigger asthma exacerbation; the prescriber decides on treatment.",
+          "fr": "Incorrect. Cesser un médicament de contrôle peut déclencher une exacerbation de l'asthme; c'est le prescripteur qui décide du traitement."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Oral thrush and hoarseness are local adverse effects of inhaled corticosteroids. Prevent them by using a spacer with MDIs and rinsing the mouth and spitting after every dose.",
+      "fr": "Le muguet buccal et l'enrouement sont des effets indésirables locaux des corticostéroïdes inhalés. On les prévient en utilisant une chambre d'espacement avec l'aérosol-doseur et en se rinçant la bouche et en recrachant après chaque dose."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/25-2-corticosteroids",
+        "section": "25.2 Corticosteroids",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/14-4-administering-inhaled-medications",
+        "section": "14.4 Administering Inhaled Medications",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-067",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client is to receive the first dose of IV cefazolin before surgery. During the safety check, the client says, \"I broke out in hives and my throat got tight when I took penicillin as a child.\" No allergy is recorded on the chart. What should the RPN do?",
+      "fr": "Une cliente doit recevoir la première dose de céfazoline IV avant une chirurgie. Lors de la vérification, elle dit : « Enfant, j'ai fait de l'urticaire et j'ai eu la gorge serrée en prenant de la pénicilline. » Aucune allergie n'est inscrite au dossier. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the cefazolin because it is not a penicillin",
+          "fr": "Administrer la céfazoline, car ce n'est pas une pénicilline"
+        },
+        "rationale": {
+          "en": "Incorrect. A first-generation cephalosporin carries the greatest cross-reactivity risk in a client with a past anaphylactic-type reaction to penicillin.",
+          "fr": "Incorrect. Une céphalosporine de première génération comporte le plus grand risque de réaction croisée chez une personne ayant déjà eu une réaction de type anaphylactique à la pénicilline."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the cefazolin slowly and watch for a reaction",
+          "fr": "Administrer la céfazoline lentement et surveiller toute réaction"
+        },
+        "rationale": {
+          "en": "Incorrect. Slowing the infusion does not prevent an allergic reaction.",
+          "fr": "Incorrect. Ralentir la perfusion ne prévient pas une réaction allergique."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give diphenhydramine first, then the cefazolin",
+          "fr": "Administrer d'abord de la diphenhydramine, puis la céfazoline"
+        },
+        "rationale": {
+          "en": "Incorrect. Premedicating on the nurse's own initiative is outside the order and does not reliably prevent anaphylaxis.",
+          "fr": "Incorrect. Prémédiquer de sa propre initiative ne respecte pas l'ordonnance et ne prévient pas de façon fiable l'anaphylaxie."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hold the dose, record the allergy and reaction, and notify the prescriber",
+          "fr": "Retenir la dose, consigner l'allergie et la réaction, et aviser le prescripteur"
+        },
+        "rationale": {
+          "en": "Correct. A reported reaction with hives and throat tightness must be documented and clarified with the prescriber before a cephalosporin is given.",
+          "fr": "Bonne réponse. Une réaction signalée avec urticaire et gorge serrée doit être consignée et clarifiée avec le prescripteur avant l'administration d'une céphalosporine."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Assess allergies and the type of reaction before every first antibiotic dose. True anaphylaxis to penicillin puts the client at highest risk with first-generation cephalosporins; hold, document and clarify with the prescriber.",
+      "fr": "Vérifier les allergies et le type de réaction avant toute première dose d'antibiotique. Une véritable anaphylaxie à la pénicilline expose au risque le plus élevé avec les céphalosporines de première génération; retenir, consigner et clarifier avec le prescripteur."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+        "section": "7.2 Antibiotic, Antiviral/Anti–COVID-19, and Antifungal Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-068",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "Ten minutes after an IV antibiotic is started, an RPN assesses the client. Which findings suggest anaphylaxis? Select all that apply.",
+      "fr": "Dix minutes après le début d'une perfusion d'antibiotique IV, une IAA évalue le client. Quelles constatations évoquent une anaphylaxie? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Widespread hives and flushing",
+          "fr": "Urticaire généralisée et rougeur"
+        },
+        "rationale": {
+          "en": "Correct. Skin involvement is the most common feature of anaphylaxis.",
+          "fr": "Bonne réponse. L'atteinte cutanée est la manifestation la plus fréquente de l'anaphylaxie."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wheezing and a feeling of throat tightness",
+          "fr": "Respiration sifflante et sensation de gorge serrée"
+        },
+        "rationale": {
+          "en": "Correct. Respiratory involvement (bronchospasm, airway swelling) is common and dangerous.",
+          "fr": "Bonne réponse. L'atteinte respiratoire (bronchospasme, œdème des voies respiratoires) est fréquente et dangereuse."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Blood pressure falling from 128/76 to 84/50 mm Hg",
+          "fr": "Pression artérielle passant de 128/76 à 84/50 mm Hg"
+        },
+        "rationale": {
+          "en": "Correct. Hypotension shows cardiovascular involvement and possible shock.",
+          "fr": "Bonne réponse. L'hypotension témoigne d'une atteinte cardiovasculaire et d'un possible choc."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Mild redness under the IV tape only",
+          "fr": "Légère rougeur sous le ruban adhésif du cathéter seulement"
+        },
+        "rationale": {
+          "en": "Incorrect. A small local skin reaction to tape involves only one area and one system; it is not anaphylaxis.",
+          "fr": "Incorrect. Une petite réaction cutanée locale au ruban ne touche qu'une région et un système; ce n'est pas une anaphylaxie."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Bradycardia with rising blood pressure",
+          "fr": "Bradycardie avec hausse de la pression artérielle"
+        },
+        "rationale": {
+          "en": "Incorrect. Anaphylaxis usually causes tachycardia and falling blood pressure.",
+          "fr": "Incorrect. L'anaphylaxie cause habituellement une tachycardie et une baisse de la pression artérielle."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Anaphylaxis starts suddenly and progresses quickly, involving two or more body systems: skin (hives, flushing), respiratory (wheeze, stridor, throat tightness), cardiovascular (hypotension, tachycardia) or gastrointestinal.",
+      "fr": "L'anaphylaxie débute soudainement et progresse rapidement, touchant au moins deux systèmes : peau (urticaire, rougeur), respiratoire (sibilances, stridor, gorge serrée), cardiovasculaire (hypotension, tachycardie) ou gastro-intestinal."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide: Anaphylaxis and other acute reactions following vaccination",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-2-vaccine-safety/page-4-early-vaccine-reactions-including-anaphylaxis.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+        "section": "7.2 Antibiotic, Antiviral/Anti–COVID-19, and Antifungal Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-069",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client develops hives, wheezing and a blood pressure of 82/48 mm Hg shortly after an IV antibiotic is started. The infusion has been stopped and help has been called. Which action does the RPN take next, per the anaphylaxis protocol?",
+      "fr": "Peu après le début d'un antibiotique IV, un client présente de l'urticaire, une respiration sifflante et une pression artérielle de 82/48 mm Hg. La perfusion a été arrêtée et de l'aide a été demandée. Quelle action l'IAA pose-t-elle ensuite, selon le protocole d'anaphylaxie?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give an oral antihistamine and recheck in 15 minutes",
+          "fr": "Administrer un antihistaminique oral et réévaluer dans 15 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Antihistamines do not treat airway or circulatory compromise and must never replace epinephrine.",
+          "fr": "Incorrect. Les antihistaminiques ne traitent pas l'atteinte respiratoire ou circulatoire et ne doivent jamais remplacer l'épinéphrine."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give epinephrine IM into the mid-anterolateral thigh",
+          "fr": "Administrer l'épinéphrine IM dans la face antérolatérale de la cuisse"
+        },
+        "rationale": {
+          "en": "Correct. Prompt intramuscular epinephrine (0.01 mg/kg of 1 mg/mL, maximum 0.5 mg) in the vastus lateralis is the priority treatment for anaphylaxis.",
+          "fr": "Bonne réponse. L'épinéphrine intramusculaire rapide (0,01 mg/kg de la solution à 1 mg/mL, maximum 0,5 mg) dans le vaste externe est le traitement prioritaire de l'anaphylaxie."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Help the client stand and walk to improve circulation",
+          "fr": "Aider le client à se lever et à marcher pour améliorer la circulation"
+        },
+        "rationale": {
+          "en": "Incorrect. Suddenly standing or sitting up can cause fatal collapse; the client should lie down with the legs raised, or sit up only if breathing is difficult.",
+          "fr": "Incorrect. Se lever ou s'asseoir brusquement peut causer un collapsus mortel; la personne doit être allongée, jambes surélevées, ou assise seulement si elle a de la difficulté à respirer."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give epinephrine subcutaneously into the upper arm",
+          "fr": "Administrer l'épinéphrine par voie sous-cutanée dans le haut du bras"
+        },
+        "rationale": {
+          "en": "Incorrect. The IM route in the thigh gives faster, more reliable absorption than subcutaneous or deltoid sites.",
+          "fr": "Incorrect. La voie IM dans la cuisse assure une absorption plus rapide et plus fiable que la voie sous-cutanée ou le deltoïde."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "In anaphylaxis, epinephrine IM into the mid-anterolateral thigh is the first drug and is given without delay; it may be repeated every 5 minutes. Position the client lying with legs raised and arrange transfer, even if symptoms improve.",
+      "fr": "En cas d'anaphylaxie, l'épinéphrine IM dans la face antérolatérale de la cuisse est le premier médicament et est administrée sans délai; elle peut être répétée toutes les 5 minutes. Allonger la personne, jambes surélevées, et organiser le transfert, même si les symptômes s'améliorent."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide: Anaphylaxis and other acute reactions following vaccination",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-2-vaccine-safety/page-4-early-vaccine-reactions-including-anaphylaxis.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-070",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A child weighing 18 kg shows signs of anaphylaxis. The protocol calls for epinephrine 0.01 mg/kg IM using the 1 mg/mL solution. How many millilitres should be drawn up?",
+      "fr": "Un enfant de 18 kg présente des signes d'anaphylaxie. Le protocole prévoit de l'épinéphrine 0,01 mg/kg IM avec la solution à 1 mg/mL. Combien de millilitres faut-il prélever?"
+    },
+    "answer": {
+      "value": 0.18,
+      "tolerance": 0,
+      "unit": "mL"
+    },
+    "rationale": {
+      "en": "Dose = 0.01 mg/kg × 18 kg = 0.18 mg. Volume = 0.18 mg ÷ 1 mg/mL = 0.18 mL. The dose is below the 0.5 mg maximum. Weight is the preferred basis for dosing; use age only if weight is unknown.",
+      "fr": "Dose = 0,01 mg/kg × 18 kg = 0,18 mg. Volume = 0,18 mg ÷ 1 mg/mL = 0,18 mL. La dose est inférieure au maximum de 0,5 mg. Le poids est la base de calcul à privilégier; utiliser l'âge seulement si le poids est inconnu."
+    },
+    "references": [
+      {
+        "title": "Dosage of intramuscular EPINEPHrine 1:1000 (1 mg/mL) solution, by age or weight",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/vaccines-immunization/dosage-intramuscular-epinephrine-solution-age-weight.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Canadian Immunization Guide: Anaphylaxis and other acute reactions following vaccination",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-2-vaccine-safety/page-4-early-vaccine-reactions-including-anaphylaxis.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-071",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client on day 5 of amoxicillin-clavulanate has had six watery, foul-smelling stools since morning and abdominal cramping. What is the most appropriate action by the RPN?",
+      "fr": "Au jour 5 d'un traitement par amoxicilline-clavulanate, une cliente a eu six selles liquides et nauséabondes depuis le matin, avec crampes abdominales. Quelle est l'action la plus appropriée de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give an over-the-counter antidiarrheal and encourage fluids",
+          "fr": "Administrer un antidiarrhéique en vente libre et encourager l'hydratation"
+        },
+        "rationale": {
+          "en": "Incorrect. Antidiarrheals can worsen C. difficile infection by keeping the toxin in the bowel, and require an order.",
+          "fr": "Incorrect. Les antidiarrhéiques peuvent aggraver une infection à C. difficile en retenant la toxine dans l'intestin, et exigent une ordonnance."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell the client this is an expected effect that will pass",
+          "fr": "Dire à la cliente qu'il s'agit d'un effet attendu qui passera"
+        },
+        "rationale": {
+          "en": "Incorrect. Frequent watery stools during antibiotic therapy may indicate C. difficile and must be reported.",
+          "fr": "Incorrect. Des selles liquides fréquentes pendant une antibiothérapie peuvent indiquer une infection à C. difficile et doivent être signalées."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Report the findings, start contact precautions per policy and collect a stool sample if ordered",
+          "fr": "Signaler les constatations, appliquer les précautions contre les contacts selon la politique et prélever un échantillon de selles si prescrit"
+        },
+        "rationale": {
+          "en": "Correct. Antibiotics can allow C. difficile overgrowth. The nurse reports, isolates per policy and obtains a stool specimen when ordered.",
+          "fr": "Bonne réponse. Les antibiotiques peuvent favoriser la prolifération de C. difficile. L'infirmière signale, applique l'isolement selon la politique et prélève un échantillon de selles lorsqu'il est prescrit."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Stop the antibiotic and document the diarrhea",
+          "fr": "Cesser l'antibiotique et consigner la diarrhée"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse cannot discontinue a prescribed drug; the prescriber must be notified.",
+          "fr": "Incorrect. L'infirmière ne peut pas cesser un médicament prescrit; il faut aviser le prescripteur."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Severe or frequent watery diarrhea during or after antibiotic therapy may be C. difficile infection. Report it, follow contact precautions per agency policy, and obtain a stool specimen if ordered; do not give antidiarrheals without an order.",
+      "fr": "Une diarrhée liquide grave ou fréquente pendant ou après une antibiothérapie peut être une infection à C. difficile. Signaler, appliquer les précautions contre les contacts selon la politique de l'établissement et prélever un échantillon de selles si prescrit; ne pas donner d'antidiarrhéique sans ordonnance."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+        "section": "7.2 Antibiotic, Antiviral/Anti–COVID-19, and Antifungal Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-072",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with type 2 diabetes who takes metformin 1000 mg twice daily is booked for a CT scan with IV contrast tomorrow. No instructions about metformin are on the chart. What should the RPN do?",
+      "fr": "Un client atteint de diabète de type 2 qui prend de la metformine 1000 mg deux fois par jour doit passer demain une tomodensitométrie avec produit de contraste IV. Le dossier ne contient aucune consigne sur la metformine. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Clarify with the prescriber whether metformin should be held around the contrast study",
+          "fr": "Clarifier avec le prescripteur si la metformine doit être suspendue autour de l'examen avec contraste"
+        },
+        "rationale": {
+          "en": "Correct. Iodinated contrast can impair kidney function and metformin can accumulate, increasing the risk of lactic acidosis. The nurse obtains direction from the prescriber.",
+          "fr": "Bonne réponse. Le produit de contraste iodé peut altérer la fonction rénale et la metformine peut s'accumuler, ce qui accroît le risque d'acidose lactique. L'infirmière obtient des directives du prescripteur."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Double the evening dose to cover the missed morning dose",
+          "fr": "Doubler la dose du soir pour compenser la dose du matin"
+        },
+        "rationale": {
+          "en": "Incorrect. Doubling doses is never appropriate and increases adverse effects.",
+          "fr": "Incorrect. Doubler une dose n'est jamais approprié et augmente les effets indésirables."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give metformin as usual, because contrast does not affect it",
+          "fr": "Administrer la metformine comme d'habitude, car le contraste n'a aucun effet"
+        },
+        "rationale": {
+          "en": "Incorrect. Contrast and metformin are a known risk combination, especially with reduced kidney function.",
+          "fr": "Incorrect. Le contraste et la metformine constituent une association à risque connue, surtout si la fonction rénale est réduite."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Replace metformin with an extra dose of gliclazide",
+          "fr": "Remplacer la metformine par une dose supplémentaire de gliclazide"
+        },
+        "rationale": {
+          "en": "Incorrect. Substituting a drug without an order is outside the nurse's role and risks hypoglycemia.",
+          "fr": "Incorrect. Substituer un médicament sans ordonnance dépasse le rôle de l'infirmière et expose à l'hypoglycémie."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Metformin carries a rare risk of lactic acidosis, which rises when kidney function falls. Iodinated contrast can affect the kidneys, so clarify holding metformin around contrast studies with the prescriber and monitor kidney function.",
+      "fr": "La metformine comporte un risque rare d'acidose lactique, qui augmente lorsque la fonction rénale diminue. Le contraste iodé peut toucher les reins; il faut donc clarifier avec le prescripteur la suspension de la metformine autour des examens avec contraste et surveiller la fonction rénale."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/28-3-oral-antidiabetic-drugs",
+        "section": "28.3 Oral Antidiabetic Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: OpenStax states hold 24 h before and 48 h after contrast; Canadian radiology practice may hold only at/after contrast based on eGFR. Item asks only to clarify with prescriber; confirm rationale wording."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-073",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client who takes gliclazide missed lunch. At 1430 the client is shaky, sweaty and anxious, and the capillary blood glucose is 3.2 mmol/L. The client is alert and can swallow. What should the RPN do first?",
+      "fr": "Une cliente qui prend du gliclazide a sauté le dîner. À 14 h 30, elle tremble, transpire et est anxieuse; sa glycémie capillaire est de 3,2 mmol/L. Elle est alerte et peut avaler. Que doit faire l'IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Hold the next gliclazide dose and recheck at supper",
+          "fr": "Retenir la prochaine dose de gliclazide et revérifier au souper"
+        },
+        "rationale": {
+          "en": "Incorrect. The low glucose must be treated now; waiting puts the client at risk of losing consciousness.",
+          "fr": "Incorrect. L'hypoglycémie doit être traitée maintenant; attendre expose la cliente à une perte de conscience."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give a full meal with protein and fat",
+          "fr": "Servir un repas complet avec protéines et lipides"
+        },
+        "rationale": {
+          "en": "Incorrect. Protein and fat slow glucose absorption; fast-acting carbohydrate is needed first.",
+          "fr": "Incorrect. Les protéines et les lipides ralentissent l'absorption du glucose; il faut d'abord des glucides à action rapide."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Call the prescriber and wait for orders",
+          "fr": "Appeler le prescripteur et attendre les ordonnances"
+        },
+        "rationale": {
+          "en": "Incorrect. Hypoglycemia should be treated immediately per protocol, then reported.",
+          "fr": "Incorrect. L'hypoglycémie doit être traitée immédiatement selon le protocole, puis signalée."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give 15 g of fast-acting carbohydrate and recheck glucose in 15 minutes",
+          "fr": "Donner 15 g de glucides à action rapide et revérifier la glycémie dans 15 minutes"
+        },
+        "rationale": {
+          "en": "Correct. A conscious client with hypoglycemia is treated right away with fast-acting carbohydrate, then glucose is rechecked and treatment repeated if still low.",
+          "fr": "Bonne réponse. Une personne consciente en hypoglycémie est traitée immédiatement avec des glucides à action rapide; on revérifie ensuite la glycémie et on répète le traitement si elle reste basse."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Sulfonylureas (gliclazide, glyburide, glimepiride) stimulate insulin release and can cause hypoglycemia, especially when meals are missed. Treat a conscious client with 15 g of fast-acting carbohydrate, recheck in 15 minutes, then report.",
+      "fr": "Les sulfonylurées (gliclazide, glyburide, glimépiride) stimulent la sécrétion d'insuline et peuvent causer une hypoglycémie, surtout si un repas est sauté. Traiter la personne consciente avec 15 g de glucides à action rapide, revérifier après 15 minutes, puis signaler."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/28-3-oral-antidiabetic-drugs",
+        "section": "28.3 Oral Antidiabetic Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-074",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client with type 2 diabetes calls the clinic with vomiting and diarrhea and cannot keep fluids down. The client's sick-day plan follows the Diabetes Canada sick-day medication list. Which medications on the client's list are temporarily held? Select all that apply.",
+      "fr": "Un client atteint de diabète de type 2 appelle la clinique : il vomit, a de la diarrhée et ne garde pas les liquides. Son plan pour les jours de maladie suit la liste de Diabète Canada. Quels médicaments de sa liste doivent être suspendus temporairement? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Metformin",
+          "fr": "Metformine"
+        },
+        "rationale": {
+          "en": "Correct. Metformin has reduced clearance during dehydration and acute kidney injury, increasing the risk of adverse effects.",
+          "fr": "Bonne réponse. La clairance de la metformine diminue pendant la déshydratation et l'insuffisance rénale aiguë, ce qui accroît le risque d'effets indésirables."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Empagliflozin",
+          "fr": "Empagliflozine"
+        },
+        "rationale": {
+          "en": "Correct. SGLT2 inhibitors are on the list because they increase the risk of a decline in kidney function when the client is dehydrated.",
+          "fr": "Bonne réponse. Les inhibiteurs du SGLT2 figurent sur la liste, car ils augmentent le risque de baisse de la fonction rénale en cas de déshydratation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ramipril",
+          "fr": "Ramipril"
+        },
+        "rationale": {
+          "en": "Correct. ACE inhibitors increase the risk of a decline in kidney function during dehydration.",
+          "fr": "Bonne réponse. Les IECA augmentent le risque de baisse de la fonction rénale en cas de déshydratation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hydrochlorothiazide",
+          "fr": "Hydrochlorothiazide"
+        },
+        "rationale": {
+          "en": "Correct. Diuretics worsen volume depletion and increase the risk of kidney injury.",
+          "fr": "Bonne réponse. Les diurétiques aggravent la déplétion volémique et augmentent le risque d'atteinte rénale."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Atorvastatin",
+          "fr": "Atorvastatine"
+        },
+        "rationale": {
+          "en": "Incorrect. Statins are not on the sick-day medication list.",
+          "fr": "Incorrect. Les statines ne figurent pas sur la liste des médicaments à suspendre les jours de maladie."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Levothyroxine",
+          "fr": "Lévothyroxine"
+        },
+        "rationale": {
+          "en": "Incorrect. Levothyroxine is not on the sick-day list and is usually continued.",
+          "fr": "Incorrect. La lévothyroxine ne figure pas sur la liste et est habituellement poursuivie."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Diabetes Canada's sick-day list (often remembered as \"SADMANS\") holds drugs that can harm the kidneys during dehydration (ACE inhibitors, ARBs, NSAIDs, diuretics, SGLT2 inhibitors) and drugs that build up (metformin, sulfonylureas). Restart when eating and drinking normally, and monitor glucose more often.",
+      "fr": "La liste de Diabète Canada pour les jours de maladie (souvent résumée par l'acronyme anglais « SADMANS ») suspend les médicaments qui peuvent nuire aux reins en cas de déshydratation (IECA, ARA, AINS, diurétiques, inhibiteurs du SGLT2) et ceux qui s'accumulent (metformine, sulfonylurées). Les reprendre lorsque la personne mange et boit normalement, et surveiller la glycémie plus souvent."
+    },
+    "references": [
+      {
+        "title": "Clinical Practice Guidelines, Appendix 8: Sick-Day Medication List",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/appendices/appendix-8",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-075",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client has started dapagliflozin for type 2 diabetes. Which adverse effect should the RPN teach the client to watch for and report?",
+      "fr": "Une cliente a commencé la dapagliflozine pour un diabète de type 2. Quel effet indésirable l'IAA doit-elle lui enseigner à surveiller et à signaler?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Swelling of the gums",
+          "fr": "Enflure des gencives"
+        },
+        "rationale": {
+          "en": "Incorrect. Gum overgrowth is linked to phenytoin, not SGLT2 inhibitors.",
+          "fr": "Incorrect. L'hyperplasie gingivale est associée à la phénytoïne, non aux inhibiteurs du SGLT2."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Genital itching or discharge, or burning on urination",
+          "fr": "Démangeaisons ou pertes génitales, ou brûlure en urinant"
+        },
+        "rationale": {
+          "en": "Correct. SGLT2 inhibitors increase glucose in the urine, which raises the risk of genital yeast infections and urinary tract infections.",
+          "fr": "Bonne réponse. Les inhibiteurs du SGLT2 augmentent le glucose dans l'urine, ce qui accroît le risque d'infections génitales à levures et d'infections urinaires."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A persistent dry cough",
+          "fr": "Une toux sèche persistante"
+        },
+        "rationale": {
+          "en": "Incorrect. A dry cough is typical of ACE inhibitors.",
+          "fr": "Incorrect. La toux sèche est typique des IECA."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Yellow halos around lights",
+          "fr": "Halos jaunes autour des lumières"
+        },
+        "rationale": {
+          "en": "Incorrect. Visual halos suggest digoxin toxicity.",
+          "fr": "Incorrect. Les halos visuels évoquent une toxicité à la digoxine."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "SGLT2 inhibitors (canagliflozin, dapagliflozin, empagliflozin) lower glucose by increasing its loss in urine. Teach genital hygiene and reporting of genital or urinary infection symptoms, and monitor for dehydration and low blood pressure.",
+      "fr": "Les inhibiteurs du SGLT2 (canagliflozine, dapagliflozine, empagliflozine) abaissent la glycémie en augmentant l'élimination urinaire du glucose. Enseigner l'hygiène génitale et le signalement des symptômes d'infection génitale ou urinaire, et surveiller la déshydratation et l'hypotension."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/28-3-oral-antidiabetic-drugs",
+        "section": "28.3 Oral Antidiabetic Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-076",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client is prescribed omeprazole 20 mg PO daily (delayed-release capsule) for gastroesophageal reflux disease. When should the RPN give it?",
+      "fr": "Un client reçoit une ordonnance d'oméprazole 20 mg PO par jour (capsule à libération retardée) pour un reflux gastro-œsophagien. Quand l'IAA doit-elle l'administrer?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "30 to 60 minutes before breakfast, swallowed whole",
+          "fr": "30 à 60 minutes avant le déjeuner, avalée entière"
+        },
+        "rationale": {
+          "en": "Correct. Proton pump inhibitors work best when taken before the first meal; delayed-release forms must not be crushed, chewed or opened.",
+          "fr": "Bonne réponse. Les inhibiteurs de la pompe à protons agissent mieux avant le premier repas; les formes à libération retardée ne doivent pas être écrasées, croquées ni ouvertes."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "At bedtime, crushed in applesauce",
+          "fr": "Au coucher, écrasée dans de la compote de pommes"
+        },
+        "rationale": {
+          "en": "Incorrect. Crushing destroys the delayed-release coating, and bedtime is not the optimal timing.",
+          "fr": "Incorrect. Écraser détruit l'enrobage à libération retardée, et le coucher n'est pas le moment optimal."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "With an antacid after each meal",
+          "fr": "Avec un antiacide après chaque repas"
+        },
+        "rationale": {
+          "en": "Incorrect. PPIs are given once daily before a meal, not after meals with antacids.",
+          "fr": "Incorrect. Les IPP se donnent une fois par jour avant un repas, et non après les repas avec un antiacide."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Only when heartburn occurs",
+          "fr": "Seulement en cas de brûlures d'estomac"
+        },
+        "rationale": {
+          "en": "Incorrect. A prescribed daily PPI is taken every day for the prescribed course.",
+          "fr": "Incorrect. Un IPP prescrit quotidiennement se prend chaque jour pendant la durée prescrite."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Give oral PPIs such as omeprazole 30–60 minutes before breakfast and swallow delayed-release forms whole. Use for the prescribed short course, and teach the client to report cough, fever or shortness of breath.",
+      "fr": "Administrer les IPP oraux comme l'oméprazole de 30 à 60 minutes avant le déjeuner et avaler entières les formes à libération retardée. Les utiliser pour la courte durée prescrite et enseigner à signaler toux, fièvre ou essoufflement."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/31-2-histamine-blockers-and-proton-pump-inhibitors",
+        "section": "31.2 Histamine Blockers and Proton-Pump Inhibitors",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,1815 @@
+[
+  {
+    "id": "nclex-rn-pharmacology-001",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN on a medical unit is about to give scheduled oral medications to a client in room 412, bed 2. Which action best confirms that this is the right client?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ask, \"Are you Ms. Haddad?\" and wait for the client to agree"
+        },
+        "rationale": {
+          "en": "Incorrect. A closed question invites a yes from a client who is drowsy, confused or hard of hearing. The client should state their own identifiers."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask the client to state their full name and date of birth and compare them with the wristband and MAR"
+        },
+        "rationale": {
+          "en": "Correct. Two client-specific identifiers, stated by the client and checked against the identification band and the medication administration record, confirm the right client."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Check the room and bed number against the medication administration record"
+        },
+        "rationale": {
+          "en": "Incorrect. A room or bed number is not a client identifier. Clients move between rooms, so it must never be used to confirm identity."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Confirm the client's identity with the unit clerk's census list"
+        },
+        "rationale": {
+          "en": "Incorrect. A census list is not a client-specific check at the point of care and does not compare the client with the MAR."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Confirm the right client every time a medication is given, using at least two client-specific identifiers (for example, full name and date of birth) checked against the wristband and the MAR. A room or bed number is never an identifier."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
+        "section": "11.1 Rights of Medication Administration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-002",
+    "exam": "nclex-rn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client is prescribed HYDROmorphone 1.5 mg subcut every 3 hours as needed for pain. The vial on hand is labelled HYDROmorphone 2 mg/mL. How many millilitres should the nurse prepare? (Round to the nearest hundredth.)"
+    },
+    "answer": {
+      "value": 0.75,
+      "tolerance": 0.01,
+      "unit": "mL"
+    },
+    "rationale": {
+      "en": "Desired over have × quantity: (1.5 mg ÷ 2 mg) × 1 mL = 0.75 mL. HYDROmorphone is a high-alert opioid that comes in several strengths, so check the concentration on the label, use a syringe that shows the volume clearly, and follow agency policy for an independent double check."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations",
+        "section": "2.4 Dosage Calculations",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Palliative Care at Home, Part 2: Analysis of a Fatal Incident (Safety Bulletin 2026, Vol. 26, Issue 6)",
+        "publisher": "ISMP Canada",
+        "url": "https://ismpcanada.ca/bulletin/palliative-care-at-home-part-2/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-003",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "Two RNs are checking a unit of red blood cells at the bedside before starting a transfusion. Which items must they confirm? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The client's full name and medical record number match the blood bank band and the product tag"
+        },
+        "rationale": {
+          "en": "Correct. Client identity is confirmed against the blood bank band and the tag on the unit; a mismatch means the unit must not be given."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The unit number, ABO group and Rh type on the bag match the transfusion tag"
+        },
+        "rationale": {
+          "en": "Correct. Both nurses check the unit (serial) number, component, ABO group and Rh type, because most acute hemolytic reactions come from identification errors."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The product's expiry date and time have not passed"
+        },
+        "rationale": {
+          "en": "Correct. The expiry date and time are part of the two-nurse product check."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A signed transfusion consent is on the chart"
+        },
+        "rationale": {
+          "en": "Correct. Informed consent for the transfusion is verified before the product is hung."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "The client's room number matches the blood bank requisition"
+        },
+        "rationale": {
+          "en": "Incorrect. A room number is not an identifier and is not part of the product verification."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "The client's most recent hemoglobin is above 100 g/L"
+        },
+        "rationale": {
+          "en": "Incorrect. A low hemoglobin is usually the reason for the transfusion; it is not a bedside verification element."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Before any blood component is started, two qualified nurses independently confirm client identity, the order and consent, and that the product label (unit number, component, ABO/Rh, expiry) matches the client's blood bank band. If anything does not match, do not start the transfusion and call the blood bank."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-4-blood-transfusions",
+        "section": "13.4 Blood Transfusions",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-7-blood-products-and-transfusion-principles",
+        "section": "16.7 Blood Products and Transfusion Principles",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-004",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A handwritten order reads: \"insulin regular 4U subcut before meals.\" What is the nurse's best action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give 4 units, because \"U\" is a standard abbreviation for units"
+        },
+        "rationale": {
+          "en": "Incorrect. ISMP Canada lists \"U\" as a do-not-use abbreviation because it is misread as 0, 4 or cc."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give 40 units, because the \"U\" probably represents a zero"
+        },
+        "rationale": {
+          "en": "Incorrect. Guessing at an unclear order could cause a ten-fold insulin overdose and severe hypoglycemia."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Contact the prescriber to clarify the order and have it rewritten using the word \"units\""
+        },
+        "rationale": {
+          "en": "Correct. Unclear or error-prone orders are clarified with the prescriber before the drug is given, and \"units\" should be written out in full."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hold the insulin until pharmacy reviews the order at its next scheduled check"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting delays needed insulin without resolving the problem; the nurse should clarify the order directly with the prescriber."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "\"U\" and \"IU\" are on ISMP Canada's Do Not Use list because they are misread as numbers. Insulin is a high-alert medication: clarify any ambiguous order with the prescriber and write \"units\" in full."
+    },
+    "references": [
+      {
+        "title": "Do Not Use: Dangerous Abbreviations, Symbols and Dose Designations",
+        "publisher": "ISMP Canada",
+        "url": "https://www.ismp-canada.org/download/ISMPCanadaListOfDangerousAbbreviations.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
+        "section": "11.1 Rights of Medication Administration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-005",
+    "exam": "nclex-rn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "Metoprolol tartrate 37.5 mg PO twice daily is prescribed. The pharmacy supplies scored 25 mg tablets. How many tablets should the nurse give for each dose?"
+    },
+    "answer": {
+      "value": 1.5,
+      "tolerance": 0,
+      "unit": "tablets"
+    },
+    "rationale": {
+      "en": "(37.5 mg ÷ 25 mg) × 1 tablet = 1.5 tablets. Scored tablets may be split to the nearest half tablet. Never split extended-release or enteric-coated tablets."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations",
+        "section": "2.4 Dosage Calculations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-006",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN realizes that 30 minutes ago a client received metoprolol 50 mg PO instead of the prescribed 25 mg. What should the nurse do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Assess the client's heart rate, blood pressure and level of consciousness"
+        },
+        "rationale": {
+          "en": "Correct. Client safety comes first. A beta-blocker overdose can cause bradycardia and hypotension, so assess before anything else, then notify the prescriber."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Complete a safety (incident) report in the reporting system"
+        },
+        "rationale": {
+          "en": "Incorrect. A report is required, but it is completed after the client is assessed and the prescriber is notified."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Plan to omit the next dose so the total daily dose evens out"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse cannot change the regimen without an order, and this does not address the client's current risk."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the nurse manager to disclose the error to the client later in the week"
+        },
+        "rationale": {
+          "en": "Incorrect. Errors are disclosed to the client promptly and honestly, and the nurse involved takes part; waiting a week is not acceptable."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "After a medication error, first assess and stabilize the client, then notify the prescriber, monitor and document the client's response, disclose honestly to the client, and report through the agency's safety system. A just culture focuses on fixing system weaknesses rather than blame."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/3-2-drug-errors-and-prevention",
+        "section": "3.2 Drug Errors and Prevention",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
+        "section": "11.1 Rights of Medication Administration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-007",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is reviewing a client's insulin orders. Classify each insulin by its action category."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Insulin NPH (isophane)"
+        },
+        "rationale": {
+          "en": "Intermediate-acting: onset 2–4 hours, peak 4–12 hours, duration 12–18 hours. It is the cloudy insulin."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Insulin glargine"
+        },
+        "rationale": {
+          "en": "Long-acting: onset 1–2 hours, no pronounced peak, lasts up to 24 hours; used as basal insulin."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Insulin lispro"
+        },
+        "rationale": {
+          "en": "Rapid-acting: onset 15–30 minutes, peak 1–2 hours; given about 15 minutes before or right after a meal."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Insulin regular (human)"
+        },
+        "rationale": {
+          "en": "Short-acting: onset 30–60 minutes, peak 2–3 hours, duration 3–6 hours; it is the insulin usually given IV."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Insulin degludec"
+        },
+        "rationale": {
+          "en": "Long-acting: no peak, with a duration of about a day or longer; used as basal insulin."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Rapid-acting"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Short-acting"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Intermediate-acting"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Long-acting"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c3",
+      "r2": "c4",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c4"
+    },
+    "rationale": {
+      "en": "Knowing each insulin's onset, peak and duration lets the nurse time doses with meals and anticipate when hypoglycemia is most likely (at peak). Basal (long-acting) insulins have no pronounced peak; rapid- and short-acting insulins cover meals."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+        "section": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-008",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "On admission, an RN is completing a best possible medication history (BPMH) for a 74-year-old client who has brought a bag of pill bottles. Which approach best meets the BPMH standard?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Copy the medication list from the client's last hospital discharge summary"
+        },
+        "rationale": {
+          "en": "Incorrect. Old records may not reflect what the client actually takes now; a BPMH is a snapshot of actual current use."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Record only the prescription bottles, because over-the-counter products do not matter"
+        },
+        "rationale": {
+          "en": "Incorrect. A BPMH includes all medication use, prescribed and non-prescribed, such as over-the-counter drugs and natural health products."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the admitting physician to complete the list later in the shift"
+        },
+        "rationale": {
+          "en": "Incorrect. Delaying the history risks omissions and errors on admission orders; the BPMH is a team responsibility that nurses commonly complete."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Interview the client and family and verify with at least one other reliable source, such as the community pharmacy record"
+        },
+        "rationale": {
+          "en": "Correct. A BPMH uses a systematic client and family interview plus at least one other reliable source, and records name, dose, route and frequency."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Medication reconciliation compares a BPMH with admission, transfer and discharge orders so that changes are deliberate. ISMP Canada defines the BPMH as a systematic interview with the client or family plus at least one other reliable source, covering prescribed and non-prescribed medications."
+    },
+    "references": [
+      {
+        "title": "Medication Reconciliation (MedRec)",
+        "publisher": "ISMP Canada",
+        "url": "https://www.ismp-canada.org/medrec/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/3-2-drug-errors-and-prevention",
+        "section": "3.2 Drug Errors and Prevention",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-009",
+    "exam": "nclex-rn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A child who weighs 15 kg is prescribed amoxicillin 40 mg/kg/day PO, divided every 8 hours. The suspension available is 250 mg/5 mL. How many millilitres should the nurse give for each dose?"
+    },
+    "answer": {
+      "value": 4,
+      "tolerance": 0.05,
+      "unit": "mL"
+    },
+    "rationale": {
+      "en": "Daily dose: 40 mg/kg/day × 15 kg = 600 mg/day. Every 8 hours = 3 doses, so 600 mg ÷ 3 = 200 mg per dose. Volume: (200 mg ÷ 250 mg) × 5 mL = 4 mL. In weight-based dosing, check whether the order is per dose or per day before calculating."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations",
+        "section": "2.4 Dosage Calculations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-010",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is teaching a client to self-inject enoxaparin at home with prefilled syringes. Which instructions should the nurse include? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Inject into the abdomen, rotating between the left and right sides"
+        },
+        "rationale": {
+          "en": "Correct. Enoxaparin is injected into the subcutaneous tissue of the abdomen, rotating between left and right sides."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Pinch up a fold of skin and hold it throughout the injection"
+        },
+        "rationale": {
+          "en": "Correct. Holding a skin fold ensures a subcutaneous injection."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Leave the air bubble in the prefilled syringe"
+        },
+        "rationale": {
+          "en": "Correct. The air bubble is not expelled, so that the full dose is given."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Rub the site firmly for one minute after the injection"
+        },
+        "rationale": {
+          "en": "Incorrect. Rubbing the site increases bruising and should be avoided."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Inject through thin clothing if needed to save time"
+        },
+        "rationale": {
+          "en": "Incorrect. Never inject through clothing; the skin must be exposed and clean."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Inject into the muscle of the upper outer thigh"
+        },
+        "rationale": {
+          "en": "Incorrect. Enoxaparin is a subcutaneous injection; IM injection of an anticoagulant risks a painful hematoma."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Low molecular weight heparin is given subcut into the abdomen, rotating sides, with a held skin fold and without expelling the air bubble. Do not rub the site, never inject through clothing or into bruised or scarred skin, and never give it IM. Teach the client to report bleeding."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-011",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client in diabetic ketoacidosis has an order for a continuous IV insulin infusion. Which insulin does the nurse expect pharmacy to use for the infusion?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Insulin glargine"
+        },
+        "rationale": {
+          "en": "Incorrect. Glargine is a long-acting basal insulin for subcut use only."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Insulin NPH (isophane)"
+        },
+        "rationale": {
+          "en": "Incorrect. NPH is a cloudy suspension that must never be given IV."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Insulin regular (human)"
+        },
+        "rationale": {
+          "en": "Correct. Regular insulin is the insulin usually given IV, for example as a titrated infusion in hyperglycemic emergencies."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Premixed insulin 30/70"
+        },
+        "rationale": {
+          "en": "Incorrect. Premixed insulins contain NPH and are for subcut use only."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Regular human insulin is the insulin usually given IV (a diluted rapid-acting analogue is a protocol-based exception). IV insulin is a high-alert infusion: use a pump, an independent double check, hourly glucose checks and potassium monitoring."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+        "section": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-012",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client with type 1 diabetes is shaky, sweaty and anxious before lunch. Capillary blood glucose is 3.3 mmol/L. The client is alert and able to swallow. What should the nurse do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give 15 g of fast-acting carbohydrate, such as glucose tablets or juice"
+        },
+        "rationale": {
+          "en": "Correct. A conscious client who can swallow is treated with 15 g of fast-acting carbohydrate, then the glucose is rechecked."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the scheduled mealtime rapid-acting insulin so lunch can be served"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving insulin during hypoglycemia lowers the glucose further and could cause loss of consciousness."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give glucagon 1 mg IM"
+        },
+        "rationale": {
+          "en": "Incorrect. Glucagon is for clients who are unconscious or cannot safely eat or drink."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Recheck the blood glucose one hour after lunch"
+        },
+        "rationale": {
+          "en": "Incorrect. Hypoglycemia needs treatment now; waiting risks progression to confusion and seizures."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Treat hypoglycemia in an alert client with 15 g of fast-acting carbohydrate and recheck the glucose. Use glucagon only when the client cannot swallow or is unconscious. Hypoglycemia risk is greatest when insulin peaks."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+        "section": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Align the hypoglycemia threshold (< 4.0 mmol/L), the 15 g examples and the 15-minute recheck with current Diabetes Canada guidelines."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-013",
+    "exam": "nclex-rn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client in diabetic ketoacidosis has an IV infusion of insulin regular 100 units in 100 mL 0.9% sodium chloride. The order is 0.1 units/kg/h. The client weighs 68 kg. At what rate in mL/h should the nurse program the pump?"
+    },
+    "answer": {
+      "value": 6.8,
+      "tolerance": 0.05,
+      "unit": "mL/h"
+    },
+    "rationale": {
+      "en": "Dose: 0.1 units/kg/h × 68 kg = 6.8 units/h. Concentration: 100 units ÷ 100 mL = 1 unit/mL. Rate: 6.8 units/h ÷ 1 unit/mL = 6.8 mL/h. IV insulin is high-alert: use a pump, perform an independent double check, and monitor capillary glucose hourly and serum potassium as ordered."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+        "section": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations",
+        "section": "2.4 Dosage Calculations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-014",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "Complete the nurse's reasoning about a client receiving parenteral nutrition (PN)."
+    },
+    "template": {
+      "en": "A client has received PN through a PICC at 85 mL/h for 4 days. Pharmacy reports that the next bag will be 2 hours late. The nurse knows that stopping PN abruptly puts the client at risk for [[b1]], so the nurse [[b2]]. The nurse also knows that infusing PN faster than prescribed puts the client at risk for [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "hyperglycemia"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "hypoglycemia"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "hypernatremia"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "metabolic alkalosis"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "PN delivers a high dextrose load, so the body increases insulin output. If PN stops suddenly, insulin levels stay high and blood glucose can fall."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "follows the agency protocol for a dextrose-containing infusion, as ordered, and monitors capillary glucose"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "flushes and locks the line until the new bag arrives"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "doubles the rate of the next bag to make up the missed volume"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "hangs 0.9% sodium chloride at the PN rate"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "A dextrose-containing infusion as ordered or per protocol, with glucose monitoring, prevents rebound hypoglycemia. Locking the line or hanging saline provides no glucose, and catching up risks hyperglycemia and fluid overload."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "hypovolemia and dehydration"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "hyperglycemia and fluid overload"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "hypoglycemia and hypotension"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "hypokalemia only"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "A rate that is too fast delivers excess dextrose and volume, causing hyperglycemia and hypervolemia; a rate that is too slow risks hypoglycemia."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Run PN exactly at the prescribed rate on a pump. Never stop it abruptly or speed it up to catch up. Monitor glucose, and follow agency protocol (often a dextrose infusion) if the bag is delayed."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/5-3-intravenous-fluid-therapy-total-parenteral-nutrition-and-blood-products",
+        "section": "5.3 Intravenous Fluid Therapy, Total Parenteral Nutrition, and Blood Products",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-3-parenteral-and-enteral-nutrition",
+        "section": "19.3 Parenteral and Enteral Nutrition",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Confirm agency practice for a delayed PN bag (for example, D10W at the PN rate) and how it is ordered."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-015",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client has used an insulin degludec 100 units/mL (U-100) pen at 40 units daily and is being switched to a 200 units/mL (U-200) pen. The client asks how to change the dose. What is the nurse's best response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Dial 20 units on the new pen, because the new insulin is twice as strong.\""
+        },
+        "rationale": {
+          "en": "Incorrect. The pen dial shows units, not volume, so halving the number would give only half the prescribed dose."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Dial 40 units on the new pen. The pen adjusts the volume, so your dose in units stays the same.\""
+        },
+        "rationale": {
+          "en": "Correct. The prescribed dose is in units; the pen delivers that number of units whatever its concentration. Doses should always be communicated in units."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Dial 80 units on the new pen to make up for the smaller volume.\""
+        },
+        "rationale": {
+          "en": "Incorrect. ISMP Canada reported an error in which a client switched between strengths was told to double the dose; this would cause severe hypoglycemia."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Draw your dose out of the pen cartridge with a U-100 syringe so it is accurate.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Syringe markings for U-100 insulin do not match a U-200 product, and withdrawing from a pen cartridge invites a large dosing error."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Concentrated insulins (more than 100 units/mL) are a known source of error. Communicate doses in units, never in mL; use the device made for that product; and use teach-back when a client changes products."
+    },
+    "references": [
+      {
+        "title": "A Multi-Incident Analysis of Reports Associated with Newer Insulins (Safety Bulletin 2026, Vol. 26, Issue 3)",
+        "publisher": "ISMP Canada",
+        "url": "https://ismpcanada.ca/bulletin/insulins-mia/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+        "section": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-016",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is caring for a postoperative client with an IV HYDROmorphone patient-controlled analgesia (PCA) pump. Which actions are appropriate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Teach the family that only the client should press the dose button"
+        },
+        "rationale": {
+          "en": "Correct. PCA is safe because a sedated client stops pressing; when others press the button (PCA by proxy), the client can be overdosed."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Have a second nurse independently verify the pump settings when the syringe is changed"
+        },
+        "rationale": {
+          "en": "Correct. Two nurses verify the drug, concentration and settings at setup, at any change, when the syringe is replaced and at handover."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Assess sedation with a validated scale such as POSS, along with respiratory rate and SpO2"
+        },
+        "rationale": {
+          "en": "Correct. Increasing sedation comes before respiratory depression, so sedation and breathing are monitored on a schedule."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage the family to press the button while the client sleeps to keep pain controlled"
+        },
+        "rationale": {
+          "en": "Incorrect. This bypasses the safety of self-dosing and can cause oversedation and respiratory depression."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Put fall precautions in place, such as a low bed and a bed alarm"
+        },
+        "rationale": {
+          "en": "Correct. Clients on PCA are at high risk of falls because of sedation and dizziness."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Move the call bell out of reach so the client does not confuse it with the PCA button"
+        },
+        "rationale": {
+          "en": "Incorrect. Both the PCA button and the call bell must be within reach."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "PCA relies on the client being alert enough to press the button. Only the client presses it; two nurses verify settings; monitor sedation (POSS or RASS), respiratory rate and SpO2 on a schedule; and use fall precautions."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/7-3-pharmacological-pain-management",
+        "section": "7.3 Pharmacological Pain Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-017",
+    "exam": "nclex-rn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client who weighs 80 kg is started on a heparin protocol for pulmonary embolism: bolus 80 units/kg IV, then a continuous infusion of 18 units/kg/h. The bag contains heparin 25,000 units in 500 mL D5W. At what rate in mL/h should the nurse program the infusion? (Round to the nearest tenth.)"
+    },
+    "answer": {
+      "value": 28.8,
+      "tolerance": 0.1,
+      "unit": "mL/h"
+    },
+    "rationale": {
+      "en": "Hourly dose: 18 units/kg/h × 80 kg = 1,440 units/h. Concentration: 25,000 units ÷ 500 mL = 50 units/mL. Rate: 1,440 ÷ 50 = 28.8 mL/h. Heparin is high-alert: confirm the bag concentration (many strengths exist), have a second nurse independently double-check, and follow the protocol for aPTT or anti-Xa checks, often every 6 hours."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations",
+        "section": "2.4 Dosage Calculations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-018",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client on a continuous IV heparin infusion for deep vein thrombosis had a platelet count of 240 × 10⁹/L on day 1 and 105 × 10⁹/L on day 6. The client's left calf is newly swollen. What is the nurse's priority action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Continue the heparin and recheck the platelet count tomorrow"
+        },
+        "rationale": {
+          "en": "Incorrect. A drop of more than 50% with new thrombosis suggests heparin-induced thrombocytopenia (HIT); continuing heparin can cause more clots."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Increase the heparin rate, because the new swelling suggests the dose is too low"
+        },
+        "rationale": {
+          "en": "Incorrect. In HIT, heparin drives the clotting; more heparin worsens it."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give protamine sulfate to reverse the heparin"
+        },
+        "rationale": {
+          "en": "Incorrect. Protamine treats heparin overdose or bleeding. A client with HIT is hypercoagulable and still needs anticoagulation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Stop the heparin, notify the prescriber and anticipate a non-heparin anticoagulant such as argatroban"
+        },
+        "rationale": {
+          "en": "Correct. HIT is managed by stopping all heparin right away and starting a non-heparin anticoagulant."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Suspect HIT when platelets fall by 50% or more, typically 5 to 10 days into heparin therapy, especially with new thrombosis. Clients with HIT are hypercoagulable despite low platelets: stop all heparin (including flushes), give a non-heparin anticoagulant, and record HIT as an allergy."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-019",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "Protamine sulfate 50 mg IV is ordered for a client with heparin overdose. Which administration plan is safest?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give it as a rapid IV push over 30 seconds to stop the bleeding quickly"
+        },
+        "rationale": {
+          "en": "Incorrect. Rapid administration causes severe hypotension."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give it by IM injection into the ventrogluteal site"
+        },
+        "rationale": {
+          "en": "Incorrect. Protamine for heparin reversal is given IV, and IM injection in an anticoagulated client risks a hematoma."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give it by slow IV push, no faster than 50 mg over 10 minutes, with resuscitation equipment nearby"
+        },
+        "rationale": {
+          "en": "Correct. Protamine is given slowly to avoid hypotension, and severe hypersensitivity can occur, so epinephrine and resuscitation equipment should be ready."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Add it to the running heparin infusion bag"
+        },
+        "rationale": {
+          "en": "Incorrect. The heparin infusion is stopped. Protamine is never mixed into it."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Protamine binds heparin. Give it by slow IV push (no faster than 50 mg per 10 minutes), watch for hypotension and anaphylaxis, and monitor aPTT or anti-Xa afterward, because heparin rebound can occur hours later."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-020",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "For each anticoagulant, choose the reversal agent the nurse would anticipate for life-threatening bleeding."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Warfarin"
+        },
+        "rationale": {
+          "en": "Vitamin K (phytonadione) restores clotting factor synthesis; IV vitamin K acts within about 1–2 hours, oral within 6–10 hours."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Apixaban"
+        },
+        "rationale": {
+          "en": "Andexanet alfa is a decoy factor Xa that binds factor Xa inhibitors such as apixaban."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Unfractionated heparin (IV infusion)"
+        },
+        "rationale": {
+          "en": "Protamine sulfate binds heparin and neutralizes it; give by slow IV push."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Dabigatran"
+        },
+        "rationale": {
+          "en": "Idarucizumab is a monoclonal antibody fragment that binds dabigatran, a direct thrombin inhibitor."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Rivaroxaban"
+        },
+        "rationale": {
+          "en": "Rivaroxaban is a factor Xa inhibitor, so andexanet alfa is its specific reversal agent."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Protamine sulfate"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Vitamin K (phytonadione)"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Idarucizumab"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Andexanet alfa"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c2",
+      "r2": "c4",
+      "r3": "c1",
+      "r4": "c3",
+      "r5": "c4"
+    },
+    "rationale": {
+      "en": "Match each reversal agent to the drug's mechanism: protamine for heparin, vitamin K for warfarin, idarucizumab for dabigatran, and andexanet alfa for oral factor Xa inhibitors (apixaban, rivaroxaban). Some agencies use prothrombin complex concentrate instead. Never confuse vitamin K with potassium (also \"K\")."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Confirm which DOAC reversal agents (andexanet alfa versus prothrombin complex concentrate) are on Canadian formularies and in agency protocols."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-021",
+    "exam": "nclex-rn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A heparin infusion of 25,000 units in 250 mL D5W is running at 14 mL/h. How many units of heparin per hour is the client receiving?"
+    },
+    "answer": {
+      "value": 1400,
+      "tolerance": 0,
+      "unit": "units/h"
+    },
+    "rationale": {
+      "en": "Concentration: 25,000 units ÷ 250 mL = 100 units/mL. Hourly dose: 14 mL/h × 100 units/mL = 1,400 units/h. Check that the units/h on the pump matches the order at every handover and after every rate change."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations",
+        "section": "2.4 Dosage Calculations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-022",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with atrial fibrillation takes warfarin 5 mg PO daily. Today's INR is 2.4, and there are no signs of bleeding. What does the nurse conclude?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The INR is within the usual target range of 2 to 3, so the dose is given as prescribed"
+        },
+        "rationale": {
+          "en": "Correct. For most indications, including atrial fibrillation, the INR target is 2 to 3, so 2.4 shows the expected therapeutic effect."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The INR is too high, so the nurse holds the dose and requests vitamin K"
+        },
+        "rationale": {
+          "en": "Incorrect. 2.4 is not above the usual target range; vitamin K is for a supratherapeutic INR or bleeding."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The INR is too low, so the nurse requests a heparin bolus"
+        },
+        "rationale": {
+          "en": "Incorrect. 2.4 is not below target, and a bolus is not indicated."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The INR does not reflect warfarin's effect, so the nurse requests an aPTT"
+        },
+        "rationale": {
+          "en": "Incorrect. The INR is the test used to monitor warfarin; aPTT is used for unfractionated heparin."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Evaluate warfarin with the INR. The usual target is 2 to 3 (higher, about 2.5 to 3.5, for some mechanical heart valves). Give warfarin at the same time each day and watch for bleeding."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-023",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is teaching a client who is starting warfarin. Which client statements show correct understanding? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"I will keep the amount of leafy green vegetables I eat about the same each week.\""
+        },
+        "rationale": {
+          "en": "Correct. Steady vitamin K intake keeps the INR stable; the goal is consistency, not avoidance."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"I will stop eating broccoli and kale completely.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Cutting out vitamin K foods suddenly can raise the INR and cause bleeding; intake should be consistent."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"I will tell my pharmacist and prescriber before starting any new medicine or herbal product.\""
+        },
+        "rationale": {
+          "en": "Correct. Many drugs and herbs, such as antibiotics, amiodarone, St. John's wort and ginkgo, change warfarin's effect."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"I will use a soft toothbrush and an electric razor.\""
+        },
+        "rationale": {
+          "en": "Correct. These reduce the risk of bleeding from minor injury."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "\"I can take ibuprofen for my arthritis pain whenever I need it.\""
+        },
+        "rationale": {
+          "en": "Incorrect. NSAIDs increase the risk of bleeding with warfarin and should be avoided unless the prescriber approves."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "\"I will report black, tarry stools or blood in my urine.\""
+        },
+        "rationale": {
+          "en": "Correct. These are signs of bleeding that need prompt follow-up."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Warfarin teaching: keep vitamin K intake consistent, report new medications and herbal products, avoid alcohol and NSAIDs, take bleeding precautions, get INR testing as scheduled, and report signs of bleeding."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-024",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A prescriber gives a telephone order: \"Potassium chloride 20 mmol IV now.\" The client's serum potassium is 3.0 mmol/L. What should the nurse do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Draw up 20 mmol from a concentrated vial and give it by slow IV push"
+        },
+        "rationale": {
+          "en": "Incorrect. Concentrated potassium chloride must never be given by IV push; inadvertent IV injection of concentrate has caused deaths in Canadian hospitals."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Read back the order and ask the prescriber to specify a premixed solution, volume and infusion rate"
+        },
+        "rationale": {
+          "en": "Correct. ISMP Canada considers orders such as \"KCl IV now\" incomplete; IV potassium orders must include dilution and infusion rate."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Add 20 mmol of potassium chloride to the client's hanging 1 L bag of 0.9% sodium chloride"
+        },
+        "rationale": {
+          "en": "Incorrect. Adding concentrate on the unit risks pooling and dosing errors; standardized premixed solutions are recommended."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give 20 mmol of oral potassium instead, because the oral route is safer"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the route without an order is outside the nurse's authority, even though oral potassium may be preferred clinically."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "IV potassium chloride is a high-alert medication. Use premixed solutions on an infusion pump, never IV push, and accept only complete orders that state concentration, volume and rate. Read back telephone orders."
+    },
+    "references": [
+      {
+        "title": "Potassium Chloride Safety Recommendations",
+        "publisher": "ISMP Canada",
+        "url": "https://www.ismp-canada.org/download/PotassiumChlorideSafetyRecommendations2005.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-3-considerations-for-fluid-and-electrolyte-imbalances",
+        "section": "19.3 Considerations for Fluid and Electrolyte Imbalances",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/3-2-drug-errors-and-prevention",
+        "section": "3.2 Drug Errors and Prevention",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-025",
+    "exam": "nclex-rn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client is prescribed potassium chloride 20 mmol in 100 mL (premixed) IV, to infuse at 10 mmol/h by pump. At what rate in mL/h should the nurse program the pump?"
+    },
+    "answer": {
+      "value": 50,
+      "tolerance": 0,
+      "unit": "mL/h"
+    },
+    "rationale": {
+      "en": "Concentration: 20 mmol ÷ 100 mL = 0.2 mmol/mL. Rate: 10 mmol/h ÷ 0.2 mmol/mL = 50 mL/h (the bag runs over 2 hours). For potassium, 1 mmol = 1 mEq. Always use a pump, check the site for burning or infiltration, and monitor serum potassium and creatinine."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-3-considerations-for-fluid-and-electrolyte-imbalances",
+        "section": "19.3 Considerations for Fluid and Electrolyte Imbalances",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations",
+        "section": "2.4 Dosage Calculations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Confirm local maximum peripheral potassium infusion rates (often 10 mmol/h) and cardiac monitoring thresholds in the agency's policy."
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

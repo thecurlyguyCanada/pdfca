@@ -1,0 +1,2305 @@
+[
+  {
+    "id": "rex-pn-management-of-care-026",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A caller who says she is Mr. Singh's neighbour asks the RPN whether he is a patient on the unit and how he is doing. On admission, Mr. Singh was offered the chance to object to such disclosures and did not object. What may the RPN tell the caller?",
+      "fr": "Une personne qui dit être la voisine de M. Singh demande à l'IAA s'il est hospitalisé à l'unité et comment il va. À l'admission, on a offert à M. Singh de s'opposer à ce type de divulgation et il ne s'y est pas opposé. Que peut dire l'IAA à cette personne?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Refuse to confirm anything, because all information about a patient is confidential",
+          "fr": "Refuser de confirmer quoi que ce soit, car tous les renseignements sur un patient sont confidentiels"
+        },
+        "rationale": {
+          "en": "Incorrect. PHIPA specifically permits this limited disclosure when the client did not object; a blanket refusal is not required.",
+          "fr": "Incorrect. La LPRPS permet expressément cette divulgation limitée lorsque le client ne s'y est pas opposé; un refus total n'est pas exigé."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Share his diagnosis and treatment plan, since the neighbour is concerned about him",
+          "fr": "Communiquer son diagnostic et son plan de traitement, puisque la voisine s'inquiète pour lui"
+        },
+        "rationale": {
+          "en": "Incorrect. Diagnosis and treatment go beyond the permitted directory information and require express consent.",
+          "fr": "Incorrect. Le diagnostic et le traitement dépassent les renseignements de répertoire permis et exigent un consentement exprès."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the caller to come to the unit, where full details can be given in person",
+          "fr": "Inviter la personne à venir à l'unité, où tous les détails pourront lui être donnés en personne"
+        },
+        "rationale": {
+          "en": "Incorrect. Meeting in person does not change the rules; a neighbour is not entitled to detailed health information without consent.",
+          "fr": "Incorrect. Une rencontre en personne ne change pas les règles; une voisine n'a pas droit à des renseignements détaillés sans consentement."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Confirm that he is a patient, his location in the facility and his general status, such as 'stable,' without other details",
+          "fr": "Confirmer qu'il est hospitalisé, l'endroit où il se trouve dans l'établissement et son état général, par exemple « stable », sans autre détail"
+        },
+        "rationale": {
+          "en": "Correct. PHIPA s. 38(3) lets a facility disclose presence, location and general health status described as critical, poor, fair, stable or satisfactory when the client was offered the option to object and did not.",
+          "fr": "Bonne réponse. Le par. 38(3) de la LPRPS permet à un établissement de divulguer la présence, l'emplacement et l'état de santé général (critique, mauvais, passable, stable ou satisfaisant) si le client a eu l'occasion de s'y opposer et ne l'a pas fait."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "A facility may disclose that a person is a patient or resident, their location and their general health status in broad terms, if the person was offered the option to object at the first reasonable opportunity after admission and did not (PHIPA s. 38(3)). Anything more needs consent.",
+      "fr": "Un établissement peut divulguer qu'une personne y est patiente ou résidente, son emplacement et son état de santé général en termes larges, si on lui a offert de s'y opposer dès la première occasion raisonnable après l'admission et qu'elle ne l'a pas fait (LPRPS, par. 38(3)). Tout le reste exige un consentement."
+    },
+    "references": [
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 38(3) Facility that provides health care",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41069_privacy.pdf",
+        "section": "Disclosure without consent",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-027",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ms. Patel tells the RPN she does not want her HIV status shared with the community physiotherapy clinic she is being referred to for knee rehabilitation. The RPN is completing the referral. What should the RPN do?",
+      "fr": "Mme Patel dit à l'IAA qu'elle ne veut pas que sa séropositivité au VIH soit communiquée à la clinique de physiothérapie communautaire où on l'oriente pour une réadaptation du genou. L'IAA remplit la demande de consultation. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Respect the instruction and tell the clinic that some relevant information has been withheld at the client's request",
+          "fr": "Respecter la directive et informer la clinique que certains renseignements pertinents ont été retenus à la demande de la cliente"
+        },
+        "rationale": {
+          "en": "Correct. This is a lockbox instruction. When information is withheld, the nurse must advise the recipient that the record is incomplete at the client's direction (PHIPA s. 38(2)).",
+          "fr": "Bonne réponse. Il s'agit d'une directive de verrouillage. Lorsque des renseignements sont retenus, l'infirmière doit aviser le destinataire que le dossier est incomplet à la demande de la cliente (LPRPS, par. 38(2))."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Include the HIV status anyway, because the clinic is part of the circle of care",
+          "fr": "Inclure quand même la séropositivité, car la clinique fait partie du cercle de soins"
+        },
+        "rationale": {
+          "en": "Incorrect. Implied consent does not apply once the client has expressly withheld consent for that information.",
+          "fr": "Incorrect. Le consentement implicite ne s'applique plus lorsque la cliente a expressément refusé la communication de ce renseignement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Cancel the referral, because the physiotherapist cannot provide safe care without full information",
+          "fr": "Annuler la demande de consultation, car la physiothérapeute ne peut pas donner des soins sécuritaires sans tous les renseignements"
+        },
+        "rationale": {
+          "en": "Incorrect. The client is entitled to limit disclosure and still receive care; the recipient can discuss the gap with the client.",
+          "fr": "Incorrect. La cliente a le droit de limiter la divulgation et de recevoir quand même des soins; le destinataire peut en discuter avec elle."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Mention the HIV status by phone instead of in writing so it is not part of the referral",
+          "fr": "Mentionner la séropositivité par téléphone plutôt que par écrit pour qu'elle ne figure pas dans la demande"
+        },
+        "rationale": {
+          "en": "Incorrect. Oral disclosure is still disclosure; the client's instruction covers information in any form.",
+          "fr": "Incorrect. Une divulgation orale demeure une divulgation; la directive de la cliente vise les renseignements sous toutes leurs formes."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Clients may instruct that part of their health information not be shared with other providers (a lockbox or consent directive). The nurse respects the instruction and tells the receiving provider that relevant information has been withheld at the client's direction (PHIPA ss. 20(2), 38(2)).",
+      "fr": "Les clients peuvent demander que certains de leurs renseignements de santé ne soient pas communiqués à d'autres fournisseurs (verrouillage ou directive de consentement). L'infirmière respecte la directive et informe le fournisseur destinataire que des renseignements pertinents ont été retenus à la demande du client (LPRPS, par. 20(2) et 38(2))."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41069_privacy.pdf",
+        "section": "Personal health information belongs to the client — lockbox",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 38(1)–(2)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-028",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "During a clinic visit, a client tells the RPN he has a hunting rifle and plans to shoot his ex-partner tonight when she comes to pick up their children. He asks the RPN to keep this between them. What is the RPN's most appropriate action?",
+      "fr": "Pendant une visite à la clinique, un client dit à l'IAA qu'il possède une carabine de chasse et qu'il prévoit tirer sur son ex-conjointe ce soir lorsqu'elle viendra chercher leurs enfants. Il demande à l'IAA de garder cela pour elle. Quelle est l'action la plus appropriée de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep the information confidential, because the client did not consent to disclosure",
+          "fr": "Garder l'information confidentielle, car le client n'a pas consenti à la divulgation"
+        },
+        "rationale": {
+          "en": "Incorrect. Confidentiality is not absolute; a specific, imminent threat of serious harm justifies disclosure without consent.",
+          "fr": "Incorrect. La confidentialité n'est pas absolue; une menace précise et imminente de préjudice grave justifie une divulgation sans consentement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Immediately inform the health care team and follow the organization's process to disclose the threat to those who can prevent the harm",
+          "fr": "Informer immédiatement l'équipe de soins et suivre le processus de l'organisation pour divulguer la menace aux personnes qui peuvent prévenir le préjudice"
+        },
+        "rationale": {
+          "en": "Correct. PHIPA s. 40(1) permits disclosure without consent when there are reasonable grounds to believe it is necessary to eliminate or reduce a significant risk of serious bodily harm.",
+          "fr": "Bonne réponse. Le par. 40(1) de la LPRPS permet la divulgation sans consentement s'il y a des motifs raisonnables de croire qu'elle est nécessaire pour éliminer ou réduire un risque important de lésions corporelles graves."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Document the statement in the chart and review it with the client at the next visit",
+          "fr": "Consigner la déclaration au dossier et en discuter avec le client à la prochaine visite"
+        },
+        "rationale": {
+          "en": "Incorrect. Documenting alone does nothing to reduce an imminent risk to the ex-partner tonight.",
+          "fr": "Incorrect. Se contenter de consigner ne réduit en rien le risque imminent pour l'ex-conjointe ce soir."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Promise confidentiality so the client keeps talking, then decide later whether to report",
+          "fr": "Promettre la confidentialité pour que le client continue de parler, puis décider plus tard s'il faut signaler"
+        },
+        "rationale": {
+          "en": "Incorrect. Nurses must not promise confidentiality they cannot keep, and delaying action increases the risk of harm.",
+          "fr": "Incorrect. L'infirmière ne doit pas promettre une confidentialité qu'elle ne peut garantir, et retarder l'intervention augmente le risque."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Personal health information may be disclosed without consent when the custodian believes on reasonable grounds that it is necessary to eliminate or reduce a significant risk of serious bodily harm to a person or group (PHIPA s. 40(1)). Nurses act promptly, involve the team and follow organizational procedures.",
+      "fr": "Des renseignements personnels sur la santé peuvent être divulgués sans consentement lorsque le dépositaire croit, pour des motifs raisonnables, que c'est nécessaire pour éliminer ou réduire un risque important de lésions corporelles graves pour une personne ou un groupe (LPRPS, par. 40(1)). L'infirmière agit rapidement, fait intervenir l'équipe et suit les procédures de l'organisation."
+    },
+    "references": [
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 40(1) Disclosures related to risks",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41069_privacy.pdf",
+        "section": "Disclosure — accountabilities",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-029",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which practices by an RPN protect client privacy when using the electronic health record? Select all that apply.",
+      "fr": "Quelles pratiques d'une IAA protègent la vie privée des clients lorsqu'elle utilise le dossier de santé électronique? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Logging out of the record before leaving the workstation",
+          "fr": "Se déconnecter du dossier avant de quitter le poste de travail"
+        },
+        "rationale": {
+          "en": "Correct. CNO requires safeguarding information against unauthorized access, including logging out of electronic records.",
+          "fr": "Bonne réponse. L'OIIO exige de protéger les renseignements contre l'accès non autorisé, notamment en se déconnectant du dossier électronique."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Documenting only under the RPN's own unique login",
+          "fr": "Documenter uniquement sous son propre identifiant unique"
+        },
+        "rationale": {
+          "en": "Correct. Nurses use their unique access credentials when documenting electronically.",
+          "fr": "Bonne réponse. L'infirmière utilise ses propres identifiants d'accès pour documenter électroniquement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Letting a colleague chart under the RPN's login during a busy shift",
+          "fr": "Laisser une collègue documenter sous son identifiant pendant un quart achalandé"
+        },
+        "rationale": {
+          "en": "Incorrect. Sharing credentials makes entries inaccurate and untraceable and breaches privacy and documentation standards.",
+          "fr": "Incorrect. Partager ses identifiants rend les entrées inexactes et non traçables, et enfreint les normes de confidentialité et de documentation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Opening only the records of clients the RPN is caring for",
+          "fr": "N'ouvrir que les dossiers des clients dont elle s'occupe"
+        },
+        "rationale": {
+          "en": "Correct. Nurses access only the information needed to provide care or carry out authorized duties.",
+          "fr": "Bonne réponse. L'infirmière n'accède qu'aux renseignements nécessaires pour donner des soins ou exercer ses fonctions autorisées."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Looking up a relative's lab results to save them a phone call",
+          "fr": "Consulter les résultats de laboratoire d'un proche pour lui éviter un appel"
+        },
+        "rationale": {
+          "en": "Incorrect. Accessing records for personal reasons is a privacy breach, often called snooping, even with good intentions.",
+          "fr": "Incorrect. Consulter un dossier pour des raisons personnelles est une atteinte à la vie privée, même avec de bonnes intentions."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Texting a wound photo to the physician from a personal phone the employer has not approved",
+          "fr": "Envoyer par texto une photo de plaie au médecin à partir d'un téléphone personnel non approuvé par l'employeur"
+        },
+        "rationale": {
+          "en": "Incorrect. Nurses use only approved devices and platforms; unapproved personal devices put information at risk.",
+          "fr": "Incorrect. L'infirmière n'utilise que des appareils et plateformes approuvés; un appareil personnel non approuvé met les renseignements à risque."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": {
+      "en": "Nurses access only the minimum information needed for care, use their own credentials, use approved devices and platforms, and safeguard records from unauthorized access, for example by logging out (CNO Confidentiality and Privacy; Documentation).",
+      "fr": "L'infirmière n'accède qu'au minimum de renseignements nécessaires aux soins, utilise ses propres identifiants, des appareils et plateformes approuvés, et protège les dossiers contre l'accès non autorisé, par exemple en se déconnectant (OIIO, Confidentialité et vie privée; Documentation)."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41069_privacy.pdf",
+        "section": "Access — accountabilities",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Documentation",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf",
+        "section": "Information security",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-030",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN notices a colleague on her unit reading the electronic chart of a well-known local politician admitted to a different unit. The colleague is not involved in the politician's care. What should the RPN do?",
+      "fr": "Une IAA remarque qu'une collègue de son unité consulte le dossier électronique d'une personnalité politique locale hospitalisée dans une autre unité. La collègue ne participe pas aux soins de cette personne. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Say nothing, because the colleague did not share the information with anyone",
+          "fr": "Ne rien dire, puisque la collègue n'a communiqué l'information à personne"
+        },
+        "rationale": {
+          "en": "Incorrect. Unauthorized viewing is itself a breach; no further disclosure is needed for it to be reportable.",
+          "fr": "Incorrect. La consultation non autorisée constitue en soi une atteinte; aucune autre divulgation n'est nécessaire pour la signaler."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Look at the chart as well to see what information the colleague viewed",
+          "fr": "Consulter aussi le dossier pour voir quels renseignements la collègue a consultés"
+        },
+        "rationale": {
+          "en": "Incorrect. This would be a second unauthorized access; the organization's audit process can determine what was viewed.",
+          "fr": "Incorrect. Ce serait un deuxième accès non autorisé; le processus de vérification de l'organisation peut déterminer ce qui a été consulté."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Report the suspected privacy breach following the organization's policy, such as to the manager or privacy office",
+          "fr": "Signaler l'atteinte présumée à la vie privée selon la politique de l'organisation, par exemple au gestionnaire ou au bureau de la protection de la vie privée"
+        },
+        "rationale": {
+          "en": "Correct. Accessing a chart without a care-related reason is a breach, and nurses must report suspected or known breaches according to employer procedures.",
+          "fr": "Bonne réponse. Consulter un dossier sans raison liée aux soins est une atteinte, et l'infirmière doit signaler toute atteinte présumée ou connue selon les procédures de l'employeur."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Contact the politician directly to apologize for the colleague's actions",
+          "fr": "Communiquer directement avec la personnalité politique pour s'excuser du geste de la collègue"
+        },
+        "rationale": {
+          "en": "Incorrect. Notifying affected clients is the custodian's responsibility, done through its breach process.",
+          "fr": "Incorrect. Aviser les personnes touchées relève du dépositaire, dans le cadre de son processus de gestion des atteintes."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Viewing a client's information when not involved in their care is unauthorized access ('snooping') and a breach under PHIPA. Nurses must report suspected or known breaches and follow employer procedures; the custodian notifies affected individuals.",
+      "fr": "Consulter les renseignements d'un client sans participer à ses soins est un accès non autorisé et une atteinte selon la LPRPS. L'infirmière doit signaler toute atteinte présumée ou connue et suivre les procédures de l'employeur; le dépositaire avise les personnes touchées."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41069_privacy.pdf",
+        "section": "Access; Partners in safety",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 12 Security",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-031",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "At the end of a home care shift, an RPN realizes she left a printed list of her clients' names, addresses and diagnoses on a bus. Which actions are appropriate? Select all that apply.",
+      "fr": "À la fin d'un quart en soins à domicile, une IAA se rend compte qu'elle a oublié dans un autobus une liste imprimée des noms, adresses et diagnostics de ses clients. Quelles actions sont appropriées? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Report the loss right away to her manager or the agency's privacy contact",
+          "fr": "Signaler immédiatement la perte à sa gestionnaire ou à la personne-ressource en matière de vie privée de l'agence"
+        },
+        "rationale": {
+          "en": "Correct. Agents must notify the custodian promptly when information is lost or stolen.",
+          "fr": "Bonne réponse. Les mandataires doivent aviser rapidement le dépositaire lorsque des renseignements sont perdus ou volés."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Complete the agency's incident or breach report",
+          "fr": "Remplir le rapport d'incident ou d'atteinte de l'agence"
+        },
+        "rationale": {
+          "en": "Correct. Following organizational breach procedures supports notification and follow-up.",
+          "fr": "Bonne réponse. Suivre les procédures de l'organisation en cas d'atteinte permet l'avis et le suivi."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Wait a few days to see whether the transit lost-and-found returns the list",
+          "fr": "Attendre quelques jours pour voir si les objets perdus du transport en commun retournent la liste"
+        },
+        "rationale": {
+          "en": "Incorrect. Delay prevents timely notification; PHIPA requires notice at the first reasonable opportunity.",
+          "fr": "Incorrect. Le retard empêche un avis en temps opportun; la LPRPS exige un avis à la première occasion raisonnable."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Expect the agency to notify the affected clients and tell them they may complain to the Information and Privacy Commissioner",
+          "fr": "S'attendre à ce que l'agence avise les clients touchés et leur indique qu'ils peuvent porter plainte au Commissaire à l'information et à la protection de la vie privée"
+        },
+        "rationale": {
+          "en": "Correct. The custodian must notify individuals at the first reasonable opportunity and include this statement (PHIPA s. 12(2)).",
+          "fr": "Bonne réponse. Le dépositaire doit aviser les personnes à la première occasion raisonnable et inclure cette mention (LPRPS, par. 12(2))."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Post on social media asking anyone who finds the list to return it",
+          "fr": "Publier sur les médias sociaux un message demandant à quiconque trouve la liste de la rapporter"
+        },
+        "rationale": {
+          "en": "Incorrect. Publicizing the loss could draw attention to the clients and further compromise their privacy.",
+          "fr": "Incorrect. Rendre la perte publique pourrait attirer l'attention sur les clients et compromettre davantage leur vie privée."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": {
+      "en": "When personal health information is lost, stolen or used or disclosed without authority, the nurse reports it immediately and follows organizational procedures. The health information custodian notifies each affected individual at the first reasonable opportunity, including their right to complain to the IPC (PHIPA s. 12).",
+      "fr": "Lorsque des renseignements personnels sur la santé sont perdus, volés, utilisés ou divulgués sans autorisation, l'infirmière le signale immédiatement et suit les procédures de l'organisation. Le dépositaire avise chaque personne touchée à la première occasion raisonnable, en mentionnant son droit de porter plainte au CIPVP (LPRPS, art. 12)."
+    },
+    "references": [
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 12(2) Notice of theft, loss, etc.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41069_privacy.pdf",
+        "section": "The Personal Health Information Protection Act — agents; Partners in safety",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-032",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client on a medical unit asks the RPN, 'Can I see what's written in my chart?' Which statements about the client's right of access are accurate? Select all that apply.",
+      "fr": "Un client d'une unité de médecine demande à l'IAA : « Est-ce que je peux voir ce qui est écrit dans mon dossier? » Quels énoncés sur le droit d'accès du client sont exacts? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The client has a right to request access to their own health record",
+          "fr": "Le client a le droit de demander l'accès à son propre dossier de santé"
+        },
+        "rationale": {
+          "en": "Correct. PHIPA s. 52 gives individuals a right of access to their records of personal health information.",
+          "fr": "Bonne réponse. L'article 52 de la LPRPS accorde aux personnes un droit d'accès à leurs dossiers de renseignements personnels sur la santé."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The custodian must respond no later than 30 days after the request, unless it extends the time",
+          "fr": "Le dépositaire doit répondre au plus tard 30 jours après la demande, sauf s'il prolonge le délai"
+        },
+        "rationale": {
+          "en": "Correct. The response is due as soon as possible and within 30 days, with one extension of up to 30 days in specific situations.",
+          "fr": "Bonne réponse. La réponse doit être donnée le plus tôt possible et dans les 30 jours, avec une prolongation possible d'au plus 30 jours dans certains cas."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Access can be refused only in limited situations, such as a risk of serious harm to the client's treatment or to another person",
+          "fr": "L'accès ne peut être refusé que dans des cas limités, comme un risque de préjudice grave pour le traitement du client ou pour une autre personne"
+        },
+        "rationale": {
+          "en": "Correct. PHIPA lists specific exceptions; the client still gets any part of the record that can be separated.",
+          "fr": "Bonne réponse. La LPRPS prévoit des exceptions précises; le client obtient tout de même les parties du dossier qui peuvent en être séparées."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The record belongs to the hospital, so the client has no right to see it",
+          "fr": "Le dossier appartient à l'hôpital, donc le client n'a pas le droit de le voir"
+        },
+        "rationale": {
+          "en": "Incorrect. The custodian holds the record, but the information belongs to the client, who has a right of access.",
+          "fr": "Incorrect. Le dépositaire détient le dossier, mais les renseignements appartiennent au client, qui y a droit d'accès."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Only a lawyer can request a client's record on the client's behalf",
+          "fr": "Seul un avocat peut demander le dossier au nom du client"
+        },
+        "rationale": {
+          "en": "Incorrect. The client can make the request personally through the organization's access process.",
+          "fr": "Incorrect. Le client peut présenter lui-même la demande selon le processus d'accès de l'organisation."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Clients have a right to access and request correction of their personal health information. Nurses inform clients of this right and how to use it; the custodian responds within 30 days (extendable once by up to 30 days) and may refuse only on grounds listed in PHIPA.",
+      "fr": "Les clients ont le droit d'accéder à leurs renseignements personnels sur la santé et d'en demander la correction. L'infirmière les informe de ce droit et de la façon de l'exercer; le dépositaire répond dans les 30 jours (prolongeable une fois d'au plus 30 jours) et ne peut refuser que pour les motifs prévus par la LPRPS."
+    },
+    "references": [
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 52 Right of access; s. 54 Response of custodian",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41069_privacy.pdf",
+        "section": "Clients' right to access their personal health information",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-033",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "After reviewing his record, Mr. Côté asks the RPN to delete her note stating, 'Client shouting and kicking bedside table; stated he would leave against advice.' He says it makes him look bad. The note was an accurate, good-faith observation. What is the RPN's best response?",
+      "fr": "Après avoir consulté son dossier, M. Côté demande à l'IAA de supprimer sa note indiquant : « Client crie et donne des coups de pied à la table de chevet; dit qu'il partira contre avis médical. » Il dit que la note le fait mal paraître. La note était une observation exacte faite de bonne foi. Quelle est la meilleure réponse de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Delete the note, because clients control their own health information",
+          "fr": "Supprimer la note, car les clients contrôlent leurs propres renseignements de santé"
+        },
+        "rationale": {
+          "en": "Incorrect. Nurses never delete documentation; the original must remain retrievable, and accurate observations may be kept.",
+          "fr": "Incorrect. L'infirmière ne supprime jamais une entrée; l'original doit rester récupérable, et une observation exacte peut être conservée."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Rewrite the note in milder language and remove the original",
+          "fr": "Réécrire la note en termes plus doux et retirer l'original"
+        },
+        "rationale": {
+          "en": "Incorrect. Altering an accurate entry to remove content falsifies the record.",
+          "fr": "Incorrect. Modifier une entrée exacte pour en retirer du contenu falsifie le dossier."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell him that clients are never allowed to ask for changes to their records",
+          "fr": "Lui dire que les clients n'ont jamais le droit de demander des modifications à leur dossier"
+        },
+        "rationale": {
+          "en": "Incorrect. Clients have a legal right to request correction of inaccurate or incomplete information.",
+          "fr": "Incorrect. Les clients ont le droit légal de demander la correction de renseignements inexacts ou incomplets."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Explain that he can make a correction request through the organization's process, but a good-faith professional observation may not be changed",
+          "fr": "Expliquer qu'il peut présenter une demande de correction selon le processus de l'organisation, mais qu'une observation professionnelle faite de bonne foi peut ne pas être modifiée"
+        },
+        "rationale": {
+          "en": "Correct. Clients may request corrections, but PHIPA allows refusal when the information is a professional opinion or observation made in good faith.",
+          "fr": "Bonne réponse. Les clients peuvent demander des corrections, mais la LPRPS permet de refuser lorsqu'il s'agit d'une opinion ou d'une observation professionnelle faite de bonne foi."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Clients may request correction of records they believe are inaccurate or incomplete. A custodian may refuse to correct a professional opinion or observation made in good faith (PHIPA s. 55). Nurses never delete or alter entries to remove accurate content.",
+      "fr": "Les clients peuvent demander la correction de dossiers qu'ils jugent inexacts ou incomplets. Le dépositaire peut refuser de corriger une opinion ou une observation professionnelle faite de bonne foi (LPRPS, art. 55). L'infirmière ne supprime ni ne modifie jamais une entrée pour en retirer un contenu exact."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41069_privacy.pdf",
+        "section": "Clients' right to access their personal health information — corrections",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 55 Correction",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Documentation",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf",
+        "section": "Documentation requirements",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-034",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "The wound care plan calls for weekly photographs of a client's pressure injury using the unit's approved tablet. What must the RPN do before taking the first photograph?",
+      "fr": "Le plan de soins de plaie prévoit des photos hebdomadaires de la lésion de pression d'un client au moyen de la tablette approuvée de l'unité. Que doit faire l'IAA avant de prendre la première photo?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Obtain and document the client's express consent to be photographed",
+          "fr": "Obtenir et consigner le consentement exprès du client à être photographié"
+        },
+        "rationale": {
+          "en": "Correct. CNO requires nurses to obtain and document express consent before taking photographs, videos or recordings.",
+          "fr": "Bonne réponse. L'OIIO exige d'obtenir et de consigner le consentement exprès avant de prendre des photos, des vidéos ou des enregistrements."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Nothing, because the photograph is part of the ordered plan of care",
+          "fr": "Rien, car la photo fait partie du plan de soins prescrit"
+        },
+        "rationale": {
+          "en": "Incorrect. Being in the care plan does not replace the client's express consent to photography.",
+          "fr": "Incorrect. Le fait que ce soit dans le plan de soins ne remplace pas le consentement exprès du client à la photographie."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the physician to sign an order for each photograph",
+          "fr": "Demander au médecin de signer une ordonnance pour chaque photo"
+        },
+        "rationale": {
+          "en": "Incorrect. The requirement is client consent, not a separate order for every image.",
+          "fr": "Incorrect. L'exigence est le consentement du client, et non une ordonnance distincte pour chaque image."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Cover the client's face so that consent is not needed",
+          "fr": "Couvrir le visage du client pour ne pas avoir besoin de consentement"
+        },
+        "rationale": {
+          "en": "Incorrect. A wound image linked to the record is still identifying personal health information and still needs express consent.",
+          "fr": "Incorrect. Une image de plaie liée au dossier demeure un renseignement personnel identificatoire et exige quand même un consentement exprès."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Photographs, videos and recordings are personal health information. Nurses obtain and document express consent before taking them, use approved devices and store them in the permanent record (CNO Confidentiality and Privacy; Documentation).",
+      "fr": "Les photos, vidéos et enregistrements sont des renseignements personnels sur la santé. L'infirmière obtient et consigne le consentement exprès avant de les prendre, utilise des appareils approuvés et les conserve dans le dossier permanent (OIIO, Confidentialité et vie privée; Documentation)."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41069_privacy.pdf",
+        "section": "Collection — accountabilities",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Documentation",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf",
+        "section": "Documentation requirements",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-035",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Which situations create a legal duty for an Ontario RPN to make a report? Select all that apply.",
+      "fr": "Quelles situations créent pour une IAA de l'Ontario une obligation légale de faire un signalement? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Reasonable grounds to suspect that a child under 16 needs protection",
+          "fr": "Des motifs raisonnables de soupçonner qu'un enfant de moins de 16 ans a besoin de protection"
+        },
+        "rationale": {
+          "en": "Correct. The Child, Youth and Family Services Act, 2017 requires professionals to report to a children's aid society.",
+          "fr": "Bonne réponse. La Loi de 2017 sur les services à l'enfance, à la jeunesse et à la famille oblige les professionnels à signaler à une société d'aide à l'enfance."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Reasonable grounds to suspect that another regulated health professional sexually abused a patient",
+          "fr": "Des motifs raisonnables de soupçonner qu'un autre professionnel de la santé réglementé a commis un abus sexuel envers un patient"
+        },
+        "rationale": {
+          "en": "Correct. Under the Health Professions Procedural Code, nurses must report suspected sexual abuse of a patient to the appropriate regulatory body.",
+          "fr": "Bonne réponse. Selon le Code des professions de la santé, l'infirmière doit signaler tout abus sexuel soupçonné envers un patient à l'ordre de réglementation compétent."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Reasonable grounds to suspect abuse of a long-term care resident that caused harm or a risk of harm",
+          "fr": "Des motifs raisonnables de soupçonner qu'un résident de soins de longue durée a subi des mauvais traitements ayant causé un préjudice ou un risque de préjudice"
+        },
+        "rationale": {
+          "en": "Correct. The Fixing Long-Term Care Act, 2021 requires an immediate report to the Director.",
+          "fr": "Bonne réponse. La Loi de 2021 sur le redressement des soins de longue durée exige un signalement immédiat au directeur."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client's disclosure that they used cannabis last month",
+          "fr": "La divulgation par un client qu'il a consommé du cannabis le mois dernier"
+        },
+        "rationale": {
+          "en": "Incorrect. This does not trigger a reporting duty; disclosing it without consent would breach confidentiality.",
+          "fr": "Incorrect. Cela ne crée aucune obligation de signalement; le divulguer sans consentement serait une atteinte à la confidentialité."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A capable adult client's decision to refuse a recommended surgery",
+          "fr": "La décision d'un client adulte capable de refuser une chirurgie recommandée"
+        },
+        "rationale": {
+          "en": "Incorrect. A capable client's refusal is an exercise of their rights; it is documented and communicated to the team, not reported to authorities.",
+          "fr": "Incorrect. Le refus d'un client capable est l'exercice de ses droits; il est consigné et communiqué à l'équipe, et non signalé aux autorités."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Nurses must know their legislated reporting duties, including suspected child protection concerns (CYFSA), suspected sexual abuse of patients by regulated professionals (RHPA Code), and suspected harm to long-term care residents (FLTCA s. 28). Otherwise, information stays confidential.",
+      "fr": "L'infirmière doit connaître ses obligations légales de signalement, notamment pour la protection de l'enfance (LSEJF), l'abus sexuel de patients par des professionnels réglementés (Code des professions de la santé) et les préjudices aux résidents de soins de longue durée (LRSLD, art. 28). Sinon, l'information reste confidentielle."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41069_privacy.pdf",
+        "section": "Personal health information belongs to the client — legal requirements regarding disclosure",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Professional Boundaries and Nurse-Client Relationships",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41033_therapeutic.pdf",
+        "section": "Sexual abuse",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 28 Reporting certain matters to Director",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-036",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "In a long-term care home, an RPN sees a PSW grab a resident's arm roughly while transferring her, leaving a fresh bruise. The resident is now safe and comfortable. Which action meets the RPN's legal obligation under the Fixing Long-Term Care Act, 2021?",
+      "fr": "Dans un foyer de soins de longue durée, une IAA voit une PSSP saisir brusquement le bras d'une résidente pendant un transfert, ce qui laisse une ecchymose récente. La résidente est maintenant en sécurité et confortable. Quelle action respecte l'obligation légale de l'IAA selon la Loi de 2021 sur le redressement des soins de longue durée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell the director of care and let the director of care decide whether a report is needed",
+          "fr": "En informer la directrice des soins et la laisser décider si un signalement est nécessaire"
+        },
+        "rationale": {
+          "en": "Incorrect. Internal reporting is important, but the duty to report to the Director rests with the person who has the suspicion.",
+          "fr": "Incorrect. Le signalement interne est important, mais l'obligation de signaler au directeur incombe à la personne qui a le soupçon."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ensure the suspicion and the information it is based on are reported immediately to the Director, in addition to following the home's internal process",
+          "fr": "Veiller à ce que le soupçon et les renseignements sur lesquels il repose soient signalés immédiatement au directeur, en plus de suivre le processus interne du foyer"
+        },
+        "rationale": {
+          "en": "Correct. FLTCA s. 28 requires anyone with reasonable grounds to suspect abuse that caused harm or a risk of harm to report immediately to the Director; regulated health professionals are explicitly included.",
+          "fr": "Bonne réponse. L'article 28 de la LRSLD oblige toute personne ayant des motifs raisonnables de soupçonner des mauvais traitements ayant causé un préjudice ou un risque à le signaler immédiatement au directeur; les professionnels réglementés sont expressément visés."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Gather statements from other staff first to confirm that abuse occurred before reporting",
+          "fr": "Recueillir d'abord les déclarations d'autres membres du personnel pour confirmer les mauvais traitements avant de signaler"
+        },
+        "rationale": {
+          "en": "Incorrect. The Act requires reporting on reasonable grounds to suspect, immediately; proof is not required.",
+          "fr": "Incorrect. La Loi exige un signalement immédiat sur la base de motifs raisonnables de soupçonner; aucune preuve n'est requise."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Speak privately with the PSW about safe transfers and document the bruise",
+          "fr": "Parler en privé avec la PSSP des transferts sécuritaires et consigner l'ecchymose"
+        },
+        "rationale": {
+          "en": "Incorrect. Coaching and documentation do not meet the legal duty to report suspected abuse.",
+          "fr": "Incorrect. Le coaching et la documentation ne satisfont pas à l'obligation légale de signaler des mauvais traitements soupçonnés."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Under FLTCA s. 28, a person who has reasonable grounds to suspect abuse or neglect of a resident that resulted in harm or a risk of harm must immediately report the suspicion and its basis to the Director. Members of regulated health colleges must report even when the information is confidential.",
+      "fr": "Selon l'article 28 de la LRSLD, la personne qui a des motifs raisonnables de soupçonner que des mauvais traitements ou de la négligence ont causé un préjudice ou un risque de préjudice à un résident doit signaler immédiatement le soupçon et ses motifs au directeur. Les membres des ordres de santé réglementés doivent signaler même si l'information est confidentielle."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 28 Reporting certain matters to Director",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 5, statement 5.9",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-037",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "At 0845, an RPN with a heavy assignment considers documenting her 1000 medications as given so she will not fall behind. What does the CNO Documentation standard require?",
+      "fr": "À 8 h 45, une IAA ayant une lourde charge de travail songe à consigner ses médicaments de 10 h comme déjà administrés pour ne pas prendre de retard. Qu'exige la norme de documentation de l'OIIO?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Document in advance only if a colleague confirms the medications were given later",
+          "fr": "Consigner à l'avance seulement si une collègue confirme plus tard que les médicaments ont été donnés"
+        },
+        "rationale": {
+          "en": "Incorrect. Advance documentation is never acceptable, and nurses do not rely on others to verify their own entries.",
+          "fr": "Incorrect. La documentation anticipée n'est jamais acceptable, et l'infirmière ne compte pas sur d'autres pour vérifier ses propres entrées."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Document in advance and add a late correction if a dose is not given",
+          "fr": "Consigner à l'avance et ajouter une correction tardive si une dose n'est pas donnée"
+        },
+        "rationale": {
+          "en": "Incorrect. Pre-charting creates a false record, and other team members may act on it before it is corrected.",
+          "fr": "Incorrect. La documentation anticipée crée un faux dossier, et d'autres membres de l'équipe peuvent s'y fier avant la correction."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Document care at the time it is provided or as soon as possible afterward, never before it is given",
+          "fr": "Consigner les soins au moment où ils sont donnés ou le plus tôt possible après, jamais avant"
+        },
+        "rationale": {
+          "en": "Correct. Nurses document in a timely manner and do not document before care is provided.",
+          "fr": "Bonne réponse. L'infirmière consigne en temps opportun et ne documente pas des soins avant de les donner."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Document all medications for the shift at the end of the shift in one entry",
+          "fr": "Consigner tous les médicaments du quart en une seule entrée à la fin du quart"
+        },
+        "rationale": {
+          "en": "Incorrect. Delayed batch charting is not timely and can lead to errors such as repeat doses.",
+          "fr": "Incorrect. Une documentation groupée tardive n'est pas faite en temps opportun et peut entraîner des erreurs, comme des doses répétées."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Documentation must be timely, made at the time of care or as soon as possible after, and never before care is provided. Pre-charting creates a false record and is professional misconduct (CNO Documentation; Code of Conduct 3.11).",
+      "fr": "La documentation doit se faire en temps opportun, au moment des soins ou le plus tôt possible après, et jamais avant. La documentation anticipée crée un faux dossier et constitue une faute professionnelle (OIIO, Documentation; Code de conduite 3.11)."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Documentation",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf",
+        "section": "Documentation requirements",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 3, statement 3.11",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-038",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "At 1830, an RPN realizes she never documented the post-fall assessment she completed on Mr. Delorme at 1400. How should she document it?",
+      "fr": "À 18 h 30, une IAA se rend compte qu'elle n'a jamais consigné l'évaluation post-chute de M. Delorme qu'elle a faite à 14 h. Comment doit-elle la consigner?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Insert the note in the 1400 space so the record stays in chronological order",
+          "fr": "Insérer la note à 14 h pour que le dossier reste en ordre chronologique"
+        },
+        "rationale": {
+          "en": "Incorrect. Inserting the note in a past slot hides when it was written and misrepresents the record.",
+          "fr": "Incorrect. Insérer la note dans un créneau passé cache le moment de la rédaction et déforme le dossier."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Change the computer's time stamp to 1400 before entering the note",
+          "fr": "Modifier l'horodatage de l'ordinateur à 14 h avant d'entrer la note"
+        },
+        "rationale": {
+          "en": "Incorrect. Backdating an entry is falsifying a record.",
+          "fr": "Incorrect. Antidater une entrée constitue une falsification du dossier."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Skip the documentation because she already reported the fall verbally at handover",
+          "fr": "Ne pas documenter, puisqu'elle a déjà signalé la chute verbalement au rapport"
+        },
+        "rationale": {
+          "en": "Incorrect. Care that is not documented may be presumed not to have happened; a verbal report does not replace documentation.",
+          "fr": "Incorrect. Des soins non consignés peuvent être présumés ne pas avoir été donnés; un rapport verbal ne remplace pas la documentation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Make a new entry identified as a late entry, with the current date and time, that refers to the 1400 assessment",
+          "fr": "Faire une nouvelle entrée identifiée comme entrée tardive, avec la date et l'heure actuelles, qui renvoie à l'évaluation de 14 h"
+        },
+        "rationale": {
+          "en": "Correct. A late entry is clearly labelled, dated and timed when written, and refers to the time the care occurred.",
+          "fr": "Bonne réponse. Une entrée tardive est clairement indiquée, datée et horodatée au moment de sa rédaction, et renvoie à l'heure des soins."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Late entries must be clearly identified as late, dated and timed when written, and refer to the date and time of the care or event. Nurses never backdate or insert entries out of sequence (CNO Documentation).",
+      "fr": "Les entrées tardives doivent être clairement identifiées comme telles, datées et horodatées au moment de leur rédaction, et renvoyer à la date et à l'heure des soins ou de l'événement. L'infirmière n'antidate jamais une entrée et n'en insère jamais hors séquence (OIIO, Documentation)."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Documentation",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf",
+        "section": "Documentation requirements; Glossary — Late entry",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-039",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN realizes she entered a set of vital signs in the wrong client's electronic record. How should she correct the error?",
+      "fr": "Une IAA se rend compte qu'elle a entré des signes vitaux dans le dossier électronique du mauvais client. Comment doit-elle corriger l'erreur?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Follow the organization's correction process so the original entry stays retrievable and legible, then document in the correct record",
+          "fr": "Suivre le processus de correction de l'organisation afin que l'entrée initiale demeure récupérable et lisible, puis consigner dans le bon dossier"
+        },
+        "rationale": {
+          "en": "Correct. Nurses do not delete their documentation; corrections must leave the original retrievable and legible.",
+          "fr": "Bonne réponse. L'infirmière ne supprime pas ses entrées; les corrections doivent laisser l'original récupérable et lisible."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Delete the entry permanently so the wrong client's record is accurate",
+          "fr": "Supprimer définitivement l'entrée pour que le dossier du mauvais client soit exact"
+        },
+        "rationale": {
+          "en": "Incorrect. Deleting documentation is not permitted, even to fix an error.",
+          "fr": "Incorrect. Supprimer une entrée n'est pas permis, même pour corriger une erreur."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the unit clerk to remove the entry using administrator access",
+          "fr": "Demander à l'agente de l'unité de retirer l'entrée avec un accès administrateur"
+        },
+        "rationale": {
+          "en": "Incorrect. Having someone else erase the entry is still deletion and bypasses the proper correction process.",
+          "fr": "Incorrect. Faire effacer l'entrée par quelqu'un d'autre reste une suppression et contourne le processus de correction."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Leave the entry as it is and add the correct vital signs only to the right client's record",
+          "fr": "Laisser l'entrée telle quelle et ajouter les bons signes vitaux uniquement au dossier du bon client"
+        },
+        "rationale": {
+          "en": "Incorrect. An uncorrected error could lead to unsafe decisions for the wrong client.",
+          "fr": "Incorrect. Une erreur non corrigée pourrait entraîner des décisions dangereuses pour le mauvais client."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "When an error is made, nurses correct it following organizational policy so that the original documentation remains retrievable and legible. Nurses do not delete their own documentation and never alter entries made by others (CNO Documentation).",
+      "fr": "Lorsqu'une erreur survient, l'infirmière la corrige selon la politique de l'organisation afin que l'entrée initiale demeure récupérable et lisible. Elle ne supprime pas ses propres entrées et ne modifie jamais celles des autres (OIIO, Documentation)."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Documentation",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf",
+        "section": "Documentation requirements",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-040",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN telephones the on-call physician about a client's new confusion. Which elements should the RPN document about this communication? Select all that apply.",
+      "fr": "Une IAA téléphone au médecin de garde au sujet d'une nouvelle confusion chez un client. Quels éléments l'IAA doit-elle consigner au sujet de cette communication? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The physician's name and title",
+          "fr": "Le nom et le titre du médecin"
+        },
+        "rationale": {
+          "en": "Correct. CNO requires documenting the name and designated title of team members communicated with.",
+          "fr": "Bonne réponse. L'OIIO exige de consigner le nom et le titre des membres de l'équipe avec qui on communique."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "That the communication was by telephone",
+          "fr": "Le fait que la communication a eu lieu par téléphone"
+        },
+        "rationale": {
+          "en": "Correct. The mode of communication must be documented.",
+          "fr": "Bonne réponse. Le mode de communication doit être consigné."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The outcome of the discussion, including any orders received",
+          "fr": "Le résultat de la discussion, y compris les ordonnances reçues"
+        },
+        "rationale": {
+          "en": "Correct. The outcome shows what was decided and supports continuity of care.",
+          "fr": "Bonne réponse. Le résultat montre ce qui a été décidé et soutient la continuité des soins."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The date and time of the call",
+          "fr": "La date et l'heure de l'appel"
+        },
+        "rationale": {
+          "en": "Correct. All entries must include the date and time.",
+          "fr": "Bonne réponse. Toutes les entrées doivent comporter la date et l'heure."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "The RPN's opinion that the physician seemed annoyed",
+          "fr": "L'opinion de l'IAA selon laquelle le médecin semblait agacé"
+        },
+        "rationale": {
+          "en": "Incorrect. Personal impressions of a colleague's attitude are not relevant clinical information.",
+          "fr": "Incorrect. Les impressions personnelles sur l'attitude d'un collègue ne sont pas des renseignements cliniques pertinents."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Details about other clients discussed during the same call",
+          "fr": "Les détails sur d'autres clients abordés pendant le même appel"
+        },
+        "rationale": {
+          "en": "Incorrect. Other clients' information does not belong in this client's record and would breach their privacy.",
+          "fr": "Incorrect. Les renseignements sur d'autres clients n'ont pas leur place dans ce dossier et porteraient atteinte à leur vie privée."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Nurses document relevant communication with team members, including the person's name and title, the mode of communication and the outcome, with the date and time (CNO Documentation). Entries stay objective and specific to the client.",
+      "fr": "L'infirmière consigne les communications pertinentes avec l'équipe, y compris le nom et le titre de la personne, le mode de communication et le résultat, avec la date et l'heure (OIIO, Documentation). Les entrées restent objectives et propres au client."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Documentation",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf",
+        "section": "Communication — accountabilities; Documentation requirements",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-041",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RN completes a full assessment of an RPN's client, then is called to an emergency on another unit. The RN asks the RPN, 'Can you chart my assessment for me? I'll sign it later.' There is no code or procedure under way. What is the RPN's best response?",
+      "fr": "Une IA fait une évaluation complète d'un client de l'IAA, puis est appelée à une urgence dans une autre unité. Elle demande à l'IAA : « Peux-tu consigner mon évaluation pour moi? Je la signerai plus tard. » Aucune réanimation ni intervention n'est en cours. Quelle est la meilleure réponse de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Chart the assessment under her own name, since she is the client's assigned nurse",
+          "fr": "Consigner l'évaluation sous son propre nom, puisqu'elle est l'infirmière assignée au client"
+        },
+        "rationale": {
+          "en": "Incorrect. This would record an assessment she did not perform as if it were hers, creating an inaccurate record.",
+          "fr": "Incorrect. Cela consignerait une évaluation qu'elle n'a pas faite comme si elle était la sienne, ce qui crée un dossier inexact."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain that the RN needs to document her own assessment when she is able, since nurses document only care they provide unless acting as a designated recorder",
+          "fr": "Expliquer que l'IA doit consigner elle-même son évaluation dès qu'elle le pourra, car l'infirmière ne consigne que les soins qu'elle donne, sauf si elle agit comme personne désignée à la consignation"
+        },
+        "rationale": {
+          "en": "Correct. CNO states nurses document care they provide and do not document care given by another person, except as a designated recorder in situations such as a cardiac arrest.",
+          "fr": "Bonne réponse. L'OIIO précise que l'infirmière consigne les soins qu'elle donne et ne consigne pas ceux donnés par une autre personne, sauf comme personne désignée à la consignation dans des situations comme un arrêt cardiaque."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Chart the assessment under the RN's name and have the RN co-sign it later",
+          "fr": "Consigner l'évaluation au nom de l'IA et la faire cosigner plus tard par l'IA"
+        },
+        "rationale": {
+          "en": "Incorrect. CNO's Documentation standard states nurses do not co-sign entries, and this is not a designated-recorder situation.",
+          "fr": "Incorrect. La norme de documentation de l'OIIO précise que l'infirmière ne cosigne pas d'entrées, et ce n'est pas une situation de personne désignée à la consignation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Leave the assessment undocumented and mention it at handover instead",
+          "fr": "Ne pas consigner l'évaluation et la mentionner plutôt au rapport"
+        },
+        "rationale": {
+          "en": "Incorrect. The assessment must be documented; the issue is who documents it, not whether it is documented.",
+          "fr": "Incorrect. L'évaluation doit être consignée; la question est de savoir qui la consigne, et non si elle l'est."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Each nurse documents the care and assessments they personally provide. Documenting care given by someone else is acceptable only for a designated recorder (for example, during a cardiac arrest) under employer policy, and nurses do not co-sign entries (CNO Documentation, in effect February 1, 2026).",
+      "fr": "Chaque infirmière consigne les soins et évaluations qu'elle fait elle-même. Consigner les soins donnés par une autre personne n'est acceptable que pour une personne désignée à la consignation (par exemple pendant un arrêt cardiaque) selon la politique de l'employeur, et l'infirmière ne cosigne pas d'entrées (OIIO, Documentation, en vigueur le 1er février 2026)."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Documentation",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf",
+        "section": "Documentation requirements; Glossary — Designated recorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: CNO Documentation standard (effective Feb 1, 2026) states nurses 'do not co-sign documentation entries'; confirm wording and how it applies to employer co-signature policies."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-042",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Osei, who is capable, refuses his scheduled subcutaneous enoxaparin after the RPN explains its purpose and the risk of blood clots. Which actions are appropriate? Select all that apply.",
+      "fr": "M. Osei, qui est capable, refuse son injection sous-cutanée d'énoxaparine prévue après que l'IAA lui a expliqué son but et le risque de caillots. Quelles actions sont appropriées? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Respect the refusal and explore his reasons",
+          "fr": "Respecter le refus et explorer ses raisons"
+        },
+        "rationale": {
+          "en": "Correct. A capable client has the right to refuse treatment; understanding his reasons may reveal concerns that can be addressed.",
+          "fr": "Bonne réponse. Un client capable a le droit de refuser un traitement; comprendre ses raisons peut révéler des inquiétudes auxquelles on peut répondre."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Document the refusal, the information given and the client's stated reasons",
+          "fr": "Consigner le refus, l'information donnée et les raisons invoquées par le client"
+        },
+        "rationale": {
+          "en": "Correct. Documentation shows the client was informed and supports continuity of care.",
+          "fr": "Bonne réponse. La documentation montre que le client a été informé et favorise la continuité des soins."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Notify the prescriber of the refused dose",
+          "fr": "Aviser le prescripteur de la dose refusée"
+        },
+        "rationale": {
+          "en": "Correct. The prescriber needs to know so the plan can be reviewed.",
+          "fr": "Bonne réponse. Le prescripteur doit être informé afin de revoir le plan."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give the injection later while he is asleep",
+          "fr": "Administrer l'injection plus tard pendant qu'il dort"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving a refused treatment without consent violates his rights and the law.",
+          "fr": "Incorrect. Administrer un traitement refusé sans consentement viole ses droits et la loi."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Record only that the client is 'non-compliant'",
+          "fr": "Consigner seulement que le client est « non observant »"
+        },
+        "rationale": {
+          "en": "Incorrect. A label is judgmental and incomplete; the record should show the facts, information given and reasons.",
+          "fr": "Incorrect. Une étiquette est porteuse de jugement et incomplète; le dossier doit montrer les faits, l'information donnée et les raisons."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Ask his daughter to convince him, since she is listed as his emergency contact",
+          "fr": "Demander à sa fille de le convaincre, puisqu'elle est inscrite comme personne à joindre en cas d'urgence"
+        },
+        "rationale": {
+          "en": "Incorrect. Involving family without his consent breaches confidentiality and pressures a capable client.",
+          "fr": "Incorrect. Faire intervenir la famille sans son consentement porte atteinte à la confidentialité et exerce une pression sur un client capable."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "A capable client may refuse treatment. The nurse respects the decision, ensures the client understands the consequences, explores reasons, notifies the prescriber and documents clearly and objectively (CNO Consent; Documentation; Code of Conduct 1.3–1.4).",
+      "fr": "Un client capable peut refuser un traitement. L'infirmière respecte la décision, s'assure qu'il en comprend les conséquences, explore ses raisons, avise le prescripteur et consigne de façon claire et objective (OIIO, Consentement; Documentation; Code de conduite 1.3–1.4)."
+    },
+    "references": [
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/policy/41020_consent.pdf",
+        "section": "Summary",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Documentation",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf",
+        "section": "Communication — accountabilities",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 1",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-043",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A clinic introduces an employer-approved AI scribe that drafts nursing notes from recorded client conversations. Which actions by the RPN meet CNO expectations? Select all that apply.",
+      "fr": "Une clinique adopte un outil de transcription par IA approuvé par l'employeur qui rédige des ébauches de notes infirmières à partir de conversations enregistrées avec les clients. Quelles actions de l'IAA répondent aux attentes de l'OIIO? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Obtain the client's informed consent before using the tool, as set out in employer policy",
+          "fr": "Obtenir le consentement éclairé du client avant d'utiliser l'outil, selon la politique de l'employeur"
+        },
+        "rationale": {
+          "en": "Correct. CNO requires informed consent when AI technologies are used for documentation.",
+          "fr": "Bonne réponse. L'OIIO exige un consentement éclairé lorsque des technologies d'IA servent à la documentation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Review and correct the AI-generated draft for accuracy before it becomes part of the record",
+          "fr": "Revoir et corriger l'ébauche produite par l'IA avant qu'elle soit versée au dossier"
+        },
+        "rationale": {
+          "en": "Correct. Nurses remain accountable for documentation generated with technology and must review it for accuracy.",
+          "fr": "Bonne réponse. L'infirmière demeure responsable de la documentation produite par la technologie et doit en vérifier l'exactitude."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Paste client details into a free public chatbot to summarize a long note",
+          "fr": "Copier les renseignements du client dans un robot conversationnel public gratuit pour résumer une longue note"
+        },
+        "rationale": {
+          "en": "Incorrect. Unapproved platforms do not meet privacy requirements and expose personal health information.",
+          "fr": "Incorrect. Les plateformes non approuvées ne respectent pas les exigences de confidentialité et exposent les renseignements de santé."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Allow the AI note to be filed automatically without review to save time",
+          "fr": "Laisser la note de l'IA être versée automatiquement sans révision pour gagner du temps"
+        },
+        "rationale": {
+          "en": "Incorrect. Filing unreviewed AI output risks inaccurate documentation for which the nurse remains accountable.",
+          "fr": "Incorrect. Verser un texte d'IA non révisé risque d'entraîner une documentation inexacte dont l'infirmière demeure responsable."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Use the tool only within the employer's approved systems and policies",
+          "fr": "N'utiliser l'outil que dans les systèmes et selon les politiques approuvés par l'employeur"
+        },
+        "rationale": {
+          "en": "Correct. Nurses use approved devices and technologies that meet legislative and employer requirements.",
+          "fr": "Bonne réponse. L'infirmière utilise des appareils et technologies approuvés qui respectent les exigences légales et celles de l'employeur."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "e"
+    ],
+    "rationale": {
+      "en": "Nurses remain accountable for any documentation produced with technology such as AI. They obtain the client's informed consent per employer policy, use only approved tools, and review drafts for accuracy before they enter the record (CNO Documentation; Confidentiality and Privacy).",
+      "fr": "L'infirmière demeure responsable de toute documentation produite au moyen d'une technologie comme l'IA. Elle obtient le consentement éclairé du client selon la politique de l'employeur, n'utilise que des outils approuvés et vérifie l'exactitude des ébauches avant leur versement au dossier (OIIO, Documentation; Confidentialité et vie privée)."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Documentation",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf",
+        "section": "Communication; Information security",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41069_privacy.pdf",
+        "section": "Use — accountabilities",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-044",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A physician standing at the nursing station tells the RPN, 'Start Mrs. Wong on amlodipine 5 mg PO daily. Just take it as a verbal order, I'm in a hurry.' The client is stable and the situation is not urgent. What should the RPN do?",
+      "fr": "Un médecin au poste des infirmières dit à l'IAA : « Commence l'amlodipine 5 mg PO die pour Mme Wong. Prends-le comme ordonnance verbale, je suis pressé. » La cliente est stable et la situation n'est pas urgente. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Accept the verbal order and give the first dose right away",
+          "fr": "Accepter l'ordonnance verbale et administrer la première dose immédiatement"
+        },
+        "rationale": {
+          "en": "Incorrect. This non-urgent situation does not meet the conditions for a verbal order.",
+          "fr": "Incorrect. Cette situation non urgente ne remplit pas les conditions d'une ordonnance verbale."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Write the order in the chart under the physician's name for him to sign later",
+          "fr": "Inscrire l'ordonnance au dossier au nom du médecin pour qu'il la signe plus tard"
+        },
+        "rationale": {
+          "en": "Incorrect. Writing an order under someone else's name without proper authority creates an inaccurate record.",
+          "fr": "Incorrect. Inscrire une ordonnance au nom d'une autre personne sans autorisation appropriée crée un dossier inexact."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the physician to enter the order directly, because verbal orders are for emergencies or when the prescriber cannot document",
+          "fr": "Demander au médecin d'entrer lui-même l'ordonnance, car les ordonnances verbales sont réservées aux urgences ou aux situations où le prescripteur ne peut pas documenter"
+        },
+        "rationale": {
+          "en": "Correct. CNO's Scope of Practice standard limits verbal orders to emergencies or when the prescriber is unable to document, such as in the operating room.",
+          "fr": "Bonne réponse. La norme Champ d'exercice de l'OIIO limite les ordonnances verbales aux urgences ou aux situations où le prescripteur ne peut pas documenter, comme au bloc opératoire."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the unit clerk to transcribe the order from memory after the physician leaves",
+          "fr": "Demander à l'agente de l'unité de transcrire l'ordonnance de mémoire après le départ du médecin"
+        },
+        "rationale": {
+          "en": "Incorrect. Relaying an order through a third party from memory increases the risk of error.",
+          "fr": "Incorrect. Transmettre une ordonnance de mémoire par une tierce personne augmente le risque d'erreur."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Orders must be clear, complete and appropriate. Verbal orders should be used only in emergencies or when the prescriber cannot document the order; otherwise the prescriber documents it directly (CNO Scope of Practice, Direct orders).",
+      "fr": "Les ordonnances doivent être claires, complètes et appropriées. Les ordonnances verbales ne doivent servir qu'en cas d'urgence ou lorsque le prescripteur ne peut pas documenter l'ordonnance; sinon, il la documente lui-même (OIIO, Champ d'exercice, Ordonnances directes)."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Scope of Practice",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49041-scope-of-practice.pdf",
+        "section": "Authorizing mechanisms — Direct orders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-045",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "At discharge, a client's family hands the RPN a $200 restaurant gift card 'for taking such good care of Dad.' What is the RPN's most appropriate response?",
+      "fr": "Au congé, la famille d'un client remet à l'IAA une carte-cadeau de restaurant de 200 $ « pour avoir si bien pris soin de papa ». Quelle est la réponse la plus appropriée de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Accept the gift card, because the client is being discharged and the relationship is ending",
+          "fr": "Accepter la carte-cadeau, puisque le client reçoit son congé et que la relation prend fin"
+        },
+        "rationale": {
+          "en": "Incorrect. Discharge does not make a gift of significant value acceptable.",
+          "fr": "Incorrect. Le congé ne rend pas acceptable un cadeau d'une valeur importante."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Accept the card and share it with the rest of the unit staff",
+          "fr": "Accepter la carte et la partager avec le reste du personnel de l'unité"
+        },
+        "rationale": {
+          "en": "Incorrect. Sharing it does not change its value or the boundary concern.",
+          "fr": "Incorrect. Le partager ne change ni sa valeur ni le problème de limites professionnelles."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Accept the card privately so the family is not embarrassed",
+          "fr": "Accepter la carte en privé pour ne pas embarrasser la famille"
+        },
+        "rationale": {
+          "en": "Incorrect. Accepting privately adds secrecy, a warning sign of a boundary crossing.",
+          "fr": "Incorrect. Accepter en privé ajoute du secret, un signe avant-coureur de transgression des limites."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Thank the family warmly and politely decline the gift card, explaining that nurses cannot accept gifts of more than token value",
+          "fr": "Remercier chaleureusement la famille et refuser poliment la carte-cadeau en expliquant que l'infirmière ne peut pas accepter de cadeaux d'une valeur plus que symbolique"
+        },
+        "rationale": {
+          "en": "Correct. CNO states gifts should never be more than token value, and refusing politely protects the therapeutic relationship.",
+          "fr": "Bonne réponse. L'OIIO précise que les cadeaux ne doivent jamais dépasser une valeur symbolique; un refus poli protège la relation thérapeutique."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Nurses avoid giving or accepting gifts because they can blur boundaries and create conflicts of interest. A gift should never have more than token value; if unsure, the nurse consults the employer (CNO Professional Boundaries).",
+      "fr": "L'infirmière évite de donner ou d'accepter des cadeaux, car ils peuvent brouiller les limites et créer des conflits d'intérêts. Un cadeau ne doit jamais dépasser une valeur symbolique; en cas de doute, l'infirmière consulte l'employeur (OIIO, Limites professionnelles)."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Professional Boundaries and Nurse-Client Relationships",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41033_therapeutic.pdf",
+        "section": "Professional boundaries — Gifts",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-046",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Which actions by an RPN maintain professional boundaries with clients? Select all that apply.",
+      "fr": "Quelles actions d'une IAA maintiennent les limites professionnelles avec les clients? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Declining a friend request from a current client on her personal social media account",
+          "fr": "Refuser une demande d'amitié d'un client actuel sur son compte personnel de médias sociaux"
+        },
+        "rationale": {
+          "en": "Correct. CNO directs nurses not to connect with or accept friend requests from clients on personal social media.",
+          "fr": "Bonne réponse. L'OIIO demande de ne pas se connecter avec des clients ni d'accepter leurs demandes d'amitié sur les médias sociaux personnels."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Lending money to a client who is short on rent this month",
+          "fr": "Prêter de l'argent à un client qui manque d'argent pour son loyer ce mois-ci"
+        },
+        "rationale": {
+          "en": "Incorrect. Nurses refrain from financial transactions with clients unrelated to care.",
+          "fr": "Incorrect. L'infirmière s'abstient de toute transaction financière avec un client sans lien avec les soins."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Limiting personal information shared with clients to what supports the therapeutic relationship",
+          "fr": "Limiter les renseignements personnels communiqués aux clients à ce qui soutient la relation thérapeutique"
+        },
+        "rationale": {
+          "en": "Correct. Self-disclosure should be limited and serve the client's needs, not the nurse's.",
+          "fr": "Bonne réponse. La divulgation de soi doit être limitée et servir les besoins du client, et non ceux de l'infirmière."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Meeting a recently discharged client for coffee as a friend",
+          "fr": "Rencontrer un client récemment sorti pour prendre un café en amis"
+        },
+        "rationale": {
+          "en": "Incorrect. Socializing outside the care plan blurs the professional relationship.",
+          "fr": "Incorrect. Socialiser en dehors du plan de soins brouille la relation professionnelle."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Consulting her manager when unsure whether a client's request crosses a boundary",
+          "fr": "Consulter sa gestionnaire lorsqu'elle n'est pas certaine qu'une demande d'un client franchit une limite"
+        },
+        "rationale": {
+          "en": "Correct. Nurses consult a colleague or manager when there are concerns about boundaries.",
+          "fr": "Bonne réponse. L'infirmière consulte une collègue ou une gestionnaire en cas de préoccupation quant aux limites."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Maintaining boundaries is always the nurse's responsibility. Nurses avoid personal social media connections, financial dealings and friendships with clients, limit self-disclosure and consult when unsure (CNO Professional Boundaries).",
+      "fr": "Le maintien des limites relève toujours de l'infirmière. Elle évite les liens personnels sur les médias sociaux, les transactions financières et les amitiés avec les clients, limite la divulgation de soi et consulte en cas de doute (OIIO, Limites professionnelles)."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Professional Boundaries and Nurse-Client Relationships",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41033_therapeutic.pdf",
+        "section": "Professional boundaries — accountabilities; Professional boundaries and technology use",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-047",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RPN on a palliative care unit is assigned to Mr. Hassan, who is scheduled to receive medical assistance in dying (MAID) this afternoon. The RPN has a conscientious objection to participating in MAID. What should the RPN do?",
+      "fr": "Une IAA d'une unité de soins palliatifs est affectée à M. Hassan, qui doit recevoir l'aide médicale à mourir (AMM) cet après-midi. L'IAA a une objection de conscience à participer à l'AMM. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Promptly tell the charge nurse or manager so care can be transferred to a non-objecting nurse, and keep providing respectful care until then",
+          "fr": "Informer rapidement l'infirmière responsable ou la gestionnaire pour que les soins soient transférés à une infirmière non objectrice, et continuer à donner des soins respectueux d'ici là"
+        },
+        "rationale": {
+          "en": "Correct. Nurses with a conscientious objection must raise it promptly, ensure the client's access to care is not impeded, and continue care until alternative arrangements are in place.",
+          "fr": "Bonne réponse. L'infirmière qui a une objection de conscience doit la signaler rapidement, veiller à ne pas entraver l'accès du client aux soins et continuer les soins jusqu'à ce que d'autres arrangements soient pris."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Leave the client's room and refuse further contact once she learns about the plan",
+          "fr": "Quitter la chambre du client et refuser tout autre contact dès qu'elle apprend le plan"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving without arranging replacement care could abandon the client.",
+          "fr": "Incorrect. Partir sans organiser de relève pourrait constituer un abandon du client."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Share her beliefs with Mr. Hassan and encourage him to reconsider",
+          "fr": "Faire part de ses croyances à M. Hassan et l'encourager à reconsidérer sa décision"
+        },
+        "rationale": {
+          "en": "Incorrect. Nurses do not impose personal beliefs; information must be accurate and given without moral judgment.",
+          "fr": "Incorrect. L'infirmière n'impose pas ses croyances personnelles; l'information doit être exacte et donnée sans jugement moral."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Quietly swap assignments with a colleague without informing anyone",
+          "fr": "Échanger discrètement son affectation avec une collègue sans en informer personne"
+        },
+        "rationale": {
+          "en": "Incorrect. Informal swaps may leave gaps; the objection should be raised with the employer and team so continuity is ensured.",
+          "fr": "Incorrect. Un échange informel peut créer des lacunes; l'objection doit être signalée à l'employeur et à l'équipe pour assurer la continuité."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Nurses may limit care for reasons of conscience or religion, but must raise the objection promptly with the employer, ensure the client's access to care is not impeded, facilitate an effective transfer and maintain respectful care until alternatives are in place (CNO Discontinuing or Declining to Provide Care; Code of Conduct 1.9).",
+      "fr": "L'infirmière peut limiter ses soins pour des raisons de conscience ou de religion, mais doit signaler rapidement son objection à l'employeur, veiller à ne pas entraver l'accès du client aux soins, faciliter un transfert efficace et maintenir des soins respectueux jusqu'à ce que d'autres arrangements soient en place (OIIO, Cesser ou refuser de fournir des soins; Code de conduite 1.9)."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Discontinuing or Declining to Provide Care",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/ps-discontinuing-or-declining-to-provide-care-en.pdf",
+        "section": "Conscientious Objection; Nursing Accountabilities",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 1, statement 1.9",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-048",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A new RPN in a long-term care home reviews the Residents' Bill of Rights in the Fixing Long-Term Care Act, 2021. Which are rights listed in the Act? Select all that apply.",
+      "fr": "Une nouvelle IAA d'un foyer de soins de longue durée revoit la Déclaration des droits des résidents de la Loi de 2021 sur le redressement des soins de longue durée. Lesquels sont des droits énumérés dans la Loi? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "To communicate in confidence, receive visitors of their choice and consult in private",
+          "fr": "Communiquer en toute confidentialité, recevoir les visiteurs de son choix et consulter en privé"
+        },
+        "rationale": {
+          "en": "Correct. This is right 6 in s. 3(1).",
+          "fr": "Bonne réponse. C'est le droit 6 du par. 3(1)."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "To participate fully in developing and revising their plan of care",
+          "fr": "Participer pleinement à l'élaboration et à la révision de son programme de soins"
+        },
+        "rationale": {
+          "en": "Correct. This is part of right 19.",
+          "fr": "Bonne réponse. Cela fait partie du droit 19."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "To raise concerns or recommend changes without fear of reprisal",
+          "fr": "Faire part de ses préoccupations ou recommander des changements sans crainte de représailles"
+        },
+        "rationale": {
+          "en": "Correct. Right 29 protects residents who raise concerns.",
+          "fr": "Bonne réponse. Le droit 29 protège les résidents qui expriment des préoccupations."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "To have family and friends present 24 hours a day when dying or very ill",
+          "fr": "Avoir la présence de sa famille et de ses amis 24 heures sur 24 lorsqu'il est mourant ou très malade"
+        },
+        "rationale": {
+          "en": "Correct. This is right 26.",
+          "fr": "Bonne réponse. C'est le droit 26."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "To choose which individual staff member provides their care each shift",
+          "fr": "Choisir le membre du personnel qui lui donne des soins à chaque quart"
+        },
+        "rationale": {
+          "en": "Incorrect. Residents have the right to be told who is responsible for and providing their care, not to choose individual staff.",
+          "fr": "Incorrect. Les résidents ont le droit de savoir qui est responsable de leurs soins et qui les donne, et non de choisir chaque membre du personnel."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "To be exempt from all safety rules that limit personal possessions",
+          "fr": "Être exempté de toutes les règles de sécurité qui limitent les effets personnels"
+        },
+        "rationale": {
+          "en": "Incorrect. Residents may keep and display possessions subject to safety requirements and the rights of others.",
+          "fr": "Incorrect. Les résidents peuvent garder et exposer leurs effets personnels sous réserve des exigences de sécurité et des droits des autres."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "The Residents' Bill of Rights (FLTCA s. 3) includes dignity and respect, freedom from abuse and neglect, privacy, participation in the plan of care, consent, confidentiality, visitors, palliative care and the right to raise concerns without reprisal. Licensees must fully respect and promote these rights.",
+      "fr": "La Déclaration des droits des résidents (LRSLD, art. 3) comprend la dignité et le respect, la protection contre les mauvais traitements et la négligence, l'intimité, la participation au programme de soins, le consentement, la confidentialité, les visites, les soins palliatifs et le droit d'exprimer des préoccupations sans représailles. Les titulaires de permis doivent respecter et promouvoir pleinement ces droits."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 3(1) Residents' Bill of Rights",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-049",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Morin, a capable long-term care resident, tells the RPN she does not want her daughter to see her care plan. Later, the daughter, who is not her substitute decision-maker for any current decision, asks the RPN for a copy. What should the RPN do?",
+      "fr": "Mme Morin, résidente capable d'un foyer de soins de longue durée, dit à l'IAA qu'elle ne veut pas que sa fille voie son programme de soins. Plus tard, la fille, qui n'est sa mandataire spéciale pour aucune décision actuelle, demande une copie à l'IAA. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the daughter a copy, because family members have a right to see care plans in long-term care",
+          "fr": "Donner une copie à la fille, car les membres de la famille ont le droit de voir les programmes de soins en soins de longue durée"
+        },
+        "rationale": {
+          "en": "Incorrect. The Residents' Bill of Rights gives the resident, not family, the right to confidentiality and access to her records.",
+          "fr": "Incorrect. La Déclaration des droits des résidents accorde à la résidente, et non à sa famille, le droit à la confidentialité et à l'accès à son dossier."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Decline to share the care plan, explaining that her mother has not consented, and offer to let Mrs. Morin know about the request",
+          "fr": "Refuser de communiquer le programme de soins en expliquant que sa mère n'y a pas consenti, et offrir d'informer Mme Morin de la demande"
+        },
+        "rationale": {
+          "en": "Correct. A capable resident controls disclosure of her personal health information; a family member who is not acting as substitute needs the resident's consent.",
+          "fr": "Bonne réponse. Une résidente capable contrôle la divulgation de ses renseignements personnels sur la santé; un proche qui n'agit pas comme mandataire a besoin de son consentement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Share only the parts of the care plan that do not include diagnoses",
+          "fr": "Communiquer seulement les parties du programme de soins qui ne contiennent pas de diagnostics"
+        },
+        "rationale": {
+          "en": "Incorrect. The whole care plan is personal health information; partial disclosure still breaches her instruction.",
+          "fr": "Incorrect. Tout le programme de soins est un renseignement personnel sur la santé; une divulgation partielle enfreint quand même sa directive."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the director of care to decide whether the daughter's request outweighs her mother's wishes",
+          "fr": "Demander à la directrice des soins de décider si la demande de la fille l'emporte sur les souhaits de sa mère"
+        },
+        "rationale": {
+          "en": "Incorrect. The capable resident's decision governs; no one can override it to satisfy a family request.",
+          "fr": "Incorrect. La décision de la résidente capable prévaut; personne ne peut l'écarter pour satisfaire une demande familiale."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Capable clients decide who may receive their personal health information. Residents have the right to have their information kept confidential under PHIPA (FLTCA s. 3(1) para. 19(iv)); disclosure to a family member who is not acting as substitute decision-maker requires the resident's consent.",
+      "fr": "Les clients capables décident qui peut recevoir leurs renseignements personnels sur la santé. Les résidents ont droit à la confidentialité de leurs renseignements selon la LPRPS (LRSLD, par. 3(1), disposition 19 iv)); la divulgation à un proche qui n'agit pas comme mandataire exige le consentement de la résidente."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 3(1) para. 19(iv)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41069_privacy.pdf",
+        "section": "Personal health information belongs to the client",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 18 Elements of consent",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-050",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "In a long-term care home, Mr. Leblanc, who has dementia, suddenly raises his cane to strike another resident in the lounge. There is no order for a restraint and no time to contact his substitute decision-maker. What is the RPN's most appropriate action?",
+      "fr": "Dans un foyer de soins de longue durée, M. Leblanc, atteint de démence, lève soudainement sa canne pour frapper un autre résident dans le salon. Il n'y a pas d'ordonnance de contention ni le temps de joindre son mandataire spécial. Quelle est l'action la plus appropriée de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wait until the substitute decision-maker can be reached to give consent before intervening",
+          "fr": "Attendre de joindre le mandataire spécial pour obtenir son consentement avant d'intervenir"
+        },
+        "rationale": {
+          "en": "Incorrect. Consent is not required for immediate action to prevent serious bodily harm, and waiting puts the other resident at risk.",
+          "fr": "Incorrect. Le consentement n'est pas requis pour une action immédiate visant à prévenir des lésions graves, et attendre met l'autre résident en danger."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Apply a seat-belt restraint to his wheelchair for the rest of the shift",
+          "fr": "Attacher une ceinture de contention à son fauteuil roulant pour le reste du quart"
+        },
+        "rationale": {
+          "en": "Incorrect. Ongoing restraint goes beyond the immediate emergency and requires the conditions and requirements set out under the FLTCA.",
+          "fr": "Incorrect. Une contention prolongée dépasse l'urgence immédiate et exige les conditions et exigences prévues par la LRSLD."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Use the least force needed to prevent immediate harm, then notify the RN and physician, inform the substitute decision-maker and document",
+          "fr": "Utiliser le minimum de force nécessaire pour prévenir un préjudice immédiat, puis aviser l'IA et le médecin, informer le mandataire spécial et consigner"
+        },
+        "rationale": {
+          "en": "Correct. The HCCA preserves the common law duty to restrain when immediate action is needed to prevent serious bodily harm; follow-up, communication and documentation must follow.",
+          "fr": "Bonne réponse. La LCSS maintient le devoir de common law de maîtriser une personne lorsqu'une action immédiate est nécessaire pour prévenir des lésions graves; le suivi, la communication et la documentation doivent suivre."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Move the other resident away and take no further action, since no one was hurt",
+          "fr": "Éloigner l'autre résident et ne rien faire de plus, puisque personne n'a été blessé"
+        },
+        "rationale": {
+          "en": "Incorrect. Separating residents may help, but the event must be reported, assessed and documented to prevent recurrence.",
+          "fr": "Incorrect. Séparer les résidents peut aider, mais l'événement doit être signalé, évalué et consigné pour prévenir une récidive."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Residents have the right not to be restrained except as permitted under the FLTCA. The HCCA does not affect the common law duty to restrain or confine when immediate action is necessary to prevent serious bodily harm (s. 7); any such action is the least needed, brief, communicated and documented.",
+      "fr": "Les résidents ont le droit de ne pas être soumis à la contention, sauf dans les cas permis par la LRSLD. La LCSS ne modifie pas le devoir de common law de maîtriser ou de confiner une personne lorsqu'une action immédiate est nécessaire pour prévenir des lésions graves (art. 7); une telle action est minimale, brève, communiquée et consignée."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 7 Restraint, confinement",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 3(1) para. 24",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm current FLTCA/O. Reg. 246/22 requirements for documentation and notification after emergency restraint in long-term care."
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

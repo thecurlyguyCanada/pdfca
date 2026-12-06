@@ -1,0 +1,3037 @@
+[
+  {
+    "id": "nclex-rn-case-005-1",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "caseId": "nclex-rn-case-005",
+    "ncjmm": "recognize-cues",
+    "stem": {
+      "en": "The nurse reviews the 1800 assessment. Highlight the findings that require immediate follow-up."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Restless; says \"something is wrong.\""
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Restlessness and a sense of doom are early signs of reduced cerebral perfusion in shock."
+        }
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Pain 5/10 at incision."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require immediate follow-up. Moderate incisional pain is expected on the day of surgery and is managed with the ordered analgesia."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "Skin pale, cool and clammy."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Vasoconstriction diverts blood to vital organs, causing cool, pale, clammy skin."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Abdominal dressing saturated with bright red blood."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Bright red blood saturating the dressing indicates active bleeding."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Bowel sounds absent."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require immediate follow-up. Absent bowel sounds are expected on the day of abdominal surgery."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "JP drain 280 mL bright red blood since 1600."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. A sharp increase in bright red drainage indicates hemorrhage."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Urine output 30 mL over the past 2 hours."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. 15 mL/h is below 30 mL/h, showing poor kidney perfusion."
+        }
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "SpO2 96% on 2 L/min."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require immediate follow-up. Oxygen saturation is acceptable and unchanged."
+        }
+      }
+    ],
+    "answer": [
+      "s1",
+      "s3",
+      "s4",
+      "s6",
+      "s7"
+    ],
+    "rationale": {
+      "en": "Early hemorrhage after surgery shows as restlessness or anxiety, pale cool clammy skin, rising heart rate, a narrowing pulse pressure, falling urine output and visible blood loss in dressings or drains. Hypotension is a late sign. Absent bowel sounds and moderate incisional pain are expected on the day of surgery."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-3-hospitalized-postoperative-patient",
+        "section": "27.3 Hospitalized Postoperative Patient",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-2-hypovolemic-shock",
+        "section": "23.2 Hypovolemic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-005-2",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-005",
+    "ncjmm": "analyze-cues",
+    "stem": {
+      "en": "Complete the sentences by choosing the most likely option for each blank."
+    },
+    "template": {
+      "en": "The pulse pressure narrowing from 54 to 18 mm Hg reflects [[b1]]. The urine output of 15 mL/h indicates [[b2]], and the client's restlessness is most likely caused by [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "improved cardiac contractility"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "compensatory vasoconstriction raising the diastolic pressure"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "fluid overload from IV therapy"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "pain-related hypertension"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "With falling stroke volume, sympathetic vasoconstriction keeps the diastolic pressure up while the systolic falls, so the pulse pressure narrows. Improved contractility would widen it, and the BP is falling, not rising."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "reduced kidney perfusion"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a normal antidiuretic response to surgery"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "opioid-induced urinary retention"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "overhydration"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Urine output below 30 mL/h with other shock signs reflects reduced renal blood flow. Retention cannot occur with a draining catheter, and the drop is too large to be a normal post-operative response."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "emergence from anesthesia"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "uncontrolled incisional pain"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "decreased cerebral perfusion"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "alcohol withdrawal"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "New restlessness hours after surgery, with signs of shock, reflects reduced oxygen delivery to the brain. The client was alert on arrival, and the pain score has changed little."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "In early hypovolemic shock, the sympathetic response constricts vessels and raises the heart rate, so systolic pressure falls while diastolic pressure is held up, narrowing the pulse pressure. Blood is diverted from the kidneys and skin, so urine output drops; reduced brain perfusion causes restlessness and anxiety."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-2-hypovolemic-shock",
+        "section": "23.2 Hypovolemic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-005-3",
+    "exam": "nclex-rn",
+    "type": "bowtie",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "caseId": "nclex-rn-case-005",
+    "ncjmm": "prioritize-hypotheses",
+    "stem": {
+      "en": "Complete the diagram: select the condition the client is most likely experiencing, 2 actions the nurse should take immediately, and 2 parameters to monitor the client's progress."
+    },
+    "bowtie": {
+      "conditions": [
+        {
+          "id": "c1",
+          "text": {
+            "en": "Anastomotic leak with peritonitis"
+          },
+          "rationale": {
+            "en": "Incorrect. A leak typically shows days later with fever and abdominal pain, not bright red blood in the drain on the day of surgery."
+          }
+        },
+        {
+          "id": "c2",
+          "text": {
+            "en": "Pulmonary embolism"
+          },
+          "rationale": {
+            "en": "Incorrect. There is no sudden chest pain or hypoxemia; SpO2 is 96%."
+          }
+        },
+        {
+          "id": "c3",
+          "text": {
+            "en": "Hemorrhage with hypovolemic shock"
+          },
+          "rationale": {
+            "en": "Correct. Bright red drainage, falling hemoglobin, tachycardia, narrowing pulse pressure and low urine output indicate hemorrhage."
+          }
+        },
+        {
+          "id": "c4",
+          "text": {
+            "en": "Adverse effect of hydromorphone"
+          },
+          "rationale": {
+            "en": "Incorrect. Opioids cause sedation and slow breathing, not tachycardia, bleeding and restlessness."
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "a1",
+          "text": {
+            "en": "Give hydromorphone IV for restlessness"
+          },
+          "rationale": {
+            "en": "Incorrect. Restlessness is a sign of poor perfusion; an opioid could mask it and lower BP further."
+          }
+        },
+        {
+          "id": "a2",
+          "text": {
+            "en": "Apply firm pressure to the bleeding site"
+          },
+          "rationale": {
+            "en": "Correct. Direct pressure helps control visible external bleeding while help is obtained."
+          }
+        },
+        {
+          "id": "a3",
+          "text": {
+            "en": "Ambulate the client to assess for orthostatic dizziness"
+          },
+          "rationale": {
+            "en": "Incorrect. Getting up could cause syncope and a fall in an unstable client."
+          }
+        },
+        {
+          "id": "a4",
+          "text": {
+            "en": "Notify the surgeon immediately"
+          },
+          "rationale": {
+            "en": "Correct. Post-operative hemorrhage needs urgent surgical assessment and may require a return to the operating room."
+          }
+        },
+        {
+          "id": "a5",
+          "text": {
+            "en": "Encourage incentive spirometry 10 times per hour"
+          },
+          "rationale": {
+            "en": "Incorrect. Lung expansion is important, but it does not address the life-threatening bleeding."
+          }
+        }
+      ],
+      "parameters": [
+        {
+          "id": "p1",
+          "text": {
+            "en": "Bowel sounds"
+          },
+          "rationale": {
+            "en": "Incorrect. Bowel sounds are expected to be absent now and do not reflect blood loss."
+          }
+        },
+        {
+          "id": "p2",
+          "text": {
+            "en": "Heart rate and blood pressure"
+          },
+          "rationale": {
+            "en": "Correct. These track compensation and response to fluids and blood."
+          }
+        },
+        {
+          "id": "p3",
+          "text": {
+            "en": "Temperature"
+          },
+          "rationale": {
+            "en": "Incorrect. Temperature does not show the extent of blood loss, although the client should be kept warm."
+          }
+        },
+        {
+          "id": "p4",
+          "text": {
+            "en": "Hemoglobin"
+          },
+          "rationale": {
+            "en": "Correct. Serial hemoglobin values help estimate blood loss and response to transfusion."
+          }
+        },
+        {
+          "id": "p5",
+          "text": {
+            "en": "Capillary blood glucose"
+          },
+          "rationale": {
+            "en": "Incorrect. Glucose is not a marker of bleeding or perfusion in this client."
+          }
+        }
+      ]
+    },
+    "answer": {
+      "condition": "c3",
+      "actions": [
+        "a2",
+        "a4"
+      ],
+      "parameters": [
+        "p2",
+        "p4"
+      ]
+    },
+    "rationale": {
+      "en": "For suspected post-operative hemorrhage: apply pressure to visible bleeding, stay with the client, and notify the surgeon immediately because a return to surgery may be needed. Track heart rate, blood pressure and hemoglobin (with urine output and drain output) to judge ongoing blood loss and response to fluids and blood."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-3-hospitalized-postoperative-patient",
+        "section": "27.3 Hospitalized Postoperative Patient",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-2-hypovolemic-shock",
+        "section": "23.2 Hypovolemic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-005-4",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-005",
+    "ncjmm": "generate-solutions",
+    "stem": {
+      "en": "The surgeon is on the way. Which orders should the nurse anticipate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Insert a second large-bore (14- to 18-gauge) IV"
+        },
+        "rationale": {
+          "en": "Correct. Large-bore access allows rapid infusion of fluids and blood."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give an isotonic crystalloid bolus"
+        },
+        "rationale": {
+          "en": "Correct. Isotonic crystalloid (0.9% NaCl or Ringer's lactate) restores circulating volume quickly."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Send a crossmatch and prepare to give packed red blood cells"
+        },
+        "rationale": {
+          "en": "Correct. Blood replaces lost oxygen-carrying capacity; hemoglobin has fallen from 142 to 92 g/L."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hold the morning enoxaparin dose and clarify with the surgeon"
+        },
+        "rationale": {
+          "en": "Correct. An anticoagulant would worsen active bleeding."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Place the client in Trendelenburg position"
+        },
+        "rationale": {
+          "en": "Incorrect. Trendelenburg can impair breathing; lying flat with the legs raised is preferred."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Stop the IV fluids so they do not dilute the hemoglobin"
+        },
+        "rationale": {
+          "en": "Incorrect. Volume replacement is essential; dilution is not a reason to withhold fluids."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Hemorrhagic shock is treated by controlling the source and restoring volume: large-bore IV access, rapid isotonic crystalloid, blood products and holding anticoagulants. Position flat with legs raised rather than in Trendelenburg, which can impair breathing."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-2-hypovolemic-shock",
+        "section": "23.2 Hypovolemic Shock",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-3-hospitalized-postoperative-patient",
+        "section": "27.3 Hospitalized Postoperative Patient",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-7-blood-products-and-transfusion-principles",
+        "section": "16.7 Blood Products and Transfusion Principles",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-005-5",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-005",
+    "ncjmm": "take-action",
+    "stem": {
+      "en": "The surgeon orders 2 units of packed red blood cells before the client returns to the operating room. Place the nurse's actions in the order they should be performed."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Obtain the first unit from the blood bank"
+        },
+        "rationale": {
+          "en": "Second. The product is picked up only once the client and IV are ready, so it is not left sitting at room temperature."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Start the transfusion and stay with the client"
+        },
+        "rationale": {
+          "en": "Fourth. Staying with the client allows early detection of a reaction."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Reassess vital signs within the first 15 minutes"
+        },
+        "rationale": {
+          "en": "Fifth. Most acute reactions appear in the first 15 minutes."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Confirm transfusion consent and a patent large-bore IV primed with 0.9% NaCl"
+        },
+        "rationale": {
+          "en": "First. Consent and IV access must be in place before the blood is obtained."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Take baseline vital signs and complete the bedside identity and product check with a second nurse"
+        },
+        "rationale": {
+          "en": "Third. Baseline vital signs and a two-person check at the bedside immediately before starting prevent ABO-incompatible transfusion."
+        }
+      }
+    ],
+    "answer": [
+      "d",
+      "a",
+      "e",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Safe transfusion: confirm consent and a patent, suitable IV primed with normal saline before picking up the product; take baseline vital signs; complete a two-person bedside check of client identity and product; start the transfusion and stay with the client; and reassess vital signs within the first 15 minutes, when most acute reactions occur."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-7-blood-products-and-transfusion-principles",
+        "section": "16.7 Blood Products and Transfusion Principles",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-005-6",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "caseId": "nclex-rn-case-005",
+    "ncjmm": "evaluate-outcomes",
+    "stem": {
+      "en": "The client returned from the operating room after a bleeding vessel was tied off and received 2 units of packed red blood cells (see exhibit). Which finding best indicates that tissue perfusion has been restored?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "Findings after return from the operating room"
+      },
+      "table": [
+        [
+          {
+            "en": "Finding"
+          },
+          {
+            "en": "2100"
+          },
+          {
+            "en": "2300"
+          }
+        ],
+        [
+          {
+            "en": "Blood pressure"
+          },
+          {
+            "en": "118/70 mm Hg"
+          },
+          {
+            "en": "128/76 mm Hg"
+          }
+        ],
+        [
+          {
+            "en": "Heart rate"
+          },
+          {
+            "en": "100/min"
+          },
+          {
+            "en": "92/min"
+          }
+        ],
+        [
+          {
+            "en": "Urine output"
+          },
+          {
+            "en": "45 mL/h"
+          },
+          {
+            "en": "50 mL/h"
+          }
+        ],
+        [
+          {
+            "en": "Hemoglobin"
+          },
+          {
+            "en": "—"
+          },
+          {
+            "en": "104 g/L"
+          }
+        ],
+        [
+          {
+            "en": "JP drain"
+          },
+          {
+            "en": "30 mL serosanguineous"
+          },
+          {
+            "en": "20 mL serosanguineous"
+          }
+        ],
+        [
+          {
+            "en": "Temperature"
+          },
+          {
+            "en": "36.5 °C"
+          },
+          {
+            "en": "36.8 °C"
+          }
+        ],
+        [
+          {
+            "en": "Pain"
+          },
+          {
+            "en": "4/10"
+          },
+          {
+            "en": "3/10"
+          }
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Pain rated 3/10"
+        },
+        "rationale": {
+          "en": "Incorrect. Better pain control is good but does not measure perfusion."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Temperature 36.8 °C"
+        },
+        "rationale": {
+          "en": "Incorrect. Normothermia is desirable after transfusion but does not show organ perfusion."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Urine output of 45–50 mL/h for 2 hours"
+        },
+        "rationale": {
+          "en": "Correct. Sustained output above 30 mL/h shows adequate kidney perfusion, reflecting restored circulating volume."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hemoglobin 104 g/L"
+        },
+        "rationale": {
+          "en": "Incorrect. The rise reflects transfused red cells, not whether organs are perfused."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Urine output is a sensitive, practical marker of organ perfusion: 30 mL/h or more over consecutive hours shows the kidneys are adequately perfused. Hemoglobin shows replacement of red cells, but not whether tissues are perfused."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-2-hypovolemic-shock",
+        "section": "23.2 Hypovolemic Shock",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-3-hospitalized-postoperative-patient",
+        "section": "27.3 Hospitalized Postoperative Patient",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-006-1",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "caseId": "nclex-rn-case-006",
+    "ncjmm": "recognize-cues",
+    "stem": {
+      "en": "The nurse reviews the 1015 note. Highlight the findings that require immediate action."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Right facial droop."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires action. Sudden facial weakness is a stroke sign."
+        }
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Capillary glucose 6.4 mmol/L."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require action. A normal glucose rules out hypoglycemia as the cause of the symptoms."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "Right arm drifts down within 5 seconds."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires action. One-sided arm weakness is a stroke sign."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Follows commands."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require action. Intact comprehension is a reassuring finding."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Speech slow and halting with word-finding difficulty."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires action. Expressive aphasia suggests a left hemisphere stroke."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Last known well at 0930."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires action. Onset time sets the thrombolysis window (within 4.5 hours); it must be reported to the stroke team."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Temperature 36.9 °C."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require action. The temperature is normal."
+        }
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "BP 192/104 mm Hg."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires action. BP must be lowered below 185/110 mm Hg before thrombolysis can be given."
+        }
+      }
+    ],
+    "answer": [
+      "s1",
+      "s3",
+      "s5",
+      "s6",
+      "s8"
+    ],
+    "rationale": {
+      "en": "Sudden facial droop, arm weakness and speech difficulty are stroke signs that require an immediate code stroke. The time last known well determines eligibility for thrombolysis. A normal glucose helps rule out hypoglycemia as a stroke mimic, and blood pressure above 185/110 mm Hg must be lowered before thrombolysis."
+    },
+    "references": [
+      {
+        "title": "Canadian Stroke Best Practice Recommendations: Acute Stroke Management, Section 5 Acute Ischemic Stroke Treatment",
+        "publisher": "Heart & Stroke Foundation of Canada",
+        "url": "https://www.strokebestpractices.ca/recommendations/acute-stroke-management/acute-ischemic-stroke-treatment",
+        "section": "5.2 Intravenous Thrombolysis Administration",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Canadian Stroke Best Practice Recommendations: Acute Stroke Management, Section 4 Emergency Department Evaluation and Management",
+        "publisher": "Heart & Stroke Foundation of Canada",
+        "url": "https://www.strokebestpractices.ca/recommendations/acute-stroke-management/emergency-department-evaluation-and-management",
+        "section": "4.3 Acute Blood Pressure Management; 4.6 Swallowing",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/15-2-ischemic-stroke",
+        "section": "15.2 Ischemic Stroke",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-006-2",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "caseId": "nclex-rn-case-006",
+    "ncjmm": "analyze-cues",
+    "stem": {
+      "en": "The stroke team is assessing the client for IV thrombolysis at 1045. For each finding, indicate whether it supports eligibility or must be corrected before thrombolysis can start."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Last known well at 0930"
+        },
+        "rationale": {
+          "en": "Supports eligibility. At 1045 the client is 75 minutes from last known well, well within 4.5 hours."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "CT shows no intracranial hemorrhage"
+        },
+        "rationale": {
+          "en": "Supports eligibility. Hemorrhage must be excluded before a thrombolytic is given."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Capillary glucose 6.4 mmol/L"
+        },
+        "rationale": {
+          "en": "Supports eligibility. Normal glucose rules out hypoglycemia as a stroke mimic."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "BP 192/104 mm Hg"
+        },
+        "rationale": {
+          "en": "Must be corrected. BP must be brought below 185/110 mm Hg to reduce the risk of brain hemorrhage."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Platelets 210 × 10⁹/L and INR 1.0"
+        },
+        "rationale": {
+          "en": "Supports eligibility. Normal platelets and clotting times show no added bleeding risk."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Not yet taking an anticoagulant"
+        },
+        "rationale": {
+          "en": "Supports eligibility. Recent anticoagulant use would raise bleeding risk; none has been given."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Supports eligibility"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Must be corrected first"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c1",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "IV thrombolysis is offered within 4.5 hours of onset or last known well once CT excludes hemorrhage. Hypoglycemia must be ruled out, and bleeding risk (platelets, INR, anticoagulant use) checked. Blood pressure must be below 185/110 mm Hg before and during thrombolysis and for 24 hours after."
+    },
+    "references": [
+      {
+        "title": "Canadian Stroke Best Practice Recommendations: Acute Stroke Management, Section 5 Acute Ischemic Stroke Treatment",
+        "publisher": "Heart & Stroke Foundation of Canada",
+        "url": "https://www.strokebestpractices.ca/recommendations/acute-stroke-management/acute-ischemic-stroke-treatment",
+        "section": "5.2 Intravenous Thrombolysis Administration",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Canadian Stroke Best Practice Recommendations: Acute Stroke Management, Section 4 Emergency Department Evaluation and Management",
+        "publisher": "Heart & Stroke Foundation of Canada",
+        "url": "https://www.strokebestpractices.ca/recommendations/acute-stroke-management/emergency-department-evaluation-and-management",
+        "section": "4.3 Acute Blood Pressure Management; 4.6 Swallowing",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/15-2-ischemic-stroke",
+        "section": "15.2 Ischemic Stroke",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-006-3",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-006",
+    "ncjmm": "prioritize-hypotheses",
+    "stem": {
+      "en": "Which action is the nurse's priority at 1045?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the ordered labetalol to lower BP below 185/110 mm Hg so thrombolysis can proceed"
+        },
+        "rationale": {
+          "en": "Correct. Controlling BP removes the only barrier to time-sensitive thrombolysis."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Complete a bedside swallowing screen so the oral medications can be given"
+        },
+        "rationale": {
+          "en": "Incorrect. The screen is needed before oral intake, but it does not come before time-critical reperfusion."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Start the anticoagulant that was planned for the new atrial fibrillation"
+        },
+        "rationale": {
+          "en": "Incorrect. Anticoagulants are not started now; they would increase bleeding risk with thrombolysis."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Obtain a complete admission history from the client's son"
+        },
+        "rationale": {
+          "en": "Incorrect. Key history (onset time) is known; a full history should not delay treatment."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "In acute ischemic stroke, 'time is brain': the priority is anything that allows reperfusion therapy to be given within the time window. Blood pressure above 185/110 mm Hg is a correctable barrier to thrombolysis. Keep the client NPO, including medications, until a swallowing screen is passed."
+    },
+    "references": [
+      {
+        "title": "Canadian Stroke Best Practice Recommendations: Acute Stroke Management, Section 4 Emergency Department Evaluation and Management",
+        "publisher": "Heart & Stroke Foundation of Canada",
+        "url": "https://www.strokebestpractices.ca/recommendations/acute-stroke-management/emergency-department-evaluation-and-management",
+        "section": "4.3 Acute Blood Pressure Management; 4.6 Swallowing",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Canadian Stroke Best Practice Recommendations: Acute Stroke Management, Section 5 Acute Ischemic Stroke Treatment",
+        "publisher": "Heart & Stroke Foundation of Canada",
+        "url": "https://www.strokebestpractices.ca/recommendations/acute-stroke-management/acute-ischemic-stroke-treatment",
+        "section": "5.2 Intravenous Thrombolysis Administration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-006-4",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-006",
+    "ncjmm": "generate-solutions",
+    "stem": {
+      "en": "Tenecteplase was given at 1058. Which actions should the nurse include in the client's care for the next 24 hours? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Do neurological and BP checks at the frequency in the post-thrombolysis protocol"
+        },
+        "rationale": {
+          "en": "Correct. Frequent checks detect hemorrhagic transformation and BP outside the target early."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep BP below 185/110 mm Hg"
+        },
+        "rationale": {
+          "en": "Correct. Higher BP increases the risk of bleeding into the brain after thrombolysis."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep NPO, including medications, until a swallowing screen is passed"
+        },
+        "rationale": {
+          "en": "Correct. Dysphagia is common after stroke; oral intake before screening risks aspiration."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give aspirin 160 mg by mouth now to prevent another stroke"
+        },
+        "rationale": {
+          "en": "Incorrect. Antithrombotics are held for 24 hours after thrombolysis until a repeat scan excludes hemorrhage, and the client is NPO."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Insert a nasogastric tube to give the oral medications"
+        },
+        "rationale": {
+          "en": "Incorrect. Invasive procedures are avoided for 24 hours because of bleeding risk."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Give medications by IM injection instead of by mouth"
+        },
+        "rationale": {
+          "en": "Incorrect. IM injections can cause bleeding and hematoma after thrombolysis."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "After thrombolysis, monitor closely for neurological deterioration and bleeding, keep BP below 185/110 mm Hg for 24 hours, and keep the client NPO, including medications, until a validated swallowing screen is passed. Antithrombotics are held until a 24-hour scan excludes hemorrhage, and invasive procedures are avoided."
+    },
+    "references": [
+      {
+        "title": "Canadian Stroke Best Practice Recommendations: Acute Stroke Management, Section 4 Emergency Department Evaluation and Management",
+        "publisher": "Heart & Stroke Foundation of Canada",
+        "url": "https://www.strokebestpractices.ca/recommendations/acute-stroke-management/emergency-department-evaluation-and-management",
+        "section": "4.3 Acute Blood Pressure Management; 4.6 Swallowing",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Canadian Stroke Best Practice Recommendations: Acute Stroke Management, Section 5 Acute Ischemic Stroke Treatment",
+        "publisher": "Heart & Stroke Foundation of Canada",
+        "url": "https://www.strokebestpractices.ca/recommendations/acute-stroke-management/acute-ischemic-stroke-treatment",
+        "section": "5.2 Intravenous Thrombolysis Administration",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/15-2-ischemic-stroke",
+        "section": "15.2 Ischemic Stroke",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: post-thrombolysis BP target. Canadian Stroke Best Practice Recommendations state below 185/110 mm Hg for 24 hours; the cited OpenStax chapter states 180/105 mm Hg or lower. Align with the local protocol."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-006-5",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-006",
+    "ncjmm": "take-action",
+    "stem": {
+      "en": "Day 3, 1100: the 24-hour CT shows no hemorrhage, and the stroke team orders oral aspirin. The client has not yet had a swallowing screen. Place the nurse's actions in the order they should be performed."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Complete the bedside swallowing screen with a validated tool"
+        },
+        "rationale": {
+          "en": "Third. The screen is done once the client is alert and upright."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Check that the client is awake and alert enough to take part"
+        },
+        "rationale": {
+          "en": "First. A drowsy client cannot be safely screened or given anything by mouth."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the aspirin with a sip of water"
+        },
+        "rationale": {
+          "en": "Fourth. Medication is given by mouth only after the screen is passed."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Observe for coughing or a wet voice after swallowing"
+        },
+        "rationale": {
+          "en": "Fifth. Ongoing observation detects silent or delayed signs of aspiration."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Sit the client fully upright"
+        },
+        "rationale": {
+          "en": "Second. An upright position is required for the screen and reduces aspiration risk."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "e",
+      "a",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Screen swallowing before any oral intake, including medications, using a validated tool. The client must be alert and sitting fully upright for the screen. Give oral medications only after a normal screen, and watch for signs of aspiration (coughing, throat clearing, wet voice); an abnormal screen needs prompt referral to speech-language pathology."
+    },
+    "references": [
+      {
+        "title": "Canadian Stroke Best Practice Recommendations: Acute Stroke Management, Section 9 Inpatient Prevention and Management of Complications",
+        "publisher": "Heart & Stroke Foundation of Canada",
+        "url": "https://www.strokebestpractices.ca/recommendations/acute-stroke-management/inpatient-prevention-and-management-of-complications-following-stroke",
+        "section": "9.3 Temperature Management; 9.6 Nutrition and Dysphagia",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Canadian Stroke Best Practice Recommendations: Acute Stroke Management, Section 4 Emergency Department Evaluation and Management",
+        "publisher": "Heart & Stroke Foundation of Canada",
+        "url": "https://www.strokebestpractices.ca/recommendations/acute-stroke-management/emergency-department-evaluation-and-management",
+        "section": "4.3 Acute Blood Pressure Management; 4.6 Swallowing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-006-6",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-006",
+    "ncjmm": "evaluate-outcomes",
+    "stem": {
+      "en": "The nurse compares the client's findings (see exhibit). For each Day 3 finding, indicate whether it is improving or expected, or requires follow-up."
+    },
+    "exhibit": {
+      "title": {
+        "en": "Comparison of findings"
+      },
+      "table": [
+        [
+          {
+            "en": "Finding"
+          },
+          {
+            "en": "Day 2, 1015"
+          },
+          {
+            "en": "Day 3, 1000"
+          }
+        ],
+        [
+          {
+            "en": "NIHSS"
+          },
+          {
+            "en": "8"
+          },
+          {
+            "en": "3"
+          }
+        ],
+        [
+          {
+            "en": "Right arm"
+          },
+          {
+            "en": "Drifts down within 5 seconds"
+          },
+          {
+            "en": "Mild drift, does not fall"
+          }
+        ],
+        [
+          {
+            "en": "Speech"
+          },
+          {
+            "en": "Slow, halting, word-finding difficulty"
+          },
+          {
+            "en": "Occasional word-finding pause"
+          }
+        ],
+        [
+          {
+            "en": "Blood pressure"
+          },
+          {
+            "en": "192/104 mm Hg"
+          },
+          {
+            "en": "158/86 mm Hg"
+          }
+        ],
+        [
+          {
+            "en": "Temperature"
+          },
+          {
+            "en": "36.9 °C"
+          },
+          {
+            "en": "38.0 °C"
+          }
+        ],
+        [
+          {
+            "en": "Lung sounds"
+          },
+          {
+            "en": "Clear"
+          },
+          {
+            "en": "Coarse crackles, right lower lobe"
+          }
+        ]
+      ]
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "NIHSS 3"
+        },
+        "rationale": {
+          "en": "Improving. A lower NIHSS score shows reduced neurological deficit."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Mild right arm drift that does not fall"
+        },
+        "rationale": {
+          "en": "Improving. Motor strength is recovering."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Occasional word-finding pause"
+        },
+        "rationale": {
+          "en": "Improving. Expressive aphasia is lessening."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "BP 158/86 mm Hg"
+        },
+        "rationale": {
+          "en": "Improving or expected. BP is within the post-thrombolysis target."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Temperature 38.0 °C"
+        },
+        "rationale": {
+          "en": "Requires follow-up. Temperature above 37.5 °C needs more frequent monitoring and investigation for infection."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Coarse crackles in the right lower lobe"
+        },
+        "rationale": {
+          "en": "Requires follow-up. With fever, this suggests aspiration pneumonia, a common complication of stroke."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Improving or expected"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Requires follow-up"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Evaluate stroke care by neurological trends (NIHSS, motor and speech) and BP within target. Watch for complications: temperature above 37.5 °C calls for more frequent monitoring and a search for infection such as aspiration pneumonia or urinary tract infection."
+    },
+    "references": [
+      {
+        "title": "Canadian Stroke Best Practice Recommendations: Acute Stroke Management, Section 9 Inpatient Prevention and Management of Complications",
+        "publisher": "Heart & Stroke Foundation of Canada",
+        "url": "https://www.strokebestpractices.ca/recommendations/acute-stroke-management/inpatient-prevention-and-management-of-complications-following-stroke",
+        "section": "9.3 Temperature Management; 9.6 Nutrition and Dysphagia",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/15-2-ischemic-stroke",
+        "section": "15.2 Ischemic Stroke",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-007-1",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "caseId": "nclex-rn-case-007",
+    "ncjmm": "recognize-cues",
+    "stem": {
+      "en": "For each finding, indicate whether it requires immediate follow-up."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "SpO2 86% on room air"
+        },
+        "rationale": {
+          "en": "Requires immediate follow-up. Hypoxemia needs oxygen therapy now."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "New confusion (did not recognize grandchildren)"
+        },
+        "rationale": {
+          "en": "Requires immediate follow-up. Acute confusion in an older adult may reflect hypoxemia or sepsis."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "RR 28/min"
+        },
+        "rationale": {
+          "en": "Requires immediate follow-up. Tachypnea shows increased work of breathing."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "1+ bilateral ankle edema (usual per son)"
+        },
+        "rationale": {
+          "en": "Does not require immediate follow-up. It is the client's baseline, likely related to amlodipine."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Wears a hearing aid in the left ear"
+        },
+        "rationale": {
+          "en": "Does not require immediate follow-up. It matters for communication but is not a sign of illness."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Capillary glucose 6.8 mmol/L"
+        },
+        "rationale": {
+          "en": "Does not require immediate follow-up. The value is within an acceptable range."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Requires immediate follow-up"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Does not require immediate follow-up"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c2",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Prioritize cues that show impaired oxygenation and new changes from baseline: hypoxemia, tachypnea and acute confusion in an older adult with pneumonia. Long-standing findings that the family confirms are usual for the client, and normal values, do not need immediate action."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-7-disorders-of-the-lower-respiratory-system-pneumonia-and-aspiration",
+        "section": "11.7 Disorders of the Lower Respiratory System: Pneumonia and Aspiration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-007-2",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "caseId": "nclex-rn-case-007",
+    "ncjmm": "analyze-cues",
+    "stem": {
+      "en": "Complete the sentences by choosing the most likely option for each blank."
+    },
+    "template": {
+      "en": "The low SpO2 is caused by [[b1]]. The client's confusion is most likely related to [[b2]]. The client's CURB-65 score is [[b3]], which supports hospital admission."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "bronchospasm narrowing the airways"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "alveoli filled with exudate that cannot exchange gas"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a blood clot blocking pulmonary blood flow"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "slow, shallow breathing from sedation"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Consolidation in the right lower lobe means those alveoli are filled with fluid and cells, so oxygen cannot reach the blood. There is no wheeze, clot risk or sedation to explain it."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "progression of dementia"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "hypoxemia and acute infection"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "hypoglycemia"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "a side effect of amlodipine"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Acute confusion in an older adult with pneumonia is usually caused by hypoxemia and the systemic effects of infection. The change is sudden, glucose is normal and amlodipine is a long-standing medication."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "3"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "4"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Confusion (1) + urea 9.6 mmol/L (1) + age 81 (1) = 3. The RR is 28/min (below 30) and the BP 104/62 mm Hg does not meet the low-BP criterion."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "In pneumonia, exudate fills the alveoli (consolidation), so blood passing those alveoli is not oxygenated, causing hypoxemia. CURB-65 scores 1 point each for Confusion, Urea above 7 mmol/L, Respiratory rate 30/min or higher, low Blood pressure (systolic below 90 or diastolic 60 mm Hg or lower) and age 65 or older; a score of 2–3 generally supports hospital admission."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-7-disorders-of-the-lower-respiratory-system-pneumonia-and-aspiration",
+        "section": "11.7 Disorders of the Lower Respiratory System: Pneumonia and Aspiration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-007-3",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-007",
+    "ncjmm": "prioritize-hypotheses",
+    "stem": {
+      "en": "Which client problem should the nurse address first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Risk for falls related to new confusion"
+        },
+        "rationale": {
+          "en": "Incorrect. Falls prevention is important, but it is a potential problem and comes after actual hypoxemia."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hyperthermia related to infection"
+        },
+        "rationale": {
+          "en": "Incorrect. Fever needs treatment, but it is less immediately life-threatening than hypoxemia."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Impaired gas exchange related to alveolar consolidation"
+        },
+        "rationale": {
+          "en": "Correct. SpO2 86% with tachypnea is a threat to oxygenation and comes first under the ABCs."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Fluid volume deficit related to poor oral intake"
+        },
+        "rationale": {
+          "en": "Incorrect. IV fluids are ordered, but circulation is stable enough that breathing comes first."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "When setting priorities, an actual problem with breathing or oxygenation comes before other actual problems and before risk problems. In pneumonia with SpO2 86%, impaired gas exchange is the priority; fever, fluid deficit and fall risk are addressed next."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-7-disorders-of-the-lower-respiratory-system-pneumonia-and-aspiration",
+        "section": "11.7 Disorders of the Lower Respiratory System: Pneumonia and Aspiration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-007-4",
+    "exam": "nclex-rn",
+    "type": "bowtie",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "caseId": "nclex-rn-case-007",
+    "ncjmm": "generate-solutions",
+    "stem": {
+      "en": "Complete the diagram: select the condition the client is most likely experiencing, 2 actions the nurse should take to address it, and 2 parameters to monitor the client's progress."
+    },
+    "bowtie": {
+      "conditions": [
+        {
+          "id": "c1",
+          "text": {
+            "en": "Acute heart failure"
+          },
+          "rationale": {
+            "en": "Incorrect. Ankle edema is the client's baseline, and the X-ray shows lobar consolidation, not edema."
+          }
+        },
+        {
+          "id": "c2",
+          "text": {
+            "en": "Pulmonary embolism"
+          },
+          "rationale": {
+            "en": "Incorrect. Fever, rust-coloured sputum and lobar consolidation point to infection, not a clot."
+          }
+        },
+        {
+          "id": "c3",
+          "text": {
+            "en": "Community-acquired pneumonia with hypoxemia"
+          },
+          "rationale": {
+            "en": "Correct. Fever, productive cough, focal crackles and consolidation with SpO2 86% indicate pneumonia with hypoxemia."
+          }
+        },
+        {
+          "id": "c4",
+          "text": {
+            "en": "COPD exacerbation"
+          },
+          "rationale": {
+            "en": "Incorrect. The client has no COPD history, and the findings are focal."
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "a1",
+          "text": {
+            "en": "Titrate oxygen to keep SpO2 at 92% or higher"
+          },
+          "rationale": {
+            "en": "Correct. Oxygen corrects hypoxemia to the ordered target."
+          }
+        },
+        {
+          "id": "a2",
+          "text": {
+            "en": "Give furosemide IV"
+          },
+          "rationale": {
+            "en": "Incorrect. The client is not fluid overloaded; a diuretic would worsen hypovolemia."
+          }
+        },
+        {
+          "id": "a3",
+          "text": {
+            "en": "Start a heparin infusion"
+          },
+          "rationale": {
+            "en": "Incorrect. There is no evidence of a clot."
+          }
+        },
+        {
+          "id": "a4",
+          "text": {
+            "en": "Give the first antibiotic doses promptly after cultures are collected"
+          },
+          "rationale": {
+            "en": "Correct. Prompt antibiotics treat the infection, and cultures first allow targeted therapy."
+          }
+        },
+        {
+          "id": "a5",
+          "text": {
+            "en": "Position the client flat to promote rest"
+          },
+          "rationale": {
+            "en": "Incorrect. Lying flat reduces lung expansion; an upright position improves ventilation."
+          }
+        }
+      ],
+      "parameters": [
+        {
+          "id": "p1",
+          "text": {
+            "en": "SpO2 and work of breathing"
+          },
+          "rationale": {
+            "en": "Correct. These show whether oxygenation is improving."
+          }
+        },
+        {
+          "id": "p2",
+          "text": {
+            "en": "Daily weight"
+          },
+          "rationale": {
+            "en": "Incorrect. Weight does not reflect response to pneumonia treatment."
+          }
+        },
+        {
+          "id": "p3",
+          "text": {
+            "en": "INR"
+          },
+          "rationale": {
+            "en": "Incorrect. INR is not relevant to pneumonia treatment here."
+          }
+        },
+        {
+          "id": "p4",
+          "text": {
+            "en": "Temperature and WBC trend"
+          },
+          "rationale": {
+            "en": "Correct. Falling fever and WBC show the infection is responding to antibiotics."
+          }
+        },
+        {
+          "id": "p5",
+          "text": {
+            "en": "BNP"
+          },
+          "rationale": {
+            "en": "Incorrect. BNP is used to assess heart failure, not pneumonia."
+          }
+        }
+      ]
+    },
+    "answer": {
+      "condition": "c3",
+      "actions": [
+        "a1",
+        "a4"
+      ],
+      "parameters": [
+        "p1",
+        "p4"
+      ]
+    },
+    "rationale": {
+      "en": "Community-acquired pneumonia with hypoxemia is treated with oxygen titrated to the target and prompt antibiotics (after cultures). Evaluate response by oxygenation and work of breathing and by resolution of infection (temperature and WBC trend), along with mental status."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-7-disorders-of-the-lower-respiratory-system-pneumonia-and-aspiration",
+        "section": "11.7 Disorders of the Lower Respiratory System: Pneumonia and Aspiration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-007-5",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-007",
+    "ncjmm": "take-action",
+    "stem": {
+      "en": "The nurse reassesses the client at 1300 (see exhibit). Which actions should the nurse take? Select all that apply."
+    },
+    "exhibit": {
+      "title": {
+        "en": "Nurses' note, Day 1, 1300"
+      },
+      "text": {
+        "en": "First antibiotic doses given at 1100 after cultures. Failed the bedside swallowing screen at 1100 (coughed after a sip of water). Now SpO2 89% on 4 L/min nasal cannula, RR 30/min. Weak cough with thick secretions; coarse crackles in the right lower lobe. Drowsy but rousable. Head of bed at 15 degrees."
+      }
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Raise the head of the bed to at least 30–45 degrees"
+        },
+        "rationale": {
+          "en": "Correct. An upright position improves lung expansion and reduces aspiration risk."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Encourage coughing and deep breathing, and suction the mouth and throat if secretions cannot be cleared"
+        },
+        "rationale": {
+          "en": "Correct. Clearing secretions improves ventilation of the affected lung."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Notify the provider of the increasing oxygen requirement"
+        },
+        "rationale": {
+          "en": "Correct. SpO2 below target on 4 L/min with RR 30/min shows worsening respiratory status that needs review."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Offer thin fluids by mouth to loosen secretions"
+        },
+        "rationale": {
+          "en": "Incorrect. The client failed the swallowing screen; oral fluids risk aspiration."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Lower the head of the bed to promote rest"
+        },
+        "rationale": {
+          "en": "Incorrect. A flat position worsens ventilation and aspiration risk."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Delay the next antibiotic dose until the client is more alert"
+        },
+        "rationale": {
+          "en": "Incorrect. Antibiotics are given on schedule IV; drowsiness is a reason for closer monitoring, not a delay."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "With pneumonia, retained secretions and an aspiration risk worsen gas exchange. Position upright, help clear the airway (coughing, deep breathing, suction if needed), keep NPO after a failed swallowing screen and refer to speech-language pathology, and report a rising oxygen requirement promptly."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-7-disorders-of-the-lower-respiratory-system-pneumonia-and-aspiration",
+        "section": "11.7 Disorders of the Lower Respiratory System: Pneumonia and Aspiration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-007-6",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "caseId": "nclex-rn-case-007",
+    "ncjmm": "evaluate-outcomes",
+    "stem": {
+      "en": "The nurse reviews the Day 3 note. Highlight the findings that show the client is responding to treatment."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Temperature 37.2 °C."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Responding. The fever has resolved."
+        }
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Still coughing up some sputum."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Not evidence of response. Cough often persists for weeks after pneumonia and does not show improvement on its own."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "SpO2 95% on 1 L/min."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Responding. Oxygenation has improved and the oxygen requirement has fallen."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Reddened, non-blanchable area on the sacrum."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Not a response; a new concern. This is a stage 1 pressure injury that needs repositioning and skin care."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Oriented to person, place and time; recognizes his grandchildren."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Responding. Mental status has returned to baseline as hypoxemia and infection resolve."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Ate 25% of meals."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Not evidence of response. Poor intake is a concern that may need a dietitian referral."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "WBC 9.8 × 10⁹/L."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Responding. The WBC has returned to normal from 16.8 × 10⁹/L."
+        }
+      }
+    ],
+    "answer": [
+      "s1",
+      "s3",
+      "s5",
+      "s7"
+    ],
+    "rationale": {
+      "en": "The key outcomes in pneumonia are resolution of respiratory and systemic signs: normal temperature, better oxygenation with less oxygen, return to baseline mental status and a falling WBC. Cough may persist for weeks. Watch for complications of illness and reduced mobility, such as pressure injury and poor nutrition."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-7-disorders-of-the-lower-respiratory-system-pneumonia-and-aspiration",
+        "section": "11.7 Disorders of the Lower Respiratory System: Pneumonia and Aspiration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-008-1",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "caseId": "nclex-rn-case-008",
+    "ncjmm": "recognize-cues",
+    "stem": {
+      "en": "The nurse reviews the 0900 assessment. Highlight the findings that require follow-up."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Vomited 150 mL of coffee-ground emesis."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Coffee-ground emesis is blood partly digested by stomach acid, a sign of upper GI bleeding."
+        }
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Abdomen soft."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require follow-up. A soft abdomen makes perforation less likely."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "Black, tarry, sticky stools × 3 in 2 days."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Melena indicates upper GI bleeding."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Knee pain 3/10."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require follow-up now. Mild chronic pain is not urgent."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Dizzy and diaphoretic when standing."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. These are symptoms of reduced circulating volume."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Lying HR 104/min; standing HR 128/min and BP 88/58 mm Hg."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Tachycardia and an orthostatic drop show significant volume loss."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Lungs clear."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require follow-up. This is a normal finding."
+        }
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "Hemoglobin 82 g/L (138 g/L six months ago)."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. A large drop in hemoglobin confirms substantial blood loss."
+        }
+      }
+    ],
+    "answer": [
+      "s1",
+      "s3",
+      "s5",
+      "s6",
+      "s8"
+    ],
+    "rationale": {
+      "en": "Upper GI bleeding causes coffee-ground or bloody emesis and black, tarry stools (melena). Orthostatic changes (a rise in heart rate and fall in BP on standing, with dizziness) and a large drop in hemoglobin show significant blood loss even when the BP lying down looks acceptable."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-5-gastrointestinal-concerns",
+        "section": "35.5 Gastrointestinal Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-4-disorders-of-the-upper-gi-system",
+        "section": "19.4 Disorders of the Upper GI System",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-008-2",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-008",
+    "ncjmm": "analyze-cues",
+    "stem": {
+      "en": "For each finding, indicate what it most likely reflects."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Orthostatic BP drop with dizziness"
+        },
+        "rationale": {
+          "en": "Blood loss. Reduced circulating volume cannot maintain BP on standing."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "HR 104/min lying down"
+        },
+        "rationale": {
+          "en": "Blood loss. Tachycardia compensates for reduced stroke volume."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Black, tarry stools"
+        },
+        "rationale": {
+          "en": "Digestion of blood. Blood exposed to stomach acid and gut bacteria turns black."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Urea 18.4 mmol/L with creatinine 96 µmol/L"
+        },
+        "rationale": {
+          "en": "Digestion of blood. Protein from digested blood raises urea while creatinine stays normal."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Naproxen 500 mg twice daily"
+        },
+        "rationale": {
+          "en": "Risk factor. NSAIDs reduce protective prostaglandins in the stomach lining."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "3–4 beers daily"
+        },
+        "rationale": {
+          "en": "Risk factor. Alcohol irritates the gastric lining and increases bleeding risk."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Blood loss reducing circulating volume"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Digestion of blood in the upper GI tract"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Risk factor for ulcer bleeding"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c2",
+      "r4": "c2",
+      "r5": "c3",
+      "r6": "c3"
+    },
+    "rationale": {
+      "en": "Link cues to their cause: blood loss reduces circulating volume (tachycardia, orthostatic hypotension); blood digested in the upper GI tract turns stool black and raises urea out of proportion to creatinine; NSAIDs and alcohol damage the gastric and duodenal lining and are key risk factors for ulcer bleeding."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-5-gastrointestinal-concerns",
+        "section": "35.5 Gastrointestinal Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-4-disorders-of-the-upper-gi-system",
+        "section": "19.4 Disorders of the Upper GI System",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-008-3",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "caseId": "nclex-rn-case-008",
+    "ncjmm": "prioritize-hypotheses",
+    "stem": {
+      "en": "Complete the sentences by choosing the most likely option for each blank."
+    },
+    "template": {
+      "en": "The client is at greatest immediate risk for [[b1]] because of [[b2]]. The nurse's priority is to [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "perforation with peritonitis"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "hypovolemic shock"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "hepatic encephalopathy"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "alcohol withdrawal seizures"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Orthostatic hypotension, tachycardia and a falling hemoglobin show the client is close to hypovolemic shock. The abdomen is soft, there is no evidence of liver failure, and withdrawal, though possible, is less immediate."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "continued upper GI blood loss"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "naproxen-induced kidney injury"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a high blood ammonia level"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "stopping alcohol suddenly"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Ongoing bleeding is reducing circulating volume. Creatinine is normal, and ammonia has not been measured or suggested by the findings."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "teach the client to avoid NSAIDs"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "start oral iron replacement"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "restore circulating volume and monitor hemodynamic status closely"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "ambulate the client to reduce VTE risk"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Volume replacement and close monitoring address the immediate threat. Teaching comes later, the client is NPO, and walking risks a fall from orthostatic hypotension."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Maintaining hemodynamic stability is the immediate priority in upper GI bleeding. Teaching about NSAIDs and alcohol, iron replacement and mobility come after the client is stable. Alcohol withdrawal is a real risk 2 days after the last drink and must be monitored, but it is not the most immediate threat."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-5-gastrointestinal-concerns",
+        "section": "35.5 Gastrointestinal Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-2-hypovolemic-shock",
+        "section": "23.2 Hypovolemic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-008-4",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "caseId": "nclex-rn-case-008",
+    "ncjmm": "generate-solutions",
+    "stem": {
+      "en": "Which orders should the nurse expect for this client while awaiting endoscopy? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Pantoprazole IV bolus followed by a continuous infusion"
+        },
+        "rationale": {
+          "en": "Correct. An IV proton pump inhibitor reduces acid and helps stabilize clots on the ulcer."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hold naproxen and clarify the aspirin order with the provider"
+        },
+        "rationale": {
+          "en": "Correct. NSAIDs and aspirin injure the mucosa and impair platelet function, worsening bleeding."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Two large-bore peripheral IVs"
+        },
+        "rationale": {
+          "en": "Correct. Large-bore access allows rapid fluid and blood replacement."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ketorolac IV for knee pain"
+        },
+        "rationale": {
+          "en": "Incorrect. Ketorolac is an NSAID and would worsen GI bleeding."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Ferrous sulfate PO three times daily now"
+        },
+        "rationale": {
+          "en": "Incorrect. The client is NPO, and oral iron does not treat acute bleeding; it can also darken stools and confuse assessment."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "NPO until after endoscopy"
+        },
+        "rationale": {
+          "en": "Correct. An empty stomach is needed for endoscopy and reduces aspiration risk."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "Initial care for upper GI bleeding includes large-bore IV access, fluid and blood support, an IV proton pump inhibitor to reduce gastric acid, NPO status before endoscopy, and stopping drugs that cause or worsen bleeding (NSAIDs and, after review with the provider, antiplatelet drugs)."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-5-gastrointestinal-concerns",
+        "section": "35.5 Gastrointestinal Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-4-disorders-of-the-upper-gi-system",
+        "section": "19.4 Disorders of the Upper GI System",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the IV pantoprazole regimen (bolus then continuous infusion versus intermittent dosing) against current local practice."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-008-5",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "caseId": "nclex-rn-case-008",
+    "ncjmm": "take-action",
+    "stem": {
+      "en": "At 1400, the client vomits 400 mL of bright red blood (see exhibit). Place the nurse's actions in the order they should be performed."
+    },
+    "exhibit": {
+      "title": {
+        "en": "Nurses' note, Day 1, 1400"
+      },
+      "text": {
+        "en": "Vomited 400 mL of bright red blood. Pale and anxious. HR 132/min, BP 84/50 mm Hg, RR 26/min, SpO2 94% on room air. Ringer's lactate infusing at 125 mL/h. Two units of packed red blood cells are crossmatched and ready."
+      }
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Call the rapid response team"
+        },
+        "rationale": {
+          "en": "Second. A client in shock needs immediate additional help and medical assessment."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Prepare the client for urgent endoscopy"
+        },
+        "rationale": {
+          "en": "Fourth. Endoscopy controls the bleeding source once the client is being resuscitated."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Turn the client onto the side and suction the mouth"
+        },
+        "rationale": {
+          "en": "First. Airway protection comes first to prevent aspiration of blood."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Increase the crystalloid and start the transfusion as ordered"
+        },
+        "rationale": {
+          "en": "Third. Volume and blood replacement treat hypovolemic shock."
+        }
+      }
+    ],
+    "answer": [
+      "c",
+      "a",
+      "d",
+      "b"
+    ],
+    "rationale": {
+      "en": "In an acute GI bleed with shock, protect the airway first (side-lying, suction) because vomiting blood with reduced consciousness can cause aspiration. Then call for help (rapid response team), restore volume with fluids and blood as ordered, and prepare for urgent endoscopy to control the source."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-5-gastrointestinal-concerns",
+        "section": "35.5 Gastrointestinal Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-2-hypovolemic-shock",
+        "section": "23.2 Hypovolemic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-008-6",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-008",
+    "ncjmm": "evaluate-outcomes",
+    "stem": {
+      "en": "An endoscopy at 1700 showed a duodenal ulcer, which was treated, and the client received 2 units of packed red blood cells (see exhibit). Which finding requires immediate follow-up?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "Findings after endoscopy"
+      },
+      "table": [
+        [
+          {
+            "en": "Finding"
+          },
+          {
+            "en": "1800"
+          },
+          {
+            "en": "0000"
+          },
+          {
+            "en": "0600"
+          },
+          {
+            "en": "0800"
+          }
+        ],
+        [
+          {
+            "en": "Heart rate"
+          },
+          {
+            "en": "96/min"
+          },
+          {
+            "en": "88/min"
+          },
+          {
+            "en": "84/min"
+          },
+          {
+            "en": "112/min"
+          }
+        ],
+        [
+          {
+            "en": "Blood pressure"
+          },
+          {
+            "en": "118/72 mm Hg"
+          },
+          {
+            "en": "122/76 mm Hg"
+          },
+          {
+            "en": "124/78 mm Hg"
+          },
+          {
+            "en": "98/60 mm Hg"
+          }
+        ],
+        [
+          {
+            "en": "Hemoglobin"
+          },
+          {
+            "en": "84 g/L"
+          },
+          {
+            "en": "86 g/L"
+          },
+          {
+            "en": "85 g/L"
+          },
+          {
+            "en": "—"
+          }
+        ],
+        [
+          {
+            "en": "Urea"
+          },
+          {
+            "en": "18.4 mmol/L"
+          },
+          {
+            "en": "—"
+          },
+          {
+            "en": "9.8 mmol/L"
+          },
+          {
+            "en": "—"
+          }
+        ],
+        [
+          {
+            "en": "Other"
+          },
+          {
+            "en": "—"
+          },
+          {
+            "en": "—"
+          },
+          {
+            "en": "One black, tarry stool at 0400"
+          },
+          {
+            "en": "New dizziness when sitting up"
+          }
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Hemoglobin 85 g/L at 0600"
+        },
+        "rationale": {
+          "en": "Incorrect. Hemoglobin has been stable after transfusion, which is expected."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "One black, tarry stool at 0400"
+        },
+        "rationale": {
+          "en": "Incorrect. Melena often continues for a while as old blood passes through the bowel."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Urea decreased to 9.8 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. A falling urea suggests less blood is being digested, which is reassuring."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Heart rate 112/min and BP 98/60 mm Hg with new dizziness"
+        },
+        "rationale": {
+          "en": "Correct. A new rise in heart rate and fall in BP with dizziness suggest rebleeding and need immediate reporting."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "After endoscopic treatment, monitor for rebleeding: new tachycardia, falling BP, dizziness, fresh hematemesis or a falling hemoglobin. Melena can continue for a day or more as old blood passes, so one black stool alone does not mean rebleeding."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-5-gastrointestinal-concerns",
+        "section": "35.5 Gastrointestinal Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-2-hypovolemic-shock",
+        "section": "23.2 Hypovolemic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

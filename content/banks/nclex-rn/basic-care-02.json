@@ -1,0 +1,2090 @@
+[
+  {
+    "id": "nclex-rn-basic-care-026",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse finds that a client's small-bore feeding tube will not flush after a medication was given. Which action should the nurse try first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Attach a 60 mL syringe with warm water and use a gentle push-pull motion."
+        },
+        "rationale": {
+          "en": "Correct. Warm water with gentle alternating pressure is the first-line method to clear an occlusion; a large syringe produces lower pressure and reduces the risk of rupturing the tube."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Insert the tube's guidewire (stylet) to push the clog through."
+        },
+        "rationale": {
+          "en": "Incorrect. Reinserting a stylet into a tube in place can perforate the tube, esophagus or stomach."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Instil cola or cranberry juice and clamp the tube for an hour."
+        },
+        "rationale": {
+          "en": "Incorrect. Acidic drinks can make formula proteins curdle and worsen occlusion; warm water is preferred."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Use a 3 mL syringe to generate more force against the blockage."
+        },
+        "rationale": {
+          "en": "Incorrect. Small syringes generate high pressure and can rupture the tube."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Prevent feeding tube occlusion by flushing with water before and after each medication and feeding and at regular intervals during continuous feeding. If a tube clogs, use warm water and a 60 mL syringe with gentle push-pull, then follow agency policy (for example, an enzymatic declogging agent)."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets",
+        "section": "17.3 Specialized Diets (Enteral Nutrition)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the agency-level declogging sequence reflects current Canadian practice."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-027",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is preparing to give several oral medications through a client's gastrostomy tube. Which actions are appropriate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Flush the tube with water before and after each medication."
+        },
+        "rationale": {
+          "en": "Correct. Flushing clears formula and prevents drug-nutrient interactions and occlusion."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Crush an enteric-coated tablet finely and mix it with water."
+        },
+        "rationale": {
+          "en": "Incorrect. Enteric-coated and extended-release products must not be crushed; ask the pharmacist or prescriber for an alternative form."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give each medication separately rather than mixing them together."
+        },
+        "rationale": {
+          "en": "Correct. Mixing medications can cause physical or chemical incompatibilities and tube occlusion."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Add the crushed medications directly to the bag of formula."
+        },
+        "rationale": {
+          "en": "Incorrect. Adding drugs to formula can cause incompatibility, clogging and unpredictable dosing if the feeding is interrupted."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Use liquid formulations when they are available."
+        },
+        "rationale": {
+          "en": "Correct. Liquid forms reduce the risk of clogging; some may need dilution because of high osmolality or viscosity."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Confirm tube placement before giving the medications."
+        },
+        "rationale": {
+          "en": "Correct. Placement must be checked before any medication or feeding to prevent administration into the wrong site."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "When giving medications through a feeding tube: verify placement, use liquid forms when possible, never crush enteric-coated or modified-release products, give each drug separately, and flush with water before, between and after medications."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets",
+        "section": "17.3 Specialized Diets (Enteral Nutrition)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/16-5-pain-management",
+        "section": "16.5 Pain Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm flush volumes and agency practice on pausing feeds for specific drugs."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-028",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is giving an intermittent gravity (bolus) feeding through a client's gastrostomy tube. Place the steps in the correct order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Flush the tube with the prescribed volume of water."
+        },
+        "rationale": {
+          "en": "Third: flushing confirms patency and clears the tube before formula is given."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Elevate the head of the bed to at least 30 degrees."
+        },
+        "rationale": {
+          "en": "First: elevating the head of the bed reduces the risk of reflux and aspiration during and after feeding."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep the head of the bed elevated for 30 to 60 minutes after the feeding."
+        },
+        "rationale": {
+          "en": "Sixth: continued elevation reduces aspiration risk while the stomach empties."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Allow the formula to flow slowly by gravity from the syringe or bag."
+        },
+        "rationale": {
+          "en": "Fourth: a slow rate, controlled by the height of the container, reduces cramping, nausea and aspiration."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Verify tube placement and assess the abdomen for distension."
+        },
+        "rationale": {
+          "en": "Second: placement must be verified, and tolerance assessed, before anything is instilled."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Flush the tube with water after the formula has infused."
+        },
+        "rationale": {
+          "en": "Fifth: a final flush clears formula from the tube, prevents clogging and adds free water."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "e",
+      "a",
+      "d",
+      "f",
+      "c"
+    ],
+    "rationale": {
+      "en": "For bolus feeding: position the client with the head elevated, verify placement and tolerance, flush, give the formula slowly by gravity, flush again, then keep the head elevated for 30 to 60 minutes afterward."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets",
+        "section": "17.3 Specialized Diets (Enteral Nutrition)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-029",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client who had a right-hemisphere stroke 4 days ago is eating a minced and moist diet. The nurse notices food pocketed in the client's left cheek and a wet, gurgly voice after swallowing. What should the nurse do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Offer sips of thin water to help wash down the food."
+        },
+        "rationale": {
+          "en": "Incorrect. Thin liquids are the hardest consistency to control and increase aspiration risk in a client showing signs of dysphagia."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Encourage the client to tilt the head back to help the food go down."
+        },
+        "rationale": {
+          "en": "Incorrect. Neck extension opens the airway and increases aspiration risk; a chin-tuck position is generally safer."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Continue feeding but place the food on the left side of the mouth."
+        },
+        "rationale": {
+          "en": "Incorrect. Food should be placed on the stronger (unaffected) side; continuing to feed with signs of aspiration is unsafe."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Stop the meal, have the client clear the mouth, and request a swallowing reassessment."
+        },
+        "rationale": {
+          "en": "Correct. Pocketing on the weak side and a wet voice are signs of unsafe swallowing and possible aspiration; the meal should stop and the speech-language pathologist should reassess swallowing."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "After a stroke, watch for dysphagia cues: pocketing food on the weak side, coughing, a wet voice, drooling or prolonged chewing. Stop the meal, keep the client upright, perform oral care to clear residue and request a speech-language pathologist reassessment of diet texture and fluid consistency."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets",
+        "section": "17.3 Specialized Diets (Enteral Nutrition)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/21-3-specialized-diets",
+        "section": "21.3 Specialized Diets",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-030",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is reviewing care for clients receiving enteral nutrition. For each action, indicate whether it is appropriate or not appropriate."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Keep the head of the bed at 30 to 45 degrees during continuous feeding."
+        },
+        "rationale": {
+          "en": "Appropriate. Elevation reduces reflux and aspiration risk."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Check the external length mark on an NG tube before each intermittent feeding."
+        },
+        "rationale": {
+          "en": "Appropriate. A change in the external mark suggests the tube has migrated; placement is checked before each use."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Hang an open-system formula container that holds a 24-hour supply of formula."
+        },
+        "rationale": {
+          "en": "Not appropriate. Formula in open systems is limited to a short hang time (often 4 to 8 hours) to prevent bacterial growth; follow agency policy."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Give the feeding at room temperature rather than straight from the refrigerator."
+        },
+        "rationale": {
+          "en": "Appropriate. Cold formula can cause cramping and gastric distress."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Lay the client flat to change the bed linens while the feeding pump is running."
+        },
+        "rationale": {
+          "en": "Not appropriate. Pause the feeding before the client is placed flat to reduce the risk of aspiration."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Clean the skin around a gastrostomy site with water and assess for redness or drainage."
+        },
+        "rationale": {
+          "en": "Appropriate. Routine site care and assessment detect leakage, infection and skin breakdown early."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Appropriate"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Not appropriate"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "Safe enteral feeding includes keeping the head elevated, checking placement and tolerance, giving formula at room temperature, following hang-time limits, pausing feeds when the client must lie flat, and providing daily site care."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets",
+        "section": "17.3 Specialized Diets (Enteral Nutrition)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/21-3-specialized-diets",
+        "section": "21.3 Specialized Diets",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm open-system hang time limits per current Canadian guidance or agency policy."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-031",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A resident in a long-term care home who has moderate dementia drinks only about 600 mL a day and has dark, concentrated urine. Which nursing intervention is most likely to improve the resident's fluid intake?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Leave a full jug of water at the bedside and remind the resident to drink when thirsty."
+        },
+        "rationale": {
+          "en": "Incorrect. Relying on thirst and self-initiation is ineffective when thirst perception and memory are impaired."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Offer small amounts of the resident's preferred drinks at regular, scheduled times throughout the day."
+        },
+        "rationale": {
+          "en": "Correct. Older adults often have a reduced sense of thirst, and people with dementia may not ask for drinks; frequent, scheduled offers of preferred fluids are an effective, person-centred strategy."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give one large glass of water with each meal and none in between."
+        },
+        "rationale": {
+          "en": "Incorrect. Large volumes at once are poorly tolerated and do not spread intake through the day."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Limit fluids after lunch so the resident does not need to get up at night."
+        },
+        "rationale": {
+          "en": "Incorrect. Restricting fluids worsens dehydration; evening intake may be adjusted, but total intake should increase."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Older adults may have a diminished sense of thirst, which raises dehydration risk, particularly with cognitive impairment. Offer preferred fluids frequently, use foods with high water content, and make water the drink of choice, while monitoring intake, urine colour and signs of dehydration."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/41-3-health-risks-for-older-adults",
+        "section": "41.3 Health Risks for Older Adults",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Canada's Food Guide: Make water your drink of choice",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/food-guide/explore/healthy-eating-recommendations/make-water-drink-choice.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-032",
+    "exam": "nclex-rn",
+    "type": "calc",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Using the exhibit, calculate the client's total output for the 12-hour shift. Record your answer in mL."
+    },
+    "exhibit": {
+      "title": {
+        "en": "Shift record, 0700 to 1900"
+      },
+      "table": [
+        [
+          {
+            "en": "Time"
+          },
+          {
+            "en": "Entry"
+          }
+        ],
+        [
+          {
+            "en": "0800"
+          },
+          {
+            "en": "Voided 350 mL"
+          }
+        ],
+        [
+          {
+            "en": "0930"
+          },
+          {
+            "en": "Emesis 150 mL"
+          }
+        ],
+        [
+          {
+            "en": "1100"
+          },
+          {
+            "en": "Oral fluids 240 mL"
+          }
+        ],
+        [
+          {
+            "en": "1300"
+          },
+          {
+            "en": "Voided 425 mL"
+          }
+        ],
+        [
+          {
+            "en": "1700"
+          },
+          {
+            "en": "Voided 300 mL"
+          }
+        ],
+        [
+          {
+            "en": "1800"
+          },
+          {
+            "en": "Closed-suction wound drain emptied: 45 mL"
+          }
+        ],
+        [
+          {
+            "en": "0700-1900"
+          },
+          {
+            "en": "IV fluids infused: 900 mL"
+          }
+        ]
+      ]
+    },
+    "answer": {
+      "value": 1270,
+      "tolerance": 0,
+      "unit": "mL"
+    },
+    "rationale": {
+      "en": "Output includes urine, emesis and drainage. Urine: 350 + 425 + 300 = 1075 mL. Emesis: 150 mL. Wound drain: 45 mL. Total = 1075 + 150 + 45 = 1270 mL. The IV fluid and oral fluids listed are intake and are not included."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
+        "section": "19.2 Nursing Assessment for Fluid and Electrolytes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-033",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is teaching foot care to a client who has diabetes and peripheral neuropathy. Which client statement indicates a need for further teaching?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"I will check my feet every day, using a mirror for the soles.\""
+        },
+        "rationale": {
+          "en": "Incorrect choice. Daily inspection is correct because neuropathy can hide injuries the client cannot feel."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"I will dry carefully between my toes after washing.\""
+        },
+        "rationale": {
+          "en": "Incorrect choice. Drying between the toes is correct; trapped moisture promotes fungal infection and skin breakdown."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"I will soak my feet in warm water for 20 minutes every evening.\""
+        },
+        "rationale": {
+          "en": "Correct (needs further teaching). Soaking dries and macerates the skin and increases infection risk; with neuropathy the client may not sense water that is too hot and could be burned."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"I will wear well-fitting shoes and never walk barefoot.\""
+        },
+        "rationale": {
+          "en": "Incorrect choice. Protective footwear is correct and prevents unnoticed trauma."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Diabetic foot care includes daily inspection, washing with lukewarm water (temperature checked with the hand or elbow), thorough drying between the toes, moisturizing but not between the toes, well-fitting footwear and professional nail care when needed. Feet should not be soaked."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion",
+        "section": "7.3 Assisting with Hygiene and Health Promotion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-034",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is planning mealtime care for a client with dysphagia who is on thickened fluids. Which actions should the nurse include? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Seat the client upright, as close to 90 degrees as possible, for meals."
+        },
+        "rationale": {
+          "en": "Correct. An upright posture uses gravity to aid swallowing and reduces aspiration risk."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Offer small bites and sips, waiting until each is swallowed."
+        },
+        "rationale": {
+          "en": "Correct. Small amounts at a slow pace give the client time to control the bolus."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Use a straw so the client can drink without lifting the cup."
+        },
+        "rationale": {
+          "en": "Incorrect. Straws can deliver a larger, faster bolus that is harder to control; use them only if the speech-language pathologist recommends it."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep the client upright for at least 30 minutes after eating."
+        },
+        "rationale": {
+          "en": "Correct. Remaining upright reduces the risk of reflux and aspiration of residue."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Thin the prescribed thickened fluid with water if the client dislikes the texture."
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the prescribed consistency can lead to aspiration; discuss preferences with the speech-language pathologist instead."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Minimize distractions such as television during the meal."
+        },
+        "rationale": {
+          "en": "Correct. Distractions reduce attention to swallowing and increase aspiration risk."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Mealtime safety for dysphagia: upright positioning, prescribed textures and fluid consistencies, small bites and sips, a slow pace, minimal distraction, oral care, and remaining upright after meals. A speech-language pathologist sets the diet and any strategies."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets",
+        "section": "17.3 Specialized Diets (Enteral Nutrition)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/21-3-specialized-diets",
+        "section": "21.3 Specialized Diets",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-035",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A resident with advanced dementia screams and strikes out each time staff begin a shower. The resident's skin is intact and the resident is continent. What is the nurse's best plan?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Change to a towel bath in the resident's room at the time of day the resident is calmest."
+        },
+        "rationale": {
+          "en": "Correct. A person-centred approach adapts the method and timing of bathing; a warm towel or bag bath in a familiar space is often less frightening than a shower and still meets hygiene needs."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Continue the shower quickly with two staff holding the resident's arms."
+        },
+        "rationale": {
+          "en": "Incorrect. Holding the resident increases distress and is a form of restraint; it also risks injury to the resident and staff."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the provider for a sedative to give 30 minutes before each shower."
+        },
+        "rationale": {
+          "en": "Incorrect. Medication used to make a person comply with care is a chemical restraint; nonpharmacological adaptations should be tried first."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Skip all bathing until the resident agrees to shower."
+        },
+        "rationale": {
+          "en": "Incorrect. Hygiene cannot be abandoned; the approach should be adapted rather than stopped entirely."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Responsive behaviours during bathing often stem from fear, cold, pain or loss of control. Adapt care to the person: change the method (towel or bag bath), timing and environment, explain each step, keep the person warm and covered, and avoid force or chemical restraint."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/25-3-the-nurses-role-in-hygiene",
+        "section": "25.3 The Nurse's Role in Hygiene",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion",
+        "section": "7.3 Assisting with Hygiene and Health Promotion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-036",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is providing oral care to a client who is unconscious. Place the steps in the correct order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Brush the teeth, gums and tongue gently with a soft toothbrush, using minimal fluid."
+        },
+        "rationale": {
+          "en": "Fourth: gentle brushing removes plaque that harbours organisms linked to aspiration pneumonia; minimal fluid limits the amount that could be aspirated."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Turn the client's head to the side (or place the client side-lying) with a towel under the chin."
+        },
+        "rationale": {
+          "en": "Second: a side-lying position lets fluid drain out of the mouth instead of into the airway."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Suction any pooled fluid from the mouth and apply moisturizer to the lips."
+        },
+        "rationale": {
+          "en": "Fifth: suctioning removes residual fluid, and lip moisturizer prevents cracking."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Explain the procedure to the client, perform hand hygiene and put on gloves."
+        },
+        "rationale": {
+          "en": "First: unconscious clients may still hear, so explain care; hand hygiene and gloves are required."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Confirm that oral suction equipment is set up and working."
+        },
+        "rationale": {
+          "en": "Third: suction must be ready before any fluid is introduced into the mouth."
+        }
+      }
+    ],
+    "answer": [
+      "d",
+      "b",
+      "e",
+      "a",
+      "c"
+    ],
+    "rationale": {
+      "en": "For an unconscious client, prevent aspiration during oral care by positioning on the side, having suction ready, using minimal fluid with a soft brush, suctioning residual fluid and moisturizing the lips. Always explain care, because hearing may be preserved."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion",
+        "section": "7.3 Assisting with Hygiene and Health Promotion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-037",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with obstructive sleep apnea is admitted for elective knee surgery and brings a home continuous positive airway pressure (CPAP) machine. On the first postoperative night, what should the nurse do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Store the CPAP until discharge because supplemental oxygen will be used instead."
+        },
+        "rationale": {
+          "en": "Incorrect. Oxygen alone does not prevent airway collapse; CPAP treats the obstruction."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Use the CPAP only if the client's oxygen saturation drops below 85%."
+        },
+        "rationale": {
+          "en": "Incorrect. CPAP prevents obstruction and must be used during sleep, not only after desaturation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give a sedative-hypnotic so the client sleeps well and tolerates the mask."
+        },
+        "rationale": {
+          "en": "Incorrect. Sedatives depress respiratory drive and worsen sleep apnea, especially with postoperative opioids."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Help the client apply the CPAP for sleep and naps, following agency equipment policy."
+        },
+        "rationale": {
+          "en": "Correct. Continuing CPAP reduces apneic episodes, which can worsen after surgery with opioids and sedation; agencies usually check home equipment for safety before use."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Clients with obstructive sleep apnea should keep using their CPAP during sleep in hospital, especially after surgery when opioids and sedatives increase the risk of airway obstruction. Monitor respiratory status and avoid unnecessary sedatives."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/28-4-nursing-care-to-promote-sleep-and-rest",
+        "section": "28.4 Nursing Care to Promote Sleep and Rest",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/28-1-concepts-of-sleep-and-rest",
+        "section": "28.1 Concepts of Sleep and Rest",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the source covers CPAP use in hospital; consider adding an additional Canadian sleep apnea reference."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-038",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is planning night care for an older adult who reports poor sleep in hospital. For each intervention, indicate whether it is likely to promote sleep or disrupt sleep."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Cluster assessments and medications to limit overnight interruptions"
+        },
+        "rationale": {
+          "en": "Promotes. Grouping care allows longer uninterrupted sleep cycles."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Offer a caffeinated tea with the evening snack"
+        },
+        "rationale": {
+          "en": "Disrupts. Caffeine is a stimulant that delays sleep onset."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Dim the lights and lower alarm and conversation volume at night"
+        },
+        "rationale": {
+          "en": "Promotes. Darkness and quiet support the circadian rhythm and reduce awakenings."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Encourage a 3-hour nap late in the afternoon"
+        },
+        "rationale": {
+          "en": "Disrupts. Long late naps reduce sleep drive at night."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Follow the client's usual bedtime routine, such as reading or prayer"
+        },
+        "rationale": {
+          "en": "Promotes. Familiar routines signal the body to prepare for sleep."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Leave the television on all night for company"
+        },
+        "rationale": {
+          "en": "Disrupts. Light and noise from screens fragment sleep."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Promotes sleep"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Disrupts sleep"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c1",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Hospital sleep can be protected by clustering care, reducing light and noise, honouring the client's usual routines and limiting caffeine and long daytime naps."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/28-4-nursing-care-to-promote-sleep-and-rest",
+        "section": "28.4 Nursing Care to Promote Sleep and Rest",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-039",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse completes a Braden Scale assessment on admission. Which client is at the highest risk of developing a pressure injury?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client with a score of 20 who walks in the hallway"
+        },
+        "rationale": {
+          "en": "Incorrect. A score of 20 indicates low risk; the client is mobile and active."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client with a score of 10 who is bedfast and incontinent"
+        },
+        "rationale": {
+          "en": "Correct. Lower Braden scores mean higher risk; a score of 10 is in the high-risk range."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client with a score of 16 who needs help to turn"
+        },
+        "rationale": {
+          "en": "Incorrect. A score of 16 indicates mild risk, which is lower than a score of 10."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client with a score of 23 who is alert and eating well"
+        },
+        "rationale": {
+          "en": "Incorrect. 23 is the highest possible score and indicates minimal risk."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "The Braden Scale rates sensory perception, moisture, activity, mobility, nutrition and friction/shear; totals range from 6 to 23, and the lower the score, the higher the risk. Clients scoring 18 or below need prevention measures and regular reassessment."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/8-2-wound-assessment",
+        "section": "8.2 Wound Assessment (Braden Scale)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-040",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client with peripheral arterial disease has a heel pressure injury covered by dry, firm, intact black eschar with no redness, drainage or fluctuance. Which action is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Apply a moist dressing to soften the eschar so it can be removed."
+        },
+        "rationale": {
+          "en": "Incorrect. Stable heel eschar should not be softened, especially in an ischemic limb, because removal can expose a deep wound that cannot heal."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Document the injury as a stage 2 pressure injury."
+        },
+        "rationale": {
+          "en": "Incorrect. A wound covered by eschar is unstageable because the depth cannot be seen."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Leave the eschar intact, offload the heel completely and monitor for signs of infection."
+        },
+        "rationale": {
+          "en": "Correct. Stable (dry, adherent, intact) eschar on the heel acts as a natural biological cover, especially when perfusion is poor; it should not be removed or softened."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Massage the area around the heel to improve circulation."
+        },
+        "rationale": {
+          "en": "Incorrect. Massage over or near pressure-damaged tissue can cause further injury and does not improve healing."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Stable eschar on heels or ischemic limbs should be left in place. Offload the heel, stage the wound as unstageable, and monitor for erythema, fluctuance, drainage or odour, which indicate the eschar is no longer stable and need reporting."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/8-1-wound-classification",
+        "section": "8.1 Wound Classification (Pressure Injuries)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-041",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is helping a client with chronic constipation and limited mobility establish a bowel training program. Which interventions should the nurse include? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Schedule toileting at the same time each day, about 30 minutes after a meal."
+        },
+        "rationale": {
+          "en": "Correct. A consistent time that takes advantage of the gastrocolic reflex after meals helps establish a regular pattern."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Increase fluid intake to the recommended amount unless restricted."
+        },
+        "rationale": {
+          "en": "Correct. Adequate fluid keeps stool soft and easier to pass."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Gradually increase dietary fibre such as whole grains, fruit and vegetables."
+        },
+        "rationale": {
+          "en": "Correct. Fibre adds bulk and promotes peristalsis; increasing it gradually limits bloating."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Use a bedpan in the supine position so the client does not need to transfer."
+        },
+        "rationale": {
+          "en": "Incorrect. Sitting upright on a commode or toilet, with the feet supported, uses gravity and abdominal muscles; supine positioning makes defecation harder."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Encourage the client to ignore the urge to defecate until the scheduled time."
+        },
+        "rationale": {
+          "en": "Incorrect. Ignoring the urge weakens the defecation reflex and worsens constipation."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Encourage physical activity as tolerated, such as walking or chair exercises."
+        },
+        "rationale": {
+          "en": "Correct. Activity stimulates peristalsis."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "A bowel training program uses a consistent daily time (often after a meal to use the gastrocolic reflex), privacy, an upright sitting position, adequate fluids and fibre, activity as tolerated, and responding promptly to the urge. Suppositories or other aids are used only as prescribed."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/27-4-common-conditions-affecting-bowel-elimination",
+        "section": "27.4 Common Conditions Affecting Bowel Elimination",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/27-2-factors-affecting-bowel-elimination",
+        "section": "27.2 Factors Affecting Bowel Elimination",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-042",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client sprained an ankle 2 hours ago. Which instruction about thermal therapy is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Apply a covered cold pack for up to 20 minutes at a time."
+        },
+        "rationale": {
+          "en": "Correct. Cold causes vasoconstriction, reducing swelling, inflammation and pain after an acute injury; limiting application to 20 minutes and covering the pack protects the skin."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Apply a heating pad for 1 hour to relax the muscles."
+        },
+        "rationale": {
+          "en": "Incorrect. Heat increases blood flow and swelling in an acute injury, and 1 hour of heat risks burns."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Alternate hot and cold packs every 5 minutes."
+        },
+        "rationale": {
+          "en": "Incorrect. Heat is not used in the early phase of an acute soft-tissue injury."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Place ice directly on the skin until the area is numb."
+        },
+        "rationale": {
+          "en": "Incorrect. Direct ice contact can cause frostbite-type cold injury; a cloth barrier is needed."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Cold is used first after an acute injury to reduce swelling and pain through vasoconstriction, for no longer than about 20 minutes at a time with a barrier over the skin. Heat may be used later to increase circulation and relax muscles."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/7-4-nonpharmacological-pain-management",
+        "section": "7.4 Nonpharmacological Pain Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-043",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is reviewing clients who have asked about using a transcutaneous electrical nerve stimulation (TENS) unit for pain. For which client is TENS contraindicated?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client with chronic low back pain from osteoarthritis"
+        },
+        "rationale": {
+          "en": "Incorrect. TENS is commonly used for musculoskeletal pain such as osteoarthritis."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client with painful diabetic neuropathy in the feet"
+        },
+        "rationale": {
+          "en": "Incorrect. TENS has been used to relieve diabetes-related neuropathic pain."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client with fibromyalgia who prefers to avoid more medications"
+        },
+        "rationale": {
+          "en": "Incorrect. Fibromyalgia pain is one of the conditions for which TENS may help."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client with an implanted cardiac pacemaker"
+        },
+        "rationale": {
+          "en": "Correct. The electrical current from a TENS unit can interfere with implanted electronic devices such as pacemakers and defibrillators."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "TENS delivers a low-voltage current through skin electrodes to change pain perception. It is avoided in clients with implanted electronic devices, during pregnancy, and over areas of deep vein thrombosis or bleeding."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/7-4-nonpharmacological-pain-management",
+        "section": "7.4 Nonpharmacological Pain Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-044",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A provider has prescribed warm moist compresses for several clients. In which situations should the nurse withhold heat and consult the provider? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client with decreased sensation in the feet from diabetic neuropathy"
+        },
+        "rationale": {
+          "en": "Correct. Impaired sensation means the client may not feel burning; heat to these areas needs extra caution or an alternative."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client with a sprained wrist injured 1 hour ago"
+        },
+        "rationale": {
+          "en": "Correct. Heat in the acute phase increases blood flow and swelling; cold is used first."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client with chronic stiffness in the neck muscles"
+        },
+        "rationale": {
+          "en": "Incorrect. Heat is appropriate for chronic muscle stiffness because it promotes relaxation and circulation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client with an area of active bleeding from a recent laceration"
+        },
+        "rationale": {
+          "en": "Correct. Vasodilation from heat can increase bleeding."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A client with menstrual cramps"
+        },
+        "rationale": {
+          "en": "Incorrect. Heat is commonly used to relieve menstrual cramps."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "A client who is confused and cannot report discomfort"
+        },
+        "rationale": {
+          "en": "Correct. A client who cannot communicate discomfort is at higher risk of burns; consult before applying heat and monitor closely if used."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Heat increases blood flow and relaxes muscles, which helps chronic stiffness and cramps. Avoid it, or use extreme caution, in acute injuries, bleeding, impaired sensation, impaired circulation and when the client cannot report discomfort. Limit application to the prescribed time, often 5 to 20 minutes."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/7-4-nonpharmacological-pain-management",
+        "section": "7.4 Nonpharmacological Pain Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-045",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A First Nations client who is receiving palliative care in hospital asks whether an Elder may hold a smudging ceremony in the room. Which response by the nurse best reflects cultural safety?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Smoke isn't allowed in the hospital, so we can't do that here.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This response dismisses the request without checking options; many Canadian hospitals have smudging policies and spaces to support ceremony."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Yes. Let's talk about what you need, and I'll arrange it with our Indigenous health team according to the hospital's smudging policy.\""
+        },
+        "rationale": {
+          "en": "Correct. The nurse honours the client's request, asks what the client needs, and works with Indigenous liaison services and the agency policy to arrange the ceremony safely, which is a culturally safe, client-led approach."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"You may smudge, but only after the doctor confirms it won't interfere with your treatment.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Making ceremony dependent on medical approval places Western care above the client's spiritual practice; safety concerns, such as oxygen, are addressed through policy and planning, not refusal."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Could you explain what smudging is and whether it actually helps people?\""
+        },
+        "rationale": {
+          "en": "Incorrect. Asking the client to justify the practice is disrespectful; the nurse can learn from the Indigenous health team instead of burdening the client."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Cultural safety means the client defines what is safe and respectful. Nurses support traditional healing and ceremony, collaborate with Indigenous liaison services and Elders, and address practical safety issues (such as oxygen in use) through agency policy rather than refusal."
+    },
+    "references": [
+      {
+        "title": "Cultural Safety and Humility",
+        "publisher": "First Nations Health Authority",
+        "url": "https://www.fnha.ca/wellness/wellness-and-the-first-nations-health-authority/cultural-safety-and-humility",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/5-3-cultural-practice-in-nursing",
+        "section": "5.3 Cultural Practice in Nursing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm wording reflects current Canadian cultural safety guidance and typical hospital smudging policies (e.g., oxygen safety)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-046",
+    "exam": "nclex-rn",
+    "type": "calc",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client is prescribed a cyclic overnight tube feeding of 960 mL to run from 1800 to 1000 the next morning. At what rate, in mL/h, should the nurse program the pump?"
+    },
+    "answer": {
+      "value": 60,
+      "tolerance": 0,
+      "unit": "mL/h"
+    },
+    "rationale": {
+      "en": "From 1800 to 1000 is 16 hours. Rate = 960 mL / 16 h = 60 mL/h."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets",
+        "section": "17.3 Specialized Diets (Enteral Nutrition)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-047",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "The daughter of a client who is dying of metastatic cancer says, \"Mom has stopped eating and drinking. She'll starve if we don't do something.\" What is the nurse's best response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"I'll ask the doctor about inserting a feeding tube right away.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Artificial nutrition near death usually does not improve comfort or survival and can cause fluid overload, aspiration and distress; decisions follow goals of care."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"You should encourage her to finish at least half of each meal.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Forcing food or fluid can cause nausea, bloating or choking as swallowing weakens."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Eating and drinking less is a normal part of the body slowing down. We can keep her mouth moist and offer sips if she wants them.\""
+        },
+        "rationale": {
+          "en": "Correct. Reduced intake is an expected part of the dying process; the nurse validates the concern, explains, and offers meaningful comfort care such as mouth care."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Don't worry. She isn't aware of anything happening anymore.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This dismisses the daughter's concern and is inaccurate; hearing and awareness may persist."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "As death approaches, appetite and thirst decline and the body cannot use nutrients well. Families need explanation and reassurance; comfort measures include frequent mouth care, moistening the lips and offering sips or small tastes only if the person wishes."
+    },
+    "references": [
+      {
+        "title": "When Death is Near",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Final+Days/When+Death+is+Near.aspx",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/36-2-concepts-of-death-and-dying",
+        "section": "36.2 Concepts of Death and Dying",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-048",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is caring for a client in the last days of life. For each intervention, indicate whether it is appropriate or not appropriate for comfort care."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Provide frequent mouth care and apply lip moisturizer"
+        },
+        "rationale": {
+          "en": "Appropriate. Mouth breathing and reduced intake cause dryness; frequent oral care is a key comfort measure."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Encourage family to talk to and touch the client, even if unresponsive"
+        },
+        "rationale": {
+          "en": "Appropriate. Hearing is thought to persist late, and presence and touch comfort both client and family."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Wake the client every 2 hours for full vital signs"
+        },
+        "rationale": {
+          "en": "Not appropriate. Routine vital signs add little at this stage and disturb rest; care focuses on comfort."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Reposition the client regularly with pillows for support"
+        },
+        "rationale": {
+          "en": "Appropriate. Gentle repositioning relieves pressure, eases breathing and can reduce pooled secretions."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Insist that the client drink 1500 mL of fluid daily"
+        },
+        "rationale": {
+          "en": "Not appropriate. Forcing fluids can cause choking, nausea and fluid overload as swallowing weakens."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Cover the client with a light blanket if the hands and feet feel cool"
+        },
+        "rationale": {
+          "en": "Appropriate. Cool, mottled extremities are expected as circulation slows; a light blanket adds comfort without overheating."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Appropriate"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Not appropriate"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "Comfort care in the final days focuses on symptom relief and dignity: mouth care, repositioning, light warm covers, a calm environment, family presence and communication. Avoid burdensome interventions such as routine vital signs or forced intake."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/32-2-end-of-life-care",
+        "section": "32.2 End-of-Life Care",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "When Death is Near",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Final+Days/When+Death+is+Near.aspx",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-049",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client who is actively dying and unresponsive has loud, gurgling respirations. The client's face is relaxed and the respiratory rate is 14 breaths/min. The spouse is distressed by the sound. What should the nurse do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Reposition the client onto the side and explain to the spouse what the sound means."
+        },
+        "rationale": {
+          "en": "Correct. Turning helps pooled secretions drain; explaining that the sound comes from saliva in the throat and is not usually distressing to the client supports the family."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Perform deep nasotracheal suctioning every hour."
+        },
+        "rationale": {
+          "en": "Incorrect. Deep suctioning is distressing and invasive, stimulates more secretions and is generally avoided for end-of-life secretions."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Increase IV fluids to thin the secretions."
+        },
+        "rationale": {
+          "en": "Incorrect. Extra fluids may increase secretions and cause fluid overload in a dying client."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Call the rapid response team to assess the airway."
+        },
+        "rationale": {
+          "en": "Incorrect. Noisy respirations are an expected end-of-life change in a client receiving comfort care; emergency response does not match the goals of care."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Noisy end-of-life respirations come from saliva and secretions the person can no longer clear. A calm, relaxed face suggests no distress. Reposition the person on the side, provide mouth care, consider prescribed anticholinergic medication, and explain the change to the family; avoid deep suctioning."
+    },
+    "references": [
+      {
+        "title": "When Death is Near",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Final+Days/When+Death+is+Near.aspx",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/32-2-end-of-life-care",
+        "section": "32.2 End-of-Life Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-050",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is preparing a family for changes they may see as their relative approaches death. Which changes should the nurse describe? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Spending more time asleep and becoming harder to rouse"
+        },
+        "rationale": {
+          "en": "Correct. Energy and alertness decrease, and the person sleeps more as death nears."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Cool hands and feet with patchy purplish skin (mottling)"
+        },
+        "rationale": {
+          "en": "Correct. Circulation slows, causing coolness and mottling of the extremities."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Breathing that changes rhythm, with pauses between breaths"
+        },
+        "rationale": {
+          "en": "Correct. Irregular patterns with periods of apnea, such as Cheyne-Stokes respirations, are common."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A sudden increase in appetite and thirst"
+        },
+        "rationale": {
+          "en": "Incorrect. Appetite and thirst normally decrease as death approaches."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Decreased urine output that becomes darker"
+        },
+        "rationale": {
+          "en": "Correct. Reduced intake and circulation lead to less, more concentrated urine."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "A rise in blood pressure as the heart works harder"
+        },
+        "rationale": {
+          "en": "Incorrect. Blood pressure and cardiac output usually fall as death nears."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Common signs that death is near include increased sleep, reduced intake, cool mottled extremities, decreased urine output, breathing pattern changes with pauses, and secretions in the throat. Preparing families for these changes reduces fear and supports their presence."
+    },
+    "references": [
+      {
+        "title": "When Death is Near",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Final+Days/When+Death+is+Near.aspx",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/36-2-concepts-of-death-and-dying",
+        "section": "36.2 Concepts of Death and Dying",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

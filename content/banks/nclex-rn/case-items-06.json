@@ -1,0 +1,1559 @@
+[
+  {
+    "id": "nclex-rn-case-019-1",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-019",
+    "ncjmm": "recognize-cues",
+    "type": "highlight",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "The nurse completes a post-fall assessment. Highlight the findings that suggest the resident has a hip fracture."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Right leg is shortened and externally rotated"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Shortening and external rotation of the leg are classic signs of a displaced hip fracture."
+        }
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": ". Reports "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "right hip and groin pain 9/10 with any movement"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Severe hip or groin pain after a fall suggests a fracture."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Unable to lift or move the right leg"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Loss of function of the limb is a sign of fracture."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Right foot warm, pedal pulse palpable, can wiggle toes"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Intact circulation and movement below the injury are reassuring and do not indicate fracture."
+        }
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s9",
+        "text": {
+          "en": "Alert and oriented to person"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "This is her baseline cognition."
+        }
+      },
+      {
+        "id": "s10",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s11",
+        "text": {
+          "en": "2 cm skin tear on the left forearm"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "The skin tear needs care but is not a sign of hip fracture."
+        }
+      },
+      {
+        "id": "s12",
+        "text": {
+          "en": "."
+        },
+        "selectable": false
+      }
+    ],
+    "answer": [
+      "s1",
+      "s3",
+      "s5"
+    ],
+    "rationale": {
+      "en": "After a fall, suspect a hip fracture when an older adult has hip or groin pain, cannot move or bear weight on the leg, or has a shortened, externally rotated leg. Do not move them until assessed."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/13-3-bone-fractures",
+        "section": "13.3 Bone Fractures",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/41-3-health-risks-for-older-adults",
+        "section": "41.3 Health Risks for Older Adults",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-019-2",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-019",
+    "ncjmm": "analyze-cues",
+    "type": "matrix",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "For each factor, indicate whether it increased or reduced the resident's risk of falling."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Lorazepam at bedtime"
+        },
+        "rationale": {
+          "en": "Sedatives cause drowsiness and impaired balance, especially in older adults."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Furosemide given at 2000 h"
+        },
+        "rationale": {
+          "en": "An evening diuretic causes night-time urination and trips to the toilet."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Walker placed against the far wall"
+        },
+        "rationale": {
+          "en": "Her mobility aid was out of reach when she needed it."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Socks without grips"
+        },
+        "rationale": {
+          "en": "Smooth socks increase the risk of slipping."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Bed in a low position"
+        },
+        "rationale": {
+          "en": "A low bed reduces the height of a fall and the risk of injury."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Night light on in the bathroom"
+        },
+        "rationale": {
+          "en": "Good lighting helps her see the path to the toilet."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Increased fall risk"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Reduced fall risk"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Falls usually come from several modifiable risk factors combined: sedating medications, diuretic timing, an aid out of reach, footwear and the environment."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "9.1 Safety: Individual and Environmental",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-019-3",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-019",
+    "ncjmm": "prioritize-hypotheses",
+    "type": "bowtie",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "Complete the diagram by selecting the condition the resident is most likely experiencing, 2 actions the nurse should take now, and 2 parameters the nurse should monitor until transfer."
+    },
+    "bowtie": {
+      "conditions": [
+        {
+          "id": "c1",
+          "text": {
+            "en": "Right hip fracture"
+          },
+          "rationale": {
+            "en": "Correct. A fall in an older adult with osteoporosis, a shortened externally rotated leg, severe pain and loss of function."
+          }
+        },
+        {
+          "id": "c2",
+          "text": {
+            "en": "Soft-tissue bruise of the hip"
+          },
+          "rationale": {
+            "en": "Incorrect. A bruise does not cause shortening, rotation and inability to move the leg."
+          }
+        },
+        {
+          "id": "c3",
+          "text": {
+            "en": "Acute stroke"
+          },
+          "rationale": {
+            "en": "Incorrect. Her findings are local to the hip; there are no new neurologic deficits."
+          }
+        },
+        {
+          "id": "c4",
+          "text": {
+            "en": "Deep vein thrombosis"
+          },
+          "rationale": {
+            "en": "Incorrect. DVT causes calf swelling and pain, not leg shortening after a fall."
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "a1",
+          "text": {
+            "en": "Keep her still on the floor, keep her warm, and do not try to stand her up"
+          },
+          "rationale": {
+            "en": "Correct. Moving a suspected hip fracture can cause more injury and pain."
+          }
+        },
+        {
+          "id": "a2",
+          "text": {
+            "en": "Arrange urgent transfer to hospital per the home's protocol and notify the physician or NP and her SDM"
+          },
+          "rationale": {
+            "en": "Correct. She needs urgent imaging and treatment, and her substitute decision-maker must be informed."
+          }
+        },
+        {
+          "id": "a3",
+          "text": {
+            "en": "Have two PSWs lift her back to bed under the arms"
+          },
+          "rationale": {
+            "en": "Incorrect. Lifting her this way can displace the fracture; use a safe lift after assessment, as directed."
+          }
+        },
+        {
+          "id": "a4",
+          "text": {
+            "en": "Apply a heating pad to the hip"
+          },
+          "rationale": {
+            "en": "Incorrect. Heat can increase swelling and bleeding in an acute injury."
+          }
+        },
+        {
+          "id": "a5",
+          "text": {
+            "en": "Give an extra dose of lorazepam to settle her"
+          },
+          "rationale": {
+            "en": "Incorrect. Sedatives do not treat pain and can mask changes in her condition."
+          }
+        }
+      ],
+      "parameters": [
+        {
+          "id": "p1",
+          "text": {
+            "en": "Neurovascular status of the right leg"
+          },
+          "rationale": {
+            "en": "Correct. Checking pain, pulse, colour, sensation and movement detects compromised circulation or nerve injury."
+          }
+        },
+        {
+          "id": "p2",
+          "text": {
+            "en": "Pain intensity"
+          },
+          "rationale": {
+            "en": "Correct. Pain guides analgesia and can signal worsening injury."
+          }
+        },
+        {
+          "id": "p3",
+          "text": {
+            "en": "Peak expiratory flow"
+          },
+          "rationale": {
+            "en": "Incorrect. She has no respiratory problem."
+          }
+        },
+        {
+          "id": "p4",
+          "text": {
+            "en": "Hemoglobin A1C"
+          },
+          "rationale": {
+            "en": "Incorrect. A1C reflects long-term glucose control and is not relevant here."
+          }
+        },
+        {
+          "id": "p5",
+          "text": {
+            "en": "Body mass index"
+          },
+          "rationale": {
+            "en": "Incorrect. BMI does not change acutely and does not guide care until transfer."
+          }
+        }
+      ]
+    },
+    "answer": {
+      "condition": "c1",
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    },
+    "rationale": {
+      "en": "After a fall with a suspected hip fracture, do not move the resident until assessed, keep her warm and comfortable, arrange urgent transfer, inform the SDM, and monitor neurovascular status and pain."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/13-3-bone-fractures",
+        "section": "13.3 Bone Fractures",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "9.1 Safety: Individual and Environmental",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-019-4",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-019",
+    "ncjmm": "generate-solutions",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "The resident had a hemiarthroplasty and is on post-operative day 1 in hospital. Which interventions should the nurse include in the plan of care? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give enoxaparin subcutaneously as ordered to prevent VTE"
+        },
+        "rationale": {
+          "en": "Correct. Hip fracture surgery and reduced mobility raise the risk of venous thromboembolism."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Perform neurovascular checks on the right leg"
+        },
+        "rationale": {
+          "en": "Correct. Frequent checks detect compromised circulation or nerve injury early."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Get her up with physiotherapy and her walker as ordered"
+        },
+        "rationale": {
+          "en": "Correct. Early mobilization prevents complications such as pneumonia, VTE, pressure injury and loss of function."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give analgesics on a schedule and reassess pain regularly"
+        },
+        "rationale": {
+          "en": "Correct. Good pain control supports mobilization and lowers the risk of delirium."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Keep her on bed rest for 1 week to protect the hip"
+        },
+        "rationale": {
+          "en": "Incorrect. Prolonged bed rest causes deconditioning, pressure injury and VTE."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Withhold all opioids to prevent confusion"
+        },
+        "rationale": {
+          "en": "Incorrect. Untreated pain is itself a cause of delirium; use the lowest effective doses and monitor."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "After hip fracture surgery, priorities are VTE prevention, neurovascular checks, effective pain control and early mobilization."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/13-3-bone-fractures",
+        "section": "13.3 Bone Fractures",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-019-5",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-019",
+    "ncjmm": "take-action",
+    "type": "cloze",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "Complete the statement by choosing from the lists of options."
+    },
+    "template": {
+      "en": "The nurse injects the prefilled enoxaparin syringe into [[b1]], [[b2]] before the injection, and [[b3]] after the injection."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "the abdomen, rotating between left and right sides"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "the deltoid muscle"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "the ventrogluteal muscle"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Enoxaparin is given subcutaneously into the abdominal wall, rotating sites; it is never given IM."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "leaves the air bubble in the syringe"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "expels the air bubble from the syringe"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "aspirates for blood"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "The air bubble in the prefilled syringe is left in so the full dose is given; aspirating is not done with subcutaneous anticoagulants."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "does not rub the site"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "massages the site for 1 minute"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "applies a warm compress to the site"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Rubbing the site increases bruising and hematoma formation."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Give enoxaparin subcutaneously into the abdomen, holding a skin fold, without expelling the air bubble or rubbing the site, and monitor for bleeding and low platelets."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-019-6",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-019",
+    "ncjmm": "evaluate-outcomes",
+    "type": "matrix",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Two weeks after returning to the long-term care home, the care team reviews the resident's care plan. For each finding, indicate whether it shows the plan is effective or needs revision."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "No falls since her return"
+        },
+        "rationale": {
+          "en": "Preventing another fall is the main goal of the plan."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Walks to the bathroom with her walker and staff on a scheduled toileting plan"
+        },
+        "rationale": {
+          "en": "Scheduled, assisted toileting reduces unplanned night-time trips."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Found twice this week at 0200 h sitting on the edge of the bed, trying to get up alone"
+        },
+        "rationale": {
+          "en": "She is still trying to get up unassisted at night; the plan needs revision, for example toileting before she wakes or a working bed alarm."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Pain 2/10 at rest and 3/10 when walking"
+        },
+        "rationale": {
+          "en": "Controlled pain allows her to take part in mobility."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Non-blanchable redness over the sacrum"
+        },
+        "rationale": {
+          "en": "This is a stage 1 pressure injury; repositioning and skin care need to be revised."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Furosemide moved to the morning, with fewer night-time voids"
+        },
+        "rationale": {
+          "en": "Changing diuretic timing reduced nocturia, a key fall risk."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Plan is effective"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Plan needs revision"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "Evaluate a post-fall care plan by fall events, near misses, toileting needs, pain and skin integrity, and revise interventions that are not working."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "9.1 Safety: Individual and Environmental",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/41-3-health-risks-for-older-adults",
+        "section": "41.3 Health Risks for Older Adults",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-020-1",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-020",
+    "ncjmm": "recognize-cues",
+    "type": "highlight",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "Highlight the findings that require follow-up."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Redness now extends 3 cm beyond the marked border"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Spread past the marked border in 6 hours shows the infection is progressing."
+        }
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "Small open area on the shin with yellow purulent drainage"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Purulent drainage suggests an abscess, which is commonly caused by Staphylococcus aureus, including MRSA."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Reports pain 7/10 and chills"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Chills and increasing pain suggest the infection is spreading."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Right leg intact"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "The other leg is unaffected."
+        }
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s9",
+        "text": {
+          "en": "Pedal pulses palpable in both feet"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Palpable pulses show adequate arterial circulation."
+        }
+      },
+      {
+        "id": "s10",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s11",
+        "text": {
+          "en": "T 38.6 °C, HR 108/min"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Fever and tachycardia show a systemic response to infection."
+        }
+      },
+      {
+        "id": "s12",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s13",
+        "text": {
+          "en": "Capillary blood glucose 14.2 mmol/L"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "High glucose impairs healing and is often raised by infection; it needs treatment per protocol."
+        }
+      },
+      {
+        "id": "s14",
+        "text": {
+          "en": "."
+        },
+        "selectable": false
+      }
+    ],
+    "answer": [
+      "s1",
+      "s3",
+      "s5",
+      "s11",
+      "s13"
+    ],
+    "rationale": {
+      "en": "In cellulitis, watch for spread beyond marked borders, purulence, increasing pain and systemic signs such as fever and tachycardia. In clients with diabetes, also watch glucose."
+    },
+    "references": [
+      {
+        "title": "Cellulitis",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/cellulitis-0",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/22-3-antibiotic-resistance",
+        "section": "22.3 Antibiotic Resistance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-020-2",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-020",
+    "ncjmm": "analyze-cues",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Complete the statement by choosing from the lists of options."
+    },
+    "template": {
+      "en": "Redness spreading beyond the marked border indicates that [[b1]]. The temperature, heart rate and WBC count suggest [[b2]]. The high blood glucose [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "the infection is progressing"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "the infection is resolving"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "the client is allergic to the skin marker"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Marking borders lets the nurse see spread objectively; extension past the line shows progression."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a systemic response to the infection"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "dehydration alone"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "an expected response to pain"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Fever, tachycardia and a raised WBC count together show a systemic inflammatory response and the risk of sepsis."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "can impair healing and is often made worse by infection"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "indicates hypoglycemia"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "is unrelated to the infection"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Infection raises glucose through stress hormones, and high glucose impairs immune function and wound healing."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Spreading erythema, fever, tachycardia and leukocytosis show a progressing infection with a systemic response. In diabetes, infection and high glucose make each other worse."
+    },
+    "references": [
+      {
+        "title": "Cellulitis",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/cellulitis-0",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/22-3-antibiotic-resistance",
+        "section": "22.3 Antibiotic Resistance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-020-3",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-020",
+    "ncjmm": "prioritize-hypotheses",
+    "type": "bowtie",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "Complete the diagram by selecting the condition the client is most likely experiencing, 2 actions the nurse should take to address it, and 2 parameters the nurse should monitor to assess progress."
+    },
+    "bowtie": {
+      "conditions": [
+        {
+          "id": "c1",
+          "text": {
+            "en": "MRSA cellulitis with a systemic response"
+          },
+          "rationale": {
+            "en": "Correct. Spreading erythema with purulent drainage, a positive MRSA culture, fever, tachycardia and a raised WBC count."
+          }
+        },
+        {
+          "id": "c2",
+          "text": {
+            "en": "Deep vein thrombosis"
+          },
+          "rationale": {
+            "en": "Incorrect. DVT does not cause purulent drainage, and the culture shows MRSA."
+          }
+        },
+        {
+          "id": "c3",
+          "text": {
+            "en": "Contact dermatitis"
+          },
+          "rationale": {
+            "en": "Incorrect. Dermatitis does not cause fever, purulence or a raised WBC count."
+          }
+        },
+        {
+          "id": "c4",
+          "text": {
+            "en": "Peripheral arterial disease"
+          },
+          "rationale": {
+            "en": "Incorrect. Pedal pulses are palpable, and the leg is warm, not cool."
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "a1",
+          "text": {
+            "en": "Start contact precautions"
+          },
+          "rationale": {
+            "en": "Correct. MRSA spreads by direct and indirect contact; precautions protect other clients and staff."
+          }
+        },
+        {
+          "id": "a2",
+          "text": {
+            "en": "Give IV vancomycin as ordered, infused over at least 60 minutes"
+          },
+          "rationale": {
+            "en": "Correct. Vancomycin treats MRSA, and a slow infusion prevents vancomycin flushing syndrome."
+          }
+        },
+        {
+          "id": "a3",
+          "text": {
+            "en": "Apply a tight compression bandage to the leg"
+          },
+          "rationale": {
+            "en": "Incorrect. Tight compression over an acutely infected, painful leg is not indicated and can impair circulation."
+          }
+        },
+        {
+          "id": "a4",
+          "text": {
+            "en": "Place the client in a room with a post-operative client"
+          },
+          "rationale": {
+            "en": "Incorrect. A client with MRSA should have a single room, not share with a high-risk client."
+          }
+        },
+        {
+          "id": "a5",
+          "text": {
+            "en": "Keep the leg lower than the heart to improve blood flow"
+          },
+          "rationale": {
+            "en": "Incorrect. The leg is elevated to reduce swelling and pain."
+          }
+        }
+      ],
+      "parameters": [
+        {
+          "id": "p1",
+          "text": {
+            "en": "Temperature, heart rate and blood pressure"
+          },
+          "rationale": {
+            "en": "Correct. Vital signs show whether the systemic response is improving or progressing toward sepsis."
+          }
+        },
+        {
+          "id": "p2",
+          "text": {
+            "en": "Extent of redness compared with the marked border"
+          },
+          "rationale": {
+            "en": "Correct. Spread or retreat of redness from the marked line shows the local response to treatment."
+          }
+        },
+        {
+          "id": "p3",
+          "text": {
+            "en": "Peak expiratory flow"
+          },
+          "rationale": {
+            "en": "Incorrect. The client has no respiratory problem."
+          }
+        },
+        {
+          "id": "p4",
+          "text": {
+            "en": "Serum bilirubin"
+          },
+          "rationale": {
+            "en": "Incorrect. Bilirubin does not reflect this infection."
+          }
+        },
+        {
+          "id": "p5",
+          "text": {
+            "en": "Bone density"
+          },
+          "rationale": {
+            "en": "Incorrect. Bone density does not change with this treatment."
+          }
+        }
+      ]
+    },
+    "answer": {
+      "condition": "c1",
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    },
+    "rationale": {
+      "en": "MRSA cellulitis with a systemic response needs contact precautions and timely, correctly given IV antibiotics. Track vital signs and the marked border of erythema."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/22-3-antibiotic-resistance",
+        "section": "22.3 Antibiotic Resistance",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+        "section": "7.2 Antibiotic, Antiviral/Anti-COVID-19, and Antifungal Drugs",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/10-4-infection-control-and-patient-safety",
+        "section": "10.4 Infection Control and Patient Safety",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-020-4",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-020",
+    "ncjmm": "generate-solutions",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which actions are part of contact precautions for this client? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wear a gown and gloves for contact with the client or items in the room"
+        },
+        "rationale": {
+          "en": "Correct. Gowns and gloves prevent organisms from reaching the nurse's clothing and hands."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Use dedicated equipment, or clean and disinfect shared equipment before using it with another client"
+        },
+        "rationale": {
+          "en": "Correct. Equipment such as a stethoscope or BP cuff can carry MRSA between clients."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Perform hand hygiene after removing gloves"
+        },
+        "rationale": {
+          "en": "Correct. Hands can become contaminated through glove tears or while removing gloves."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wear an N95 respirator for all care"
+        },
+        "rationale": {
+          "en": "Incorrect. N95 respirators are for airborne precautions; MRSA cellulitis spreads by contact."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Remove the gown and gloves at the nursing station after leaving the room"
+        },
+        "rationale": {
+          "en": "Incorrect. Gowns and gloves are removed before leaving the room to avoid spreading organisms."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Take the client to other departments as often as needed"
+        },
+        "rationale": {
+          "en": "Incorrect. Transport for clients on transmission-based precautions should be limited to essential trips."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Contact precautions: a single room, gown and gloves for contact, dedicated or disinfected equipment, removing PPE before leaving the room, hand hygiene, and limiting transport."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/10-4-infection-control-and-patient-safety",
+        "section": "10.4 Infection Control and Patient Safety",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/6-4-infection-control-and-patient-safety",
+        "section": "6.4 Infection Control and Patient Safety",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-020-5",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-020",
+    "ncjmm": "take-action",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "Which action should the nurse take?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "1400 h"
+      },
+      "text": {
+        "en": "Fifteen minutes after the vancomycin infusion was started, the client reports itching. The nurse sees flushing and a red rash on the face, neck and upper chest. BP 108/68 mm Hg, HR 104/min, SpO2 97%. No wheezing, throat tightness or swelling of the lips."
+      }
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stop the infusion, assess the client and notify the prescriber; expect to restart it over a longer time"
+        },
+        "rationale": {
+          "en": "Correct. These findings fit vancomycin flushing syndrome, which is caused by infusing too quickly. It is managed by stopping and then slowing the infusion, not by stopping the drug for good."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Continue the infusion at the same rate and recheck in 1 hour"
+        },
+        "rationale": {
+          "en": "Incorrect. Continuing at the same rate will worsen the reaction."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give epinephrine IM and call the rapid response team"
+        },
+        "rationale": {
+          "en": "Incorrect. There are no signs of anaphylaxis such as hypotension, wheezing or airway swelling."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Stop vancomycin permanently and record a vancomycin allergy"
+        },
+        "rationale": {
+          "en": "Incorrect. Flushing syndrome is a rate-related reaction, not a true allergy; labelling it as an allergy may remove a needed treatment."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Infuse vancomycin over at least 60 minutes. Flushing, itching and rash on the upper body during the infusion suggest vancomycin flushing syndrome; stop, assess, notify and restart more slowly. Also monitor kidney function and trough levels."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+        "section": "7.2 Antibiotic, Antiviral/Anti-COVID-19, and Antifungal Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-020-6",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-020",
+    "ncjmm": "evaluate-outcomes",
+    "type": "matrix",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "Before discharge, the nurse reviews teaching with the client. For each statement, indicate whether it shows understanding or needs further teaching."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "\"I'll take every dose of my antibiotic until it's finished, even if my leg looks better.\""
+        },
+        "rationale": {
+          "en": "Finishing the full course treats the infection and supports antibiotic stewardship."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "\"I'll keep the wound covered with a clean, dry dressing until it heals.\""
+        },
+        "rationale": {
+          "en": "Covering the wound prevents spread of MRSA to others."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "\"My partner and I can share towels as long as I wash them every week.\""
+        },
+        "rationale": {
+          "en": "Towels, razors and other personal items should not be shared while the wound is draining."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "\"I'll check my feet and legs every day because I have diabetes.\""
+        },
+        "rationale": {
+          "en": "Daily skin checks find new breaks or infection early."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "\"I'll clean my hands after touching my dressing.\""
+        },
+        "rationale": {
+          "en": "Hand hygiene is the main way to prevent spreading MRSA."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "\"If the redness spreads or I get a fever again, I'll wait until my next appointment.\""
+        },
+        "rationale": {
+          "en": "Spreading redness or fever means the infection may be worsening and needs prompt medical care."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Shows understanding"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Needs further teaching"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c1",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Discharge teaching for MRSA cellulitis: complete the antibiotics, cover the wound, clean hands, do not share personal items, inspect the skin daily (especially with diabetes) and seek care promptly for signs of spreading infection."
+    },
+    "references": [
+      {
+        "title": "Cellulitis",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/cellulitis-0",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/22-3-antibiotic-resistance",
+        "section": "22.3 Antibiotic Resistance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

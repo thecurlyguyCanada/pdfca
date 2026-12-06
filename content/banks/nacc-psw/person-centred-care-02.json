@@ -1,0 +1,524 @@
+[
+  {
+    "id": "nacc-psw-person-centred-care-026",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "While helping Mrs. Kaur get ready for bed, the PSW notices she wears a steel bracelet (kara). The PSW wants to remove it to wash her arm. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Remove it and put it in the bedside drawer for safekeeping"
+        },
+        "rationale": {
+          "en": "Incorrect. Removing a religious item without asking may be deeply disrespectful."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Remove it only while her family is not visiting"
+        },
+        "rationale": {
+          "en": "Incorrect. This still removes the item without her permission."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Leave it on and skip washing that arm to avoid problems"
+        },
+        "rationale": {
+          "en": "Incorrect. Skipping hygiene is not necessary; the item can usually be worked around once she has been asked."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask Mrs. Kaur how she would like the item handled before doing anything with it"
+        },
+        "rationale": {
+          "en": "Correct. Religious items should not be removed without discussing it with the person first."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Religious and spiritual items such as a kara, rosary, medal or head covering are important to the person. Ask the client how they want them handled, and do not remove them without discussion. Respecting these items is part of respecting spiritual needs."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing: 35.2 Applications of Spirituality to Health Care",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/35-2-applications-of-spirituality-to-health-care",
+        "section": "Dietary and religious items",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-027",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Rahman, a long-term care resident with type 2 diabetes, tells the PSW he plans to fast from dawn to sunset during Ramadan. His plan of care includes breakfast and lunch at set times with his diabetes medicine. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell him that people with diabetes are not allowed to fast"
+        },
+        "rationale": {
+          "en": "Incorrect. This dismisses his religious practice and gives advice outside the PSW role."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Respect his practice and report it promptly to the nurse so his meals and medicines can be reviewed"
+        },
+        "rationale": {
+          "en": "Correct. Fasting affects his meals and diabetes medicines, so the nurse and team need to know in order to plan safely with him."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Leave his breakfast tray in his room in case he changes his mind, and say nothing"
+        },
+        "rationale": {
+          "en": "Incorrect. This ignores his choice and fails to report a change that affects his safety."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Make sure he gets his morning medicine at the usual time, even without food"
+        },
+        "rationale": {
+          "en": "Incorrect. Taking some diabetes medicines without food can cause low blood glucose; medicine timing is a nursing decision."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Religious fasting, such as during Ramadan, may require changes to meal and medicine schedules. Residents have the right to pursue religious interests, and the plan of care includes religious and spiritual care. The PSW respects the practice and reports it so the nurse and team can plan with the resident."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing: 35.2 Applications of Spirituality to Health Care",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/35-2-applications-of-spirituality-to-health-care",
+        "section": "Dietary and religious items",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 3 (1), para. 10; s. 6 (3)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-028",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A new home care client says, \"My name is Jordan and I use they/them pronouns,\" although the referral form lists a different name. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use the name on the referral form until the client's legal name is changed"
+        },
+        "rationale": {
+          "en": "Incorrect. People should be addressed by the name and pronouns they use, whether or not documents are updated."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Avoid using any name or pronoun when speaking with or about the client"
+        },
+        "rationale": {
+          "en": "Incorrect. Avoidance can feel disrespectful and makes communication awkward."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Use the name Jordan and they/them pronouns, and tell the supervisor so records can be updated"
+        },
+        "rationale": {
+          "en": "Correct. Using the client's name and pronouns respects their identity; reporting helps make records and the care plan consistent."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the client to explain why they use a different name from the form"
+        },
+        "rationale": {
+          "en": "Incorrect. The client does not owe an explanation; asking can be intrusive."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Trans and nonbinary people should be treated according to their lived gender identity, including their chosen name and pronouns, whether or not documents are up to date. Gender identity and gender expression are protected grounds under the Ontario Human Rights Code."
+    },
+    "references": [
+      {
+        "title": "Policy on preventing discrimination because of gender identity and gender expression",
+        "publisher": "Ontario Human Rights Commission",
+        "url": "https://www.ohrc.on.ca/en/policy-preventing-discrimination-because-gender-identity-and-gender-expression",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Human Rights Code, R.S.O. 1990, c. H.19",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/90h19",
+        "section": "s. 1, Services",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills: 5.4 Diversity, Equity, and Inclusion",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/5-4-diversity-equity-and-inclusion",
+        "section": "LGBTQIA+ inclusive care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-029",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Dubois, a long-term care resident, introduces his partner, Luc, as his family and the person he wants at his care conferences. His niece tells the PSW that only \"real family\" should be included. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Respect Mr. Dubois's definition of family and his choice to include Luc, and refer the niece's concern to the nurse"
+        },
+        "rationale": {
+          "en": "Correct. Residents may have any person of importance attend meetings, and they define their own family; the PSW refers the conflict rather than taking sides."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask Luc not to attend the care conferences until the family agrees"
+        },
+        "rationale": {
+          "en": "Incorrect. This overrides the resident's right and may be discriminatory on the ground of sexual orientation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Agree with the niece because she is a blood relative"
+        },
+        "rationale": {
+          "en": "Incorrect. Blood relation does not override the resident's choice of who supports him."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Share Mr. Dubois's health information with both of them so no one feels left out"
+        },
+        "rationale": {
+          "en": "Incorrect. Health information is shared only as the resident consents or the law allows."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Residents have the right to have any friend, family member, caregiver or other person of importance attend meetings with the home. The PSW Program Standard asks PSWs to identify and respect clients' own definitions of family. Sexual orientation is a protected ground under the Human Rights Code."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 3 (1), paras. 1 and 21",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 4, element F",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-030",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Patel, a capable long-term care resident, asks the PSW for privacy when her husband visits in the evening. What is the best response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Explain that room doors must stay open at all times for safety checks"
+        },
+        "rationale": {
+          "en": "Incorrect. Safety checks do not override her right to private time with her spouse."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask her roommate to stay in the room to supervise the visit"
+        },
+        "rationale": {
+          "en": "Incorrect. This removes the privacy she has asked for."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell her that private visits need written permission from her family"
+        },
+        "rationale": {
+          "en": "Incorrect. A capable resident does not need family permission to meet privately with her spouse."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Help arrange a private space or uninterrupted time, following the home's process"
+        },
+        "rationale": {
+          "en": "Correct. Residents have the right to meet privately with their spouse in a room that assures privacy."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "The Residents' Bill of Rights gives every resident the right to meet privately with their spouse or another person in a room that assures privacy, and to form friendships and relationships. Intimacy and companionship are part of quality of life."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 3 (1), paras. 7 and 9",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Residents' Bill of Rights: Your rights if you live in a long-term care home",
+        "publisher": "Community Legal Education Ontario (CLEO)",
+        "url": "https://www.cleo.on.ca/en/publications/everyres/all",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-031",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A resident tells a PSW she wants to complain to the Ministry about cold meals but worries that staff will \"make her life hard\" if she does. A coworker overhears and says complaints just create more work. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Reassure her she can raise concerns without reprisal, help her use the complaint process, and report the coworker's remark"
+        },
+        "rationale": {
+          "en": "Correct. Residents may raise concerns without fear of reprisal, and discouraging complaints is not allowed; the PSW supports her and reports the remark."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Advise her to wait until the coworker is off shift before she makes the complaint"
+        },
+        "rationale": {
+          "en": "Incorrect. This suggests she should be afraid and does not address the coworker's discouraging remark."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell her that the Ministry does not accept complaints directly from residents"
+        },
+        "rationale": {
+          "en": "Incorrect. This is false; residents may raise concerns with government officials and others."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Agree with the coworker and offer to warm her meals so she does not need to complain"
+        },
+        "rationale": {
+          "en": "Incorrect. Fixing one meal is kind, but discouraging her complaint violates her rights."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Every resident has the right to raise concerns or recommend changes to staff, the licensee, government officials or anyone else without interference and without fear of coercion, discrimination or reprisal. The Act also prohibits retaliation against residents for disclosures to the Ministry."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 3 (1), para. 29; s. 30",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Residents' Bill of Rights: Your rights if you live in a long-term care home",
+        "publisher": "Community Legal Education Ontario (CLEO)",
+        "url": "https://www.cleo.on.ca/en/publications/everyres/all",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-person-centred-care-032",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "person-centred-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Under the Fixing Long-Term Care Act, 2021, a resident who is dying or very ill has the right to:"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Choose which staff members are scheduled on each shift"
+        },
+        "rationale": {
+          "en": "Incorrect. The Bill of Rights includes the right to know who provides care, not to set staff schedules."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Have family and friends present 24 hours per day"
+        },
+        "rationale": {
+          "en": "Correct. This right is stated in the Residents' Bill of Rights."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Be transferred to a hospital on request at any time"
+        },
+        "rationale": {
+          "en": "Incorrect. Transfers are decided with the resident and the care team; the Act does not grant this right."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Receive meals from an outside caterer paid for by the home"
+        },
+        "rationale": {
+          "en": "Incorrect. The Act requires proper nutrition consistent with needs, not outside catering."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Every resident who is dying or very ill has the right to have family and friends present 24 hours per day, and every resident has the right to care based on a palliative care philosophy. PSWs support this by welcoming visitors and meeting their comfort needs."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 3 (1), paras. 25 and 26",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

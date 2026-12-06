@@ -1,0 +1,2303 @@
+[
+  {
+    "id": "rex-pn-management-of-care-001",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN is reviewing the Health Care Consent Act, 1996 (HCCA) with a nursing student. Which statement describes the legal test of capacity to consent to a treatment?",
+      "fr": "Une infirmière auxiliaire autorisée (IAA) révise la Loi de 1996 sur le consentement aux soins de santé (LCSS) avec une étudiante. Quel énoncé décrit le critère juridique de la capacité de consentir à un traitement?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The person can understand the information relevant to the decision and appreciate the reasonably foreseeable consequences of a decision or lack of decision",
+          "fr": "La personne peut comprendre les renseignements pertinents à la décision et évaluer les conséquences raisonnablement prévisibles d'une décision ou de l'absence de décision"
+        },
+        "rationale": {
+          "en": "Correct. Section 4 of the HCCA defines capacity with these two elements: understanding the relevant information and appreciating the reasonably foreseeable consequences.",
+          "fr": "Bonne réponse. L'article 4 de la LCSS définit la capacité par ces deux éléments : comprendre les renseignements pertinents et évaluer les conséquences raisonnablement prévisibles."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The person is oriented to person, place and time and can follow simple commands",
+          "fr": "La personne est orientée dans les trois sphères et peut suivre des consignes simples"
+        },
+        "rationale": {
+          "en": "Incorrect. Orientation is part of a mental status assessment, but a disoriented person may still understand and appreciate a specific decision; it is not the legal test.",
+          "fr": "Incorrect. L'orientation fait partie de l'évaluation de l'état mental, mais une personne désorientée peut tout de même comprendre et évaluer une décision précise; ce n'est pas le critère juridique."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The person scores above the cut-off on a standardized cognitive screening test",
+          "fr": "La personne obtient un score supérieur au seuil d'un test de dépistage cognitif normalisé"
+        },
+        "rationale": {
+          "en": "Incorrect. Screening scores can raise concerns, but capacity is decision-specific and is judged against the understand-and-appreciate test, not a score.",
+          "fr": "Incorrect. Un score de dépistage peut soulever des doutes, mais la capacité est propre à chaque décision et se juge selon le critère comprendre-évaluer, pas selon un score."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The person agrees with the treatment that the health care team recommends",
+          "fr": "La personne accepte le traitement recommandé par l'équipe de soins"
+        },
+        "rationale": {
+          "en": "Incorrect. Agreement is not the test; a capable person may refuse a recommended treatment, and disagreeing with the team is not evidence of incapacity.",
+          "fr": "Incorrect. L'accord n'est pas le critère; une personne capable peut refuser un traitement recommandé, et le désaccord avec l'équipe n'est pas une preuve d'incapacité."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Under HCCA s. 4(1), capacity means being able to understand the relevant information and to appreciate the reasonably foreseeable consequences of deciding or not deciding. Capacity is presumed, and it is specific to the decision and the time.",
+      "fr": "Selon le paragraphe 4(1) de la LCSS, la capacité signifie pouvoir comprendre les renseignements pertinents et évaluer les conséquences raisonnablement prévisibles d'une décision ou de l'absence de décision. La capacité est présumée et elle est propre à la décision et au moment."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 4 Capacity",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/policy/41020_consent.pdf",
+        "section": "Steps to obtaining consent — Step 1 Assess capacity",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-002",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Okafor, 81, is admitted with pneumonia. He has a mild hearing impairment and speaks slowly, but he asks clear questions about his IV antibiotic and agrees to it. His son says, 'He's old, you should be asking me.' What is the RPN's best response?",
+      "fr": "M. Okafor, 81 ans, est hospitalisé pour une pneumonie. Il a une légère déficience auditive et parle lentement, mais il pose des questions claires sur son antibiotique IV et y consent. Son fils dit : « Il est âgé, c'est à moi qu'il faut demander. » Quelle est la meilleure réponse de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ask the son to sign the consent form as well so the family is in agreement",
+          "fr": "Demander au fils de signer aussi le formulaire de consentement pour que la famille soit d'accord"
+        },
+        "rationale": {
+          "en": "Incorrect. A capable client's consent is sufficient; asking a relative to co-sign suggests the client is not the decision-maker and undermines his autonomy.",
+          "fr": "Incorrect. Le consentement d'un client capable suffit; demander à un proche de cosigner laisse entendre que le client n'est pas le décideur et nuit à son autonomie."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain that adults are presumed capable, so his father makes his own treatment decisions unless there are reasonable grounds to believe otherwise",
+          "fr": "Expliquer que les adultes sont présumés capables et que son père prend donc ses propres décisions de traitement, sauf s'il existe des motifs raisonnables de croire le contraire"
+        },
+        "rationale": {
+          "en": "Correct. The HCCA presumes capacity, and a practitioner may rely on that presumption unless there are reasonable grounds to doubt it. Age, hearing loss and slow speech are not such grounds.",
+          "fr": "Bonne réponse. La LCSS présume la capacité, et le professionnel peut s'y fier sauf s'il a des motifs raisonnables d'en douter. L'âge, la perte auditive et un débit lent n'en sont pas."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Request a formal capacity assessment before giving the next dose of antibiotic",
+          "fr": "Demander une évaluation formelle de la capacité avant d'administrer la prochaine dose d'antibiotique"
+        },
+        "rationale": {
+          "en": "Incorrect. Nothing in the scenario gives reasonable grounds to doubt capacity, and delaying treatment for an unneeded assessment could harm the client.",
+          "fr": "Incorrect. Rien dans la situation ne donne de motifs raisonnables de douter de la capacité, et retarder le traitement pour une évaluation inutile pourrait nuire au client."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell the son that because he is next of kin, he will be consulted for all future treatment decisions",
+          "fr": "Dire au fils qu'en tant que plus proche parent, il sera consulté pour toutes les futures décisions de traitement"
+        },
+        "rationale": {
+          "en": "Incorrect. A substitute decision-maker acts only when the client is incapable for a specific treatment; a capable client decides who, if anyone, is consulted.",
+          "fr": "Incorrect. Le mandataire spécial n'intervient que si le client est incapable à l'égard d'un traitement précis; un client capable décide qui, le cas échéant, est consulté."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Every person is presumed capable with respect to treatment (HCCA s. 4(2)). The nurse relies on that presumption unless there are reasonable grounds to believe the person cannot understand and appreciate the decision. Age, disability or communication differences alone are not grounds.",
+      "fr": "Toute personne est présumée capable à l'égard d'un traitement (LCSS, par. 4(2)). L'infirmière se fie à cette présomption sauf si elle a des motifs raisonnables de croire que la personne ne peut pas comprendre et évaluer la décision. L'âge, un handicap ou une difficulté de communication ne suffisent pas."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 4(2)–(3) Presumption of capacity",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/policy/41020_consent.pdf",
+        "section": "Step 1 Assess capacity",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-003",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Haddad, a long-term care resident with moderate dementia, has her son as substitute decision-maker for major treatment decisions. Today she clearly explains why her leg wound needs a new dressing and asks the RPN to go ahead. What should the RPN do?",
+      "fr": "Mme Haddad, résidente d'un foyer de soins de longue durée atteinte de démence modérée, a son fils comme mandataire spécial pour les décisions de traitement importantes. Aujourd'hui, elle explique clairement pourquoi la plaie de sa jambe a besoin d'un nouveau pansement et demande à l'IAA de procéder. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Call her son for consent, because a dementia diagnosis means she is incapable for all treatments",
+          "fr": "Appeler son fils pour obtenir son consentement, car un diagnostic de démence signifie qu'elle est incapable pour tous les traitements"
+        },
+        "rationale": {
+          "en": "Incorrect. A diagnosis does not remove capacity for every decision; the HCCA requires capacity to be considered for the specific treatment.",
+          "fr": "Incorrect. Un diagnostic n'enlève pas la capacité pour toutes les décisions; la LCSS exige d'examiner la capacité à l'égard du traitement précis."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Proceed without seeking anyone's consent because a dressing change is routine care",
+          "fr": "Procéder sans demander le consentement de quiconque, car un changement de pansement est un soin courant"
+        },
+        "rationale": {
+          "en": "Incorrect. Nurses are accountable for obtaining consent for interventions; routine care still requires the client's agreement, which here she can give.",
+          "fr": "Incorrect. Les infirmières doivent obtenir le consentement pour leurs interventions; un soin courant exige quand même l'accord de la cliente, qu'elle peut donner ici."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Accept Mrs. Haddad's own consent for the dressing change, because capacity is specific to each treatment and to the time",
+          "fr": "Accepter le consentement de Mme Haddad elle-même pour le changement de pansement, car la capacité est propre à chaque traitement et au moment"
+        },
+        "rationale": {
+          "en": "Correct. A person may be incapable for some treatments and capable for others, and capacity can change over time (HCCA s. 15). She shows understanding and appreciation for this treatment.",
+          "fr": "Bonne réponse. Une personne peut être incapable à l'égard de certains traitements et capable à l'égard d'autres, et la capacité peut varier (LCSS, art. 15). Elle démontre compréhension et évaluation pour ce traitement."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Document that Mrs. Haddad is incapable and ask the son to sign a standing consent for all wound care",
+          "fr": "Consigner que Mme Haddad est incapable et demander au fils de signer un consentement permanent pour tous les soins de plaie"
+        },
+        "rationale": {
+          "en": "Incorrect. Recording global incapacity contradicts what she is demonstrating, and consent relates to specific treatments, not blanket permission.",
+          "fr": "Incorrect. Consigner une incapacité globale contredit ce qu'elle démontre, et le consentement porte sur des traitements précis, pas sur une autorisation générale."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Capacity depends on the treatment and on the time (HCCA s. 15). Assess the client's ability to understand and appreciate each decision, and let a capable client decide even if a substitute decision-maker acts for other decisions.",
+      "fr": "La capacité dépend du traitement et du moment (LCSS, art. 15). Évaluer la capacité de comprendre et d'évaluer chaque décision, et laisser décider la cliente capable même si un mandataire spécial agit pour d'autres décisions."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 15 Capacity depends on treatment and time",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/policy/41020_consent.pdf",
+        "section": "Major Features of the Legislation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-004",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Under the Health Care Consent Act, 1996, which information must a person receive for their consent to a treatment to be informed? Select all that apply.",
+      "fr": "Selon la Loi de 1996 sur le consentement aux soins de santé, quels renseignements une personne doit-elle recevoir pour que son consentement à un traitement soit éclairé? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The nature of the treatment",
+          "fr": "La nature du traitement"
+        },
+        "rationale": {
+          "en": "Correct. The nature of the treatment is one of the six matters listed in HCCA s. 11(3).",
+          "fr": "Bonne réponse. La nature du traitement est l'un des six éléments énumérés au par. 11(3) de la LCSS."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The material risks and side effects of the treatment",
+          "fr": "Les risques et les effets secondaires importants du traitement"
+        },
+        "rationale": {
+          "en": "Correct. Material risks and material side effects must be explained so the person can weigh them.",
+          "fr": "Bonne réponse. Les risques et effets secondaires importants doivent être expliqués pour que la personne puisse les soupeser."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The hospital's cost of providing the treatment",
+          "fr": "Le coût du traitement pour l'hôpital"
+        },
+        "rationale": {
+          "en": "Incorrect. The institution's cost is not one of the matters the HCCA requires for informed consent.",
+          "fr": "Incorrect. Le coût pour l'établissement ne fait pas partie des éléments exigés par la LCSS pour un consentement éclairé."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Alternative courses of action",
+          "fr": "Les autres options possibles"
+        },
+        "rationale": {
+          "en": "Correct. The person must learn about alternatives so the choice is real.",
+          "fr": "Bonne réponse. La personne doit connaître les autres options pour que son choix soit réel."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "The likely consequences of not having the treatment",
+          "fr": "Les conséquences probables de l'absence de traitement"
+        },
+        "rationale": {
+          "en": "Correct. Knowing what is likely to happen without treatment is required for an informed decision.",
+          "fr": "Bonne réponse. Savoir ce qui risque d'arriver sans traitement est nécessaire à une décision éclairée."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "The personal success rates of each staff member involved",
+          "fr": "Le taux de réussite personnel de chaque membre du personnel concerné"
+        },
+        "rationale": {
+          "en": "Incorrect. This is not a required element; the person must, however, receive answers to any additional questions they ask.",
+          "fr": "Incorrect. Ce n'est pas un élément exigé; la personne doit toutefois obtenir des réponses aux questions supplémentaires qu'elle pose."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Consent is informed when the person receives the information a reasonable person would need about the nature, expected benefits, material risks, material side effects, alternatives and likely consequences of not having the treatment, plus answers to their questions (HCCA s. 11(2)–(3)).",
+      "fr": "Le consentement est éclairé lorsque la personne reçoit les renseignements dont une personne raisonnable aurait besoin sur la nature, les avantages prévus, les risques et effets secondaires importants, les autres options et les conséquences probables de l'absence de traitement, ainsi que des réponses à ses questions (LCSS, par. 11(2)–(3))."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 11 Elements of consent; Informed consent",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/policy/41020_consent.pdf",
+        "section": "What is informed consent?",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-005",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ms. Tremblay signed the surgeon's consent form for a cholecystectomy. While the RPN completes her pre-operative checklist, she says, 'I'm not sure what they're removing or why. I didn't really follow.' What is the RPN's most appropriate action?",
+      "fr": "Mme Tremblay a signé le formulaire de consentement du chirurgien pour une cholécystectomie. Pendant que l'IAA remplit la liste de vérification préopératoire, elle dit : « Je ne sais pas trop ce qu'on va m'enlever ni pourquoi. Je n'ai pas vraiment suivi. » Quelle est l'action la plus appropriée de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Reassure her that the signed form makes the consent valid and continue the checklist",
+          "fr": "La rassurer en lui disant que le formulaire signé rend le consentement valide et poursuivre la liste de vérification"
+        },
+        "rationale": {
+          "en": "Incorrect. A signature does not make consent informed. CNO directs nurses not to proceed when there is doubt that the client understands.",
+          "fr": "Incorrect. Une signature ne rend pas le consentement éclairé. L'OIIO demande de ne pas procéder lorsqu'on doute que la cliente comprenne."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain the surgical risks and alternatives herself and document that consent is now informed",
+          "fr": "Lui expliquer elle-même les risques et les autres options chirurgicales, puis consigner que le consentement est maintenant éclairé"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse can reinforce information, but obtaining informed consent for the surgery belongs to the surgeon who proposes it.",
+          "fr": "Incorrect. L'infirmière peut renforcer l'information, mais l'obtention du consentement éclairé à la chirurgie relève du chirurgien qui la propose."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Suggest that she ask a family member to explain the surgery to her",
+          "fr": "Lui suggérer de demander à un membre de sa famille de lui expliquer la chirurgie"
+        },
+        "rationale": {
+          "en": "Incorrect. Family members cannot supply the information required for informed consent; this leaves the gap unresolved.",
+          "fr": "Incorrect. Les membres de la famille ne peuvent pas fournir les renseignements requis pour un consentement éclairé; le problème reste entier."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Notify the surgeon that the client does not understand the procedure so it can be explained again before surgery proceeds",
+          "fr": "Aviser le chirurgien que la cliente ne comprend pas l'intervention afin qu'elle lui soit expliquée de nouveau avant la chirurgie"
+        },
+        "rationale": {
+          "en": "Correct. The practitioner proposing the treatment is responsible for consent. The nurse advocates by alerting the surgeon when the client's understanding is in doubt.",
+          "fr": "Bonne réponse. Le professionnel qui propose le traitement est responsable du consentement. L'infirmière défend les intérêts de la cliente en avisant le chirurgien lorsque la compréhension de celle-ci est douteuse."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "The health practitioner who proposes a treatment must ensure it is not given without informed consent. Nurses should not proceed when there is doubt the client understands, and should advocate for the client's access to information by involving the proposing practitioner.",
+      "fr": "Le professionnel de la santé qui propose un traitement doit veiller à ce qu'il ne soit pas administré sans consentement éclairé. L'infirmière ne doit pas procéder lorsqu'elle doute que la cliente comprenne et doit défendre son accès à l'information en faisant intervenir le professionnel concerné."
+    },
+    "references": [
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/policy/41020_consent.pdf",
+        "section": "Summary; Appendix A: Advocating for Clients",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 10 No treatment without consent",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Consent",
+        "publisher": "British Columbia College of Nurses and Midwives (BCCNM)",
+        "url": "https://www.bccnm.ca/LPN/PracticeStandards/Pages/consent.aspx",
+        "section": "Standard 8",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-006",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A capable client agreed to have an indwelling urinary catheter inserted. As the RPN begins the procedure, the client says, 'Stop. I've changed my mind.' What should the RPN do first?",
+      "fr": "Un client capable a accepté l'insertion d'une sonde urinaire à demeure. Au moment où l'IAA commence l'intervention, le client dit : « Arrêtez. J'ai changé d'avis. » Que doit faire l'IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stop the procedure and explore the client's concerns",
+          "fr": "Arrêter l'intervention et explorer les inquiétudes du client"
+        },
+        "rationale": {
+          "en": "Correct. A capable person may withdraw consent at any time, including during a procedure (HCCA s. 14). The nurse stops, then explores the reasons and gives information.",
+          "fr": "Bonne réponse. Une personne capable peut retirer son consentement en tout temps, même pendant une intervention (LCSS, art. 14). L'infirmière arrête, puis explore les raisons et donne de l'information."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Finish quickly, since consent was already given and stopping would waste supplies",
+          "fr": "Terminer rapidement, puisque le consentement a déjà été donné et qu'arrêter gaspillerait le matériel"
+        },
+        "rationale": {
+          "en": "Incorrect. Prior consent does not bind the client once withdrawn; continuing could amount to treatment without consent.",
+          "fr": "Incorrect. Un consentement antérieur ne lie plus le client une fois retiré; continuer pourrait constituer un traitement sans consentement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask a second nurse to help hold the client still while the catheter is inserted",
+          "fr": "Demander à une deuxième infirmière d'aider à maintenir le client immobile pendant l'insertion de la sonde"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraining a capable client to complete a refused procedure violates his right to refuse and is not an emergency measure.",
+          "fr": "Incorrect. Immobiliser un client capable pour terminer une intervention refusée viole son droit de refuser et ne constitue pas une mesure d'urgence."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell the client that the physician ordered the catheter, so it must be inserted",
+          "fr": "Dire au client que le médecin a prescrit la sonde et qu'elle doit donc être insérée"
+        },
+        "rationale": {
+          "en": "Incorrect. An order authorizes the nurse to act but does not replace the client's consent; the client may still refuse.",
+          "fr": "Incorrect. Une ordonnance autorise l'infirmière à agir, mais ne remplace pas le consentement du client, qui peut toujours refuser."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Consent is an ongoing process. A capable person may withdraw consent at any time (HCCA s. 14). The nurse stops, explores concerns, provides information, notifies the prescriber as needed and documents.",
+      "fr": "Le consentement est un processus continu. Une personne capable peut le retirer en tout temps (LCSS, art. 14). L'infirmière arrête, explore les inquiétudes, informe, avise le prescripteur au besoin et consigne."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 14 Withdrawal of consent",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/policy/41020_consent.pdf",
+        "section": "Summary",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-007",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "In a long-term care home, the RPN finds Mr. Dubois unresponsive. His capillary blood glucose is 2.1 mmol/L. The home's hypoglycemia protocol, ordered for him, includes IM glucagon. His substitute decision-maker cannot be reached and there is no record of a prior refusal. What should the RPN do?",
+      "fr": "Dans un foyer de soins de longue durée, l'IAA trouve M. Dubois inconscient. Sa glycémie capillaire est de 2,1 mmol/L. Le protocole d'hypoglycémie du foyer, prescrit pour lui, comprend du glucagon IM. Son mandataire spécial est injoignable et aucun refus antérieur n'est consigné. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wait until the substitute decision-maker returns the call before giving any treatment",
+          "fr": "Attendre que le mandataire spécial rappelle avant d'administrer un traitement"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting would prolong the risk of serious harm, which is exactly when the HCCA permits emergency treatment without consent.",
+          "fr": "Incorrect. Attendre prolongerait le risque de lésions graves, situation où la LCSS permet justement un traitement d'urgence sans consentement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the glucagon per the protocol now and keep trying to reach the substitute decision-maker",
+          "fr": "Administrer maintenant le glucagon selon le protocole et continuer d'essayer de joindre le mandataire spécial"
+        },
+        "rationale": {
+          "en": "Correct. This is an emergency: delay risks serious bodily harm. Treatment may be given without consent (HCCA s. 25), with continued efforts to reach the substitute decision-maker.",
+          "fr": "Bonne réponse. C'est une urgence : tout retard expose à des lésions graves. Le traitement peut être administré sans consentement (LCSS, art. 25), en continuant d'essayer de joindre le mandataire spécial."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the Public Guardian and Trustee for consent by telephone before acting",
+          "fr": "Demander le consentement du Tuteur et curateur public par téléphone avant d'agir"
+        },
+        "rationale": {
+          "en": "Incorrect. The Public Guardian and Trustee is the decision-maker of last resort for non-emergency decisions; it is not consulted before emergency treatment.",
+          "fr": "Incorrect. Le Tuteur et curateur public est le décideur de dernier recours pour les décisions non urgentes; on ne le consulte pas avant un traitement d'urgence."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask another resident's visitor to witness verbal consent on Mr. Dubois's behalf",
+          "fr": "Demander au visiteur d'un autre résident d'être témoin d'un consentement verbal au nom de M. Dubois"
+        },
+        "rationale": {
+          "en": "Incorrect. A visitor has no authority to consent for the resident, and witnessing is not required for emergency treatment.",
+          "fr": "Incorrect. Un visiteur n'a aucun pouvoir de consentir au nom du résident, et un témoin n'est pas requis pour un traitement d'urgence."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "An emergency exists when a person is apparently experiencing severe suffering or is at risk of serious bodily harm if treatment is not given promptly. Treatment may then be given to an incapable person without consent when delay would increase the risk, while efforts continue to find the substitute decision-maker (HCCA s. 25).",
+      "fr": "Il y a urgence lorsqu'une personne semble éprouver des souffrances graves ou risque de subir des lésions graves si le traitement n'est pas administré rapidement. Le traitement peut alors être donné sans consentement à une personne incapable si un retard augmenterait le risque, tout en continuant de chercher le mandataire spécial (LCSS, art. 25)."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 25 Emergency treatment",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/policy/41020_consent.pdf",
+        "section": "Step 2 Provide emergency treatment or crisis admission",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-008",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Ms. Mensah, 34, arrives in the emergency department unconscious and bleeding heavily after a car crash. In her wallet the RPN finds a signed, dated card stating that she refuses blood transfusions under any circumstances. The physician is preparing to order a transfusion. What is the RPN's priority action?",
+      "fr": "Mme Mensah, 34 ans, arrive inconsciente à l'urgence avec une hémorragie importante après un accident de voiture. Dans son portefeuille, l'IAA trouve une carte signée et datée indiquant qu'elle refuse toute transfusion sanguine en toutes circonstances. Le médecin s'apprête à prescrire une transfusion. Quelle est l'action prioritaire de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Assist with the transfusion, since emergency treatment never requires consent",
+          "fr": "Aider à la transfusion, puisqu'un traitement d'urgence n'exige jamais de consentement"
+        },
+        "rationale": {
+          "en": "Incorrect. The emergency exception has limits: a known prior capable refusal applicable to the situation must be respected.",
+          "fr": "Incorrect. L'exception d'urgence a des limites : un refus antérieur connu, exprimé en étant capable et applicable à la situation, doit être respecté."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Put the card with her belongings and let the family decide when they arrive",
+          "fr": "Ranger la carte avec ses effets personnels et laisser la famille décider à son arrivée"
+        },
+        "rationale": {
+          "en": "Incorrect. Withholding a known wish from the team risks treating her against her refusal; the family is also bound by her applicable prior capable wish.",
+          "fr": "Incorrect. Cacher un souhait connu à l'équipe risque d'entraîner un traitement contraire à son refus; la famille est aussi liée par son souhait antérieur applicable."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Show the card to the physician immediately, because emergency treatment may not be given against a known prior capable refusal",
+          "fr": "Montrer immédiatement la carte au médecin, car un traitement d'urgence ne peut être donné à l'encontre d'un refus connu exprimé lorsque la personne était capable"
+        },
+        "rationale": {
+          "en": "Correct. HCCA s. 26 bars emergency treatment when there are reasonable grounds to believe the person, while capable and 16 or older, expressed an applicable wish to refuse it. The physician must know about the card.",
+          "fr": "Bonne réponse. L'article 26 de la LCSS interdit un traitement d'urgence s'il y a des motifs raisonnables de croire que la personne, capable et âgée d'au moins 16 ans, a exprimé un refus applicable. Le médecin doit connaître la carte."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Withhold all treatment until Ms. Mensah regains consciousness and can decide",
+          "fr": "Suspendre tout traitement jusqu'à ce que Mme Mensah reprenne conscience et puisse décider"
+        },
+        "rationale": {
+          "en": "Incorrect. Her card refuses blood products only; other emergency treatments that she has not refused should still be provided.",
+          "fr": "Incorrect. Sa carte refuse seulement les produits sanguins; les autres traitements d'urgence qu'elle n'a pas refusés doivent quand même être donnés."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Emergency treatment without consent is permitted, except when the practitioner has reasonable grounds to believe the person, while capable and at least 16, expressed a wish applicable to the circumstances to refuse that treatment (HCCA s. 26). Nurses make such wishes known to the team at once.",
+      "fr": "Le traitement d'urgence sans consentement est permis, sauf si le professionnel a des motifs raisonnables de croire que la personne, lorsqu'elle était capable et âgée d'au moins 16 ans, a exprimé un souhait applicable de refuser ce traitement (LCSS, art. 26). L'infirmière communique immédiatement ce souhait à l'équipe."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 26 No treatment contrary to wishes",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 25 Emergency treatment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-009",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Under the Health Care Consent Act, 1996, which requirements must a person meet to give or refuse consent as a substitute decision-maker for an incapable client? Select all that apply.",
+      "fr": "Selon la Loi de 1996 sur le consentement aux soins de santé, à quelles exigences une personne doit-elle satisfaire pour donner ou refuser son consentement à titre de mandataire spécial d'un client incapable? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Be capable with respect to the treatment",
+          "fr": "Être capable à l'égard du traitement"
+        },
+        "rationale": {
+          "en": "Correct. The substitute must be capable of making the decision (HCCA s. 20(2)(a)).",
+          "fr": "Bonne réponse. Le mandataire doit être capable de prendre la décision (LCSS, al. 20(2)a))."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Be at least 16 years old, unless they are the client's parent",
+          "fr": "Avoir au moins 16 ans, sauf s'il s'agit du père ou de la mère du client"
+        },
+        "rationale": {
+          "en": "Correct. The minimum age is 16, with an exception for parents (s. 20(2)(b)).",
+          "fr": "Bonne réponse. L'âge minimal est de 16 ans, sauf pour les parents (al. 20(2)b))."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Be available and willing to take responsibility for the decision",
+          "fr": "Être disponible et disposé à assumer la responsabilité de la décision"
+        },
+        "rationale": {
+          "en": "Correct. Availability and willingness are both required (s. 20(2)(d)–(e)).",
+          "fr": "Bonne réponse. La disponibilité et la volonté sont toutes deux exigées (al. 20(2)d) et e))."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hold a written power of attorney document",
+          "fr": "Détenir une procuration écrite"
+        },
+        "rationale": {
+          "en": "Incorrect. Spouses, partners and relatives in the hierarchy can act without any power of attorney; no formal proof of status is required.",
+          "fr": "Incorrect. Les conjoints, partenaires et parents de la hiérarchie peuvent agir sans procuration; aucune preuve formelle n'est exigée."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Live in the same household as the client",
+          "fr": "Habiter sous le même toit que le client"
+        },
+        "rationale": {
+          "en": "Incorrect. Living arrangements are not a requirement in the HCCA.",
+          "fr": "Incorrect. Le lieu de résidence n'est pas une exigence de la LCSS."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Not be prohibited by a court order or separation agreement from acting",
+          "fr": "Ne pas être empêché d'agir par une ordonnance judiciaire ou un accord de séparation"
+        },
+        "rationale": {
+          "en": "Correct. A person barred by court order or separation agreement cannot act (s. 20(2)(c)).",
+          "fr": "Bonne réponse. Une personne visée par une ordonnance ou un accord de séparation ne peut pas agir (al. 20(2)c))."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "A person in the HCCA hierarchy may act as substitute decision-maker only if they are capable, 16 or older (unless a parent), not barred by court order or separation agreement, available and willing (s. 20(2)). Nurses may rely on a person's assertion that they are the substitute decision-maker.",
+      "fr": "Une personne de la hiérarchie de la LCSS ne peut agir comme mandataire spécial que si elle est capable, âgée d'au moins 16 ans (sauf un parent), non visée par une ordonnance ou un accord de séparation, disponible et disposée (par. 20(2)). L'infirmière peut se fier à l'affirmation d'une personne qu'elle est le mandataire spécial."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 20(2) Requirements",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/policy/41020_consent.pdf",
+        "section": "Step 4 Identify a substitute decision-maker",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-010",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Ferreira, 76, is incapable of deciding about a proposed feeding tube. He has no guardian, attorney for personal care or Board-appointed representative. His wife of 40 years and his two adult children are present, available and willing. Whose decision should the team seek?",
+      "fr": "M. Ferreira, 76 ans, est incapable de décider au sujet d'une sonde d'alimentation proposée. Il n'a ni tuteur, ni procureur au soin de la personne, ni représentant nommé par la Commission. Son épouse depuis 40 ans et ses deux enfants adultes sont présents, disponibles et disposés. De qui l'équipe doit-elle obtenir la décision?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The two children together, because they outnumber their mother",
+          "fr": "Les deux enfants ensemble, car ils sont plus nombreux que leur mère"
+        },
+        "rationale": {
+          "en": "Incorrect. The hierarchy is ranked by relationship, not by majority vote.",
+          "fr": "Incorrect. La hiérarchie est fondée sur le lien, et non sur un vote majoritaire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The eldest child, because adult children are presumed to know their parent's wishes",
+          "fr": "L'enfant aîné, car les enfants adultes sont présumés connaître les souhaits de leur parent"
+        },
+        "rationale": {
+          "en": "Incorrect. Birth order gives no priority, and children rank below the spouse.",
+          "fr": "Incorrect. Le rang de naissance ne donne aucune priorité, et les enfants viennent après la conjointe."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The attending physician, because the family members may disagree",
+          "fr": "Le médecin traitant, car les membres de la famille pourraient être en désaccord"
+        },
+        "rationale": {
+          "en": "Incorrect. Practitioners have no authority to make non-emergency treatment decisions for clients; the highest-ranked available substitute decides.",
+          "fr": "Incorrect. Les professionnels n'ont pas le pouvoir de prendre des décisions de traitement non urgentes pour les clients; c'est le mandataire disponible du rang le plus élevé qui décide."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "His wife, because a spouse ranks ahead of children in the hierarchy",
+          "fr": "Son épouse, car le conjoint a priorité sur les enfants dans la hiérarchie"
+        },
+        "rationale": {
+          "en": "Correct. HCCA s. 20(1) lists the spouse or partner (paragraph 4) ahead of children (paragraph 5).",
+          "fr": "Bonne réponse. Le par. 20(1) de la LCSS place le conjoint ou partenaire (disposition 4) avant les enfants (disposition 5)."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "When a client is incapable, consent is sought from the highest-ranked substitute who meets the requirements: guardian, attorney for personal care, Board-appointed representative, spouse or partner, child or parent, parent with access only, sibling, other relative; the Public Guardian and Trustee is last resort (HCCA s. 20).",
+      "fr": "Lorsqu'un client est incapable, on obtient le consentement du mandataire du rang le plus élevé qui satisfait aux exigences : tuteur, procureur au soin de la personne, représentant nommé par la Commission, conjoint ou partenaire, enfant ou parent, parent ayant seulement un droit de visite, frère ou sœur, autre parent; le Tuteur et curateur public est le dernier recours (LCSS, art. 20)."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 20(1) List of persons who may give or refuse consent",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/policy/41020_consent.pdf",
+        "section": "Hierarchy of substitute decision-makers",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-011",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Liang, a widow, is incapable of deciding about a proposed surgery and has no attorney for personal care or guardian. Her two adult daughters are both available and willing, but one consents and the other refuses, and they cannot agree after a family meeting. How will the decision be made?",
+      "fr": "Mme Liang, veuve, est incapable de décider au sujet d'une chirurgie proposée et n'a ni procureur au soin de la personne ni tuteur. Ses deux filles adultes sont disponibles et disposées, mais l'une consent et l'autre refuse, et elles ne s'entendent pas après une rencontre familiale. Comment la décision sera-t-elle prise?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The Public Guardian and Trustee makes the decision in their place",
+          "fr": "Le Tuteur et curateur public prend la décision à leur place"
+        },
+        "rationale": {
+          "en": "Correct. When equally ranked substitutes who rank ahead of all others disagree, the Public Guardian and Trustee decides (HCCA s. 20(6)).",
+          "fr": "Bonne réponse. Lorsque des mandataires de même rang, qui priment sur tous les autres, sont en désaccord, le Tuteur et curateur public décide (LCSS, par. 20(6))."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The elder daughter decides, because age determines rank among siblings",
+          "fr": "La fille aînée décide, car l'âge détermine le rang entre frères et sœurs"
+        },
+        "rationale": {
+          "en": "Incorrect. The HCCA gives no priority by age within the same paragraph of the hierarchy.",
+          "fr": "Incorrect. La LCSS n'accorde aucune priorité selon l'âge à l'intérieur d'une même disposition de la hiérarchie."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The surgeon decides, because the family cannot reach agreement",
+          "fr": "Le chirurgien décide, car la famille ne parvient pas à s'entendre"
+        },
+        "rationale": {
+          "en": "Incorrect. Practitioners cannot make non-emergency treatment decisions for an incapable client.",
+          "fr": "Incorrect. Les professionnels ne peuvent pas prendre de décisions de traitement non urgentes pour un client incapable."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The daughter who visits most often decides, because she knows her mother best",
+          "fr": "La fille qui visite le plus souvent décide, car elle connaît le mieux sa mère"
+        },
+        "rationale": {
+          "en": "Incorrect. Frequency of visits does not change legal rank; both daughters rank equally.",
+          "fr": "Incorrect. La fréquence des visites ne change pas le rang juridique; les deux filles sont de même rang."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "If two or more substitutes in the same paragraph of the HCCA hierarchy, who rank ahead of everyone else, disagree about giving or refusing consent, the Public Guardian and Trustee makes the decision (s. 20(6)). The nurse documents the conflict and informs the team so the process can begin.",
+      "fr": "Si deux mandataires ou plus d'une même disposition de la hiérarchie de la LCSS, qui priment sur tous les autres, sont en désaccord, le Tuteur et curateur public prend la décision (par. 20(6)). L'infirmière consigne le conflit et informe l'équipe pour lancer le processus."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 20(5)–(6)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/policy/41020_consent.pdf",
+        "section": "Hierarchy of substitute decision-makers",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-012",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Nakamura is incapable of deciding about a change in his dialysis plan. While capable, he signed a valid power of attorney for personal care naming his close friend Daniel as attorney with authority over treatment decisions. His spouse is at the bedside and wants to make the decision herself. Daniel is available and willing. Who gives or refuses consent?",
+      "fr": "M. Nakamura est incapable de décider d'une modification de son plan de dialyse. Lorsqu'il était capable, il a signé une procuration relative au soin de la personne valide qui nomme son ami proche Daniel comme procureur, avec pouvoir sur les décisions de traitement. Sa conjointe est au chevet et veut prendre la décision elle-même. Daniel est disponible et disposé. Qui donne ou refuse le consentement?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "His spouse, because family members always rank ahead of non-relatives",
+          "fr": "Sa conjointe, car les membres de la famille passent toujours avant les non-parents"
+        },
+        "rationale": {
+          "en": "Incorrect. A person the client chose through a power of attorney outranks family, whether or not that person is related.",
+          "fr": "Incorrect. La personne choisie par le client au moyen d'une procuration a priorité sur la famille, qu'elle soit apparentée ou non."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Daniel, because an attorney for personal care ranks ahead of a spouse",
+          "fr": "Daniel, car le procureur au soin de la personne a priorité sur le conjoint"
+        },
+        "rationale": {
+          "en": "Correct. An attorney for personal care whose power covers the treatment is paragraph 2 of HCCA s. 20(1), ahead of the spouse in paragraph 4.",
+          "fr": "Bonne réponse. Le procureur au soin de la personne dont le pouvoir vise le traitement correspond à la disposition 2 du par. 20(1) de la LCSS, avant le conjoint à la disposition 4."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Daniel and the spouse must both agree before any change is made",
+          "fr": "Daniel et la conjointe doivent tous deux être d'accord avant toute modification"
+        },
+        "rationale": {
+          "en": "Incorrect. The HCCA does not require joint agreement between people in different ranks; the higher-ranked substitute decides.",
+          "fr": "Incorrect. La LCSS n'exige pas l'accord de personnes de rangs différents; le mandataire du rang supérieur décide."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The Consent and Capacity Board, because the spouse objects",
+          "fr": "La Commission du consentement et de la capacité, puisque la conjointe s'y oppose"
+        },
+        "rationale": {
+          "en": "Incorrect. A family objection does not transfer the decision to the Board; the authorized attorney remains the decision-maker.",
+          "fr": "Incorrect. L'opposition d'un proche ne transfère pas la décision à la Commission; le procureur autorisé demeure le décideur."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "An attorney for personal care named in a valid power of attorney that covers the treatment ranks second in the HCCA hierarchy, after a court-appointed guardian and ahead of spouses and relatives (s. 20(1)). Nurses check the chart for a power of attorney when a client becomes incapable.",
+      "fr": "Le procureur au soin de la personne nommé dans une procuration valide qui vise le traitement occupe le deuxième rang de la hiérarchie de la LCSS, après le tuteur nommé par le tribunal et avant les conjoints et les parents (par. 20(1)). L'infirmière vérifie s'il existe une procuration lorsqu'un client devient incapable."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 20(1) para. 2",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Substitute Decisions Act, 1992, S.O. 1992, c. 30",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/92s30",
+        "section": "s. 46 Power of attorney for personal care",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/policy/41020_consent.pdf",
+        "section": "Hierarchy of substitute decision-makers",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-013",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Romano, 88, had a severe stroke and is now incapable. Her daughter, the substitute decision-maker, asks the team to insert a permanent feeding tube. Two years ago, while capable, Mrs. Romano told the RPN and her daughter, 'If I ever can't swallow after a stroke, I never want a feeding tube.' What is the RPN's best action?",
+      "fr": "Mme Romano, 88 ans, a subi un AVC grave et est maintenant incapable. Sa fille, la mandataire spéciale, demande à l'équipe de poser une sonde d'alimentation permanente. Il y a deux ans, lorsqu'elle était capable, Mme Romano a dit à l'IAA et à sa fille : « Si je ne peux plus avaler après un AVC, je ne veux jamais de sonde d'alimentation. » Quelle est la meilleure action de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Accept the daughter's request, because the substitute decision-maker may decide what she believes is best",
+          "fr": "Accepter la demande de la fille, car le mandataire spécial peut décider de ce qu'il croit être le mieux"
+        },
+        "rationale": {
+          "en": "Incorrect. Best interests apply only when no applicable prior capable wish is known or it is impossible to follow.",
+          "fr": "Incorrect. L'intérêt véritable ne s'applique que si aucun souhait antérieur applicable n'est connu ou s'il est impossible de le respecter."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Disregard the wish, because it was spoken rather than written in a formal document",
+          "fr": "Ignorer le souhait, car il a été exprimé verbalement plutôt que dans un document officiel"
+        },
+        "rationale": {
+          "en": "Incorrect. Wishes may be expressed orally, in writing or in any other manner (HCCA s. 5(2)).",
+          "fr": "Incorrect. Les souhaits peuvent être exprimés oralement, par écrit ou de toute autre manière (LCSS, par. 5(2))."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Share the documented wish with the team and support the daughter in understanding that she must decide according to her mother's applicable prior capable wish",
+          "fr": "Communiquer le souhait consigné à l'équipe et aider la fille à comprendre qu'elle doit décider selon le souhait antérieur applicable que sa mère a exprimé lorsqu'elle était capable"
+        },
+        "rationale": {
+          "en": "Correct. A substitute who knows of an applicable wish expressed while capable and after age 16 must follow it (HCCA s. 21(1)). The nurse advocates by bringing the wish forward.",
+          "fr": "Bonne réponse. Le mandataire qui connaît un souhait applicable, exprimé lorsque la personne était capable et âgée d'au moins 16 ans, doit le respecter (LCSS, par. 21(1)). L'infirmière défend la cliente en faisant connaître ce souhait."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the physician to decide, because the daughter's request conflicts with the wish",
+          "fr": "Demander au médecin de décider, car la demande de la fille va à l'encontre du souhait"
+        },
+        "rationale": {
+          "en": "Incorrect. The physician does not replace the substitute decision-maker; if the conflict persists, the Consent and Capacity Board process is available.",
+          "fr": "Incorrect. Le médecin ne remplace pas le mandataire spécial; si le conflit persiste, il est possible de recourir à la Commission du consentement et de la capacité."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "A substitute decision-maker must follow a known wish applicable to the circumstances that the person expressed while capable and at least 16 years old. Only if no such wish is known, or it is impossible to follow, do they decide in the person's best interests (HCCA s. 21).",
+      "fr": "Le mandataire spécial doit respecter un souhait connu, applicable aux circonstances, que la personne a exprimé lorsqu'elle était capable et âgée d'au moins 16 ans. Ce n'est qu'en l'absence d'un tel souhait, ou s'il est impossible de le respecter, qu'il décide selon l'intérêt véritable de la personne (LCSS, art. 21)."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 21(1) Principles for giving or refusing consent; s. 5 Wishes",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/policy/41020_consent.pdf",
+        "section": "Step 5 Obtain consent from the substitute decision-maker",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-014",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "No prior capable wish applies to a proposed treatment for an incapable client, so the substitute decision-maker must act in the client's best interests. Which factors does the Health Care Consent Act, 1996 direct the substitute decision-maker to consider? Select all that apply.",
+      "fr": "Aucun souhait antérieur exprimé en étant capable ne s'applique à un traitement proposé pour un client incapable; le mandataire spécial doit donc agir dans l'intérêt véritable du client. Quels facteurs la Loi de 1996 sur le consentement aux soins de santé demande-t-elle au mandataire de considérer? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The values and beliefs the client held when capable",
+          "fr": "Les valeurs et croyances que le client avait lorsqu'il était capable"
+        },
+        "rationale": {
+          "en": "Correct. The substitute must consider values and beliefs the client held and would likely still act on (s. 21(2)(a)).",
+          "fr": "Bonne réponse. Le mandataire doit tenir compte des valeurs et croyances du client sur lesquelles il agirait probablement encore (al. 21(2)a))."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wishes the client expressed about the treatment that are not legally binding",
+          "fr": "Les souhaits exprimés par le client au sujet du traitement qui ne sont pas juridiquement contraignants"
+        },
+        "rationale": {
+          "en": "Correct. Non-binding wishes, such as those expressed while incapable, are still considered (s. 21(2)(b)).",
+          "fr": "Bonne réponse. Les souhaits non contraignants, comme ceux exprimés en étant incapable, sont tout de même pris en compte (al. 21(2)b))."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The substitute decision-maker's own religious beliefs",
+          "fr": "Les croyances religieuses du mandataire spécial lui-même"
+        },
+        "rationale": {
+          "en": "Incorrect. The decision centres on the client's values, not those of the substitute.",
+          "fr": "Incorrect. La décision repose sur les valeurs du client, et non sur celles du mandataire."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Whether the expected benefit outweighs the risk of harm",
+          "fr": "Si l'avantage prévu l'emporte sur le risque de préjudice"
+        },
+        "rationale": {
+          "en": "Correct. Weighing benefit against risk is a listed factor (s. 21(2)(c)).",
+          "fr": "Bonne réponse. La pondération de l'avantage et du risque est un facteur énuméré (al. 21(2)c))."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Whether a less restrictive or less intrusive treatment would be as beneficial",
+          "fr": "Si un traitement moins contraignant ou moins envahissant serait aussi bénéfique"
+        },
+        "rationale": {
+          "en": "Correct. The least restrictive, least intrusive option is a listed factor.",
+          "fr": "Bonne réponse. L'option la moins contraignante et la moins envahissante est un facteur énuméré."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "How convenient the treatment schedule is for the family",
+          "fr": "La commodité de l'horaire de traitement pour la famille"
+        },
+        "rationale": {
+          "en": "Incorrect. Family convenience is not a best-interests factor under the HCCA.",
+          "fr": "Incorrect. La commodité pour la famille n'est pas un facteur d'intérêt véritable selon la LCSS."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Best interests under HCCA s. 21(2) include the client's known values and beliefs, non-binding wishes, whether the treatment will improve or prevent deterioration of their condition, whether benefit outweighs risk, and whether a less restrictive treatment would be as beneficial.",
+      "fr": "L'intérêt véritable selon le par. 21(2) de la LCSS comprend les valeurs et croyances connues du client, ses souhaits non contraignants, la capacité du traitement d'améliorer son état ou d'en prévenir la détérioration, la pondération avantages-risques et l'existence d'un traitement moins contraignant aussi bénéfique."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 21(2) Best interests",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/policy/41020_consent.pdf",
+        "section": "Step 5 Obtain consent from the substitute decision-maker",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-015",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN in a long-term care home, acting as evaluator, finds that Mr. Ahmed is incapable of deciding about a proposed personal assistance service, and his substitute decision-maker will decide. When informed, Mr. Ahmed becomes upset and says he disagrees with the finding. What should the RPN do next?",
+      "fr": "Une IAA d'un foyer de soins de longue durée, agissant comme appréciatrice, conclut que M. Ahmed est incapable de décider au sujet d'un service d'aide personnelle proposé, et que son mandataire spécial décidera. Lorsqu'il en est informé, M. Ahmed se fâche et dit qu'il n'est pas d'accord avec la conclusion. Que doit faire l'IAA ensuite?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Reassure him that the finding is final and cannot be challenged",
+          "fr": "Le rassurer en lui disant que la conclusion est définitive et ne peut pas être contestée"
+        },
+        "rationale": {
+          "en": "Incorrect. A finding of incapacity can be reviewed by the Consent and Capacity Board; telling him otherwise denies him his rights.",
+          "fr": "Incorrect. Une conclusion d'incapacité peut être révisée par la Commission du consentement et de la capacité; dire le contraire le prive de ses droits."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Proceed with the service immediately so the substitute decision-maker is not delayed",
+          "fr": "Commencer le service immédiatement pour ne pas retarder le mandataire spécial"
+        },
+        "rationale": {
+          "en": "Incorrect. The client's concerns must be addressed and his rights explained before moving forward.",
+          "fr": "Incorrect. Il faut répondre aux préoccupations du client et lui expliquer ses droits avant d'aller de l'avant."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the substitute decision-maker to explain the finding to him instead",
+          "fr": "Demander plutôt au mandataire spécial de lui expliquer la conclusion"
+        },
+        "rationale": {
+          "en": "Incorrect. Informing the client of the finding and his options is the nurse's professional accountability, not the substitute's.",
+          "fr": "Incorrect. Informer le client de la conclusion et de ses options est une responsabilité professionnelle de l'infirmière, et non du mandataire."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Explore his concerns and tell him he can apply to the Consent and Capacity Board for a review of the finding",
+          "fr": "Explorer ses préoccupations et lui dire qu'il peut demander à la Commission du consentement et de la capacité de réviser la conclusion"
+        },
+        "rationale": {
+          "en": "Correct. When the nurse made the finding and the client is uncomfortable with it, CNO directs the nurse to explore the discomfort and inform the client of the option to apply to the Board.",
+          "fr": "Bonne réponse. Lorsque l'infirmière a fait la constatation et que le client est mal à l'aise, l'OIIO lui demande d'explorer ce malaise et d'informer le client qu'il peut s'adresser à la Commission."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "When a nurse finds a client incapable and a substitute decision-maker will decide, the nurse tells the client in a way suited to their condition. If the client objects to the finding or to the substitute, the nurse explains the options to apply to the Consent and Capacity Board for a review or for a representative of their choice (CNO Consent, Appendix A; HCCA s. 17).",
+      "fr": "Lorsqu'une infirmière conclut qu'un client est incapable et qu'un mandataire spécial décidera, elle l'en informe d'une façon adaptée à son état. Si le client conteste la conclusion ou le choix du mandataire, elle lui explique qu'il peut demander à la Commission du consentement et de la capacité une révision ou la nomination d'un représentant de son choix (OIIO, Consentement, annexe A; LCSS, art. 17)."
+    },
+    "references": [
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/policy/41020_consent.pdf",
+        "section": "Appendix A: Advocating for Clients",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 17 Information",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-016",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A physician found Ms. Kowalski incapable of consenting to a change in her antipsychotic medication, and her brother is now the substitute decision-maker. Later she tells the RPN, 'I understand my medications. Nobody listened to me.' What is the RPN's most appropriate action?",
+      "fr": "Un médecin a conclu que Mme Kowalski est incapable de consentir à une modification de son antipsychotique, et son frère est maintenant le mandataire spécial. Plus tard, elle dit à l'IAA : « Je comprends mes médicaments. Personne ne m'a écoutée. » Quelle est l'action la plus appropriée de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Explore her concerns and inform the physician who made the finding so appropriate follow-up can be discussed",
+          "fr": "Explorer ses préoccupations et en informer le médecin qui a fait la constatation afin de discuter du suivi approprié"
+        },
+        "rationale": {
+          "en": "Correct. When another practitioner made the finding, CNO directs the nurse to explore the client's discomfort and inform that practitioner, who is responsible for explaining the review options.",
+          "fr": "Bonne réponse. Lorsqu'un autre professionnel a fait la constatation, l'OIIO demande à l'infirmière d'explorer le malaise de la cliente et d'en informer ce professionnel, qui doit lui expliquer les options de révision."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Reassess her capacity herself and, if she seems capable, give her the decision",
+          "fr": "Réévaluer elle-même sa capacité et, si elle semble capable, lui laisser la décision"
+        },
+        "rationale": {
+          "en": "Incorrect. Capacity for a treatment is determined by the practitioner proposing it; the RPN cannot overturn the physician's finding.",
+          "fr": "Incorrect. La capacité à l'égard d'un traitement est déterminée par le professionnel qui le propose; l'IAA ne peut pas renverser la conclusion du médecin."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell her that the finding cannot be reviewed now that her brother is involved",
+          "fr": "Lui dire que la conclusion ne peut plus être révisée maintenant que son frère est engagé"
+        },
+        "rationale": {
+          "en": "Incorrect. She keeps the right to ask the Consent and Capacity Board to review the finding.",
+          "fr": "Incorrect. Elle conserve le droit de demander à la Commission du consentement et de la capacité de réviser la conclusion."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Document her comment as a sign of lack of insight and take no further action",
+          "fr": "Consigner son commentaire comme un signe de manque d'autocritique et ne rien faire de plus"
+        },
+        "rationale": {
+          "en": "Incorrect. Dismissing her concern fails the nurse's advocacy duty and may block her access to a review.",
+          "fr": "Incorrect. Écarter sa préoccupation manque au devoir de défense des intérêts et peut l'empêcher d'obtenir une révision."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Nurses act as client advocates when a client is uncomfortable with a finding of incapacity. If the nurse made the finding, the nurse informs the client of Consent and Capacity Board options; if another practitioner made it, the nurse informs that practitioner and discusses follow-up (CNO Consent, Appendix A).",
+      "fr": "L'infirmière défend les intérêts du client mal à l'aise devant une conclusion d'incapacité. Si elle a fait la constatation, elle l'informe des options auprès de la Commission du consentement et de la capacité; si un autre professionnel l'a faite, elle en informe ce dernier et discute du suivi (OIIO, Consentement, annexe A)."
+    },
+    "references": [
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/policy/41020_consent.pdf",
+        "section": "Appendix A: Advocating for Clients, item 3",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 17; s. 18",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-017",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which statement accurately describes an Ontario RPN's role in determining capacity?",
+      "fr": "Quel énoncé décrit avec exactitude le rôle d'une IAA de l'Ontario dans la détermination de la capacité?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "An RPN may become a designated capacity assessor under the Substitute Decisions Act, 1992",
+          "fr": "Une IAA peut devenir évaluatrice de la capacité désignée en vertu de la Loi de 1992 sur la prise de décisions au nom d'autrui"
+        },
+        "rationale": {
+          "en": "Incorrect. CNO states that NPs and RNs, not RPNs, are eligible to become capacity assessors after approved training.",
+          "fr": "Incorrect. L'OIIO indique que ce sont les IP et les IA, et non les IAA, qui peuvent devenir évaluateurs de la capacité après une formation approuvée."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "An RPN may act as an evaluator of capacity for admission to a care facility or for personal assistance services",
+          "fr": "Une IAA peut agir comme appréciatrice de la capacité pour l'admission à un établissement de soins ou pour des services d'aide personnelle"
+        },
+        "rationale": {
+          "en": "Correct. CNO notes that RNs, RPNs and NPs may be evaluators for care facility admission and personal assistance services under the HCCA.",
+          "fr": "Bonne réponse. L'OIIO précise que les IA, les IAA et les IP peuvent être appréciateurs pour l'admission à un établissement de soins et les services d'aide personnelle selon la LCSS."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "An RPN may determine a client's capacity to manage property on an ongoing basis",
+          "fr": "Une IAA peut déterminer la capacité d'un client à gérer ses biens de façon continue"
+        },
+        "rationale": {
+          "en": "Incorrect. Ongoing capacity to manage property falls under the Substitute Decisions Act and is assessed by designated capacity assessors.",
+          "fr": "Incorrect. La capacité continue de gérer ses biens relève de la Loi sur la prise de décisions au nom d'autrui et est évaluée par des évaluateurs désignés."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "An RPN may not consider capacity in any situation and must always refer to the RN",
+          "fr": "Une IAA ne peut jamais tenir compte de la capacité et doit toujours s'en remettre à l'IA"
+        },
+        "rationale": {
+          "en": "Incorrect. Any practitioner proposing a treatment, including an RPN, is responsible for determining the client's capacity to consent to it.",
+          "fr": "Incorrect. Tout professionnel qui propose un traitement, y compris une IAA, doit déterminer la capacité du client d'y consentir."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Under the HCCA, the practitioner proposing a treatment determines capacity for it, and RNs, RPNs and NPs may be evaluators for admission and personal assistance decisions. Capacity assessments for ongoing decision-making under the SDA are done by trained capacity assessors (RNs and NPs are eligible).",
+      "fr": "Selon la LCSS, le professionnel qui propose un traitement en détermine la capacité, et les IA, IAA et IP peuvent être appréciateurs pour les décisions d'admission et d'aide personnelle. Les évaluations de la capacité pour la prise de décisions continue selon la LPDNA sont faites par des évaluateurs formés (IA et IP admissibles)."
+    },
+    "references": [
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/policy/41020_consent.pdf",
+        "section": "Step 1 Assess capacity — c) Role of evaluator; d) Role of capacity assessor",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-018",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A 15-year-old comes alone to a community sexual health clinic for treatment of a sexually transmitted infection and asks that their parents not be told. Which principle guides the RPN about consent?",
+      "fr": "Une personne de 15 ans se présente seule à une clinique communautaire de santé sexuelle pour le traitement d'une infection transmissible sexuellement et demande que ses parents ne soient pas informés. Quel principe guide l'IAA en matière de consentement?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A parent must consent to all treatment for anyone under 16",
+          "fr": "Un parent doit consentir à tout traitement pour toute personne de moins de 16 ans"
+        },
+        "rationale": {
+          "en": "Incorrect. Age 16 matters for some HCCA provisions, such as substitute decision-makers, but not as a minimum age for a capable person's own consent.",
+          "fr": "Incorrect. L'âge de 16 ans compte pour certaines dispositions de la LCSS, comme les mandataires, mais n'est pas un âge minimal pour le consentement d'une personne capable."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A parent must consent to all treatment for anyone under 18",
+          "fr": "Un parent doit consentir à tout traitement pour toute personne de moins de 18 ans"
+        },
+        "rationale": {
+          "en": "Incorrect. Ontario law does not set 18 as the age of consent to treatment.",
+          "fr": "Incorrect. La loi ontarienne ne fixe pas l'âge de consentement au traitement à 18 ans."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "There is no minimum age of consent; if the youth understands and appreciates the treatment decision, they can consent",
+          "fr": "Il n'y a pas d'âge minimal pour consentir; si le jeune comprend et évalue la décision de traitement, il peut consentir"
+        },
+        "rationale": {
+          "en": "Correct. CNO states there is no minimum age for consent in Ontario; capacity is judged by the understand-and-appreciate test.",
+          "fr": "Bonne réponse. L'OIIO précise qu'il n'y a pas d'âge minimal pour consentir en Ontario; la capacité se juge selon le critère comprendre-évaluer."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The clinic must notify the parents but may treat the youth before they arrive",
+          "fr": "La clinique doit aviser les parents, mais peut traiter le jeune avant leur arrivée"
+        },
+        "rationale": {
+          "en": "Incorrect. A capable youth controls their own health information; parents are not notified without consent.",
+          "fr": "Incorrect. Un jeune capable contrôle ses propres renseignements de santé; les parents ne sont pas avisés sans son consentement."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Ontario has no minimum age for consent to treatment. The practitioner uses professional judgment to decide whether a young client understands and appreciates the decision; a capable youth consents and controls their own health information.",
+      "fr": "L'Ontario n'a pas d'âge minimal pour consentir à un traitement. Le professionnel juge si le jeune client comprend et évalue la décision; un jeune capable consent lui-même et contrôle ses renseignements de santé."
+    },
+    "references": [
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/policy/41020_consent.pdf",
+        "section": "Step 1 — b) Age of consent",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41069_privacy.pdf",
+        "section": "Personal health information belongs to the client",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-019",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Bouchard, a capable home care client the RPN has visited weekly for a year, says, 'You know me better than anyone. Will you be my power of attorney for personal care?' What is the RPN's best response?",
+      "fr": "Mme Bouchard, une cliente capable des soins à domicile que l'IAA visite chaque semaine depuis un an, dit : « Vous me connaissez mieux que quiconque. Accepteriez-vous d'être ma procureure au soin de la personne? » Quelle est la meilleure réponse de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Accept, because she is capable and freely chose the nurse",
+          "fr": "Accepter, puisqu'elle est capable et a librement choisi l'infirmière"
+        },
+        "rationale": {
+          "en": "Incorrect. Accepting breaches professional boundaries, and the SDA bars a paid health care provider who is not a relative from acting as attorney.",
+          "fr": "Incorrect. Accepter enfreint les limites professionnelles, et la LPDNA interdit à un fournisseur de soins rémunéré non apparenté d'agir comme procureur."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Accept only after she is discharged from home care services",
+          "fr": "Accepter seulement après la fin de ses services de soins à domicile"
+        },
+        "rationale": {
+          "en": "Incorrect. CNO directs nurses to refuse to be power of attorney for anyone who is or has been a client.",
+          "fr": "Incorrect. L'OIIO demande de refuser d'être procureur pour toute personne qui est ou a été une cliente."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Suggest she name the RPN's supervisor instead, since the agency knows her well",
+          "fr": "Lui suggérer de nommer plutôt la superviseure de l'IAA, puisque l'agence la connaît bien"
+        },
+        "rationale": {
+          "en": "Incorrect. Agency staff who provide paid services to her face the same conflict; she should choose a trusted person outside her care providers.",
+          "fr": "Incorrect. Le personnel de l'agence qui lui fournit des services rémunérés est dans le même conflit; elle doit choisir une personne de confiance hors de ses fournisseurs de soins."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Decline, explain that nurses cannot act as attorney for a client, and offer to help her think about whom she trusts and where to get information",
+          "fr": "Refuser, expliquer qu'une infirmière ne peut pas être procureure d'une cliente et offrir de l'aider à réfléchir aux personnes en qui elle a confiance et aux sources d'information"
+        },
+        "rationale": {
+          "en": "Correct. CNO standards require nurses to refuse requests to be power of attorney for a current or former client; the nurse can still support her planning.",
+          "fr": "Bonne réponse. Les normes de l'OIIO exigent de refuser d'être procureur d'un client actuel ou ancien; l'infirmière peut tout de même soutenir sa planification."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Nurses do not act as attorneys for personal care or substitute decision-makers for their clients (CNO Code of Conduct 5.4; Professional Boundaries). The SDA also prohibits a person who provides health care for compensation, unless a spouse, partner or relative, from acting as attorney for personal care (s. 46(3)).",
+      "fr": "L'infirmière n'agit pas comme procureur au soin de la personne ni comme mandataire spécial de ses clients (OIIO, Code de conduite 5.4; Limites professionnelles). La LPDNA interdit aussi à une personne qui fournit des soins de santé moyennant rémunération, sauf conjoint, partenaire ou parent, d'agir comme procureur au soin de la personne (par. 46(3))."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 5, statement 5.4",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Professional Boundaries and Nurse-Client Relationships",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41033_therapeutic.pdf",
+        "section": "Protection from abuse — accountabilities",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Substitute Decisions Act, 1992, S.O. 1992, c. 30",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/92s30",
+        "section": "s. 46(3) Prohibition",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-020",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A capable client asks the RPN how a power of attorney for personal care works in Ontario. Which statements are accurate? Select all that apply.",
+      "fr": "Un client capable demande à l'IAA comment fonctionne une procuration relative au soin de la personne en Ontario. Quels énoncés sont exacts? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "It must be signed in the presence of two witnesses who each sign it",
+          "fr": "Elle doit être signée en présence de deux témoins qui la signent chacun"
+        },
+        "rationale": {
+          "en": "Correct. SDA s. 48(1) requires execution in the presence of two witnesses.",
+          "fr": "Bonne réponse. Le par. 48(1) de la LPDNA exige la signature en présence de deux témoins."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The attorney and the attorney's spouse or partner cannot be witnesses",
+          "fr": "Le procureur et son conjoint ou partenaire ne peuvent pas être témoins"
+        },
+        "rationale": {
+          "en": "Correct. The SDA excludes the attorney and their spouse or partner as witnesses.",
+          "fr": "Bonne réponse. La LPDNA exclut comme témoins le procureur et son conjoint ou partenaire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "It must be prepared and notarized by a lawyer",
+          "fr": "Elle doit être préparée et notariée par un avocat"
+        },
+        "rationale": {
+          "en": "Incorrect. The SDA states the power of attorney need not be in any particular form; a lawyer is not required.",
+          "fr": "Incorrect. La LPDNA précise que la procuration n'a pas à suivre une forme particulière; un avocat n'est pas obligatoire."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The person giving it must understand whether the proposed attorney has a genuine concern for their welfare",
+          "fr": "La personne qui la donne doit comprendre si le procureur proposé se soucie réellement de son bien-être"
+        },
+        "rationale": {
+          "en": "Correct. This is part of the capacity test to give a power of attorney for personal care (s. 47(1)).",
+          "fr": "Bonne réponse. Cela fait partie du critère de capacité pour donner une procuration relative au soin de la personne (par. 47(1))."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "The client's 17-year-old grandchild can act as one of the witnesses",
+          "fr": "Le petit-enfant de 17 ans du client peut être l'un des témoins"
+        },
+        "rationale": {
+          "en": "Incorrect. A person under 18 cannot be a witness.",
+          "fr": "Incorrect. Une personne de moins de 18 ans ne peut pas être témoin."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "The attorney's authority over treatment decisions begins as soon as the document is signed",
+          "fr": "Le pouvoir du procureur sur les décisions de traitement commence dès la signature du document"
+        },
+        "rationale": {
+          "en": "Incorrect. Authority over a treatment decision applies only when the HCCA authorizes the attorney to decide, that is, when the person is incapable for that treatment.",
+          "fr": "Incorrect. Le pouvoir sur une décision de traitement ne s'applique que lorsque la LCSS autorise le procureur à décider, c'est-à-dire lorsque la personne est incapable à l'égard de ce traitement."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": {
+      "en": "A power of attorney for personal care needs no special form but must be signed before two eligible adult witnesses (not the attorney, the attorney's or grantor's spouse or partner, or the grantor's child). It authorizes treatment decisions only when the grantor is incapable for that decision (SDA ss. 46–49, 10(2)).",
+      "fr": "La procuration relative au soin de la personne n'exige aucune forme particulière, mais doit être signée devant deux témoins adultes admissibles (ni le procureur, ni le conjoint ou partenaire du procureur ou du mandant, ni l'enfant du mandant). Elle n'autorise des décisions de traitement que lorsque le mandant est incapable à l'égard de cette décision (LPDNA, art. 46–49 et par. 10(2))."
+    },
+    "references": [
+      {
+        "title": "Substitute Decisions Act, 1992, S.O. 1992, c. 30",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/92s30",
+        "section": "ss. 46–49 Power of attorney for personal care; s. 10(2) Persons who shall not be witnesses",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-021",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Lefebvre's 2019 written advance care plan asks for all life-sustaining treatment. Last week, while capable, she told the RPN and her husband that she now wants comfort-focused care only. Today she is incapable, and her husband is her substitute decision-maker. Which statement is correct?",
+      "fr": "Le plan de soins préalable écrit de Mme Lefebvre, datant de 2019, demande tous les traitements de maintien de la vie. La semaine dernière, alors qu'elle était capable, elle a dit à l'IAA et à son mari qu'elle souhaite maintenant des soins axés uniquement sur le confort. Aujourd'hui, elle est incapable et son mari est son mandataire spécial. Quel énoncé est exact?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Her more recent capable wish, expressed orally, prevails over the earlier written plan",
+          "fr": "Son souhait plus récent, exprimé oralement en étant capable, l'emporte sur le plan écrit antérieur"
+        },
+        "rationale": {
+          "en": "Correct. Later wishes expressed while capable prevail over earlier ones, and wishes can be oral (HCCA s. 5(2)–(3)). The RPN's documentation of the conversation helps the substitute and team.",
+          "fr": "Bonne réponse. Les souhaits ultérieurs exprimés en étant capable l'emportent sur les précédents, et ils peuvent être oraux (LCSS, par. 5(2)–(3)). La note de l'IAA sur la conversation aide le mandataire et l'équipe."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The written plan prevails because written wishes always override spoken ones",
+          "fr": "Le plan écrit l'emporte, car les souhaits écrits ont toujours préséance sur les souhaits oraux"
+        },
+        "rationale": {
+          "en": "Incorrect. The HCCA gives no priority to written over oral wishes; timing and capacity matter.",
+          "fr": "Incorrect. La LCSS n'accorde aucune priorité aux souhaits écrits sur les souhaits oraux; ce sont le moment et la capacité qui comptent."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Neither wish counts, so her husband should decide based on his own preferences",
+          "fr": "Aucun des souhaits ne compte, donc son mari doit décider selon ses propres préférences"
+        },
+        "rationale": {
+          "en": "Incorrect. A substitute must follow an applicable prior capable wish; personal preference is never the standard.",
+          "fr": "Incorrect. Le mandataire doit respecter un souhait antérieur applicable; ses préférences personnelles ne sont jamais le critère."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The team must follow the written plan until the Consent and Capacity Board rules on the change",
+          "fr": "L'équipe doit suivre le plan écrit jusqu'à ce que la Commission du consentement et de la capacité statue sur le changement"
+        },
+        "rationale": {
+          "en": "Incorrect. No Board ruling is needed to recognize that a later capable wish replaced an earlier one.",
+          "fr": "Incorrect. Aucune décision de la Commission n'est nécessaire pour reconnaître qu'un souhait ultérieur a remplacé le précédent."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Wishes about treatment can be expressed in a power of attorney, in writing, orally or in any other manner, and later wishes expressed while capable prevail over earlier ones (HCCA s. 5). Nurses document clients' expressed wishes accurately so substitute decision-makers can follow them.",
+      "fr": "Les souhaits concernant un traitement peuvent être exprimés dans une procuration, par écrit, oralement ou autrement, et les souhaits ultérieurs exprimés en étant capable l'emportent sur les précédents (LCSS, art. 5). L'infirmière consigne fidèlement les souhaits exprimés pour que le mandataire puisse les respecter."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 5 Wishes",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Documentation",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf",
+        "section": "Communication — accountabilities",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-022",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A capable client with advanced heart failure asks the RPN how to make sure her wishes are known if she can no longer decide. Which points are accurate to include in teaching about advance care planning in Ontario? Select all that apply.",
+      "fr": "Une cliente capable atteinte d'insuffisance cardiaque avancée demande à l'IAA comment faire connaître ses souhaits si elle ne peut plus décider. Quels points sont exacts à inclure dans l'enseignement sur la planification préalable des soins en Ontario? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Talk with your future substitute decision-maker about your wishes, values and beliefs",
+          "fr": "Parlez de vos souhaits, valeurs et croyances avec votre futur mandataire spécial"
+        },
+        "rationale": {
+          "en": "Correct. Ontario Health's quality standard emphasizes ongoing conversations with the substitute decision-maker so they are prepared to decide.",
+          "fr": "Bonne réponse. La norme de qualité de Santé Ontario insiste sur des conversations continues avec le mandataire spécial pour qu'il soit prêt à décider."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Your substitute decision-maker is set by the legal hierarchy unless you name someone in a power of attorney for personal care",
+          "fr": "Votre mandataire spécial est déterminé par la hiérarchie légale, sauf si vous nommez quelqu'un dans une procuration relative au soin de la personne"
+        },
+        "rationale": {
+          "en": "Correct. The HCCA hierarchy applies automatically; a power of attorney for personal care lets her choose a different person.",
+          "fr": "Bonne réponse. La hiérarchie de la LCSS s'applique automatiquement; une procuration relative au soin de la personne lui permet de choisir une autre personne."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Wishes can be expressed orally, in writing or in other ways",
+          "fr": "Les souhaits peuvent être exprimés oralement, par écrit ou d'autres façons"
+        },
+        "rationale": {
+          "en": "Correct. HCCA s. 5(2) allows wishes to be expressed in any manner.",
+          "fr": "Bonne réponse. Le par. 5(2) de la LCSS permet d'exprimer ses souhaits de toute manière."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A written advance care plan is your consent to future treatments, so no one will need to be asked",
+          "fr": "Un plan de soins préalable écrit constitue votre consentement aux traitements futurs; personne n'aura donc à être consulté"
+        },
+        "rationale": {
+          "en": "Incorrect. Outside emergencies, consent is obtained from the substitute decision-maker at the time of the decision; prior wishes guide that decision.",
+          "fr": "Incorrect. Hors des situations d'urgence, le consentement est obtenu du mandataire spécial au moment de la décision; les souhaits antérieurs guident cette décision."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Advance care planning documents are only valid if prepared by a lawyer",
+          "fr": "Les documents de planification préalable des soins ne sont valides que s'ils sont préparés par un avocat"
+        },
+        "rationale": {
+          "en": "Incorrect. Wishes do not require a lawyer, and a power of attorney for personal care need not be in any particular form.",
+          "fr": "Incorrect. Les souhaits n'exigent pas d'avocat, et la procuration relative au soin de la personne n'a pas à suivre une forme particulière."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Advance care planning in Ontario means confirming who your substitute decision-maker will be (by the HCCA hierarchy or a power of attorney for personal care) and sharing your wishes, values and beliefs with that person. If you become incapable, the substitute gives or refuses consent guided by those wishes.",
+      "fr": "En Ontario, la planification préalable des soins consiste à confirmer qui sera votre mandataire spécial (selon la hiérarchie de la LCSS ou une procuration relative au soin de la personne) et à lui faire part de vos souhaits, valeurs et croyances. Si vous devenez incapable, le mandataire donne ou refuse le consentement en s'appuyant sur ces souhaits."
+    },
+    "references": [
+      {
+        "title": "Quality Standard: Palliative Care — Care for Adults With a Serious Illness",
+        "publisher": "Ontario Health",
+        "url": "https://www.ontariohealth.ca/clinical/quality-standards/palliative-care.html",
+        "section": "Quality Statement 3: Advance Care Planning – Substitute Decision-Maker",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 5 Wishes; s. 20; s. 21",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Substitute Decisions Act, 1992, S.O. 1992, c. 30",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/92s30",
+        "section": "s. 46(8) Form",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-023",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Gagnon, an incapable long-term care resident, develops a urinary tract infection that is not an emergency. His chart contains a wishes form he completed while capable stating 'No transfer to hospital.' The physician proposes oral antibiotics in the home. From whom should consent for the antibiotics be obtained?",
+      "fr": "M. Gagnon, résident incapable d'un foyer de soins de longue durée, présente une infection urinaire qui n'est pas une urgence. Son dossier contient un formulaire de souhaits rempli lorsqu'il était capable, indiquant « Aucun transfert à l'hôpital ». Le médecin propose des antibiotiques oraux au foyer. De qui faut-il obtenir le consentement aux antibiotiques?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "No one, because the wishes form already provides consent for care in the home",
+          "fr": "Personne, car le formulaire de souhaits constitue déjà un consentement aux soins au foyer"
+        },
+        "rationale": {
+          "en": "Incorrect. A wishes form expresses preferences; it is not consent to a specific treatment proposed later.",
+          "fr": "Incorrect. Un formulaire de souhaits exprime des préférences; ce n'est pas un consentement à un traitement précis proposé plus tard."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "His substitute decision-maker, who decides guided by his prior capable wishes",
+          "fr": "Son mandataire spécial, qui décide en tenant compte des souhaits exprimés lorsqu'il était capable"
+        },
+        "rationale": {
+          "en": "Correct. For an incapable person, treatment requires consent from the substitute decision-maker (HCCA s. 10(1)(b)), who must follow applicable prior capable wishes. The wish about transfer does not answer the antibiotic question.",
+          "fr": "Bonne réponse. Pour une personne incapable, le traitement exige le consentement du mandataire spécial (LCSS, al. 10(1)b)), qui doit respecter les souhaits antérieurs applicables. Le souhait concernant le transfert ne règle pas la question des antibiotiques."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The physician, because the antibiotics are a minor and low-risk treatment",
+          "fr": "Le médecin, car les antibiotiques sont un traitement mineur et à faible risque"
+        },
+        "rationale": {
+          "en": "Incorrect. Physicians cannot consent on a client's behalf outside an emergency.",
+          "fr": "Incorrect. Le médecin ne peut pas consentir au nom d'un client en dehors d'une urgence."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The Public Guardian and Trustee, because the resident has a written wishes form",
+          "fr": "Le Tuteur et curateur public, puisque le résident a un formulaire de souhaits écrit"
+        },
+        "rationale": {
+          "en": "Incorrect. The Public Guardian and Trustee acts only when no one in the hierarchy is available and willing; a wishes form does not change this.",
+          "fr": "Incorrect. Le Tuteur et curateur public n'intervient que si personne de la hiérarchie n'est disponible et disposé; un formulaire de souhaits ne change rien."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Outside an emergency, treatment of an incapable person requires consent from the substitute decision-maker. Advance wishes guide the substitute's decision but do not replace consent to the specific treatment proposed (HCCA ss. 10, 21).",
+      "fr": "En dehors d'une urgence, le traitement d'une personne incapable exige le consentement du mandataire spécial. Les souhaits exprimés à l'avance guident la décision du mandataire, mais ne remplacent pas le consentement au traitement précis proposé (LCSS, art. 10 et 21)."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 10 No treatment without consent; s. 21",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Quality Standard: Palliative Care — Care for Adults With a Serious Illness",
+        "publisher": "Ontario Health",
+        "url": "https://www.ontariohealth.ca/clinical/quality-standards/palliative-care.html",
+        "section": "Quality Statement 4: Goals-of-Care Discussions and Consent",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm wording that an advance wishes form is not itself consent to a specific treatment, consistent with current Ontario Health/HCCA guidance."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-024",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A home care RPN finds that a client's leg ulcer has worsened and plans to call the client's family physician to report it. The client has not limited how their information is shared. What is required before the RPN shares the assessment?",
+      "fr": "Une IAA des soins à domicile constate que l'ulcère de jambe d'une cliente s'est aggravé et prévoit d'appeler son médecin de famille pour le signaler. La cliente n'a pas restreint la communication de ses renseignements. Qu'est-ce qui est exigé avant que l'IAA communique son évaluation?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A signed release of information form from the client",
+          "fr": "Un formulaire d'autorisation de divulgation signé par la cliente"
+        },
+        "rationale": {
+          "en": "Incorrect. Written consent is not required for sharing within the health care team for the client's care.",
+          "fr": "Incorrect. Un consentement écrit n'est pas exigé pour communiquer avec l'équipe soignante aux fins des soins de la cliente."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Verbal consent from the client's substitute decision-maker",
+          "fr": "Le consentement verbal du mandataire spécial de la cliente"
+        },
+        "rationale": {
+          "en": "Incorrect. Nothing suggests the client is incapable, and implied consent already applies.",
+          "fr": "Incorrect. Rien n'indique que la cliente est incapable, et le consentement implicite s'applique déjà."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Nothing further; implied consent applies when sharing information with another provider for the client's health care",
+          "fr": "Rien de plus; le consentement implicite s'applique lorsqu'on communique des renseignements à un autre fournisseur pour les soins de la cliente"
+        },
+        "rationale": {
+          "en": "Correct. PHIPA s. 20(2) lets custodians assume implied consent to share information for providing health care, unless the client has withheld or withdrawn consent.",
+          "fr": "Bonne réponse. Le par. 20(2) de la LPRPS permet de présumer un consentement implicite à communiquer des renseignements pour fournir des soins, sauf si la cliente a refusé ou retiré son consentement."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Approval from the agency's privacy officer for each disclosure",
+          "fr": "L'approbation de l'agent de protection de la vie privée de l'agence pour chaque divulgation"
+        },
+        "rationale": {
+          "en": "Incorrect. Routine sharing for care does not need case-by-case privacy officer approval.",
+          "fr": "Incorrect. Une communication courante aux fins des soins n'exige pas l'approbation au cas par cas de l'agent de protection de la vie privée."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Under PHIPA, custodians that receive information to provide health care may assume implied consent to collect, use and disclose it for that care (often called the circle of care), unless the client has expressly withheld or withdrawn consent (s. 20(2)).",
+      "fr": "Selon la LPRPS, les dépositaires qui reçoivent des renseignements pour fournir des soins peuvent présumer un consentement implicite pour les recueillir, les utiliser et les divulguer à cette fin (souvent appelé le cercle de soins), sauf si le client a expressément refusé ou retiré son consentement (par. 20(2))."
+    },
+    "references": [
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 20(2) Implied consent",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41069_privacy.pdf",
+        "section": "Collection — circle of care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-025",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN in a hospital receives several requests for a client's personal health information. For which requests is the client's express consent required? Select all that apply.",
+      "fr": "Une IAA d'un hôpital reçoit plusieurs demandes de renseignements personnels sur la santé d'un client. Pour quelles demandes le consentement exprès du client est-il exigé? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The client's insurance company asks for details to process a disability claim",
+          "fr": "La compagnie d'assurance du client demande des détails pour traiter une demande d'invalidité"
+        },
+        "rationale": {
+          "en": "Correct. Disclosure to a non-custodian, such as an insurer, requires express consent (PHIPA s. 18(3)).",
+          "fr": "Bonne réponse. La divulgation à un non-dépositaire, comme un assureur, exige un consentement exprès (LPRPS, par. 18(3))."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The client's employer calls to ask about the diagnosis and return-to-work date",
+          "fr": "L'employeur du client appelle pour connaître le diagnostic et la date de retour au travail"
+        },
+        "rationale": {
+          "en": "Correct. An employer is outside the health care team; express consent is required.",
+          "fr": "Bonne réponse. L'employeur ne fait pas partie de l'équipe de soins; un consentement exprès est exigé."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The physiotherapist on the unit asks about the client's mobility before a session",
+          "fr": "La physiothérapeute de l'unité demande des renseignements sur la mobilité du client avant une séance"
+        },
+        "rationale": {
+          "en": "Incorrect. Sharing with a team member for the client's care is covered by implied consent.",
+          "fr": "Incorrect. La communication avec un membre de l'équipe pour les soins du client est couverte par le consentement implicite."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A friend of the client phones to ask for the client's test results",
+          "fr": "Un ami du client téléphone pour connaître les résultats d'examens du client"
+        },
+        "rationale": {
+          "en": "Correct. A friend is not a health information custodian; test results cannot be shared without express consent.",
+          "fr": "Bonne réponse. Un ami n'est pas un dépositaire de renseignements sur la santé; les résultats ne peuvent pas être communiqués sans consentement exprès."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "The receiving long-term care home requests the medication list for the client's transfer",
+          "fr": "Le foyer de soins de longue durée qui accueille le client demande la liste des médicaments pour son transfert"
+        },
+        "rationale": {
+          "en": "Incorrect. Disclosure to another custodian for providing care is covered by implied consent unless the client has said otherwise.",
+          "fr": "Incorrect. La divulgation à un autre dépositaire aux fins des soins est couverte par le consentement implicite, sauf indication contraire du client."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": {
+      "en": "Express consent is required when personal health information is disclosed to someone who is not a health information custodian (such as an insurer, employer or friend) or to a custodian for purposes other than health care (PHIPA s. 18(3)). Sharing with the care team for the client's care relies on implied consent.",
+      "fr": "Un consentement exprès est exigé lorsque des renseignements personnels sur la santé sont divulgués à une personne qui n'est pas dépositaire (comme un assureur, un employeur ou un ami) ou à un dépositaire à d'autres fins que les soins (LPRPS, par. 18(3)). La communication avec l'équipe de soins aux fins des soins repose sur le consentement implicite."
+    },
+    "references": [
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 18(3) Exception — express consent",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41069_privacy.pdf",
+        "section": "Situations where a client's express consent is required",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

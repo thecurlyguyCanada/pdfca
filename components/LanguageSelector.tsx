@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { i18n, Locale } from '@/lib/i18n-config';
 import { triggerHaptic } from '@/utils/haptics';
+import { switchPackPath } from '@/lib/packs/routes';
 
 interface LanguageSelectorProps {
     currentLang: Locale;
@@ -16,6 +17,11 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({ currentLang,
 
     const getSwitchPath = (targetLang: Locale) => {
         if (!pathname) return `/${targetLang}`;
+        // Pack pages have translated slugs (exam-prep <-> preparation-examens).
+        if (targetLang === 'en' || targetLang === 'fr') {
+            const pack = switchPackPath(pathname, targetLang);
+            if (pack) return pack;
+        }
         const segments = pathname.split('/');
         // Check if the first segment is a locale (segments[0] is empty string for /path)
         if (i18n.locales.includes(segments[1] as Locale)) {

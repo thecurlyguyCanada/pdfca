@@ -1,0 +1,317 @@
+[
+  {
+    "id": "rex-pn-basic-care-051",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "During a home visit, Mr. Kim, 72, who takes warfarin, shows the practical nurse a bottle of ginkgo biloba he started last week \"to help my memory.\" What is the most appropriate action?",
+      "fr": "Lors d'une visite à domicile, M. Kim, 72 ans, qui prend de la warfarine, montre à l'IAA un flacon de ginkgo biloba qu'il a commencé à prendre la semaine dernière « pour aider ma mémoire », dit-il. Quelle est l'action la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Explain the possible bleeding risk and report the ginkgo use to his prescriber",
+          "fr": "Expliquer le risque possible de saignement et signaler la prise de ginkgo à son prescripteur"
+        },
+        "rationale": {
+          "en": "Correct. Ginkgo combined with warfarin may increase bleeding risk; the prescriber needs to know so the plan can be reviewed.",
+          "fr": "Bonne réponse. Le ginkgo associé à la warfarine pourrait augmenter le risque de saignement; le prescripteur doit en être informé pour revoir le plan."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Reassure him that herbal products do not interact with prescription drugs",
+          "fr": "Le rassurer en lui disant que les produits à base de plantes n'interagissent pas avec les médicaments d'ordonnance"
+        },
+        "rationale": {
+          "en": "Incorrect. Natural health products can interact with prescription medicines; this reassurance is false.",
+          "fr": "Incorrect. Les produits de santé naturels peuvent interagir avec les médicaments d'ordonnance; cette affirmation est fausse."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell him to take the ginkgo 4 hours apart from his warfarin",
+          "fr": "Lui dire de prendre le ginkgo 4 heures avant ou après sa warfarine"
+        },
+        "rationale": {
+          "en": "Incorrect. Separating the times does not prevent a combined effect on clotting.",
+          "fr": "Incorrect. Espacer les prises n'empêche pas l'effet combiné sur la coagulation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage him to continue, because ginkgo is proven to improve memory",
+          "fr": "L'encourager à continuer, car il est prouvé que le ginkgo améliore la mémoire"
+        },
+        "rationale": {
+          "en": "Incorrect. There is no clear scientific proof that ginkgo helps memory, and the interaction risk is the priority.",
+          "fr": "Incorrect. Il n'existe pas de preuve scientifique claire que le ginkgo aide la mémoire, et le risque d'interaction est la priorité."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Natural health products can cause side effects and interact with medications. Ginkgo may reduce the blood's ability to clot and is not recommended with anticoagulants such as warfarin, aspirin or other NSAIDs. The nurse explores the client's goals respectfully, explains the bleeding risk, reports the product use to the prescriber and documents it so the team can review it.",
+      "fr": "Les produits de santé naturels peuvent causer des effets indésirables et interagir avec les médicaments. Le ginkgo pourrait réduire la capacité du sang à coaguler et n'est pas recommandé avec les anticoagulants comme la warfarine, l'AAS ou d'autres AINS. L'IAA explore avec respect les objectifs du client, explique le risque de saignement, signale la prise du produit au prescripteur et la documente pour que l'équipe puisse l'examiner."
+    },
+    "references": [
+      {
+        "title": "Ginkgo Biloba",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/ginkgo-biloba",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Complementary Medicine",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/complementary-medicine",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-052",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ms. Robinson, 34, tells the practical nurse she wants to start St. John's wort from the health food store for low mood. She takes an oral contraceptive. Which teaching points are appropriate? Select all that apply.",
+      "fr": "Mme Robinson, 34 ans, dit à l'IAA qu'elle veut commencer à prendre du millepertuis acheté dans un magasin d'aliments naturels pour soulager sa déprime. Elle prend un contraceptif oral. Quels points d'enseignement sont appropriés? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Products sold in Canada must be authorized by Health Canada, but that does not rule out interactions.\"",
+          "fr": "« Les produits vendus au Canada doivent être autorisés par Santé Canada, mais cela n'exclut pas les interactions. »"
+        },
+        "rationale": {
+          "en": "Correct. Health Canada review covers authorization for sale; interactions with her medicines still apply.",
+          "fr": "Bonne réponse. L'examen de Santé Canada autorise la vente; les interactions avec ses médicaments demeurent possibles."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Natural products cannot cause side effects because they come from plants.\"",
+          "fr": "« Les produits naturels ne peuvent pas causer d'effets indésirables parce qu'ils proviennent des plantes. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Natural health products can cause side effects, allergic reactions and interactions.",
+          "fr": "Incorrect. Les produits de santé naturels peuvent causer des effets indésirables, des réactions allergiques et des interactions."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"St. John's wort can make birth control pills less reliable.\"",
+          "fr": "« Le millepertuis peut rendre la pilule contraceptive moins fiable. »"
+        },
+        "rationale": {
+          "en": "Correct. Birth control pills are among the medicines St. John's wort interacts with.",
+          "fr": "Bonne réponse. Les contraceptifs oraux font partie des médicaments avec lesquels le millepertuis interagit."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"It can cause a rash when your skin is exposed to the sun.\"",
+          "fr": "« Il peut causer une éruption cutanée lorsque votre peau est exposée au soleil. »"
+        },
+        "rationale": {
+          "en": "Correct. Photosensitivity rash is a listed side effect.",
+          "fr": "Bonne réponse. L'éruption cutanée liée au soleil fait partie des effets indésirables connus."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "\"If you later start an antidepressant, you can take both together safely.\"",
+          "fr": "« Si vous commencez plus tard un antidépresseur, vous pourrez prendre les deux ensemble sans danger. »"
+        },
+        "rationale": {
+          "en": "Incorrect. St. John's wort interacts with antidepressants; combining them needs the prescriber's review.",
+          "fr": "Incorrect. Le millepertuis interagit avec les antidépresseurs; les combiner exige l'avis du prescripteur."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "\"Tell your doctor and pharmacist about any natural health products you take.\"",
+          "fr": "« Informez votre médecin et votre pharmacien de tout produit de santé naturel que vous prenez. »"
+        },
+        "rationale": {
+          "en": "Correct. Providers need a full list to check for interactions and to assess her low mood.",
+          "fr": "Bonne réponse. Les professionnels ont besoin d'une liste complète pour vérifier les interactions et évaluer sa déprime."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "St. John's wort can cause side effects (stomach upset, dizziness, fatigue, a rash with sun exposure) and interacts with many medicines, including antidepressants, birth control pills, blood thinners, heart and cancer medicines; it should not be used in pregnancy or breastfeeding. Natural health products sold in Canada must be authorized by Health Canada, but authorization does not remove interaction risks, so clients should tell all their care providers what they take.",
+      "fr": "Le millepertuis peut causer des effets indésirables (maux d'estomac, étourdissements, fatigue, éruption cutanée au soleil) et interagit avec de nombreux médicaments, dont les antidépresseurs, les contraceptifs oraux, les anticoagulants et des médicaments pour le cœur et le cancer; il ne doit pas être pris pendant la grossesse ou l'allaitement. Les produits de santé naturels vendus au Canada doivent être autorisés par Santé Canada, mais cette autorisation n'élimine pas le risque d'interaction; la personne doit donc informer tous ses professionnels de la santé de ce qu'elle prend."
+    },
+    "references": [
+      {
+        "title": "St. John's Wort",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/st-johns-wort",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Complementary Medicine",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/complementary-medicine",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-053",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Beaulieu is unconscious and expected to die within hours in a hospice. His breathing has become wet and gurgly, with pauses between breaths, and his face and body appear relaxed. His wife asks, \"Is he choking? Is he suffering?\" What is the practical nurse's best action?",
+      "fr": "M. Beaulieu est inconscient et sa mort est attendue d'ici quelques heures dans un centre de soins palliatifs. Sa respiration est devenue humide et gargouillante, avec des pauses entre les respirations, et son visage et son corps semblent détendus. Sa femme demande : « Est-ce qu'il s'étouffe? Est-ce qu'il souffre? » Quelle est la meilleure action de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Perform deep nasopharyngeal suctioning to clear the secretions",
+          "fr": "Effectuer une aspiration nasopharyngée profonde pour dégager les sécrétions"
+        },
+        "rationale": {
+          "en": "Incorrect. Deep suctioning is uncomfortable, often stimulates more secretions and is not the first comfort measure.",
+          "fr": "Incorrect. L'aspiration profonde est inconfortable, stimule souvent davantage de sécrétions et n'est pas la première mesure de confort."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give small sips of water to help him clear his throat",
+          "fr": "Lui donner de petites gorgées d'eau pour l'aider à dégager sa gorge"
+        },
+        "rationale": {
+          "en": "Incorrect. An unconscious person cannot swallow; fluids by mouth risk choking.",
+          "fr": "Incorrect. Une personne inconsciente ne peut pas avaler; donner des liquides par la bouche risque de causer un étouffement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell his wife the sound means he is in distress and call for transfer to hospital",
+          "fr": "Dire à sa femme que ce bruit signifie qu'il est en détresse et demander un transfert à l'hôpital"
+        },
+        "rationale": {
+          "en": "Incorrect. The sound is an expected change and does not signal distress when he looks relaxed; transfer goes against the goals of care.",
+          "fr": "Incorrect. Ce bruit est un changement attendu et n'indique pas de détresse lorsqu'il semble détendu; un transfert va à l'encontre des objectifs de soins."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Turn him onto his side and explain that these sounds are expected and do not mean he is suffering",
+          "fr": "Le tourner sur le côté et expliquer que ces bruits sont attendus et ne signifient pas qu'il souffre"
+        },
+        "rationale": {
+          "en": "Correct. Repositioning can reduce the sound, and clear explanation eases the family's fear.",
+          "fr": "Bonne réponse. Le changement de position peut réduire le bruit, et une explication claire apaise les craintes de la famille."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Near death, saliva collects at the back of the throat because the person no longer swallows, and air passing over it makes a wet sound; irregular breathing with long pauses is also common. If the face and body are calm, these changes do not indicate distress. Turning the person and explaining the changes support comfort, and medications to reduce secretions may be ordered.",
+      "fr": "À l'approche de la mort, la salive s'accumule au fond de la gorge parce que la personne n'avale plus, et l'air qui passe crée un bruit humide; une respiration irrégulière avec de longues pauses est aussi fréquente. Si le visage et le corps sont calmes, ces changements n'indiquent pas de détresse. Tourner la personne et expliquer les changements soutiennent le confort, et des médicaments pour réduire les sécrétions peuvent être prescrits."
+    },
+    "references": [
+      {
+        "title": "Final weeks and days: What to expect",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Final+Days/Final+weeks+and+days_+What+to+expect.aspx",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-054",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "During the day shift the practical nurse records the following for Ms. Lavoie: urinary catheter bag emptied of 350 mL at 0900 and 420 mL at 1300; emesis of 180 mL at 1100; ileostomy pouch emptied of 230 mL at 1400. What is her total output for the shift, in mL?",
+      "fr": "Pendant le quart de jour, l'IAA consigne les données suivantes pour Mme Lavoie : sac de la sonde urinaire vidé de 350 mL à 9 h et de 420 mL à 13 h; vomissement de 180 mL à 11 h; poche d'iléostomie vidée de 230 mL à 14 h. Quel est le total de ses excreta (pertes liquidiennes) pour le quart, en mL?"
+    },
+    "answer": {
+      "value": 1180,
+      "tolerance": 0,
+      "unit": "mL"
+    },
+    "rationale": {
+      "en": "Output includes all measurable fluid losses: urine 350 + 420 = 770 mL; emesis 180 mL; ileostomy output 230 mL. Total = 770 + 180 + 230 = 1,180 mL. Liquid ostomy output and emesis are recorded with urine on the intake and output record because they are significant fluid losses.",
+      "fr": "Les excreta comprennent toutes les pertes liquidiennes mesurables : urine 350 + 420 = 770 mL; vomissement 180 mL; écoulement d'iléostomie 230 mL. Total = 770 + 180 + 230 = 1 180 mL. L'écoulement liquide d'une stomie et les vomissements sont inscrits avec l'urine au bilan des ingesta et excreta, car ce sont des pertes liquidiennes importantes."
+    },
+    "references": [
+      {
+        "title": "Care for an Indwelling Urinary Catheter",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/care-indwelling-urinary-catheter",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Bowel Disease: Caring for Your Ostomy",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/bowel-disease-caring-your-ostomy",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

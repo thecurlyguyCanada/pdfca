@@ -1,0 +1,2149 @@
+[
+  {
+    "id": "nclex-rn-management-of-care-086",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RN on a surgical unit reviews the following findings. Which findings need the RN's immediate attention? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client 2 hours after thyroidectomy has a new hoarse voice and noisy breathing"
+        },
+        "rationale": {
+          "en": "Correct. New noisy breathing after neck surgery suggests airway compromise (stridor) and is a critical airway concern."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client with chronic kidney disease has a serum creatinine at their usual baseline"
+        },
+        "rationale": {
+          "en": "Incorrect. A value at the client's known baseline is expected and does not need immediate action."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client using morphine patient-controlled analgesia has a respiratory rate of 8/min and is hard to rouse"
+        },
+        "rationale": {
+          "en": "Correct. Sedation with respiratory depression is a life-threatening breathing problem that needs immediate intervention."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client with osteoarthritis rates chronic knee pain 4/10, their usual level"
+        },
+        "rationale": {
+          "en": "Incorrect. Chronic pain at the usual level is expected and can be managed in routine care."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A client 1 day after appendectomy has new confusion and an SpO2 of 88% on room air"
+        },
+        "rationale": {
+          "en": "Correct. New confusion with hypoxemia is an acute, unexpected change in breathing and oxygenation."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "A client with a new arm cast reports itching under the cast"
+        },
+        "rationale": {
+          "en": "Incorrect. Itching under a cast is common and uncomfortable but not an urgent threat, unlike pain, numbness or poor circulation."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Use the ABCs and data cues to decide who needs immediate attention: actual or threatened airway, breathing and circulation problems and acute, unexpected changes come before expected, chronic or baseline findings."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/1c5334f2-fb9d-4338-82b4-70a54388c882",
+        "section": "2.3 Tools for Prioritizing",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/77663401-672e-4ec3-9cda-407cf91f6fae",
+        "section": "2.2 Tenets of Prioritization",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-087",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client is admitted with facial burns and singed nasal hair after a house fire. The client is talking and has an SpO2 of 95%. Which client problem is the priority?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Acute pain related to the burns"
+        },
+        "rationale": {
+          "en": "Incorrect. Pain is an actual problem and must be treated, but a threat to the airway comes first."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Risk for infection related to loss of skin integrity"
+        },
+        "rationale": {
+          "en": "Incorrect. Infection risk matters later in burn care but is not the immediate life threat."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Disturbed body image related to facial burns"
+        },
+        "rationale": {
+          "en": "Incorrect. Psychosocial needs are addressed after physiological threats are controlled."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Risk for airway obstruction related to inhalation injury and swelling"
+        },
+        "rationale": {
+          "en": "Correct. Facial burns and singed nasal hair suggest inhalation injury; airway swelling can develop quickly, so this risk takes priority over the actual pain."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Actual problems usually come before potential ones, but a potential threat to the airway can outrank an actual problem such as pain. The ABCs guide this exception."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/1c5334f2-fb9d-4338-82b4-70a54388c882",
+        "section": "2.3 Tools for Prioritizing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-088",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "For each finding, indicate whether it is expected for the client's condition (address in routine care) or unexpected (needs prompt follow-up)."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "A client 1 day after abdominal surgery has incisional pain of 4/10 that is controlled with analgesia"
+        },
+        "rationale": {
+          "en": "Expected. Controlled incisional pain after surgery is part of the usual recovery."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "A client with COPD has an SpO2 of 90% on 1 L/min, matching the documented baseline"
+        },
+        "rationale": {
+          "en": "Expected. A value that matches the client's chronic baseline is not a new change."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "A client admitted for osteoarthritis pain now has a temperature of 38.6 °C and new confusion"
+        },
+        "rationale": {
+          "en": "Unexpected. Fever and new confusion are not part of osteoarthritis and suggest a new problem such as infection."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "A client after femoral cardiac catheterization has a hematoma at the site that is getting larger"
+        },
+        "rationale": {
+          "en": "Unexpected. An expanding hematoma suggests active bleeding and needs immediate action."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "A client with pneumonia on day 3 of antibiotics has a productive cough"
+        },
+        "rationale": {
+          "en": "Expected. A productive cough is common while pneumonia resolves."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "A client after knee replacement suddenly becomes short of breath with a heart rate of 124 beats/min"
+        },
+        "rationale": {
+          "en": "Unexpected. Sudden dyspnea and tachycardia after orthopedic surgery may signal pulmonary embolism."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Expected"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Unexpected"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c2",
+      "r4": "c2",
+      "r5": "c1",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Expected findings are anticipated in the usual course of a condition; unexpected findings are not and often need immediate action. Compare with the client's baseline from handover and the chart."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/1c5334f2-fb9d-4338-82b4-70a54388c882",
+        "section": "2.3 Tools for Prioritizing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-089",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "The charge nurse on an Ontario medical unit is making assignments. Which client is most appropriate to assign to an RPN?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client admitted 1 hour ago with an upper gastrointestinal bleed and a falling blood pressure"
+        },
+        "rationale": {
+          "en": "Incorrect. A newly admitted client with active bleeding and unstable vital signs is complex and unpredictable and needs an RN."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client with stable type 2 diabetes who needs scheduled oral medications and is going home tomorrow"
+        },
+        "rationale": {
+          "en": "Correct. A client with stable, predictable health status and routine care needs is appropriate for an RPN."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client 2 hours after surgery whose blood pressure keeps changing"
+        },
+        "rationale": {
+          "en": "Incorrect. Fluctuating vital signs early after surgery mean the client is not yet stable or predictable."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client with diabetic ketoacidosis on a continuous IV insulin infusion"
+        },
+        "rationale": {
+          "en": "Incorrect. High-alert infusions with frequent titration and changing laboratory values are complex care best managed by the RN."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Assign stable clients with predictable outcomes and lower risk to the RPN; complex, unstable or unpredictable clients need the RN. Reassess assignments when a client's condition changes."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/c815bf73-fa74-4873-a327-a151ca405f79",
+        "section": "3.3 Assignment",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Scope of Practice (practice standard)",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49041-scope-of-practice.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-090",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "On a rehabilitation unit, four call bells ring at once. Using the CURE hierarchy (critical, urgent, routine, extras), place the requests in the order the RN should respond to them."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client asks to have their hair washed before visitors arrive"
+        },
+        "rationale": {
+          "en": "Fourth (extra). Comfort activities such as washing hair are not essential to outcomes and can be done last or assigned."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client is due for the scheduled morning assessment and medications"
+        },
+        "rationale": {
+          "en": "Third (routine). Routine care is typical daily nursing work that does not override critical or urgent needs."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client reports sudden chest tightness and shortness of breath"
+        },
+        "rationale": {
+          "en": "First (critical). Chest pain and breathlessness are critical needs that need immediate action."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client at high risk for falls needs to void urgently and is trying to get out of bed"
+        },
+        "rationale": {
+          "en": "Second (urgent). An urgent elimination need with a significant safety risk comes right after critical needs."
+        }
+      }
+    ],
+    "answer": [
+      "c",
+      "d",
+      "b",
+      "a"
+    ],
+    "rationale": {
+      "en": "CURE ranks critical needs (ABCs) first, then urgent needs (discomfort or significant safety risk), then routine care, then extras. Call another team member to help with an urgent safety need while you handle the critical one."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/1c5334f2-fb9d-4338-82b4-70a54388c882",
+        "section": "2.3 Tools for Prioritizing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-091",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RN who works on an adult medical unit is asked to float to the neonatal intensive care unit (NICU) for the shift. The RN has no NICU experience or orientation. What is the most appropriate response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Refuse the request and go home, because the assignment is outside the RN's experience"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving without arranging alternatives can be client abandonment; the nurse must work with the employer to find a safe solution."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Accept the full NICU assignment and look up unfamiliar procedures during the shift"
+        },
+        "rationale": {
+          "en": "Incorrect. Accepting care the nurse is not competent to provide puts vulnerable clients at risk."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell the charge nurse about the competence gap and negotiate tasks the RN can do safely, documenting per policy"
+        },
+        "rationale": {
+          "en": "Correct. Nurses provide only care they are competent to provide and work with the employer to find a safe assignment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Accept the assignment without comment and ask the NICU nurses for help if a problem arises"
+        },
+        "rationale": {
+          "en": "Incorrect. Not disclosing the competence gap means the charge nurse cannot plan safe staffing."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Nurses must have the competence for the care they accept, must not abandon clients, and should communicate concerns so the employer has a reasonable chance to arrange alternatives. Negotiate an assignment that matches your competence (for example, helping with tasks under supervision)."
+    },
+    "references": [
+      {
+        "title": "Nurses: Duty to Provide Care (practice standard)",
+        "publisher": "British Columbia College of Nurses and Midwives (BCCNM)",
+        "url": "https://www.bccnm.ca/RN/PracticeStandards/Pages/dutytoprovidecare.aspx",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Scope of Practice (practice standard)",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49041-scope-of-practice.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-092",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "The charge nurse holds a team brief at the start of a day shift. Which topics belong in the brief? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Who is on the team and each person's role and responsibilities"
+        },
+        "rationale": {
+          "en": "Correct. A brief confirms team members and makes sure roles and responsibilities are understood."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Which clients are the sickest on the unit"
+        },
+        "rationale": {
+          "en": "Correct. Identifying the sickest clients helps the team focus attention and resources."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Which clients are at high risk for falls or need one-to-one observation"
+        },
+        "rationale": {
+          "en": "Correct. Safety risks needing a consistent team approach are reviewed in the brief."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A detailed review of each staff member's errors from the previous shift"
+        },
+        "rationale": {
+          "en": "Incorrect. Performance problems are addressed privately and constructively, not in the shift brief."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "How the workload is shared and what resources are available"
+        },
+        "rationale": {
+          "en": "Correct. A brief covers workload distribution and available resources."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Staff vacation requests for the coming summer"
+        },
+        "rationale": {
+          "en": "Incorrect. Scheduling requests are administrative and do not belong in a clinical team brief."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "A brief is a short planning session at the start of a shift: who is on the team, goals and plan of care, roles, workload, sickest and highest-risk clients, and available resources. Huddles adjust the plan during the shift; debriefs review performance afterward."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/4144235a-d6fb-4b0a-b78d-27ca4c3dcc01",
+        "section": "7.6 Teams and Teamwork (TeamSTEPPS)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-093",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "After a cardiac arrest on the unit, the team meets for a few minutes to discuss what went well, whether roles were clear and what should be improved. What is this meeting called?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A brief"
+        },
+        "rationale": {
+          "en": "Incorrect. A brief is held at the start of a shift or procedure to share the plan and assign roles."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A huddle"
+        },
+        "rationale": {
+          "en": "Incorrect. A huddle is a short meeting before or during a shift to restore situational awareness and adjust the plan."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A handover"
+        },
+        "rationale": {
+          "en": "Incorrect. Handover transfers responsibility for client care from one nurse or team to another."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A debrief"
+        },
+        "rationale": {
+          "en": "Correct. A debrief is an informal review after an event to reinforce what went well and learn from it."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "TeamSTEPPS leadership tools: a brief shares the plan, a huddle adjusts it, and a debrief reviews team performance after a significant event to improve future teamwork."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/4144235a-d6fb-4b0a-b78d-27ca4c3dcc01",
+        "section": "7.6 Teams and Teamwork (TeamSTEPPS)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-094",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN tells a physician that a client being considered for discharge has an SpO2 of 86% on room air. The physician says, \"That's fine, discharge him.\" What should the RN do next?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Restate the concern clearly, for example, \"I am concerned. I am uncomfortable. This is a safety issue.\""
+        },
+        "rationale": {
+          "en": "Correct. When a concern is dismissed, the nurse voices it again (two-challenge rule), using CUS language to signal a safety issue."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Discharge the client as ordered and document the SpO2"
+        },
+        "rationale": {
+          "en": "Incorrect. Following an order the nurse believes is unsafe, without advocating, puts the client at risk."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the client's family to talk to the physician about the discharge"
+        },
+        "rationale": {
+          "en": "Incorrect. It is the nurse's professional responsibility to advocate and escalate, not the family's."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wait until the next shift and raise it with the oncoming physician"
+        },
+        "rationale": {
+          "en": "Incorrect. Delaying a safety concern lets an unsafe discharge go ahead."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Under the two-challenge rule, voice a safety concern at least twice; CUS (\"I am Concerned, I am Uncomfortable, this is a Safety issue\") gets the decision-maker's attention. If the concern is still not addressed, use the agency's chain of command."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/4144235a-d6fb-4b0a-b78d-27ca4c3dcc01",
+        "section": "7.6 Teams and Teamwork (TeamSTEPPS)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-095",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "For each situation, select the conflict management approach (Thomas–Kilmann model) being used."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "A charge nurse stops a nurse who is about to give the wrong IV medication and takes over the task"
+        },
+        "rationale": {
+          "en": "Competing. High commitment to the goal (client safety) and low to the relationship is appropriate when safety is at stake."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Two RNs each give up some of their preferred holiday shifts so the schedule is settled quickly"
+        },
+        "rationale": {
+          "en": "Compromising. Each side gives something up to reach a quick, workable solution (\"meeting in the middle\")."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Staff meet to explore everyone's concerns and design a new break schedule that meets all needs"
+        },
+        "rationale": {
+          "en": "Collaborating. Both the goal and the relationships are fully addressed through joint problem-solving."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "An RN takes a colleague's difficult admission to support them, setting aside their own preference"
+        },
+        "rationale": {
+          "en": "Accommodating. Putting the other person's needs first builds the relationship."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "During a resuscitation, an RN waits until the emergency is over to address a physician's rude remark"
+        },
+        "rationale": {
+          "en": "Avoiding. Temporarily avoiding conflict is appropriate when the timing is wrong and client care comes first."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Avoiding"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Accommodating"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Competing"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Compromising"
+        }
+      },
+      {
+        "id": "c5",
+        "text": {
+          "en": "Collaborating"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c3",
+      "r2": "c4",
+      "r3": "c5",
+      "r4": "c2",
+      "r5": "c1"
+    },
+    "rationale": {
+      "en": "The five approaches balance commitment to goals and to relationships: avoiding (low/low), competing (high goal), accommodating (high relationship), compromising (balanced) and collaborating (high/high). Each can be right in the right situation."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/8b3738c6-695c-46e5-8147-344d8ac6aa3d",
+        "section": "7.7 Conflict Resolution",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-096",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN uses the DESC tool with a colleague who often arrives late for handover. Which statement is the \"E\" (Express) part?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"You arrived 20 minutes late for handover three times this week.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This describes the specific behaviour with concrete data, which is the \"D\" (Describe) step."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"I am concerned that changes in our clients get missed when handover is rushed.\""
+        },
+        "rationale": {
+          "en": "Correct. Express uses an \"I\" statement to share how the situation makes you feel or what your concerns are."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Could you text me if you'll be late so I can start with the sickest clients?\""
+        },
+        "rationale": {
+          "en": "Incorrect. Proposing an alternative and seeking agreement is the \"S\" (Suggest) step."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"If we agree on this, handover will be complete and safer for our clients.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Stating the effect on team goals is the \"C\" (Consequences) step."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "DESC: Describe the behaviour, Express concerns with \"I\" statements, Suggest alternatives, and state Consequences for team goals. Use it privately and focus on what is right, not who is right."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/4144235a-d6fb-4b0a-b78d-27ca4c3dcc01",
+        "section": "7.6 Teams and Teamwork (TeamSTEPPS)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-097",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A home care nurse has four visits planned this morning. Which client should the nurse visit first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client whose leg wound has new purulent drainage and who has a temperature of 37.9 °C"
+        },
+        "rationale": {
+          "en": "Incorrect. This suggests local infection and needs follow-up today, but the client is otherwise stable."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client who needs a monthly vitamin B12 injection"
+        },
+        "rationale": {
+          "en": "Incorrect. A scheduled injection is routine and can be given later in the day."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client with heart failure who reports a 2.5 kg weight gain over 2 days and new shortness of breath when lying flat"
+        },
+        "rationale": {
+          "en": "Correct. Rapid weight gain with orthopnea suggests worsening heart failure and fluid overload, an actual breathing problem that can get worse quickly."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client who needs teaching on a new blood glucose meter"
+        },
+        "rationale": {
+          "en": "Incorrect. Teaching is important but is a routine need that can wait."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Prioritize home visits the same way as hospital clients: actual or developing breathing and circulation problems first, then urgent and routine needs. Rapid weight gain and orthopnea in heart failure signal decompensation."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/1c5334f2-fb9d-4338-82b4-70a54388c882",
+        "section": "2.3 Tools for Prioritizing",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/77663401-672e-4ec3-9cda-407cf91f6fae",
+        "section": "2.2 Tenets of Prioritization",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-098",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN delegated vital signs and ambulation to a PSW for several stable clients. Which actions by the RN show appropriate supervision? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Checking in with the PSW at agreed times during the shift"
+        },
+        "rationale": {
+          "en": "Correct. Planned check-ins are part of ongoing supervision and two-way communication."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Reviewing the recorded vital signs and comparing them with earlier values"
+        },
+        "rationale": {
+          "en": "Correct. Indirect supervision includes reviewing documentation for accuracy, timeliness and trends."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Giving the PSW specific, constructive feedback about a delayed report"
+        },
+        "rationale": {
+          "en": "Correct. Constructive feedback identifies what went well and what needs to improve."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Assuming the tasks were done correctly unless the PSW reports a problem"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse must actively monitor and evaluate delegated tasks, not assume they were done correctly."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Assessing the clients personally to evaluate their outcomes"
+        },
+        "rationale": {
+          "en": "Correct. The nurse keeps responsibility for evaluating client outcomes after delegation."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Asking another PSW to evaluate the first PSW's work"
+        },
+        "rationale": {
+          "en": "Incorrect. Evaluation of delegated care and client outcomes is a nursing responsibility."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Supervision after delegation includes direct and indirect monitoring, being available, reviewing documentation, evaluating client outcomes and giving constructive feedback, with a plan for further training if needed."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/c8890cf9-c5c0-49c2-8c0d-c91a5ca241ee",
+        "section": "3.5 Supervision",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/80e8b829-7c09-4246-a6c8-a0dcb24ca5b3",
+        "section": "3.4 Delegation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-099",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RN is concerned about a client whose blood pressure keeps dropping, and the physician on call has not responded to the concern. Place the RN's actions in the correct order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Escalate to the next level in the chain of command, such as the physician's supervisor, following agency policy"
+        },
+        "rationale": {
+          "en": "Fifth. If the concern is still not resolved, the nurse continues up the chain of command."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Reassess the client and gather current data, including vital signs and recent results"
+        },
+        "rationale": {
+          "en": "First. Accurate, current assessment data are needed before and during any escalation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Restate the concern to the physician using CUS language"
+        },
+        "rationale": {
+          "en": "Third. If the first communication is dismissed, the nurse voices the concern a second time (two-challenge rule)."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Notify the charge nurse that the concern has not been addressed"
+        },
+        "rationale": {
+          "en": "Fourth. The charge nurse is the next step in the nursing chain of command and can help escalate."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Call the physician and report using SBAR"
+        },
+        "rationale": {
+          "en": "Second. A structured report clearly communicates the situation and the request."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "e",
+      "c",
+      "d",
+      "a"
+    ],
+    "rationale": {
+      "en": "When a provider does not act on a safety concern: assess, report with SBAR, voice the concern again (two-challenge rule, CUS), then use the chain of command. Document the communication and the client's condition."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/4144235a-d6fb-4b0a-b78d-27ca4c3dcc01",
+        "section": "7.6 Teams and Teamwork (TeamSTEPPS)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/c790f6b3-7509-4ec7-9a22-ed437d3f7dda",
+        "section": "7.5 Interprofessional Communication (ISBARR, handoff reports, closed-loop communication, I-PASS)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Confirm the order of chain-of-command steps (charge nurse, then medical leadership) matches typical Canadian hospital escalation policies."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-100",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A unit uses an acuity rating tool when making nursing assignments. What is the main purpose of the tool?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "To decide which clients can be discharged first"
+        },
+        "rationale": {
+          "en": "Incorrect. Acuity ratings describe care needs; discharge decisions are made by the care team based on readiness."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "To give each nurse the same number of clients"
+        },
+        "rationale": {
+          "en": "Incorrect. That is ratio-based staffing; it can be unfair when clients' needs differ."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "To rank nurses by their years of experience"
+        },
+        "rationale": {
+          "en": "Incorrect. Acuity tools rate client needs, not staff experience."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "To spread the workload fairly according to how much care each client needs"
+        },
+        "rationale": {
+          "en": "Correct. Acuity-based assignments balance workload by matching assignments to the severity and complexity of client needs."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Acuity is the level of care a client needs based on illness severity; intensity is the time care takes. Acuity-based assignments aim for safe, fair workloads, and a mix of acuity and ratio approaches is often used."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/1c5334f2-fb9d-4338-82b4-70a54388c882",
+        "section": "2.3 Tools for Prioritizing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-101",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Complete the statement about using data cues to set priorities."
+    },
+    "template": {
+      "en": "When two clients report pain, a client with sudden appendicitis pain is usually seen before a client with long-standing arthritis pain, because [[b1]] conditions get priority. If the client with arthritis also develops new fever and nausea, these findings are [[b2]] for the condition and need prompt follow-up. In general, an actual problem is addressed before a risk problem, except when the risk problem threatens the [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "acute"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "chronic"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "stable"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Acute conditions have a sudden, severe onset and the body has not had time to adapt, so they usually come before chronic ones."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "expected"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "unexpected"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "baseline"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Fever and nausea are not part of the usual course of osteoarthritis, so they are unexpected and need prompt attention."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "self-esteem"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "knowledge level"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "airway"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "A potential threat to the airway (for example, inhalation injury) can outrank an actual lower-level problem."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Data cues for prioritizing include acute versus chronic, expected versus unexpected, and actual versus potential problems, always interpreted with the ABCs and Maslow's hierarchy."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/1c5334f2-fb9d-4338-82b4-70a54388c882",
+        "section": "2.3 Tools for Prioritizing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-102",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RN in Ontario community care is considering delegating a procedure that falls within a controlled act authorized to nursing to a PSW who routinely cares for a stable client. Which requirement must be met?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The RN has the authority and the competence to perform the procedure and has a nurse–client relationship with the client"
+        },
+        "rationale": {
+          "en": "Correct. A nurse may delegate only a controlled act they are authorized and competent to perform, for a client with whom they have a nurse–client relationship."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The RN may pass on a controlled act that a physician delegated to the RN"
+        },
+        "rationale": {
+          "en": "Incorrect. Nurses cannot sub-delegate a controlled act that was delegated to them."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Once the PSW agrees verbally, no record of the delegation is needed"
+        },
+        "rationale": {
+          "en": "Incorrect. The particulars of the delegation must be recorded and available, including in the client record."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The RN can continue the delegation even if the PSW's ability to perform it safely is in doubt"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse must stop delegating immediately if there are reasonable grounds to believe the delegatee can no longer perform the act safely."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "In Ontario, nurses who delegate controlled acts must be authorized and competent, have a nurse–client relationship, consider the client's best interests, ensure safeguards and a competent delegatee, set conditions, record the particulars, and stop delegating if safety is in doubt. Sub-delegation is not allowed."
+    },
+    "references": [
+      {
+        "title": "Scope of Practice (practice standard)",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49041-scope-of-practice.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Verify against Appendix B of the CNO Scope of Practice standard; also note some PSW activities may fall under the RHPA exception for assisting with routine activities of living rather than delegation."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-103",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client is being transferred from an acute care unit to a long-term care home. Which action by the RN best supports continuity of care?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Send a copy of the chart with the client and let the receiving staff find what they need"
+        },
+        "rationale": {
+          "en": "Incorrect. A full chart without a focused report risks missing key information; handover should highlight what the receiving setting needs."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give a structured verbal report to the receiving nurse, supported by a written summary with medications, allergies, code status and mobility"
+        },
+        "rationale": {
+          "en": "Correct. A structured verbal report plus written documentation, tailored to the receiving setting, reduces information loss at transitions."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the client's family to tell the long-term care staff about the client's medications"
+        },
+        "rationale": {
+          "en": "Incorrect. Families add valuable information, but the nurse is responsible for accurate professional handover."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Fax the medication list the day after the client arrives"
+        },
+        "rationale": {
+          "en": "Incorrect. Medication information is needed at the time of transfer to prevent missed or duplicated doses."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Transfers are high-risk transitions. Use a structured report (SBAR or ISBARR) focused on the receiving setting's needs, backed by documentation of medications, allergies, code status, skin, mobility, cognition and education status."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/8-2-patient-transfer",
+        "section": "8.2 Patient Transfer",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/c790f6b3-7509-4ec7-9a22-ed437d3f7dda",
+        "section": "7.5 Interprofessional Communication (ISBARR, handoff reports, closed-loop communication, I-PASS)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-104",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which client situations are appropriate for a referral to a social worker? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client says they cannot afford their prescribed medications"
+        },
+        "rationale": {
+          "en": "Correct. Social workers help clients find financial supports and community resources."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client wants help with advance care planning documents and community supports"
+        },
+        "rationale": {
+          "en": "Correct. Social workers help clients with advance directives and link them to community resources."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client discloses intimate partner violence and needs a safe place to stay"
+        },
+        "rationale": {
+          "en": "Correct. Social workers connect clients with shelters and safety resources."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client has new difficulty swallowing thin liquids"
+        },
+        "rationale": {
+          "en": "Incorrect. Swallowing problems are referred to a speech-language pathologist."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A client needs gait training with a new walker"
+        },
+        "rationale": {
+          "en": "Incorrect. Gait training is the role of a physiotherapist."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Social workers connect the health care setting with the community to support continuity of care, including finances, housing, safety resources and advance directives. Refer to the team member whose role matches the client's need."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/1087abf8-1d78-48e7-ab50-b996e417fdf9",
+        "section": "7.4 Roles and Responsibilities of Health Care Professionals",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/8-3-patient-discharge",
+        "section": "8.3 Patient Discharge",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-105",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RN in a long-term care home is told about four residents at the same time. Which resident should the RN see first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A resident with dementia who is pacing in the hallway, which is their usual pattern in the late afternoon"
+        },
+        "rationale": {
+          "en": "Incorrect. Behaviour that matches the resident's known pattern is expected and can be managed with the usual care plan."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A resident whose stage 2 pressure injury dressing is due to be changed"
+        },
+        "rationale": {
+          "en": "Incorrect. A scheduled dressing change is routine care."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A resident who developed slurred speech and a left facial droop 20 minutes ago"
+        },
+        "rationale": {
+          "en": "Correct. Sudden neurological changes suggest a stroke; treatment is time-sensitive, so this resident needs immediate assessment and emergency transfer."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A family member who is upset that a resident's laundry is missing"
+        },
+        "rationale": {
+          "en": "Incorrect. The concern deserves a response, but it is not a physiological emergency."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Acute, unexpected neurological changes are emergencies, especially when treatment depends on time from symptom onset. Expected behaviours, routine care and non-clinical concerns come later."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/1c5334f2-fb9d-4338-82b4-70a54388c882",
+        "section": "2.3 Tools for Prioritizing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-106",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RN is preparing to call the surgeon about a client 2 days after colectomy. For each statement, select the SBAR component it belongs to."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "\"I'm calling about Mr. Singh in room 412; his blood pressure has dropped to 86/50 in the past hour.\""
+        },
+        "rationale": {
+          "en": "Situation. It names the client and location and states what is happening now and why the nurse is calling."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "\"He is 2 days after a colectomy, has a history of hypertension, is a full code and is allergic to penicillin.\""
+        },
+        "rationale": {
+          "en": "Background. It gives the diagnosis, relevant history, code status and allergies."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "\"His abdomen is rigid, he is pale and sweaty, and I think he may be bleeding internally.\""
+        },
+        "rationale": {
+          "en": "Assessment. It gives the nurse's findings and interpretation of the problem."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "\"I would like you to see him within 15 minutes. Would you like a CBC and a type and screen?\""
+        },
+        "rationale": {
+          "en": "Recommendation. It states what the nurse wants the provider to do."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "\"Should I start a normal saline bolus while I wait for you?\""
+        },
+        "rationale": {
+          "en": "Recommendation. Proposing or asking about a specific intervention is part of the request or recommendation."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Situation"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Background"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Assessment"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Recommendation"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4",
+      "r5": "c4"
+    },
+    "rationale": {
+      "en": "SBAR organizes urgent communication: Situation (what is happening now), Background (relevant context), Assessment (findings and the nurse's interpretation), Recommendation (what is needed). Read back any orders received."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/c790f6b3-7509-4ec7-9a22-ed437d3f7dda",
+        "section": "7.5 Interprofessional Communication (ISBARR, handoff reports, closed-loop communication, I-PASS)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-107",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Match each statement about delegating to a PSW with the \"right\" of delegation it describes."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "The task is within the PSW's job description and the employer's policies"
+        },
+        "rationale": {
+          "en": "Right task. The activity must be legally and organizationally permitted for the delegatee."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "The client's condition is stable and the setting supports safe performance"
+        },
+        "rationale": {
+          "en": "Right circumstance. Delegation requires a stable client and suitable staffing and resources."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "The PSW has the training and competence to do the task safely"
+        },
+        "rationale": {
+          "en": "Right person. The nurse confirms the delegatee has the knowledge and skill needed."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "The RN explains what to do, when, and which findings to report at once"
+        },
+        "rationale": {
+          "en": "Right direction and communication. Instructions are specific and two-way."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "The RN follows up after the task and evaluates the client's outcome"
+        },
+        "rationale": {
+          "en": "Right supervision and evaluation. The nurse monitors, follows up and evaluates outcomes."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Right task"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Right circumstance"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Right person"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Right direction and communication"
+        }
+      },
+      {
+        "id": "c5",
+        "text": {
+          "en": "Right supervision and evaluation"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4",
+      "r5": "c5"
+    },
+    "rationale": {
+      "en": "The five rights of delegation are a framework for deciding whether and how to delegate: right task, right circumstance, right person, right direction and communication, and right supervision and evaluation."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/80e8b829-7c09-4246-a6c8-a0dcb24ca5b3",
+        "section": "3.4 Delegation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-108",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A hospital activates its external disaster plan after a major incident and asks units to identify clients who could be discharged safely to free up beds. Which clients on a medical unit are appropriate to identify? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client on day 4 of treatment for cellulitis who is afebrile and has been switched to oral antibiotics"
+        },
+        "rationale": {
+          "en": "Correct. The client is stable and the treatment can continue at home."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client 1 day after hip fracture repair who still needs IV opioids for pain"
+        },
+        "rationale": {
+          "en": "Incorrect. Early postoperative needs and IV analgesia mean the client still needs inpatient care."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client admitted for observation after fainting whose tests are normal and who has family support at home"
+        },
+        "rationale": {
+          "en": "Correct. A stable client with a normal work-up and support at home can be discharged with follow-up."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client with diabetic ketoacidosis on a continuous IV insulin infusion"
+        },
+        "rationale": {
+          "en": "Incorrect. A client on a titrated high-alert infusion is unstable and not appropriate for early discharge."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A client whose COPD exacerbation has resolved, who is back to baseline on home oxygen and was due to go home tomorrow"
+        },
+        "rationale": {
+          "en": "Correct. The client is at baseline with an existing discharge plan and can safely leave early."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "A client on a continuous heparin infusion for a new pulmonary embolism"
+        },
+        "rationale": {
+          "en": "Incorrect. Ongoing IV anticoagulation with monitoring for a new pulmonary embolism needs hospital care."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "In a surge, identify stable, low-acuity clients whose care can safely continue at home or in the community. Clients who are unstable, on high-alert infusions or in the early postoperative period should stay."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/1c5334f2-fb9d-4338-82b4-70a54388c882",
+        "section": "2.3 Tools for Prioritizing",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/2f15e596-0a04-428b-beb4-c6321110c75e",
+        "section": "8.6 Resource Stewardship and Case Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Confirm alignment with Canadian hospital emergency (surge) discharge practices; source is a general acuity framework."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-109",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "During a busy shift, the charge nurse notices that an RPN has been in a client's room for a long time and has several call bells waiting. What is the best action by the charge nurse?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Remind the RPN at the end of the shift to manage time better"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting until the end of the shift leaves clients without care now and gives no help."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell the waiting clients that their nurse is busy and will come later"
+        },
+        "rationale": {
+          "en": "Incorrect. This does not meet the clients' needs or support the team member."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Document the delayed response and report it to the manager"
+        },
+        "rationale": {
+          "en": "Incorrect. Reporting without offering help does not solve the immediate workload problem."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Check on the RPN, offer help and redistribute tasks or answer the call bells"
+        },
+        "rationale": {
+          "en": "Correct. Situation monitoring and mutual support (task assistance) are key team leadership skills."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Team leaders monitor the situation (status of clients, team members, environment and progress) and give mutual support by offering task assistance and adjusting the plan when workload becomes unbalanced."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/4144235a-d6fb-4b0a-b78d-27ca4c3dcc01",
+        "section": "7.6 Teams and Teamwork (TeamSTEPPS)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-110",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is giving bedside handover to the oncoming nurse. Place the steps in the correct order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Check safety items together, such as IV lines, pump settings, alarms and the bed and room setup"
+        },
+        "rationale": {
+          "en": "Third. A joint safety check at the bedside lets both nurses confirm the current state."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Introduce the oncoming nurse to the client"
+        },
+        "rationale": {
+          "en": "First. Introductions involve the client and set up a client-centred handover."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The oncoming nurse confirms acceptance of responsibility for the client's care"
+        },
+        "rationale": {
+          "en": "Fifth. Handover ends with a clear transfer and acceptance of responsibility."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give a structured summary of the client's status and plan, inviting the client to add or correct information"
+        },
+        "rationale": {
+          "en": "Second. The structured report (for example, I-PASS or SBAR) gives the key content while involving the client."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "The oncoming nurse summarizes the plan and asks questions"
+        },
+        "rationale": {
+          "en": "Fourth. Synthesis by the receiver confirms understanding before responsibility changes hands."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "a",
+      "e",
+      "c"
+    ],
+    "rationale": {
+      "en": "A handover is a real-time transfer and acceptance of responsibility. Bedside handover with a structured tool, a joint safety check and synthesis by the receiver improves continuity and safety."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts 2e (Missouri Edition)",
+        "publisher": "Open RN (WisTech Open), hosted by University of Minnesota Libraries Manifold",
+        "url": "https://manifold.open.umn.edu/read/nursing-management-and-professional-concepts/section/c790f6b3-7509-4ec7-9a22-ed437d3f7dda",
+        "section": "7.5 Interprofessional Communication (ISBARR, handoff reports, closed-loop communication, I-PASS)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

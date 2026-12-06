@@ -1,0 +1,2260 @@
+[
+  {
+    "id": "rex-pn-psychosocial-001",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client admitted to a medical unit with heart failure says to the practical nurse, “I’m just a burden to my family now.” Which response by the nurse is most therapeutic?",
+      "fr": "Un client hospitalisé en médecine pour une insuffisance cardiaque dit à l’infirmière auxiliaire autorisée (IAA) : « Je ne suis plus qu’un fardeau pour ma famille. » Quelle réponse de l’IAA est la plus thérapeutique?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“Your family loves you, so I’m sure they don’t see it that way.”",
+          "fr": "« Votre famille vous aime; je suis certaine qu’elle ne voit pas les choses ainsi. »"
+        },
+        "rationale": {
+          "en": "Incorrect. This is false reassurance; it dismisses the feeling and closes the conversation.",
+          "fr": "Incorrect. Il s’agit d’une fausse réassurance qui nie le sentiment exprimé et met fin à la conversation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“You feel you have become a burden to your family. Tell me more about that.”",
+          "fr": "« Vous sentez que vous êtes devenu un fardeau pour votre famille. Parlez-moi de ce que vous vivez. »"
+        },
+        "rationale": {
+          "en": "Correct. Reflecting the client’s feeling and inviting them to continue with an open-ended prompt shows active listening and keeps the focus on the client’s experience.",
+          "fr": "Bonne réponse. Refléter le sentiment du client et l’inviter à poursuivre par une question ouverte démontre une écoute active et garde l’attention sur le vécu du client."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“Why would you think of yourself as a burden?”",
+          "fr": "« Pourquoi vous considérez-vous comme un fardeau? »"
+        },
+        "rationale": {
+          "en": "Incorrect. “Why” questions can sound judgmental and make the client feel they must defend their feelings.",
+          "fr": "Incorrect. Les questions commençant par « pourquoi » peuvent paraître accusatrices et pousser le client à se justifier."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“Let’s focus on your heart medications so you can get home sooner.”",
+          "fr": "« Concentrons-nous plutôt sur vos médicaments pour le cœur afin que vous rentriez plus vite. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the subject signals discomfort with the client’s disclosure and can seem uncaring.",
+          "fr": "Incorrect. Changer de sujet laisse entendre un malaise face à la confidence du client et peut paraître indifférent."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Therapeutic communication keeps the focus on the client: reflect feelings, use open-ended prompts and listen actively. Avoid false reassurance, “why” questions and changing the subject.",
+      "fr": "La communication thérapeutique garde l’attention sur la personne : refléter les sentiments, poser des questions ouvertes et écouter activement. On évite la fausse réassurance, les questions « pourquoi » et les changements de sujet."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/3-1-therapeutic-communication-and-relationships",
+        "section": "3.1 Therapeutic Communication and Relationships",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/2-4-therapeutic-communication",
+        "section": "2.4 Therapeutic Communication",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-002",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A practical nurse is precepting a student on a mental health unit. Which statement by the student to a client who is anxious about tomorrow’s court hearing requires the nurse to intervene?",
+      "fr": "Une IAA encadre une étudiante dans une unité de santé mentale. Quelle déclaration de l’étudiante à une cliente anxieuse au sujet de son audience au tribunal le lendemain exige que l’IAA intervienne?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“You seem tense. What worries you most about the hearing?”",
+          "fr": "« Vous semblez tendue. Qu’est-ce qui vous inquiète le plus au sujet de l’audience? »"
+        },
+        "rationale": {
+          "en": "Incorrect. Making an observation and asking an open-ended question are therapeutic techniques.",
+          "fr": "Incorrect. Faire une observation et poser une question ouverte sont des techniques thérapeutiques."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“I’ll sit with you for a while if you would like some company.”",
+          "fr": "« Je peux rester avec vous un moment si vous souhaitez de la compagnie. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Offering self conveys availability and support without pressure.",
+          "fr": "Incorrect. Offrir sa présence témoigne de la disponibilité et du soutien sans exercer de pression."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“Don’t worry. I’m sure everything will turn out fine tomorrow.”",
+          "fr": "« Ne vous inquiétez pas. Je suis certaine que tout ira bien demain. »"
+        },
+        "rationale": {
+          "en": "Correct. This is false reassurance. The student cannot know the outcome, and the statement minimizes the client’s concern and discourages further sharing.",
+          "fr": "Bonne réponse. C’est de la fausse réassurance : l’étudiante ne peut pas connaître l’issue, et la phrase minimise l’inquiétude de la cliente et décourage la discussion."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“You said you couldn’t sleep last night because of the hearing?”",
+          "fr": "« Vous dites que vous n’avez pas pu dormir la nuit dernière à cause de l’audience? »"
+        },
+        "rationale": {
+          "en": "Incorrect. Restating the client’s words checks understanding and encourages the client to continue.",
+          "fr": "Incorrect. Reformuler les propos de la cliente permet de valider la compréhension et l’encourage à poursuivre."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "False reassurance, minimizing, giving advice and judging are barriers to therapeutic communication. Observations, open-ended questions, restating and offering self are therapeutic.",
+      "fr": "La fausse réassurance, la minimisation, les conseils et les jugements sont des obstacles à la communication thérapeutique. Les observations, les questions ouvertes, la reformulation et l’offre de présence sont thérapeutiques."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/3-1-therapeutic-communication-and-relationships",
+        "section": "3.1 Therapeutic Communication and Relationships",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/2-4-therapeutic-communication",
+        "section": "2.4 Therapeutic Communication",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-003",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with major depression has been quiet during a one-to-one session. Which responses by the practical nurse are therapeutic? Select all that apply.",
+      "fr": "Un client atteint de dépression majeure parle peu pendant une rencontre individuelle. Quelles réponses de l’IAA sont thérapeutiques? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“Everyone feels down sometimes; it will pass.”",
+          "fr": "« Tout le monde a des hauts et des bas; ça va passer. »"
+        },
+        "rationale": {
+          "en": "Incorrect. This minimizes the client’s experience and offers false reassurance.",
+          "fr": "Incorrect. Cette phrase minimise l’expérience du client et offre une fausse réassurance."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“I notice you haven’t joined the group activities this week.”",
+          "fr": "« Je remarque que vous n’avez pas participé aux activités de groupe cette semaine. »"
+        },
+        "rationale": {
+          "en": "Correct. Making an observation without judgment encourages the client to explain what they are experiencing.",
+          "fr": "Bonne réponse. Une observation sans jugement encourage le client à expliquer ce qu’il vit."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Sitting quietly with the client for a few minutes of silence",
+          "fr": "Rester assise auprès du client en silence pendant quelques minutes"
+        },
+        "rationale": {
+          "en": "Correct. Purposeful silence gives the client time to organize thoughts and shows acceptance.",
+          "fr": "Bonne réponse. Un silence voulu donne au client le temps d’organiser ses pensées et témoigne d’acceptation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“Why haven’t you been eating your meals?”",
+          "fr": "« Pourquoi ne mangez-vous pas vos repas? »"
+        },
+        "rationale": {
+          "en": "Incorrect. “Why” questions demand justification and can make the client defensive.",
+          "fr": "Incorrect. Les questions « pourquoi » exigent une justification et peuvent rendre le client défensif."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "“What has today been like for you?”",
+          "fr": "« Comment s’est passée votre journée jusqu’ici? »"
+        },
+        "rationale": {
+          "en": "Correct. A broad, open-ended question invites the client to lead the conversation.",
+          "fr": "Bonne réponse. Une question ouverte et large invite le client à orienter la conversation."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "“You should try to think more positively about things.”",
+          "fr": "« Vous devriez essayer de voir les choses de façon plus positive. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving advice and telling the client how to feel is nontherapeutic and can increase feelings of failure.",
+          "fr": "Incorrect. Donner des conseils et dicter au client ce qu’il devrait ressentir est non thérapeutique et peut accentuer son sentiment d’échec."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Silence, broad openings and observations are therapeutic techniques. Advice-giving, “why” questions and minimizing block communication, especially with clients who are depressed.",
+      "fr": "Le silence, les questions d’ouverture larges et les observations sont des techniques thérapeutiques. Les conseils, les questions « pourquoi » et la minimisation bloquent la communication, surtout avec une personne déprimée."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/3-1-therapeutic-communication-and-relationships",
+        "section": "3.1 Therapeutic Communication and Relationships",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/2-4-therapeutic-communication",
+        "section": "2.4 Therapeutic Communication",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-004",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client who is being discharged from an outpatient mental health program sends the practical nurse a friend request on the nurse’s personal social media account. What is the most appropriate action by the nurse?",
+      "fr": "Une cliente qui reçoit son congé d’un programme externe de santé mentale envoie une demande d’amitié au compte personnel de médias sociaux de l’IAA. Quelle est l’action la plus appropriée pour l’IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Decline the request and explain the limits of the professional relationship",
+          "fr": "Refuser la demande et expliquer les limites de la relation professionnelle"
+        },
+        "rationale": {
+          "en": "Correct. CNO’s standard directs nurses not to connect with clients on personal social media. The nurse is responsible for clarifying the limits of the relationship.",
+          "fr": "Bonne réponse. La norme de l’Ordre des infirmières et infirmiers de l’Ontario (OIIO) précise que l’infirmière ne doit pas établir de liens avec des clients dans ses médias sociaux personnels. C’est à l’infirmière de clarifier les limites de la relation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Accept the request because the client is no longer in the program",
+          "fr": "Accepter la demande, puisque la cliente ne participe plus au programme"
+        },
+        "rationale": {
+          "en": "Incorrect. Discharge does not end the power imbalance. Personal online relationships with clients blur boundaries and can harm the client.",
+          "fr": "Incorrect. Le congé ne met pas fin au déséquilibre de pouvoir. Une relation personnelle en ligne avec une cliente brouille les limites et peut lui nuire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Accept the request but limit what the client can see on the profile",
+          "fr": "Accepter la demande en limitant ce que la cliente peut voir du profil"
+        },
+        "rationale": {
+          "en": "Incorrect. Privacy settings do not change the fact that a personal relationship has been created.",
+          "fr": "Incorrect. Les paramètres de confidentialité ne changent rien au fait qu’une relation personnelle a été créée."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ignore the request and avoid the client for the rest of the program",
+          "fr": "Ignorer la demande et éviter la cliente jusqu’à la fin du programme"
+        },
+        "rationale": {
+          "en": "Incorrect. Avoiding the client is not therapeutic. The nurse should address the boundary directly and respectfully.",
+          "fr": "Incorrect. Éviter la cliente n’est pas thérapeutique. L’IAA doit aborder la question des limites directement et avec respect."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "The nurse is always responsible for maintaining professional boundaries. Nurses do not connect with clients on personal social media, and they clarify the limits of the relationship when a client’s request goes beyond it.",
+      "fr": "L’infirmière est toujours responsable du maintien des limites professionnelles. Elle n’établit pas de liens avec des clients dans ses médias sociaux personnels et clarifie les limites de la relation lorsqu’une demande les dépasse."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Professional Boundaries and Nurse-Client Relationships",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41033_therapeutic.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/3-1-therapeutic-communication-and-relationships",
+        "section": "3.1 Therapeutic Communication and Relationships",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-005",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "After a physician tells a client that discharge will be delayed, the client shouts at the practical nurse for bringing lunch late. Which defence mechanism is the client most likely using?",
+      "fr": "Après que le médecin lui a annoncé que son congé serait retardé, un client crie après l’IAA parce que son dîner est arrivé en retard. Quel mécanisme de défense le client utilise-t-il le plus probablement?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Projection",
+          "fr": "La projection"
+        },
+        "rationale": {
+          "en": "Incorrect. Projection attributes one’s own unacceptable thoughts or blame to someone else.",
+          "fr": "Incorrect. La projection consiste à attribuer à autrui ses propres pensées inacceptables ou à le blâmer pour celles-ci."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Regression",
+          "fr": "La régression"
+        },
+        "rationale": {
+          "en": "Incorrect. Regression is returning to behaviour typical of an earlier developmental stage.",
+          "fr": "Incorrect. La régression est un retour à des comportements propres à un stade de développement antérieur."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Reaction formation",
+          "fr": "La formation réactionnelle"
+        },
+        "rationale": {
+          "en": "Incorrect. Reaction formation is acting in a way opposite to one’s true feelings.",
+          "fr": "Incorrect. La formation réactionnelle consiste à adopter un comportement opposé à ses véritables sentiments."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Displacement",
+          "fr": "Le déplacement"
+        },
+        "rationale": {
+          "en": "Correct. Displacement transfers feelings about one person or situation (the physician and the delay) onto a safer target (the nurse).",
+          "fr": "Bonne réponse. Le déplacement consiste à transférer des émotions liées à une personne ou à une situation (le médecin et le retard) vers une cible moins menaçante (l’IAA)."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Defence mechanisms reduce anxiety in the short term. Recognizing them, such as displacement of anger onto staff, helps the nurse respond calmly without taking the behaviour personally.",
+      "fr": "Les mécanismes de défense réduisent l’anxiété à court terme. Les reconnaître, par exemple le déplacement de la colère vers le personnel, aide l’infirmière à réagir calmement sans prendre le comportement personnellement."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/2-1-psychoanalytic-theories-and-therapies",
+        "section": "2.1 Psychoanalytic Theories and Therapies",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-006",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "The day after learning she has type 1 diabetes, a 19-year-old client says, “The lab must have made a mistake. I feel fine.” Which response by the practical nurse is most appropriate?",
+      "fr": "Le lendemain de l’annonce de son diabète de type 1, une cliente de 19 ans dit : « Le laboratoire a dû se tromper. Je me sens très bien. » Quelle réponse de l’IAA est la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“It can be hard to take in news like this. What have you been thinking about since yesterday?”",
+          "fr": "« C’est difficile d’assimiler une telle nouvelle. À quoi avez-vous pensé depuis hier? »"
+        },
+        "rationale": {
+          "en": "Correct. Early denial is a common, temporarily protective response. Acknowledging the difficulty and exploring the client’s thoughts supports coping without forcing acceptance.",
+          "fr": "Bonne réponse. Le déni initial est une réaction fréquente et temporairement protectrice. Reconnaître la difficulté et explorer les pensées de la cliente soutient son adaptation sans forcer l’acceptation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“The tests are accurate, so you need to accept that you have diabetes.”",
+          "fr": "« Les tests sont fiables; vous devez accepter que vous êtes diabétique. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Confronting denial bluntly increases anxiety and defensiveness and damages trust.",
+          "fr": "Incorrect. Confronter brusquement le déni accroît l’anxiété et la défensive et nuit à la confiance."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“You’re right to question it. Labs do make mistakes sometimes.”",
+          "fr": "« Vous avez raison d’en douter. Les laboratoires se trompent parfois. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Agreeing with the denial reinforces it and could delay essential self-management.",
+          "fr": "Incorrect. Abonder dans le sens du déni le renforce et pourrait retarder l’autogestion essentielle."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“Let’s start your insulin teaching now so you can go home tomorrow.”",
+          "fr": "« Commençons dès maintenant l’enseignement sur l’insuline pour que vous puissiez partir demain. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Learning is limited while the client is not ready to accept the diagnosis. The nurse should first address the emotional response.",
+          "fr": "Incorrect. L’apprentissage est limité tant que la cliente n’est pas prête à accepter le diagnostic. Il faut d’abord tenir compte de sa réaction émotionnelle."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Denial is a defence mechanism that delays acceptance of a threatening reality. In the short term it buffers stress; the nurse supports coping by acknowledging feelings and exploring perceptions rather than confronting or reinforcing the denial.",
+      "fr": "Le déni est un mécanisme de défense qui retarde l’acceptation d’une réalité menaçante. À court terme, il atténue le stress; l’infirmière soutient l’adaptation en reconnaissant les émotions et en explorant les perceptions, sans confronter ni renforcer le déni."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/2-1-psychoanalytic-theories-and-therapies",
+        "section": "2.1 Psychoanalytic Theories and Therapies",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/3-1-therapeutic-communication-and-relationships",
+        "section": "3.1 Therapeutic Communication and Relationships",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-007",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client with metastatic cancer tells the practical nurse, “If I can just make it to my grandson’s wedding in June, I’ll be ready to go.” Which stage of the Kübler-Ross model does this statement reflect?",
+      "fr": "Une cliente atteinte d’un cancer métastatique dit à l’IAA : « Si je peux seulement me rendre au mariage de mon petit-fils en juin, je serai prête à partir. » À quelle étape du modèle de Kübler-Ross cette déclaration correspond-elle?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Denial",
+          "fr": "Le déni"
+        },
+        "rationale": {
+          "en": "Incorrect. In denial the client refuses to believe the diagnosis; this client acknowledges that death is coming.",
+          "fr": "Incorrect. Dans le déni, la personne refuse de croire au diagnostic; cette cliente reconnaît que la mort approche."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Anger",
+          "fr": "La colère"
+        },
+        "rationale": {
+          "en": "Incorrect. Anger is expressed as resentment or blame, which is not present here.",
+          "fr": "Incorrect. La colère s’exprime par du ressentiment ou des reproches, ce qui n’est pas le cas ici."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Bargaining",
+          "fr": "Le marchandage"
+        },
+        "rationale": {
+          "en": "Correct. Bargaining involves trying to postpone the loss through a deal or a condition, often tied to a meaningful event.",
+          "fr": "Bonne réponse. Le marchandage consiste à tenter de repousser la perte par une entente ou une condition, souvent liée à un événement significatif."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Acceptance",
+          "fr": "L’acceptation"
+        },
+        "rationale": {
+          "en": "Incorrect. Acceptance is a calmer acknowledgment without conditions attached.",
+          "fr": "Incorrect. L’acceptation est une reconnaissance plus sereine, sans condition."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "The Kübler-Ross stages (denial, anger, bargaining, depression, acceptance) are not linear. Recognizing the stage helps the nurse respond with empathy and support the person where they are.",
+      "fr": "Les étapes de Kübler-Ross (déni, colère, marchandage, dépression, acceptation) ne sont pas linéaires. Reconnaître l’étape aide l’infirmière à répondre avec empathie et à soutenir la personne là où elle en est."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/9-2-grief-and-loss",
+        "section": "9.2 Grief and Loss",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/36-1-concepts-of-grief-and-loss",
+        "section": "36.1 Concepts of Grief and Loss",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-008",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A practical nurse in a primary care clinic sees a client whose spouse died three weeks ago. Which findings are expected parts of normal grief at this time? Select all that apply.",
+      "fr": "Une IAA d’une clinique de soins primaires voit un client dont l’épouse est décédée il y a trois semaines. Quelles observations font partie d’un deuil normal à ce stade? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Reduced appetite",
+          "fr": "Diminution de l’appétit"
+        },
+        "rationale": {
+          "en": "Correct. Appetite changes commonly occur in the early weeks after a loss.",
+          "fr": "Bonne réponse. Les changements d’appétit sont fréquents dans les premières semaines suivant une perte."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Crying when talking about the spouse",
+          "fr": "Pleurer en parlant de son épouse"
+        },
+        "rationale": {
+          "en": "Correct. Tearfulness is an expected emotional response in early grief.",
+          "fr": "Bonne réponse. Les pleurs sont une réaction émotionnelle attendue au début du deuil."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Difficulty falling asleep",
+          "fr": "Difficulté à s’endormir"
+        },
+        "rationale": {
+          "en": "Correct. Sleep disturbance is a common physical response to grief.",
+          "fr": "Bonne réponse. Les troubles du sommeil sont une réaction physique fréquente au deuil."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Stating, “I have a plan to join her soon”",
+          "fr": "Déclarer : « J’ai un plan pour aller la rejoindre bientôt »"
+        },
+        "rationale": {
+          "en": "Incorrect. This suggests suicidal intent with a plan. It is not normal grief and requires immediate suicide risk assessment and reporting.",
+          "fr": "Incorrect. Cette phrase évoque une intention suicidaire avec un plan. Ce n’est pas un deuil normal; il faut une évaluation immédiate du risque suicidaire et un signalement."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Feeling the spouse’s presence in the home",
+          "fr": "Sentir la présence de son épouse dans la maison"
+        },
+        "rationale": {
+          "en": "Correct. Sensing the presence of the deceased is commonly reported and is not by itself a sign of psychosis.",
+          "fr": "Bonne réponse. Sentir la présence de la personne décédée est souvent rapporté et n’est pas en soi un signe de psychose."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Giving away the couple’s savings to strangers",
+          "fr": "Donner les économies du couple à des inconnus"
+        },
+        "rationale": {
+          "en": "Incorrect. This is a concerning behaviour (possible impaired judgment, exploitation or suicidal planning) that needs further assessment.",
+          "fr": "Incorrect. Ce comportement est préoccupant (jugement altéré, exploitation ou préparatifs suicidaires possibles) et exige une évaluation plus poussée."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Grief affects people physically, emotionally and spiritually. Crying, sleep and appetite changes, and sensing the deceased’s presence are common early on. Statements of a plan to die or risky behaviour are warning signs that need immediate follow-up.",
+      "fr": "Le deuil a des effets physiques, émotionnels et spirituels. Les pleurs, les troubles du sommeil et de l’appétit et la sensation de présence de la personne décédée sont fréquents au début. Un plan pour mourir ou des comportements à risque sont des signes d’alerte qui exigent un suivi immédiat."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/9-2-grief-and-loss",
+        "section": "9.2 Grief and Loss",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/36-1-concepts-of-grief-and-loss",
+        "section": "36.1 Concepts of Grief and Loss",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3 Self-Harm and Suicide",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm that sensing the deceased's presence is presented as an expected grief response in current Canadian palliative/bereavement teaching."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-009",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client in the last hours of life has noisy, gurgling respirations. The client’s daughter asks the practical nurse, “Is he choking? Is he suffering?” Which response is most appropriate?",
+      "fr": "Un client en fin de vie, dans ses dernières heures, a une respiration bruyante et gargouillante. Sa fille demande à l’IAA : « Est-ce qu’il s’étouffe? Est-ce qu’il souffre? » Quelle réponse est la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Begin frequent deep oral suctioning to keep his airway clear",
+          "fr": "Commencer des aspirations oropharyngées profondes et fréquentes pour dégager les voies respiratoires"
+        },
+        "rationale": {
+          "en": "Incorrect. Deep suctioning is uncomfortable and usually does not help, because secretions reform; comfort measures come first.",
+          "fr": "Incorrect. L’aspiration profonde est inconfortable et généralement peu utile, car les sécrétions se reforment; les mesures de confort passent en premier."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell her the sound means he needs to be transferred to acute care",
+          "fr": "Lui dire que ce bruit signifie qu’il doit être transféré en soins aigus"
+        },
+        "rationale": {
+          "en": "Incorrect. This is an expected end-of-life change and does not, by itself, call for transfer when the goal of care is comfort.",
+          "fr": "Incorrect. C’est un changement attendu en fin de vie qui ne justifie pas un transfert lorsque l’objectif des soins est le confort."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Explain that this is an expected change and reposition him on his side",
+          "fr": "Expliquer qu’il s’agit d’un changement attendu et l’installer sur le côté"
+        },
+        "rationale": {
+          "en": "Correct. The “death rattle” is an expected sign of approaching death. Explaining it eases the family’s fear, and side-lying positioning helps drain secretions while comfort is monitored.",
+          "fr": "Bonne réponse. Le râle agonique est un signe attendu de l’approche de la mort. L’expliquer apaise la famille, et la position latérale favorise le drainage des sécrétions pendant qu’on surveille le confort."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Reassure her that he can no longer hear or feel anything",
+          "fr": "Lui assurer qu’il n’entend et ne ressent plus rien maintenant"
+        },
+        "rationale": {
+          "en": "Incorrect. Hearing is thought to persist late in dying; families are encouraged to keep talking to the person.",
+          "fr": "Incorrect. On croit que l’ouïe persiste tard dans le processus de la mort; on encourage la famille à continuer de parler à la personne."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Near death, secretions pool in the airway (death rattle) and breathing patterns change. The nurse explains expected changes to the family, positions the client for comfort and drainage, and reports distress to the team for symptom management.",
+      "fr": "À l’approche de la mort, des sécrétions s’accumulent dans les voies respiratoires (râle agonique) et la respiration change. L’infirmière explique ces changements attendus à la famille, installe la personne de façon confortable pour favoriser le drainage et signale toute détresse à l’équipe pour la gestion des symptômes."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/36-2-concepts-of-death-and-dying",
+        "section": "36.2 Concepts of Death and Dying",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "What is Hospice Palliative Care?",
+        "publisher": "Canadian Hospice Palliative Care Association",
+        "url": "https://www.chpca.ca/about-hpc/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm local palliative protocol (positioning, anticholinergic orders) and that routine deep suctioning is discouraged."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-010",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client receiving palliative care tells the practical nurse that she would find comfort in praying with a leader from her faith community. What should the nurse do?",
+      "fr": "Une cliente en soins palliatifs dit à l’IAA qu’elle serait réconfortée de prier avec un responsable de sa communauté de foi. Que doit faire l’IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Offer to pray with her using a prayer the nurse finds meaningful",
+          "fr": "Lui offrir de prier avec elle en utilisant une prière qui a du sens pour l’IAA"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse must not impose personal religious beliefs; the client asked for her own faith leader.",
+          "fr": "Incorrect. L’infirmière ne doit pas imposer ses croyances religieuses; la cliente a demandé un responsable de sa propre foi."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain that visits are limited to family members during palliative care",
+          "fr": "Lui expliquer que les visites sont réservées à la famille pendant les soins palliatifs"
+        },
+        "rationale": {
+          "en": "Incorrect. Palliative care addresses spiritual needs and welcomes the supports the client identifies.",
+          "fr": "Incorrect. Les soins palliatifs répondent aux besoins spirituels et accueillent les personnes de soutien désignées par la cliente."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Refer her to the social worker to discuss her feelings about dying",
+          "fr": "La diriger vers la travailleuse sociale pour discuter de ses sentiments face à la mort"
+        },
+        "rationale": {
+          "en": "Incorrect. This does not meet the specific spiritual request she made.",
+          "fr": "Incorrect. Cette mesure ne répond pas à la demande spirituelle précise de la cliente."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask whom she would like contacted and arrange a private visit",
+          "fr": "Lui demander qui elle aimerait que l’on joigne et organiser une visite en privé"
+        },
+        "rationale": {
+          "en": "Correct. Spiritual care means asking the client what support they need and facilitating it, such as contacting their own spiritual leader.",
+          "fr": "Bonne réponse. Les soins spirituels consistent à demander à la personne de quel soutien elle a besoin et à le faciliter, par exemple en communiquant avec son propre guide spirituel."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Hospice palliative care addresses physical, psychological, social and spiritual needs. The nurse asks how to support the person spiritually and facilitates their chosen practices without imposing personal beliefs.",
+      "fr": "Les soins palliatifs répondent aux besoins physiques, psychologiques, sociaux et spirituels. L’infirmière demande comment soutenir la personne sur le plan spirituel et facilite les pratiques qu’elle choisit, sans imposer ses propres croyances."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/35-2-applications-of-spirituality-to-health-care",
+        "section": "35.2 Applications of Spirituality to Health Care",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "What is Hospice Palliative Care?",
+        "publisher": "Canadian Hospice Palliative Care Association",
+        "url": "https://www.chpca.ca/about-hpc/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-011",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A practical nurse in a long-term care home is caring for a resident who is actively dying. Which findings are expected signs that death is approaching? Select all that apply.",
+      "fr": "Une IAA d’un foyer de soins de longue durée s’occupe d’une résidente en phase terminale active. Quelles observations sont des signes attendus de l’approche de la mort? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A sudden, lasting increase in appetite",
+          "fr": "Augmentation soudaine et durable de l’appétit"
+        },
+        "rationale": {
+          "en": "Incorrect. Appetite and intake normally decline as death approaches.",
+          "fr": "Incorrect. L’appétit et l’apport diminuent normalement à l’approche de la mort."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Decreased urine output",
+          "fr": "Diminution du débit urinaire"
+        },
+        "rationale": {
+          "en": "Correct. Reduced intake and circulation lead to less urine output.",
+          "fr": "Bonne réponse. La diminution de l’apport et de la circulation réduit le débit urinaire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Rising blood pressure with a strong, bounding pulse",
+          "fr": "Hausse de la pression artérielle avec un pouls fort et bondissant"
+        },
+        "rationale": {
+          "en": "Incorrect. Blood pressure usually falls and the pulse becomes weak and irregular near death.",
+          "fr": "Incorrect. La pression artérielle baisse généralement et le pouls devient faible et irrégulier à l’approche de la mort."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Cycles of deep breaths followed by periods of apnea",
+          "fr": "Cycles de respirations profondes suivis de périodes d’apnée"
+        },
+        "rationale": {
+          "en": "Correct. Cheyne-Stokes and other irregular breathing patterns are common near death.",
+          "fr": "Bonne réponse. La respiration de Cheyne-Stokes et d’autres rythmes irréguliers sont fréquents à l’approche de la mort."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Bluish-red, lace-like mottling of the knees and feet",
+          "fr": "Marbrures rouge bleuâtre en forme de dentelle aux genoux et aux pieds"
+        },
+        "rationale": {
+          "en": "Correct. Mottling reflects reduced peripheral circulation as blood flow is directed to vital organs.",
+          "fr": "Bonne réponse. Les marbrures traduisent une diminution de la circulation périphérique, le sang étant dirigé vers les organes vitaux."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Cool hands and feet",
+          "fr": "Mains et pieds froids"
+        },
+        "rationale": {
+          "en": "Correct. Extremities cool as peripheral circulation slows.",
+          "fr": "Bonne réponse. Les extrémités refroidissent à mesure que la circulation périphérique ralentit."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Physical signs of approaching death include mottling, cool extremities, irregular breathing (such as Cheyne-Stokes), noisy secretions, decreased urine output and falling blood pressure. Recognizing them lets the nurse prepare and support the family.",
+      "fr": "Les signes physiques de l’approche de la mort comprennent les marbrures, les extrémités froides, une respiration irrégulière (comme celle de Cheyne-Stokes), des sécrétions bruyantes, une diminution du débit urinaire et une baisse de la pression artérielle. Les reconnaître permet à l’infirmière de préparer et de soutenir la famille."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/36-2-concepts-of-death-and-dying",
+        "section": "36.2 Concepts of Death and Dying",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-012",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client in Ontario with advanced ALS asks the practical nurse, “Can you tell me about medical assistance in dying?” Which action by the nurse is most appropriate?",
+      "fr": "Un client ontarien atteint de SLA avancée demande à l’IAA : « Pouvez-vous me parler de l’aide médicale à mourir? » Quelle action de l’IAA est la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell the client that practical nurses are not allowed to discuss MAID",
+          "fr": "Dire au client que les IAA n’ont pas le droit de parler de l’AMM"
+        },
+        "rationale": {
+          "en": "Incorrect. RPNs may provide information and support; refusing to discuss it leaves the client’s request unanswered.",
+          "fr": "Incorrect. Les IAA peuvent informer et soutenir le client; refuser d’en parler laisse sa demande sans réponse."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give factual information without encouraging the choice and inform the NP or physician",
+          "fr": "Donner une information factuelle sans encourager ce choix et informer l’infirmière praticienne ou le médecin"
+        },
+        "rationale": {
+          "en": "Correct. Nurses may give information about the lawful provision of MAID but must not encourage or pressure the client. Assessing eligibility is the role of an NP or physician.",
+          "fr": "Bonne réponse. L’infirmière peut donner de l’information sur la prestation légale de l’aide médicale à mourir (AMM), mais ne doit ni encourager ni exercer de pression. L’évaluation de l’admissibilité relève de l’infirmière praticienne ou du médecin."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Explain the eligibility criteria and tell the client whether he qualifies",
+          "fr": "Expliquer les critères d’admissibilité et dire au client s’il y est admissible"
+        },
+        "rationale": {
+          "en": "Incorrect. Only physicians and NPs determine eligibility for MAID.",
+          "fr": "Incorrect. Seuls les médecins et les infirmières praticiennes déterminent l’admissibilité à l’AMM."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage the client to consider MAID because his illness is progressing",
+          "fr": "Encourager le client à envisager l’AMM puisque sa maladie progresse"
+        },
+        "rationale": {
+          "en": "Incorrect. Encouraging or pressuring a client toward MAID is not permitted.",
+          "fr": "Incorrect. Il est interdit d’encourager un client à choisir l’AMM ou de faire pression sur lui."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "In Ontario, RPNs can give information about MAID and provide nursing care and support, but cannot assess eligibility or administer the medications. Information must never encourage or pressure the client. A nurse who conscientiously objects must arrange transfer of care without conveying moral judgment.",
+      "fr": "En Ontario, l’IAA peut informer sur l’AMM et fournir des soins et du soutien, mais elle ne peut ni évaluer l’admissibilité ni administrer les médicaments. L’information ne doit jamais encourager ni exercer de pression. L’infirmière qui invoque l’objection de conscience doit faire transférer les soins sans exprimer de jugement moral."
+    },
+    "references": [
+      {
+        "title": "Guidance on Nurses' Roles in Medical Assistance in Dying",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41056-guidance-on-nurses-roles-in-maid.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm CNO MAID guidance is still current and its wording on nurses providing information."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-013",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "While caring for a 4-year-old in an Ontario clinic, a practical nurse notices bruises in different stages of healing on the child’s back, and the parent’s explanation does not fit the injuries. What is the nurse’s legal obligation?",
+      "fr": "En soignant un enfant de 4 ans dans une clinique ontarienne, une IAA remarque sur son dos des ecchymoses à divers stades de guérison, et l’explication du parent ne correspond pas aux blessures. Quelle est l’obligation légale de l’IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Collect more evidence before making any report",
+          "fr": "Recueillir plus de preuves avant de faire un signalement"
+        },
+        "rationale": {
+          "en": "Incorrect. The duty is triggered by reasonable suspicion; proof is not required, and investigation is the society’s role.",
+          "fr": "Incorrect. L’obligation naît d’un soupçon raisonnable; aucune preuve n’est requise, et l’enquête relève de la société d’aide à l’enfance."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Report the suspicion directly to a children’s aid society right away",
+          "fr": "Signaler immédiatement et elle-même ses soupçons à une société d’aide à l’enfance"
+        },
+        "rationale": {
+          "en": "Correct. Under the Child, Youth and Family Services Act, 2017, a person with reasonable grounds to suspect a child is or may be in need of protection must promptly report directly to a children’s aid society.",
+          "fr": "Bonne réponse. Selon la Loi de 2017 sur les services à l’enfance, à la jeunesse et à la famille, toute personne qui a des motifs raisonnables de soupçonner qu’un enfant a ou peut avoir besoin de protection doit le signaler promptement et elle-même à une société d’aide à l’enfance."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell the clinic manager, who will decide whether to report",
+          "fr": "Informer la gestionnaire de la clinique, qui décidera s’il y a lieu de signaler"
+        },
+        "rationale": {
+          "en": "Incorrect. The person who has the suspicion must report directly and cannot delegate the duty to someone else.",
+          "fr": "Incorrect. La personne qui a des soupçons doit faire le signalement elle-même; elle ne peut pas déléguer cette obligation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the parent to explain the bruises again in more detail",
+          "fr": "Demander au parent d’expliquer de nouveau les ecchymoses plus en détail"
+        },
+        "rationale": {
+          "en": "Incorrect. Questioning the parent could put the child at further risk and does not meet the legal duty to report.",
+          "fr": "Incorrect. Interroger le parent pourrait exposer l’enfant à un risque accru et ne remplit pas l’obligation légale de signalement."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "In Ontario, anyone, including nurses, who has reasonable grounds to suspect a child is or may be in need of protection must report it directly and promptly to a children’s aid society. Proof is not needed, and the duty cannot be delegated.",
+      "fr": "En Ontario, toute personne, y compris l’infirmière, qui a des motifs raisonnables de soupçonner qu’un enfant a ou peut avoir besoin de protection doit le signaler directement et promptement à une société d’aide à l’enfance. Aucune preuve n’est requise et cette obligation ne peut pas être déléguée."
+    },
+    "references": [
+      {
+        "title": "Report child abuse and neglect",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/report-child-abuse-and-neglect",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Professional Boundaries and Nurse-Client Relationships",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41033_therapeutic.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-014",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A practical nurse is reviewing Ontario’s duty to report child protection concerns with a new colleague. Which statements are accurate? Select all that apply.",
+      "fr": "Une IAA revoit avec une nouvelle collègue l’obligation de signaler les besoins de protection d’un enfant en Ontario. Quels énoncés sont exacts? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A reasonable suspicion is enough; proof of abuse is not required",
+          "fr": "Un soupçon raisonnable suffit; il n’est pas nécessaire d’avoir la preuve de mauvais traitements"
+        },
+        "rationale": {
+          "en": "Correct. The duty is triggered by reasonable grounds to suspect a child is or may be in need of protection.",
+          "fr": "Bonne réponse. L’obligation naît de motifs raisonnables de soupçonner qu’un enfant a ou peut avoir besoin de protection."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The nurse should investigate the family before deciding whether to report",
+          "fr": "L’infirmière doit enquêter sur la famille avant de décider de signaler"
+        },
+        "rationale": {
+          "en": "Incorrect. Children’s aid societies have the exclusive mandate to investigate; the nurse reports the suspicion.",
+          "fr": "Incorrect. Les sociétés d’aide à l’enfance ont le mandat exclusif d’enquêter; l’infirmière signale ses soupçons."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Privacy law prevents the nurse from sharing client information with the society",
+          "fr": "Les lois sur la protection de la vie privée empêchent l’infirmière de communiquer des renseignements à la société"
+        },
+        "rationale": {
+          "en": "Incorrect. The legal duty to report overrides confidentiality for the information needed to make the report.",
+          "fr": "Incorrect. L’obligation légale de signaler l’emporte sur la confidentialité pour les renseignements nécessaires au signalement."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A new report is needed if new concerns arise, even after an earlier report",
+          "fr": "Un nouveau signalement est requis si de nouvelles inquiétudes surgissent, même après un premier signalement"
+        },
+        "rationale": {
+          "en": "Correct. The duty is ongoing: further suspicions require a further report.",
+          "fr": "Bonne réponse. L’obligation est continue : tout nouveau soupçon exige un nouveau signalement."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "The nurse must make the report personally to the children’s aid society",
+          "fr": "L’infirmière doit faire le signalement elle-même à la société d’aide à l’enfance"
+        },
+        "rationale": {
+          "en": "Correct. The duty to report cannot be delegated to a manager or colleague.",
+          "fr": "Bonne réponse. L’obligation de signaler ne peut pas être déléguée à une gestionnaire ou à une collègue."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "If a child is in immediate danger, police should be called",
+          "fr": "Si un enfant est en danger immédiat, il faut appeler la police"
+        },
+        "rationale": {
+          "en": "Correct. Immediate danger calls for police; the society is also contacted.",
+          "fr": "Bonne réponse. Un danger immédiat exige d’appeler la police; on communique aussi avec la société d’aide à l’enfance."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "d",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Ontario’s duty to report is personal, immediate, ongoing and based on reasonable suspicion. Nurses report to a children’s aid society and do not investigate; police are called when a child is in immediate danger.",
+      "fr": "En Ontario, l’obligation de signaler est personnelle, immédiate, continue et fondée sur un soupçon raisonnable. L’infirmière signale à une société d’aide à l’enfance sans enquêter; on appelle la police si un enfant est en danger immédiat."
+    },
+    "references": [
+      {
+        "title": "Report child abuse and neglect",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/report-child-abuse-and-neglect",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Professional Boundaries and Nurse-Client Relationships",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41033_therapeutic.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: verify current CYFSA s.125 wording (direct reporting, ongoing duty, confidentiality override)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-015",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "In an Ontario long-term care home, a practical nurse sees a staff member roughly push a resident with dementia back into a chair, causing the resident to cry out. After ensuring the resident is safe, what must the nurse do next?",
+      "fr": "Dans un foyer de soins de longue durée de l’Ontario, une IAA voit un membre du personnel repousser brutalement dans un fauteuil une résidente atteinte de démence, qui pousse un cri. Après s’être assurée que la résidente est en sécurité, que doit faire l’IAA ensuite?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Speak privately with the staff member at the end of the shift",
+          "fr": "Parler en privé avec le membre du personnel à la fin du quart de travail"
+        },
+        "rationale": {
+          "en": "Incorrect. Handling it informally delays the mandatory report and leaves residents at risk.",
+          "fr": "Incorrect. Régler la situation de façon informelle retarde le signalement obligatoire et laisse les résidents à risque."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Document the event in the chart and report it only if it happens again",
+          "fr": "Consigner l’événement au dossier et le signaler seulement s’il se reproduit"
+        },
+        "rationale": {
+          "en": "Incorrect. A single incident causing harm or risk of harm must be reported immediately.",
+          "fr": "Incorrect. Un seul incident ayant causé un préjudice ou un risque de préjudice doit être signalé immédiatement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the resident’s substitute decision-maker whether they want it reported",
+          "fr": "Demander au mandataire spécial de la résidente s’il souhaite qu’un signalement soit fait"
+        },
+        "rationale": {
+          "en": "Incorrect. The duty to report does not depend on family or SDM consent. The SDM is informed according to policy.",
+          "fr": "Incorrect. L’obligation de signaler ne dépend pas du consentement de la famille ou du mandataire spécial, qui est informé selon la politique."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Report the suspected abuse to the Director at the Ministry of Long-Term Care immediately",
+          "fr": "Signaler immédiatement le soupçon de mauvais traitement au directeur du ministère des Soins de longue durée"
+        },
+        "rationale": {
+          "en": "Correct. Under the Fixing Long-Term Care Act, 2021, anyone with reasonable grounds to suspect abuse of a resident that caused harm or risk of harm must immediately report it to the Director. Home policy also requires notifying leadership.",
+          "fr": "Bonne réponse. Selon la Loi de 2021 sur le redressement des soins de longue durée, quiconque a des motifs raisonnables de soupçonner qu’un résident a subi des mauvais traitements ayant causé un préjudice ou un risque de préjudice doit le signaler immédiatement au directeur. La politique du foyer exige aussi d’en informer la direction."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "In Ontario long-term care, a reasonable suspicion of abuse or neglect of a resident that caused harm or risk of harm must be reported immediately to the Director under the Fixing Long-Term Care Act, 2021. The first priority is the resident’s safety.",
+      "fr": "Dans les soins de longue durée en Ontario, tout soupçon raisonnable de mauvais traitements ou de négligence envers un résident ayant causé un préjudice ou un risque de préjudice doit être signalé immédiatement au directeur en vertu de la Loi de 2021 sur le redressement des soins de longue durée. La priorité est la sécurité du résident."
+    },
+    "references": [
+      {
+        "title": "Mandatory Report under the Fixing Long-Term Care Act, 2021",
+        "publisher": "College of Dietitians of Ontario",
+        "url": "https://collegeofdietitians.org/mandatory-reporting-in-a-long-term-care-homes.aspx",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Long-term care home complaint process",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/long-term-care-home-complaint-process",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Professional Boundaries and Nurse-Client Relationships",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41033_therapeutic.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: verify FLTCA 2021 s.28 wording (report to the Director, Ministry of Long-Term Care) and local internal reporting steps."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-016",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "During an assessment in the emergency department, a 32-year-old client quietly tells the practical nurse that her partner has been hitting her. Her partner is waiting in the hallway. What should the nurse do first?",
+      "fr": "Pendant une évaluation à l’urgence, une cliente de 32 ans confie à voix basse à l’IAA que son partenaire la frappe. Le partenaire attend dans le corridor. Que doit faire l’IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Invite the partner into the room to talk about what is happening",
+          "fr": "Inviter le partenaire dans la pièce pour discuter de la situation"
+        },
+        "rationale": {
+          "en": "Incorrect. This breaches confidentiality and can increase the client’s risk of harm.",
+          "fr": "Incorrect. Cela viole la confidentialité et peut accroître le risque de préjudice pour la cliente."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell her she must leave the relationship for her own safety",
+          "fr": "Lui dire qu’elle doit quitter la relation pour sa propre sécurité"
+        },
+        "rationale": {
+          "en": "Incorrect. Directing the decision removes her autonomy; leaving can also be the most dangerous time, so planning must be client-led.",
+          "fr": "Incorrect. Lui imposer la décision brime son autonomie; le départ peut aussi être le moment le plus dangereux, et la planification doit être dirigée par la cliente."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Call the police to report the assault without discussing it with her",
+          "fr": "Appeler la police pour signaler l’agression sans en discuter avec elle"
+        },
+        "rationale": {
+          "en": "Incorrect. For a capable adult, reporting is generally her decision; the nurse first assesses safety and offers options and resources.",
+          "fr": "Incorrect. Pour une adulte apte, le signalement relève en général de sa décision; l’IAA évalue d’abord la sécurité et propose des options et des ressources."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep the conversation private and ask whether she feels safe going home today",
+          "fr": "Garder la conversation privée et lui demander si elle se sent en sécurité de rentrer chez elle aujourd’hui"
+        },
+        "rationale": {
+          "en": "Correct. Safety comes first. Speaking privately, away from the partner, and assessing immediate danger guide the next steps.",
+          "fr": "Bonne réponse. La sécurité passe en premier. Parler en privé, à l’écart du partenaire, et évaluer le danger immédiat orientent la suite."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "When a client discloses intimate partner violence, the nurse ensures privacy, believes and supports the client, assesses immediate safety, respects the client’s choices, documents objectively and connects the client with resources. If children are exposed, child-protection reporting duties also apply.",
+      "fr": "Lorsqu’une cliente révèle de la violence conjugale, l’infirmière assure la confidentialité, la croit et la soutient, évalue sa sécurité immédiate, respecte ses choix, documente objectivement et l’oriente vers des ressources. Si des enfants y sont exposés, l’obligation de signalement en matière de protection de l’enfance s’applique aussi."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/9-3-anger-abuse-and-violence",
+        "section": "9.3 Anger, Abuse, and Violence",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Report child abuse and neglect",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/report-child-abuse-and-neglect",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm Ontario has no general mandatory reporting of IPV for capable adults (apart from child-protection, gunshot wound and LTC/retirement home duties)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-017",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client tells the practical nurse that after hurting her last week, her partner apologized, bought her flowers and promised it would never happen again. Which phase of the cycle of abuse does this describe?",
+      "fr": "Une cliente raconte à l’IAA qu’après l’avoir blessée la semaine dernière, son partenaire s’est excusé, lui a offert des fleurs et a promis que cela ne se reproduirait plus. Quelle phase du cycle de la violence cela décrit-il?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tension building",
+          "fr": "La montée de la tension"
+        },
+        "rationale": {
+          "en": "Incorrect. Tension building involves rising conflict and the feeling of “walking on eggshells.”",
+          "fr": "Incorrect. La montée de la tension comporte des conflits croissants et l’impression de « marcher sur des œufs »."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Reconciliation (honeymoon)",
+          "fr": "La réconciliation (lune de miel)"
+        },
+        "rationale": {
+          "en": "Correct. After the violent episode, the abuser may apologize, promise change and act kindly, which gives the victim hope.",
+          "fr": "Bonne réponse. Après l’épisode violent, l’agresseur peut s’excuser, promettre de changer et se montrer gentil, ce qui donne de l’espoir à la victime."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Acute violence",
+          "fr": "La violence aiguë"
+        },
+        "rationale": {
+          "en": "Incorrect. This is the phase of the abusive outburst itself.",
+          "fr": "Incorrect. Il s’agit de la phase de l’explosion de violence elle-même."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Calm",
+          "fr": "Le calme"
+        },
+        "rationale": {
+          "en": "Incorrect. In the calm phase the abuser may deny or minimize the abuse before tension builds again.",
+          "fr": "Incorrect. Pendant la phase de calme, l’agresseur peut nier ou minimiser la violence avant que la tension remonte."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "The cycle of abuse has four phases: tension building, acute violence, reconciliation (honeymoon) and calm. Understanding it helps nurses see why people may stay in abusive relationships and respond without judgment.",
+      "fr": "Le cycle de la violence compte quatre phases : montée de la tension, violence aiguë, réconciliation (lune de miel) et calme. Le comprendre aide l’infirmière à saisir pourquoi une personne peut rester dans une relation violente et à réagir sans jugement."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/9-3-anger-abuse-and-violence",
+        "section": "9.3 Anger, Abuse, and Violence",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-018",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A family arrives at a community health centre after losing their home in a fire overnight. The mother is pacing, crying and says she cannot think straight. What is the practical nurse’s priority?",
+      "fr": "Une famille arrive dans un centre de santé communautaire après avoir perdu sa maison dans un incendie pendant la nuit. La mère fait les cent pas, pleure et dit qu’elle n’arrive plus à réfléchir. Quelle est la priorité de l’IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Explore how past losses in her life may be affecting her reaction",
+          "fr": "Explorer comment des pertes passées dans sa vie influencent sa réaction"
+        },
+        "rationale": {
+          "en": "Incorrect. Exploring past issues is not appropriate during acute crisis; the focus is the present.",
+          "fr": "Incorrect. Explorer le passé n’est pas approprié en situation de crise aiguë; l’attention porte sur le présent."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give her written information on long-term counselling programs",
+          "fr": "Lui remettre de l’information écrite sur des programmes de counseling à long terme"
+        },
+        "rationale": {
+          "en": "Incorrect. A person in crisis has narrowed attention and may not process written material; immediate needs come first.",
+          "fr": "Incorrect. Une personne en crise a une attention réduite et peut ne pas assimiler de l’information écrite; les besoins immédiats passent d’abord."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ensure immediate safety and basic needs using calm, here-and-now problem solving",
+          "fr": "Assurer la sécurité et les besoins de base au moyen d’une résolution de problèmes calme, axée sur l’ici et maintenant"
+        },
+        "rationale": {
+          "en": "Correct. Crisis intervention focuses on safety, immediate needs and the current problem, with the nurse taking a more directive role while coping is overwhelmed.",
+          "fr": "Bonne réponse. L’intervention de crise est centrée sur la sécurité, les besoins immédiats et le problème actuel; l’infirmière adopte un rôle plus directif tant que les capacités d’adaptation sont dépassées."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage her to rest alone in a quiet room until she feels calmer",
+          "fr": "L’encourager à se reposer seule dans une pièce calme jusqu’à ce qu’elle se sente mieux"
+        },
+        "rationale": {
+          "en": "Incorrect. A person in crisis should not be left alone; the nurse stays and helps.",
+          "fr": "Incorrect. Une personne en crise ne doit pas être laissée seule; l’infirmière reste auprès d’elle et l’aide."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "A crisis is time-limited and overwhelms usual coping. Crisis intervention is present-focused: ensure safety, meet immediate needs, stay with the person, give clear simple direction and mobilize support systems.",
+      "fr": "Une crise est limitée dans le temps et dépasse les capacités d’adaptation habituelles. L’intervention de crise est axée sur le présent : assurer la sécurité, répondre aux besoins immédiats, rester avec la personne, donner des consignes claires et simples et mobiliser les réseaux de soutien."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/17-1-stress-and-anxiety",
+        "section": "17.1 Stress and Anxiety",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/34-1-stress-and-adaptation",
+        "section": "34.1 Stress and Adaptation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: crisis-intervention principles drawn from general stress/anxiety content; reviewer to confirm with a dedicated crisis-intervention source."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-019",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client admitted for severe depression has been withdrawn for a week. Today she is smiling, says she “finally feels at peace,” and has given her favourite necklace to her roommate. What is the practical nurse’s priority action?",
+      "fr": "Une cliente hospitalisée pour une dépression grave est repliée sur elle-même depuis une semaine. Aujourd’hui, elle sourit, dit qu’elle se sent « enfin en paix » et a donné son collier préféré à sa compagne de chambre. Quelle est l’action prioritaire de l’IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Document that her mood has improved and plan for discharge teaching",
+          "fr": "Consigner que son humeur s’est améliorée et planifier l’enseignement en vue du congé"
+        },
+        "rationale": {
+          "en": "Incorrect. Assuming improvement misses major warning signs of suicide.",
+          "fr": "Incorrect. Conclure à une amélioration fait passer à côté de signes d’alerte majeurs de suicide."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask her directly about suicidal thoughts and report the change to the RN at once",
+          "fr": "Lui demander directement si elle a des idées suicidaires et aviser l’IA sans tarder"
+        },
+        "rationale": {
+          "en": "Correct. A sudden calm with giving away possessions can signal a decision to die. Direct assessment, increased observation and immediate reporting are needed.",
+          "fr": "Bonne réponse. Un calme soudain accompagné du don d’objets personnels peut signaler une décision de mourir. Il faut une évaluation directe, une surveillance accrue et un signalement immédiat."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the roommate to return the necklace to the client",
+          "fr": "Demander à la compagne de chambre de rendre le collier à la cliente"
+        },
+        "rationale": {
+          "en": "Incorrect. This addresses the object, not the risk the behaviour signals.",
+          "fr": "Incorrect. Cette mesure porte sur l’objet et non sur le risque que révèle le comportement."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage her to join the afternoon group now that she has more energy",
+          "fr": "L’encourager à se joindre au groupe de l’après-midi maintenant qu’elle a plus d’énergie"
+        },
+        "rationale": {
+          "en": "Incorrect. Activities can wait; safety assessment is the priority.",
+          "fr": "Incorrect. Les activités peuvent attendre; l’évaluation de la sécurité est prioritaire."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Warning signs of suicide include giving away possessions, talking about death or being a burden, withdrawal and a sudden unexplained calm. The nurse asks directly about suicide, increases observation and reports immediately.",
+      "fr": "Les signes d’alerte du suicide comprennent le don d’objets personnels, le fait de parler de la mort ou d’être un fardeau, le retrait et un calme soudain inexpliqué. L’infirmière pose directement la question du suicide, accroît la surveillance et signale immédiatement."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3 Self-Harm and Suicide",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Suicide",
+        "publisher": "Centre for Addiction and Mental Health (CAMH)",
+        "url": "https://www.camh.ca/en/health-info/mental-illness-and-addiction-index/suicide",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-020",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client tells the practical nurse, “Sometimes I think everyone would be better off without me.” Which questions or actions are appropriate parts of the nurse’s suicide risk assessment? Select all that apply.",
+      "fr": "Un client dit à l’IAA : « Parfois, je pense que tout le monde se porterait mieux sans moi. » Quelles questions ou actions font partie d’une évaluation appropriée du risque suicidaire? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“Are you thinking about killing yourself?”",
+          "fr": "« Pensez-vous à vous enlever la vie? »"
+        },
+        "rationale": {
+          "en": "Correct. Asking directly does not plant the idea and often brings relief.",
+          "fr": "Bonne réponse. Poser la question directement ne suscite pas l’idée et apporte souvent un soulagement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“Do you have access to medications, weapons or other means?”",
+          "fr": "« Avez-vous accès à des médicaments, à des armes ou à d’autres moyens? »"
+        },
+        "rationale": {
+          "en": "Correct. Access to lethal means is a key part of lethality assessment.",
+          "fr": "Bonne réponse. L’accès à des moyens létaux est un élément clé de l’évaluation de la létalité."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Promise to keep anything the client says confidential",
+          "fr": "Promettre de garder confidentiel tout ce que le client dira"
+        },
+        "rationale": {
+          "en": "Incorrect. Information about suicide risk must be shared with the team to keep the client safe.",
+          "fr": "Incorrect. Les renseignements sur le risque suicidaire doivent être communiqués à l’équipe pour assurer la sécurité du client."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“What has kept you going so far?”",
+          "fr": "« Qu’est-ce qui vous a aidé à tenir jusqu’ici? »"
+        },
+        "rationale": {
+          "en": "Correct. Exploring reasons for living and supports informs the safety plan.",
+          "fr": "Bonne réponse. Explorer les raisons de vivre et les soutiens éclaire le plan de sécurité."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Avoid the word “suicide” so the client is not upset",
+          "fr": "Éviter le mot « suicide » pour ne pas bouleverser le client"
+        },
+        "rationale": {
+          "en": "Incorrect. Vague wording can miss risk; clear, direct language is recommended.",
+          "fr": "Incorrect. Un vocabulaire vague peut faire passer le risque inaperçu; on recommande un langage clair et direct."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "“Have you thought about how you would do it?”",
+          "fr": "« Avez-vous pensé à la façon dont vous le feriez? »"
+        },
+        "rationale": {
+          "en": "Correct. A specific plan increases immediate risk.",
+          "fr": "Bonne réponse. Un plan précis accroît le risque immédiat."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Suicide risk assessment asks directly about thoughts of suicide, a plan, means, timeline, past attempts and reasons for living. Nurses never promise secrecy about risk, and they report findings promptly.",
+      "fr": "L’évaluation du risque suicidaire porte directement sur les idées suicidaires, le plan, les moyens, l’échéancier, les tentatives antérieures et les raisons de vivre. L’infirmière ne promet jamais le secret au sujet d’un risque et signale rapidement ses constats."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3 Self-Harm and Suicide",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Suicide",
+        "publisher": "Centre for Addiction and Mental Health (CAMH)",
+        "url": "https://www.camh.ca/en/health-info/mental-illness-and-addiction-index/suicide",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-021",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A family member of a client with depression asks the practical nurse, “If I ask him whether he is thinking about suicide, won’t that put the idea in his head?” Which response by the nurse is accurate?",
+      "fr": "Un membre de la famille d’un client dépressif demande à l’IAA : « Si je lui demande s’il pense au suicide, est-ce que je ne risque pas de lui donner l’idée? » Quelle réponse de l’IAA est exacte?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“Yes, so it is best to wait until he brings it up himself.”",
+          "fr": "« Oui, il vaut mieux attendre qu’il en parle lui-même. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting can miss warning signs; many people at risk do not volunteer their thoughts.",
+          "fr": "Incorrect. Attendre peut faire passer des signes d’alerte inaperçus; beaucoup de personnes à risque ne parlent pas spontanément de leurs pensées."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“Asking directly will not cause suicidal thoughts; it may even be a relief to him.”",
+          "fr": "« Poser la question directement ne provoque pas d’idées suicidaires; cela peut même le soulager. »"
+        },
+        "rationale": {
+          "en": "Correct. Asking directly is recommended; it opens the door to help and does not increase risk.",
+          "fr": "Bonne réponse. Il est recommandé de poser la question directement; cela ouvre la porte à l’aide et n’accroît pas le risque."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“Only health professionals should ask a person directly about suicide.”",
+          "fr": "« Seuls les professionnels de la santé devraient poser directement des questions sur le suicide. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Family and friends can and should ask, and then help the person get support.",
+          "fr": "Incorrect. La famille et les amis peuvent et devraient poser la question, puis aider la personne à obtenir du soutien."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“It is safer to ask about his mood in general terms.”",
+          "fr": "« Il est plus prudent de l’interroger sur son humeur en termes généraux. »"
+        },
+        "rationale": {
+          "en": "Incorrect. General questions may not uncover suicidal thinking; clear wording is better.",
+          "fr": "Incorrect. Des questions générales peuvent ne pas révéler les idées suicidaires; une formulation claire est préférable."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Asking about suicide directly does not plant the idea. It shows the person they are taken seriously and opens the way to safety planning and help, such as the 9-8-8 Suicide Crisis Helpline.",
+      "fr": "Parler directement du suicide ne suscite pas l’idée. Cela montre à la personne qu’on la prend au sérieux et ouvre la voie à un plan de sécurité et à de l’aide, comme la ligne 9-8-8 : Ligne d’aide en cas de crise de suicide."
+    },
+    "references": [
+      {
+        "title": "Suicide",
+        "publisher": "Centre for Addiction and Mental Health (CAMH)",
+        "url": "https://www.camh.ca/en/health-info/mental-illness-and-addiction-index/suicide",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "9-8-8: Suicide Crisis Helpline",
+        "publisher": "9-8-8: Suicide Crisis Helpline (Public Health Agency of Canada)",
+        "url": "https://988.ca/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-022",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 20-year-old client started an antidepressant 10 days ago. The client is now more energetic, is attending meals and asks for a pass to go to the mall. Which action by the practical nurse is most important?",
+      "fr": "Un client de 20 ans a commencé un antidépresseur il y a 10 jours. Il a maintenant plus d’énergie, se présente aux repas et demande une permission de sortie pour aller au centre commercial. Quelle action de l’IAA est la plus importante?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell the client the medication is clearly working and support the pass",
+          "fr": "Dire au client que le médicament fonctionne manifestement et appuyer la demande de sortie"
+        },
+        "rationale": {
+          "en": "Incorrect. Increased energy alone does not mean the risk has decreased.",
+          "fr": "Incorrect. Un regain d’énergie à lui seul ne signifie pas que le risque a diminué."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask the prescriber to stop the antidepressant",
+          "fr": "Demander au prescripteur de cesser l’antidépresseur"
+        },
+        "rationale": {
+          "en": "Incorrect. The medication is not stopped; the client is monitored closely during this period.",
+          "fr": "Incorrect. On n’arrête pas le médicament; on surveille étroitement le client pendant cette période."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Monitor closely for suicidal thinking and report the change to the team",
+          "fr": "Surveiller étroitement les idées suicidaires et signaler le changement à l’équipe"
+        },
+        "rationale": {
+          "en": "Correct. Early in antidepressant treatment, energy can return before mood improves, which can raise suicide risk, especially in young adults.",
+          "fr": "Bonne réponse. Au début d’un traitement antidépresseur, l’énergie peut revenir avant l’humeur, ce qui peut accroître le risque suicidaire, surtout chez les jeunes adultes."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Reduce observation now that the client is more social",
+          "fr": "Réduire la surveillance puisque le client est plus sociable"
+        },
+        "rationale": {
+          "en": "Incorrect. Observation should not be reduced without a reassessment of suicide risk.",
+          "fr": "Incorrect. On ne doit pas réduire la surveillance sans réévaluer le risque suicidaire."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "During the first weeks of antidepressant therapy, increased energy may come before improved mood, so suicide risk can rise. Antidepressants carry a warning about increased suicidal thinking in young people; monitor closely and reassess before reducing precautions.",
+      "fr": "Pendant les premières semaines d’un traitement antidépresseur, le regain d’énergie peut précéder l’amélioration de l’humeur, ce qui peut accroître le risque suicidaire. Les antidépresseurs comportent une mise en garde sur l’augmentation des idées suicidaires chez les jeunes; il faut surveiller étroitement et réévaluer avant d’alléger les précautions."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3 Self-Harm and Suicide",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm Health Canada antidepressant product-monograph warning wording for young adults."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-023",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A practical nurse gives oral medications to a client on suicide precautions. Which action best reduces the risk of the client stockpiling pills?",
+      "fr": "Une IAA administre des médicaments oraux à un client sous précautions suicidaires. Quelle mesure réduit le mieux le risque que le client accumule des comprimés?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Leave the medication cup at the bedside to be taken with breakfast",
+          "fr": "Laisser le gobelet de médicaments au chevet pour qu’il le prenne avec le déjeuner"
+        },
+        "rationale": {
+          "en": "Incorrect. Unobserved doses can easily be saved.",
+          "fr": "Incorrect. Les doses non observées peuvent facilement être mises de côté."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Watch the client swallow each dose and check the mouth afterward",
+          "fr": "Observer le client avaler chaque dose et vérifier sa bouche ensuite"
+        },
+        "rationale": {
+          "en": "Correct. Direct observation during administration is recommended for high-risk clients, who may hide doses to take later in an overdose.",
+          "fr": "Bonne réponse. On recommande une observation directe pendant l’administration chez les clients à risque élevé, qui pourraient cacher des doses pour faire une surdose plus tard."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the client to confirm verbally that all doses were taken",
+          "fr": "Demander au client de confirmer verbalement qu’il a pris toutes les doses"
+        },
+        "rationale": {
+          "en": "Incorrect. Self-report is not reliable when a client may be planning an overdose.",
+          "fr": "Incorrect. L’autodéclaration n’est pas fiable si le client planifie une surdose."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give all daily doses at once to reduce handling",
+          "fr": "Administrer toutes les doses quotidiennes en une seule fois pour réduire les manipulations"
+        },
+        "rationale": {
+          "en": "Incorrect. This does not address hoarding and may be unsafe or contrary to the order.",
+          "fr": "Incorrect. Cela ne règle pas le problème d’accumulation et peut être dangereux ou contraire à l’ordonnance."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Clients at risk of suicide may hoard medications. Direct observation of administration, including a mouth check, is a key environmental safety measure.",
+      "fr": "Les clients à risque suicidaire peuvent accumuler des médicaments. L’observation directe de l’administration, y compris la vérification de la bouche, est une mesure de sécurité essentielle."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3 Self-Harm and Suicide",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-024",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client on an inpatient unit is placed on suicide precautions. Which measures should the practical nurse include in the plan of care? Select all that apply.",
+      "fr": "Un client d’une unité de soins est placé sous précautions suicidaires. Quelles mesures l’IAA doit-elle inclure dans le plan de soins? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Provide the level of observation ordered, such as constant one-to-one",
+          "fr": "Assurer le niveau de surveillance prescrit, par exemple une surveillance individuelle constante"
+        },
+        "rationale": {
+          "en": "Correct. Observation level matches the assessed risk; high risk may require constant observation, even during personal care.",
+          "fr": "Bonne réponse. Le niveau de surveillance correspond au risque évalué; un risque élevé peut exiger une surveillance constante, même pendant les soins personnels."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Assign a private room at the end of the hallway for quiet",
+          "fr": "Attribuer une chambre privée au bout du corridor pour plus de calme"
+        },
+        "rationale": {
+          "en": "Incorrect. A room far from the nursing station reduces observation; rooms close to staff are preferred.",
+          "fr": "Incorrect. Une chambre éloignée du poste infirmier réduit la surveillance; on privilégie une chambre près du personnel."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Document behaviour and statements frequently and share changes at handover",
+          "fr": "Consigner fréquemment les comportements et les propos et transmettre les changements lors de la relève"
+        },
+        "rationale": {
+          "en": "Correct. Detailed, timely documentation and handover support ongoing risk assessment.",
+          "fr": "Bonne réponse. Une documentation détaillée et à jour et une bonne transmission soutiennent l’évaluation continue du risque."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Remove belts, shoelaces and other items that could be used for hanging",
+          "fr": "Retirer les ceintures, lacets et autres objets pouvant servir à la pendaison"
+        },
+        "rationale": {
+          "en": "Correct. Limiting access to means is a core suicide prevention measure.",
+          "fr": "Bonne réponse. Limiter l’accès aux moyens est une mesure essentielle de prévention du suicide."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Stop observation once the client signs a no-harm contract",
+          "fr": "Cesser la surveillance une fois que le client a signé un contrat de non-suicide"
+        },
+        "rationale": {
+          "en": "Incorrect. No-harm contracts do not ensure safety and never replace assessment and observation.",
+          "fr": "Incorrect. Les contrats de non-suicide ne garantissent pas la sécurité et ne remplacent jamais l’évaluation et la surveillance."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Search belongings brought in by visitors according to policy",
+          "fr": "Fouiller les effets apportés par les visiteurs selon la politique"
+        },
+        "rationale": {
+          "en": "Correct. Visitors may unknowingly bring in items that could be used for self-harm.",
+          "fr": "Bonne réponse. Les visiteurs peuvent apporter sans le savoir des objets pouvant servir à l’automutilation."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Suicide precautions combine limiting access to means, the ordered level of observation, close documentation and frequent reassessment. Safety contracts do not replace these measures.",
+      "fr": "Les précautions suicidaires combinent la limitation de l’accès aux moyens, le niveau de surveillance prescrit, une documentation rigoureuse et des réévaluations fréquentes. Les contrats de sécurité ne remplacent pas ces mesures."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3 Self-Harm and Suicide",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: no-harm contract statement is standard teaching but not explicit in the cited OpenStax section; reviewer to confirm."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-025",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A practical nurse is reviewing a safety plan with a client being discharged after a suicide attempt. Which crisis resource should the nurse include for the client to call or text 24 hours a day anywhere in Canada?",
+      "fr": "Une IAA revoit le plan de sécurité d’un client qui reçoit son congé après une tentative de suicide. Quelle ressource de crise l’IAA doit-elle inclure pour que le client puisse appeler ou texter jour et nuit, partout au Canada?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "9-8-8: Suicide Crisis Helpline",
+          "fr": "9-8-8 : Ligne d’aide en cas de crise de suicide"
+        },
+        "rationale": {
+          "en": "Correct. 9-8-8 offers call and text crisis support 24/7 across Canada; 9-1-1 is used if safety is at immediate risk.",
+          "fr": "Bonne réponse. Le 9-8-8 offre du soutien en cas de crise par appel ou texto, 24 heures sur 24, 7 jours sur 7, partout au Canada; on compose le 9-1-1 en cas de danger immédiat."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "8-1-1",
+          "fr": "Le 8-1-1"
+        },
+        "rationale": {
+          "en": "Incorrect. 8-1-1 provides non-urgent health advice in some provinces; it is not a suicide crisis line.",
+          "fr": "Incorrect. Le 8-1-1 offre des conseils santé non urgents dans certaines provinces; ce n’est pas une ligne de crise suicidaire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "2-1-1",
+          "fr": "Le 2-1-1"
+        },
+        "rationale": {
+          "en": "Incorrect. 2-1-1 helps people find community and social services; it is not a crisis line.",
+          "fr": "Incorrect. Le 2-1-1 aide à trouver des services communautaires et sociaux; ce n’est pas une ligne de crise."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The hospital unit’s main switchboard",
+          "fr": "Le standard téléphonique principal de l’hôpital"
+        },
+        "rationale": {
+          "en": "Incorrect. A switchboard is not a dedicated, always-available crisis service.",
+          "fr": "Incorrect. Un standard téléphonique n’est pas un service de crise spécialisé et toujours accessible."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "A safety plan lists warning signs, coping strategies, people to contact and crisis services. In Canada, 9-8-8 provides 24/7 suicide crisis support by phone or text; call 9-1-1 if life is in immediate danger.",
+      "fr": "Un plan de sécurité énumère les signes d’alerte, les stratégies d’adaptation, les personnes à joindre et les services de crise. Au Canada, le 9-8-8 offre du soutien en cas de crise suicidaire par téléphone ou texto, 24 heures sur 24, 7 jours sur 7; on compose le 9-1-1 en cas de danger de mort immédiat."
+    },
+    "references": [
+      {
+        "title": "9-8-8: Suicide Crisis Helpline",
+        "publisher": "9-8-8: Suicide Crisis Helpline (Public Health Agency of Canada)",
+        "url": "https://988.ca/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Suicide",
+        "publisher": "Centre for Addiction and Mental Health (CAMH)",
+        "url": "https://www.camh.ca/en/health-info/mental-illness-and-addiction-index/suicide",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm 8-1-1 and 2-1-1 descriptions are accurate for all provinces/territories used in distractors."
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

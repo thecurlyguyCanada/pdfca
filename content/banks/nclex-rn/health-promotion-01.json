@@ -1,0 +1,2074 @@
+[
+  {
+    "id": "nclex-rn-health-promotion-001",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "A community health nurse is planning programs for a local public health unit. Which activity is an example of primary prevention?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Offering screening mammography to clients aged 50 to 74"
+        },
+        "rationale": {
+          "en": "Incorrect. Screening aims to find disease early, before symptoms, which is secondary prevention."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Running an immunization clinic for school-age children"
+        },
+        "rationale": {
+          "en": "Correct. Immunization prevents disease before it occurs, which is the definition of primary prevention."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Leading an exercise class in a cardiac rehabilitation program"
+        },
+        "rationale": {
+          "en": "Incorrect. Rehabilitation after a disease has occurred limits its impact and prevents complications, which is tertiary prevention."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Checking blood pressure at a pharmacy health fair"
+        },
+        "rationale": {
+          "en": "Incorrect. Blood pressure checks detect existing but unrecognized hypertension, which is a screening (secondary prevention) activity."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Primary prevention stops a health problem from occurring (immunization, healthy-lifestyle education). Secondary prevention detects disease early, mainly through screening. Tertiary prevention limits the impact of an established condition through treatment and rehabilitation."
+    },
+    "references": [
+      {
+        "title": "Population Health for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/population-health/pages/2-5-levels-of-prevention",
+        "section": "2.5 Levels of Prevention",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-002",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 62-year-old client with no symptoms, no personal history of polyps and no family history of colorectal cancer asks about colorectal cancer screening. According to the Canadian Task Force on Preventive Health Care, which statements by the nurse are accurate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A stool test (FIT or gFOBT) every 2 years is a recommended screening option."
+        },
+        "rationale": {
+          "en": "Correct. For average-risk adults aged 50 to 74, the Task Force recommends gFOBT or FIT every 2 years."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Flexible sigmoidoscopy every 10 years is a recommended screening option."
+        },
+        "rationale": {
+          "en": "Correct. Flexible sigmoidoscopy every 10 years is the other recommended option for average-risk adults."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Colonoscopy every 10 years is the recommended first screening test for people at average risk."
+        },
+        "rationale": {
+          "en": "Incorrect. The Task Force recommends not using colonoscopy as the screening test for average-risk adults; it is used to follow up an abnormal stool test or for higher-risk people."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Screening is strongly recommended for average-risk adults aged 60 to 74."
+        },
+        "rationale": {
+          "en": "Correct. The recommendation for ages 60 to 74 is strong; for ages 50 to 59 it is weak (conditional)."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Screening should continue every year after age 75."
+        },
+        "rationale": {
+          "en": "Incorrect. The Task Force recommends against routine screening for adults aged 75 and over."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "A stool test is needed only if you notice blood in your stool."
+        },
+        "rationale": {
+          "en": "Incorrect. Screening is for people without symptoms; visible rectal bleeding needs prompt diagnostic assessment, not screening."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": {
+      "en": "For average-risk adults, the Task Force recommends screening with gFOBT or FIT every 2 years or flexible sigmoidoscopy every 10 years (strong for ages 60–74, weak for 50–59), not using colonoscopy as the screening test, and no routine screening at 75 and over. Provincial programs (for example, Ontario's ColonCancerCheck) use FIT every 2 years."
+    },
+    "references": [
+      {
+        "title": "Colorectal Cancer (2016)",
+        "publisher": "Canadian Task Force on Preventive Health Care",
+        "url": "https://canadiantaskforce.ca/guidelines/published-guidelines/colorectal-cancer/",
+        "section": "Recommendations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: The CTFPHC ended its mandate on 31 March 2026 and its pages are archived; confirm this recommendation is still current (successor: National Advisory Committee on Preventive Health Services) and consistent with provincial screening programs."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-003",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 27-year-old client in Ontario who has been sexually active since age 19 says, \"I've never had cervical screening. A friend said everyone should start at 21.\" Which response by the nurse is accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"You are overdue. Everyone who is sexually active should start screening at 21.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Ontario does not start cervical screening at 21; screening is not recommended before age 25."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"If you have had the HPV vaccine, you will not need screening until age 30.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Cervical screening continues regardless of HPV vaccination, because the vaccine does not cover every high-risk HPV type and exposure may have occurred before vaccination."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Ontario now uses an HPV test starting at age 25. If it is negative, most people repeat it every 5 years.\""
+        },
+        "rationale": {
+          "en": "Correct. Ontario's cervical screening program replaced the Pap test with HPV testing for eligible people aged 25 and older who have ever been sexually active, with screening every 5 years for most people."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"You need a Pap test every year until you have three normal results in a row.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Annual Pap testing is not recommended; Ontario now uses an HPV test every 5 years for most eligible people."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "In Ontario, the HPV test has replaced the Pap test as the primary cervical screening test. Eligible people (have a cervix, age 25 or older, ever sexually active) are screened every 5 years after a negative result. HPV vaccination does not replace screening."
+    },
+    "references": [
+      {
+        "title": "Ontario Introduces New Cervical Screening Test to Better Prevent Cervical Cancer",
+        "publisher": "Ontario Health",
+        "url": "https://www.ontariohealth.ca/news/ontario-introduces-new-cervical-screening-test-to-better-prevent-cervical-cancer",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Canadian Immunization Guide, Part 4: Human papillomavirus (HPV) vaccines",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-4-active-vaccines/page-9-human-papillomavirus-vaccine.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Screening start age, test and interval differ by province or territory; confirm against the current Ontario Cervical Screening Program."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-004",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse in a family practice reviews immunizations for several clients. For each client, indicate whether the vaccine listed is indicated at this visit, according to the Canadian Immunization Guide."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "A healthy 2-month-old infant: DTaP-IPV-Hib (or DTaP-HB-IPV-Hib)"
+        },
+        "rationale": {
+          "en": "Indicated. The routine infant schedule gives DTaP-IPV-Hib at 2, 4 and 6 months, with a booster at 18 months."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "A client at 30 weeks' gestation: Tdap"
+        },
+        "rationale": {
+          "en": "Indicated. Tdap is recommended in every pregnancy, ideally between 27 and 32 weeks of gestation, to protect the infant against pertussis."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "A client at 30 weeks' gestation who is not immune to rubella: MMR"
+        },
+        "rationale": {
+          "en": "Not indicated now. MMR is a live vaccine and is generally contraindicated in pregnancy; it is given immediately postpartum, before discharge."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "A healthy 4-month-old infant: first dose of MMR"
+        },
+        "rationale": {
+          "en": "Not indicated now. The first MMR dose is given at 12 to 15 months of age."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "A healthy 55-year-old: recombinant zoster vaccine (RZV)"
+        },
+        "rationale": {
+          "en": "Indicated. RZV is recommended for adults aged 50 and older, as 2 doses given 2 to 6 months apart."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Indicated now"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Not indicated now"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c2",
+      "r4": "c2",
+      "r5": "c1"
+    },
+    "rationale": {
+      "en": "Match each vaccine to the client's age and condition: DTaP-IPV-Hib at 2, 4, 6 and 18 months; MMR at 12–15 months and never during pregnancy; Tdap in every pregnancy (ideally 27–32 weeks); RZV for adults 50 and older."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide, Part 1: Recommended immunization schedules",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-1-key-immunization-information/page-13-recommended-immunization-schedules.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Canadian Immunization Guide, Part 3: Immunization in pregnancy and breastfeeding",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-3-vaccination-specific-populations/page-4-immunization-pregnancy-breastfeeding.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-005",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client's first day of her last menstrual period was March 10, 2026. Using Naegele's rule, which estimated date of birth does the nurse calculate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "November 17, 2026"
+        },
+        "rationale": {
+          "en": "Incorrect. This subtracts 4 months instead of 3 before adding 7 days."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "December 3, 2026"
+        },
+        "rationale": {
+          "en": "Incorrect. This subtracts 7 days instead of adding them."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "January 10, 2027"
+        },
+        "rationale": {
+          "en": "Incorrect. This adds 10 months but does not add 7 days; Naegele's rule subtracts 3 months and adds 7 days."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "December 17, 2026"
+        },
+        "rationale": {
+          "en": "Correct. March 10 minus 3 months is December 10; adding 7 days gives December 17, 2026."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Naegele's rule: take the first day of the last menstrual period, subtract 3 months, add 7 days and adjust the year. The estimated date of birth is accurate to about plus or minus 2 weeks."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/11-1-first-prenatal-visit",
+        "section": "11.1 First Prenatal Visit",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-006",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "Complete the statement about a postpartum assessment."
+    },
+    "template": {
+      "en": "Three hours after a vaginal birth, a client's fundus is firm, 2 cm above the umbilicus and deviated to the right. This finding most likely indicates [[b1]]. The nurse's first action is to [[b2]], because this condition can interfere with uterine contraction and increase the risk of [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "retained placental fragments"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a distended bladder"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "normal uterine involution"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "a uterine infection"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "A full bladder pushes the uterus up and to one side (usually the right). Retained fragments and infection cause bogginess, bleeding or fever, and normal involution keeps the fundus midline at or below the umbilicus."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "massage the fundus firmly"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "notify the health care provider"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "help the client empty the bladder"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "increase the IV infusion rate"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Helping the client void (or catheterizing per order if they cannot) lets the uterus return to midline and contract. The fundus is already firm, so massage is not the first step."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "deep vein thrombosis"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "mastitis"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "postpartum hemorrhage"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "A full bladder prevents effective uterine contraction, which raises the risk of postpartum hemorrhage."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "A fundus that is above the umbilicus and displaced to one side suggests a full bladder. Encourage voiding (or catheterize per order), then reassess fundal height, position and tone, and lochia."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/20-1-physiologic-changes-during-the-postpartum-period",
+        "section": "20.1 Physiologic Changes During the Postpartum Period",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-007",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "On postpartum day 3, a client who has given birth to her first baby is tearful, irritable and having trouble sleeping. She says she \"cries for no reason\" but is feeding and caring for the baby and wants to go home. Which nursing response is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Explain that these feelings are common in the first days after birth, encourage rest and help from support people, and teach her to report symptoms that last beyond 2 weeks"
+        },
+        "rationale": {
+          "en": "Correct. These are typical baby blues, which usually begin on day 2 or 3 and resolve on their own. Teaching the warning signs of postpartum depression supports early detection."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask the health care provider to start an antidepressant before discharge"
+        },
+        "rationale": {
+          "en": "Incorrect. Baby blues are a self-limiting adjustment reaction and do not need medication."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask that the baby stay in the nursery so the client is not alone with the baby"
+        },
+        "rationale": {
+          "en": "Incorrect. Nothing suggests a safety risk, and separating the parent and baby interferes with bonding and feeding."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell the client that these symptoms mean she has postpartum depression"
+        },
+        "rationale": {
+          "en": "Incorrect. Postpartum depression lasts at least 14 days and is debilitating; her symptoms began recently and she is functioning."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Baby blues (tearfulness, irritability, anxiety, insomnia) usually start on day 2 or 3 and resolve without treatment. Symptoms that last 2 weeks or longer, or that impair functioning or bonding, suggest postpartum depression and need assessment."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/21-5-postpartum-mood-disorders-and-psychiatric-disorders",
+        "section": "21.5 Postpartum Mood Disorders and Psychiatric Disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-008",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is teaching the parents of a 3-week-old about safe infant sleep. Which instructions should the nurse include? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Place the baby on their back for every sleep, including naps."
+        },
+        "rationale": {
+          "en": "Correct. Back sleeping for every sleep is the key recommendation, including for babies who spit up."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep the crib, cradle or bassinet in your room, near your bed, for the first 6 months."
+        },
+        "rationale": {
+          "en": "Correct. Room sharing (not bed sharing) for the first 6 months is recommended."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Use a firm, flat mattress with a tightly fitted sheet and nothing else in the sleep space."
+        },
+        "rationale": {
+          "en": "Correct. Soft bedding, pillows, toys and positioners increase the risk of suffocation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Use crib bumper pads so the baby's head does not hit the rails."
+        },
+        "rationale": {
+          "en": "Incorrect. Bumper pads and positioners are a suffocation risk and should not be used."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "If the baby spits up often, place them on their side to sleep."
+        },
+        "rationale": {
+          "en": "Incorrect. Babies who spit up should still sleep on their backs."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "If the baby falls asleep in the car seat, let them finish the nap there at home."
+        },
+        "rationale": {
+          "en": "Incorrect. Car seats, swings and strollers are not for sleep; move the baby to a crib, cradle or bassinet."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "The Joint Statement on Safe Sleep recommends back to sleep for every sleep, room sharing for the first 6 months, a firm flat surface with no soft items, a smoke-free environment and breastfeeding. Products such as bumper pads and positioners should not be used."
+    },
+    "references": [
+      {
+        "title": "Joint Statement on Safe Sleep: Reducing Sudden Infant Deaths in Canada",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/joint-statement-on-safe-sleep.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-009",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "The parent of an exclusively breastfed, healthy term newborn living in southern Ontario asks about vitamin D. Which recommendation should the nurse give?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"No supplement is needed, because breast milk provides all the vitamin D your baby needs.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Breast milk is the best food for infants but is low in vitamin D, so breastfed infants need a supplement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Give 400 IU (10 µg) of vitamin D every day, starting at birth.\""
+        },
+        "rationale": {
+          "en": "Correct. Health Canada and the Canadian Paediatric Society recommend 400 IU daily for breastfed infants, starting at birth."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Start 400 IU of vitamin D when you introduce solid foods at about 6 months.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Supplementation should start at birth, not when solids are introduced."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Give vitamin D only during the winter months.\""
+        },
+        "rationale": {
+          "en": "Incorrect. The supplement is given every day, year-round. Infants in northern communities or with other risk factors may need 800 IU daily."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Breastfed and breast-milk-fed infants need 400 IU (10 µg) of vitamin D daily from birth. Infants in northern communities or with additional risk factors may need 800 IU daily. Most formula-fed term infants get enough from formula."
+    },
+    "references": [
+      {
+        "title": "Nutrition for Healthy Term Infants: Recommendations from Birth to Six Months",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/canada-food-guide/resources/nutrition-healthy-term-infants/nutrition-healthy-term-infants-recommendations-birth-six-months.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Vitamin D (Caring for Kids)",
+        "publisher": "Canadian Paediatric Society",
+        "url": "https://caringforkids.cps.ca/handouts/vitamin_d",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-010",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "During an 18-month well-child visit, a parent describes the child's development. Which finding requires further developmental assessment?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Walks without help and climbs stairs while holding an adult's hand"
+        },
+        "rationale": {
+          "en": "Incorrect. Walking without help and climbing stairs with help are expected by 18 months."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Builds a tower of three blocks and drinks easily from a cup"
+        },
+        "rationale": {
+          "en": "Incorrect. These fine-motor and self-help skills are expected at 18 months."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Used to say \"mama,\" \"ball\" and \"up\" but has stopped saying any words"
+        },
+        "rationale": {
+          "en": "Correct. Loss of a skill the child already had (regression) is a red flag at any age and needs further assessment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Is shy with strangers and carries a favourite stuffed toy"
+        },
+        "rationale": {
+          "en": "Incorrect. Stranger shyness and attachment to favourite toys and people are typical from about 12 months."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Milestones support developmental surveillance. Any missed milestone, any loss of a skill the child already had, or any parental concern needs further assessment. At 18 months, most children walk alone, use about 20 words and follow simple instructions."
+    },
+    "references": [
+      {
+        "title": "Your child's development: What to expect (Caring for Kids)",
+        "publisher": "Canadian Paediatric Society",
+        "url": "https://caringforkids.cps.ca/handouts/behavior-and-development/your_childs_development",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Rourke Baby Record: Development (evidence)",
+        "publisher": "Rourke Baby Record",
+        "url": "https://rourkebabyrecord.ca/interactive-guide/guide-4c/evidence/development",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-011",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is performing an abdominal assessment on an adult client. Place the steps in the order the nurse should perform them."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Auscultate bowel sounds with the stethoscope"
+        },
+        "rationale": {
+          "en": "Third. In the abdomen, auscultation comes before palpation so that touching does not change bowel sounds."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask the client to empty their bladder and position them supine with a small pillow under the head and knees"
+        },
+        "rationale": {
+          "en": "First. An empty bladder and relaxed abdominal muscles make the examination more comfortable and accurate."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Deeply palpate to assess organs and deeper masses"
+        },
+        "rationale": {
+          "en": "Fifth. Deep palpation follows light palpation once the nurse knows where tenderness is."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Inspect the abdomen for contour, symmetry, scars and masses"
+        },
+        "rationale": {
+          "en": "Second. Inspection always comes first, before the abdomen is touched."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Lightly palpate all four quadrants, assessing any tender area last"
+        },
+        "rationale": {
+          "en": "Fourth. Light palpation detects tenderness, muscle guarding and superficial masses; tender areas are examined last."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "a",
+      "e",
+      "c"
+    ],
+    "rationale": {
+      "en": "The abdominal assessment differs from other systems: inspect, then auscultate, then palpate, so that palpation does not alter bowel sounds. Light palpation precedes deep palpation, and tender areas are assessed last."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/27-2-physical-assessment",
+        "section": "27.2 Physical Assessment (abdomen)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/12-3-collection-of-assessment-data",
+        "section": "12.3 Collection of Assessment Data",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-012",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 37-year-old client who smokes about 15 cigarettes a day asks to start a combined oral contraceptive (COC). Which response by the nurse is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Combined pills are safe for you as long as you take them at the same time every day.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Taking pills on time improves effectiveness but does not reduce the clotting risk linked to smoking and age."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"You can start today; just use condoms as a backup for the first 7 days.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Backup instructions do not address the contraindication; starting a COC would put the client at risk."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"If you switch from cigarettes to vaping, combined pills will be safe for you.\""
+        },
+        "rationale": {
+          "en": "Incorrect. People who vape are also at higher risk of venous thromboembolism with combined hormonal contraception."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Because you smoke and are over 35, estrogen-containing methods raise your risk of blood clots. Let's talk about progestin-only or non-hormonal options with your provider.\""
+        },
+        "rationale": {
+          "en": "Correct. People over 35 who smoke or vape are not candidates for COCs because of the risk of VTE, MI and stroke; safer options and smoking-cessation support should be offered."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Combined (estrogen-containing) contraception increases the risk of venous thromboembolism, myocardial infarction and stroke. Smoking or vaping, especially over age 35, makes COCs unsafe. Offer progestin-only, intrauterine or barrier methods, and offer support to quit smoking."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/5-4-short-acting-reversible-hormonal-methods-of-contraception",
+        "section": "5.4 Short-Acting Reversible Hormonal Methods of Contraception",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-013",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client started a combined oral contraceptive 2 months ago. Which symptoms should the nurse teach the client to report to the health care provider right away? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Severe abdominal pain"
+        },
+        "rationale": {
+          "en": "Correct. The \"A\" in ACHES; it may signal a clot, gallbladder or liver problem."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Chest pain or shortness of breath"
+        },
+        "rationale": {
+          "en": "Correct. The \"C\" in ACHES; it may signal a pulmonary embolism or myocardial infarction."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Sudden, severe headache"
+        },
+        "rationale": {
+          "en": "Correct. The \"H\" in ACHES; it may signal a stroke or severe hypertension."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Blurred vision or loss of vision"
+        },
+        "rationale": {
+          "en": "Correct. The \"E\" (eye problems) in ACHES; it may signal a stroke or retinal clot."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Light spotting between periods in the first 3 months"
+        },
+        "rationale": {
+          "en": "Incorrect. Breakthrough bleeding is a common, expected side effect early in COC use and usually settles."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Mild breast tenderness"
+        },
+        "rationale": {
+          "en": "Incorrect. Mild breast tenderness is a common side effect and not an emergency."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Teach ACHES for combined hormonal contraception: Abdominal pain, Chest pain, Headaches (severe), Eye problems and Severe leg pain. These may signal a thromboembolic event or other serious complication and need prompt assessment."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/5-4-short-acting-reversible-hormonal-methods-of-contraception",
+        "section": "5.4 Short-Acting Reversible Hormonal Methods of Contraception",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-014",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client comes to a sexual health clinic 4 days (96 hours) after a condom broke and asks for emergency contraception. The client would also like reliable long-term contraception. Which option should the nurse identify as the most effective?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Insertion of a copper intrauterine device (IUD)"
+        },
+        "rationale": {
+          "en": "Correct. A copper IUD is the most effective emergency contraception, preventing about 99% of pregnancies when inserted within 120 hours, and it can stay in place for ongoing contraception."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Levonorgestrel emergency contraception from the pharmacy"
+        },
+        "rationale": {
+          "en": "Incorrect. Levonorgestrel is available without a prescription in Canada, but it is labelled for use within 72 hours and becomes less effective with each day after intercourse."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Starting a combined oral contraceptive today"
+        },
+        "rationale": {
+          "en": "Incorrect. Starting regular COCs does not act as emergency contraception for intercourse that has already occurred."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Waiting 2 weeks to take a pregnancy test before deciding"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting misses the window in which emergency contraception can work."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Emergency contraception must start soon after intercourse: levonorgestrel within 72 hours (effectiveness falls each day), ulipristal acetate up to 120 hours, and a copper IUD within 120 hours. The copper IUD is the most effective option and also provides ongoing contraception."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/5-6-emergency-contraception",
+        "section": "5.6 Emergency Contraception",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-015",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is caring for a 4-year-old at a paediatric clinic. According to Erikson's theory, which approach best supports this child's psychosocial development?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Provide consistent, predictable care so the child learns to trust caregivers"
+        },
+        "rationale": {
+          "en": "Incorrect. Trust vs. mistrust is the task of infancy (birth to about 18 months)."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Praise the child for completing school projects and learning new skills"
+        },
+        "rationale": {
+          "en": "Incorrect. Industry vs. inferiority is the task of the school-age child."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Let the child choose a bandage colour and help hold equipment during the visit"
+        },
+        "rationale": {
+          "en": "Correct. Children aged 3 to 5 work on initiative vs. guilt; letting them plan, choose and take part builds initiative."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage the child to explore personal values and future goals"
+        },
+        "rationale": {
+          "en": "Incorrect. Identity vs. role confusion is the task of adolescence."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Erikson's stage for ages 3 to 5 is initiative vs. guilt. Nurses support it by offering choices, encouraging play and participation, and answering children's many questions rather than dismissing them."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/38-2-specific-developmental-theories",
+        "section": "38.2 Specific Developmental Theories",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-016",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is completing a health assessment for a 78-year-old client who lives in the community. For each finding, indicate whether it is an expected age-related change or requires further assessment."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Needs to hold reading material farther away to read it"
+        },
+        "rationale": {
+          "en": "Expected. Presbyopia results from reduced lens flexibility with age."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Hearing of high-pitched voices has gradually worsened over several years"
+        },
+        "rationale": {
+          "en": "Expected. Presbycusis is gradual, age-related sensorineural hearing loss that affects high-pitched tones first."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Became confused and disoriented over the past 2 days"
+        },
+        "rationale": {
+          "en": "Further assessment. An acute change in cognition is not normal aging and may signal delirium from infection, medications or another cause."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Says she feels less thirsty than she used to"
+        },
+        "rationale": {
+          "en": "Expected. A reduced thirst response is common with aging, although the nurse should teach about regular fluid intake to prevent dehydration."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Has lost 5 kg without trying over the past 3 months"
+        },
+        "rationale": {
+          "en": "Further assessment. Unintended weight loss is not a normal part of aging and may reflect malnutrition, depression or disease."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Expected age-related change"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Requires further assessment"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c2"
+    },
+    "rationale": {
+      "en": "Normal aging includes presbyopia, presbycusis and a reduced thirst response. Sudden changes, such as acute confusion or unexplained weight loss, are not normal aging and need prompt assessment."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/41-1-growth-and-development-stages",
+        "section": "41.1 Growth and Development Stages (older adults)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Lifespan Development",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/lifespan-development/pages/15-1-physical-aging-in-late-adulthood",
+        "section": "15.1 Physical Aging in Late Adulthood",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-017",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse has used a professional interpreter to teach a client and family about warning signs to report after discharge. Which action best evaluates their understanding?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ask, \"Do you have any questions?\""
+        },
+        "rationale": {
+          "en": "Incorrect. Clients may say they have no questions even when they have not understood; this does not show understanding."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Through the interpreter, ask the client and family to explain in their own words which signs they would report and to whom"
+        },
+        "rationale": {
+          "en": "Correct. Teach-back checks understanding directly and lets the nurse correct misunderstandings."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the family an English handout to review at home"
+        },
+        "rationale": {
+          "en": "Incorrect. Written material in a language the family does not read does not evaluate or support learning."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Have the client sign a form stating that teaching was completed"
+        },
+        "rationale": {
+          "en": "Incorrect. A signature documents that teaching happened, not that it was understood."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Teach-back (asking clients to explain or show in their own words what they learned) is an effective way to evaluate teaching and check health literacy. Use professional interpreters and plain language, and reteach until the client can explain the key points correctly."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/17-4-evaluation-of-teaching-and-learning",
+        "section": "17.4 Evaluation of Teaching and Learning",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/17-3-the-nurses-role-in-patient-and-family-education",
+        "section": "17.3 The Nurse's Role in Patient and Family Education",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-018",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "Complete the statement about Canada's Guidance on Alcohol and Health."
+    },
+    "template": {
+      "en": "Canada's Guidance on Alcohol and Health (2023) describes alcohol risk as a continuum. Having [[b1]] standard drinks or fewer per week is low risk, 3 to 6 per week is [[b2]] risk, and 7 or more is increasingly high risk. When a person is pregnant or trying to get pregnant, [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "10"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "15"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "7"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "The 2023 guidance sets the low-risk level at 2 standard drinks or fewer per week, replacing the 2011 limits of 10 (women) and 15 (men)."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "low"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "moderate"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "no added"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Three to 6 standard drinks per week is moderate risk; risk rises with each additional drink, so less is better."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "one drink a day is safe after the first trimester"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "only small amounts of wine are safe"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "there is no known safe amount of alcohol"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "The guidance states there is no known safe amount of alcohol when pregnant or trying to get pregnant."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Canada's Guidance on Alcohol and Health: 0 drinks per week avoids alcohol-related harm, 1–2 is low risk, 3–6 moderate risk and 7 or more increasingly high risk. Have no more than 2 drinks on any one occasion. No amount is known to be safe in pregnancy."
+    },
+    "references": [
+      {
+        "title": "More than 6 drinks a week puts your health at risk: New Canada's Guidance on Alcohol and Health",
+        "publisher": "Canadian Centre on Substance Use and Addiction",
+        "url": "https://ccsa.ca/more-6-drinks-week-puts-your-health-risk-new-canadas-guidance-alcohol-and-health",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-019",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "A nurse in a primary care clinic reviews the charts of four clients aged 48 to 72. According to the Canadian Task Force on Preventive Health Care, which client should be offered referral for lung cancer screening with low-dose CT?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A 48-year-old who has smoked 1 pack a day for 30 years"
+        },
+        "rationale": {
+          "en": "Incorrect. The recommendation applies to adults aged 55 to 74; this client is too young."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A 66-year-old who smoked 1 pack a day for 20 years and quit 5 years ago"
+        },
+        "rationale": {
+          "en": "Incorrect. This is a 20 pack-year history, below the 30 pack-year threshold."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A 72-year-old who smoked 2 packs a day for 25 years and quit 22 years ago"
+        },
+        "rationale": {
+          "en": "Incorrect. The pack-year history qualifies, but the client quit more than 15 years ago."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A 61-year-old who smoked 1.5 packs a day for 25 years and quit 8 years ago"
+        },
+        "rationale": {
+          "en": "Correct. Aged 55 to 74, 37.5 pack-years (at least 30) and quit less than 15 years ago."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "The Task Force recommends annual low-dose CT, up to 3 consecutive years, for adults aged 55 to 74 with at least 30 pack-years who smoke or quit less than 15 years ago, done in centres with expertise. Pack-years = packs per day x years smoked. Chest X-ray is not recommended for screening."
+    },
+    "references": [
+      {
+        "title": "Lung Cancer (2016)",
+        "publisher": "Canadian Task Force on Preventive Health Care",
+        "url": "https://canadiantaskforce.ca/guidelines/published-guidelines/lung-cancer/",
+        "section": "Recommendations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: The CTFPHC ended its mandate on 31 March 2026 and its pages are archived; confirm this recommendation is still current (successor: National Advisory Committee on Preventive Health Services) and consistent with provincial screening programs. Provincial programs (e.g., Ontario Lung Screening Program) use their own eligibility criteria."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-020",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse observes a breastfeeding session on postpartum day 1. Which observations indicate an effective latch? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The baby's mouth opens wide before latching on."
+        },
+        "rationale": {
+          "en": "Correct. A wide-open mouth lets the baby take in the areola, not just the nipple."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The baby's lips are flanged outward around the areola."
+        },
+        "rationale": {
+          "en": "Correct. Flanged lips and the tongue below the nipple are signs of a good latch."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The baby's chest is against the parent's chest with the head straight, not turned."
+        },
+        "rationale": {
+          "en": "Correct. Good alignment supports an effective latch and swallowing."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The parent feels sharp nipple pain throughout the feed."
+        },
+        "rationale": {
+          "en": "Incorrect. Ongoing pain suggests a shallow latch, which causes sore, cracked nipples."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "The nipple looks creased or flattened after the feed."
+        },
+        "rationale": {
+          "en": "Incorrect. An irregularly shaped nipple after feeding is a sign of an ineffective latch."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "The baby holds only the tip of the nipple in the mouth."
+        },
+        "rationale": {
+          "en": "Incorrect. The areola, not just the nipple, should be in the baby's mouth."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "An effective latch: mouth wide open, lips flanged, areola in the mouth, chest to chest with the head straight, rhythmic sucking and a comfortable nipple. Pain, cracked nipples or a misshapen nipple after feeds suggest an ineffective latch that needs correcting."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/21-3-breasts-and-breast-feeding",
+        "section": "21.3 Breasts and Breast-Feeding",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-021",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "During the first hour after an uncomplicated vaginal birth, how often should the nurse assess the client's vital signs, fundus and lochia?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Every 15 minutes"
+        },
+        "rationale": {
+          "en": "Correct. In the fourth stage, assessments are done every 15 minutes in the first hour, then every 30 minutes in the second hour."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Every 30 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Every 30 minutes is the frequency for the second hour after birth."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Every hour"
+        },
+        "rationale": {
+          "en": "Incorrect. Hourly checks are used in the third and fourth hours, not the first."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Every 4 hours"
+        },
+        "rationale": {
+          "en": "Incorrect. This is far too infrequent during the period of highest risk for hemorrhage."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "The fourth stage of labour (the 1 to 4 hours after the placenta is delivered) has the highest risk of postpartum hemorrhage. Assess vital signs, fundus, lochia and perineum every 15 minutes for the first hour, every 30 minutes for the second, then hourly."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/18-4-nursing-care-during-the-fourth-stage-of-labor",
+        "section": "18.4 Nursing Care During the Fourth Stage of Labor",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-022",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "A nurse is assessing a term newborn at 6 hours of age. Which findings require follow-up with the health care provider? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Respiratory rate of 74 breaths/min with expiratory grunting"
+        },
+        "rationale": {
+          "en": "Correct. The normal rate is 30 to 60 breaths/min, and grunting signals respiratory distress."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Bluish hands and feet with a pink trunk"
+        },
+        "rationale": {
+          "en": "Incorrect. Acrocyanosis is an expected finding in the first days of life."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tense, bulging anterior fontanelle while the baby is quiet"
+        },
+        "rationale": {
+          "en": "Correct. A bulging fontanelle may signal increased intracranial pressure, hydrocephalus, meningitis or hemorrhage."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Heart rate of 138 beats/min"
+        },
+        "rationale": {
+          "en": "Incorrect. The normal newborn heart rate is 110 to 160 beats/min."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Urethral opening on the underside (ventral surface) of the penis"
+        },
+        "rationale": {
+          "en": "Correct. This is hypospadias, which needs paediatric urology follow-up before any circumcision."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Irregular breathing with pauses of 5 to 10 seconds"
+        },
+        "rationale": {
+          "en": "Incorrect. Periodic breathing is normal in newborns; apnea is a pause of 20 seconds or longer."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Know the normal newborn ranges (heart rate 110–160, respirations 30–60, flat soft fontanelles) and expected variations (acrocyanosis, periodic breathing). Report signs of respiratory distress, bulging or sunken fontanelles and congenital anomalies."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/23-1-physical-assessment-of-the-newborn",
+        "section": "23.1 Physical Assessment of the Newborn",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/22-1-apgar-scoring",
+        "section": "22.1 Apgar Scoring",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-023",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "The parents of a 10-month-old who weighs 9 kg ask when they can turn the child's car seat to face forward. Which response by the nurse is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"At 1 year of age, whatever the child's size.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Transport Canada does not use a fixed age; the seat's limits determine when to change."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"As soon as your child can sit without support.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Sitting is not a criterion; rear-facing protects the head, neck and spine in a crash."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Keep it rear-facing until your child reaches the seat's rear-facing weight or height limit.\""
+        },
+        "rationale": {
+          "en": "Correct. Children should stay rear-facing as long as possible, until they reach the seat manufacturer's limits."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"When your child's feet touch the back of the vehicle seat.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Legs touching the seat back is not a reason to turn the seat forward."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Transport Canada describes four stages: rear-facing until the seat's weight or height limit is reached; forward-facing with a harness (at least 10 kg); booster seat (at least 18 kg); then the seat belt alone once it fits properly. Provincial and territorial laws set minimum requirements."
+    },
+    "references": [
+      {
+        "title": "Choosing a child car seat or booster seat",
+        "publisher": "Transport Canada",
+        "url": "https://tc.canada.ca/en/road-transportation/child-car-seat-safety/choosing-child-car-seat-booster-seat",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-024",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse at a harm reduction program is teaching a family member how to respond to a suspected opioid overdose using a take-home naloxone kit. Place the actions in the order the nurse teaches them."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stay with the person until emergency responders arrive"
+        },
+        "rationale": {
+          "en": "Fourth. Naloxone lasts about 30 to 120 minutes, which is shorter than many opioids, so breathing can slow again."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give one dose of naloxone"
+        },
+        "rationale": {
+          "en": "Second. Naloxone temporarily reverses opioid effects such as slowed breathing."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Call 911 or the local emergency number"
+        },
+        "rationale": {
+          "en": "First. Emergency help is needed even if naloxone works, because its effect can wear off."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "If there is no response after 2 to 3 minutes, give a second dose"
+        },
+        "rationale": {
+          "en": "Third. More than one dose may be needed, depending on the opioid and amount taken."
+        }
+      }
+    ],
+    "answer": [
+      "c",
+      "b",
+      "d",
+      "a"
+    ],
+    "rationale": {
+      "en": "Health Canada teaches: stay and help, call 911, give naloxone, give another dose if there is no response in 2 to 3 minutes, and stay until help arrives, because naloxone can wear off before the opioid. The Good Samaritan Drug Overdose Act protects people who call for help from simple possession charges."
+    },
+    "references": [
+      {
+        "title": "Naloxone",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/opioids/naloxone.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Confirm the sequence matches current provincial naloxone training (some programs add rescue breathing or chest compressions between doses)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-health-promotion-025",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 58-year-old client with no urinary symptoms and no family history of prostate cancer asks whether he should have a yearly PSA blood test. Which response reflects the Canadian Task Force on Preventive Health Care recommendation?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Yes, a yearly PSA test is recommended for all men over 50.\""
+        },
+        "rationale": {
+          "en": "Incorrect. The Task Force recommends against PSA screening in every age group."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"The Task Force recommends against routine PSA screening. You can talk with your provider about your own questions and values.\""
+        },
+        "rationale": {
+          "en": "Correct. The Task Force recommends against PSA screening; for ages 55 to 69 the recommendation is weak, so a discussion of the client's values with the provider is appropriate."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"PSA screening is recommended only once you develop urinary symptoms.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Urinary symptoms need clinical assessment, not screening; the recommendation against screening includes men with urinary symptoms or benign prostatic hyperplasia."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"You should start PSA testing at 70, when the risk is highest.\""
+        },
+        "rationale": {
+          "en": "Incorrect. The Task Force strongly recommends against PSA screening for men aged 70 and older."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "The CTFPHC recommends against PSA screening for prostate cancer at all ages (strong under 55 and at 70 or older; weak for ages 55 to 69). A weak recommendation means some people may choose screening after an informed discussion with their provider."
+    },
+    "references": [
+      {
+        "title": "Prostate Cancer (2014)",
+        "publisher": "Canadian Task Force on Preventive Health Care",
+        "url": "https://canadiantaskforce.ca/guidelines/published-guidelines/prostate-cancer/",
+        "section": "Recommendations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: The CTFPHC ended its mandate on 31 March 2026 and its pages are archived; confirm this recommendation is still current (successor: National Advisory Committee on Preventive Health Services) and consistent with provincial screening programs."
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,1818 @@
+[
+  {
+    "id": "nacc-psw-adl-assistance-026",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "While helping Mr. Singh with toileting, the PSW notices that his stool is black and tarry. His care plan does not list any iron supplement. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Document it as normal, since darker stool is very common in older adults"
+        },
+        "rationale": {
+          "en": "Incorrect. Normal stool is brown. Black, tarry stool is a change that must be reported."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Report it to the nurse right away and keep the stool if policy allows"
+        },
+        "rationale": {
+          "en": "Correct. Black, tarry stool can mean bleeding high in the digestive tract. The nurse needs to know promptly so she can assess."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Offer extra fluids and check his next bowel movement"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting delays the assessment of possible bleeding."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell him his stomach is bleeding and that he must go to hospital"
+        },
+        "rationale": {
+          "en": "Incorrect. PSWs do not diagnose, and this could frighten him; the nurse assesses the finding."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Normal stool is brown, soft and formed. Black or tarry stool can come from iron or from bleeding higher in the digestive tract; red stool can come from lower bleeding or foods such as beets. Report abnormal colour, consistency, odour, amount or pain promptly."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/bowel-elimination/",
+        "section": "7.3 Bowel Elimination",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-027",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "The nurse asks the PSW to collect a midstream urine specimen from Ms. Bélanger, who can use the toilet. Which instruction is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Collect the first few millilitres of the stream, then finish in the toilet"
+        },
+        "rationale": {
+          "en": "Incorrect. The first part of the stream carries organisms from the skin and urethra and contaminates the sample."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Place the used toilet tissue into the container along with the urine"
+        },
+        "rationale": {
+          "en": "Incorrect. Toilet paper contaminates the specimen."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Pour the urine from her bedpan into the container after a bowel movement"
+        },
+        "rationale": {
+          "en": "Incorrect. Urine mixed with stool is contaminated and unsuitable for testing."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "After perineal care, void a little into the toilet, then into the container"
+        },
+        "rationale": {
+          "en": "Correct. The first part of the stream flushes organisms from outside the body, so the sample collected afterwards is cleaner."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "For a midstream specimen: label the container, perform perineal care, have the client void a small amount first and then into the container, keep toilet paper out, seal the lid, and store the specimen as policy directs, refrigerated if there is no lab on site."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/specimen-collection/",
+        "section": "7.4 Specimen Collection",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Training Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 8, element G",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-028",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "When should the PSW empty a client's ostomy pouch?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "When it is one-third to one-half full"
+        },
+        "rationale": {
+          "en": "Correct. Emptying at this point keeps the pouch light so it is less likely to leak or pull away from the skin."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Only when it is completely full"
+        },
+        "rationale": {
+          "en": "Incorrect. A full pouch is heavy and more likely to leak or come off."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Once a day at bedtime, whatever its contents"
+        },
+        "rationale": {
+          "en": "Incorrect. When to empty depends on how full the pouch is, not on the time of day."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Every time the client finishes a meal"
+        },
+        "rationale": {
+          "en": "Incorrect. Meals do not decide when to empty the pouch; how full it is does."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Empty an ostomy pouch when it is one-third to one-half full of stool, urine or gas, because a heavier pouch is more likely to leak or come off. The whole pouching system is usually changed every 4 to 7 days, or sooner for leaks, odour, itching or burning."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/ostomies/",
+        "section": "7.5 Ostomies",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-029",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Patel's colostomy pouch is leaking, and the skin around her stoma is red and sore. Changing her pouch is part of the PSW's care plan. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Change the pouch now and report the sore skin to the nurse"
+        },
+        "rationale": {
+          "en": "Correct. Stool on the skin causes breakdown, so a leaking pouch is changed right away, and skin irritation is reported promptly."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tape the edges of the pouch and change it on the scheduled day"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaking stool keeps damaging the skin; a leaking pouch is not patched."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Apply moisturizing lotion around the stoma before the new barrier"
+        },
+        "rationale": {
+          "en": "Incorrect. Lotion or moisture stops the barrier sticking to the skin, which causes more leaks."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Cut the barrier opening much larger so it does not touch the stoma"
+        },
+        "rationale": {
+          "en": "Incorrect. An opening that is too large leaves skin exposed to stool; it is cut about 2 mm larger than the stoma."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Stool on the skin around a stoma causes breakdown, so leaking pouches are changed promptly. Clean gently with warm water, dry well, size the barrier opening about 2 mm larger than the stoma, and report red, sore or broken skin and any stoma that looks dusky, purple, black or pale."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/ostomies/",
+        "section": "7.5 Ostomies",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Training Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 8, element G",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-030",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mr. Rossi has weak hands and needs help eating his lunch. Which action by the PSW is best?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stand beside the bed so that the meal can be finished more quickly"
+        },
+        "rationale": {
+          "en": "Incorrect. Standing over the client encourages rushing; sitting allows a calm pace and better observation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Mix all the foods together so every spoonful has everything"
+        },
+        "rationale": {
+          "en": "Incorrect. Mixing food is unappetizing and disrespectful; offer foods in the order the client prefers."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Wait until he has finished eating before offering any drink"
+        },
+        "rationale": {
+          "en": "Incorrect. Offering sips during the meal helps him chew and swallow and supports hydration."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Sit facing him, offer small bites, and let him swallow each one"
+        },
+        "rationale": {
+          "en": "Correct. Sitting with him allows a relaxed pace and close observation, and small bites with time to swallow lower the risk of choking."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "When assisting with eating, position the client upright, sit next to or facing the client, cut food into bite-sized pieces, tell the client when food is hot, allow time between bites, and record intake and any chewing or swallowing problems."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/assisting-with-eating/",
+        "section": "6.3 Assisting with Eating",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-031",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "While the PSW is helping Mrs. Abebe with dinner, she coughs after each spoonful and her voice sounds wet and gurgly. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give her a drink of thin water to help wash the food down"
+        },
+        "rationale": {
+          "en": "Incorrect. Thin liquids are hard to control for someone with swallowing problems and may be aspirated."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stop feeding her, keep her upright, and report to the nurse"
+        },
+        "rationale": {
+          "en": "Correct. Coughing and a wet, gurgly voice are signs of swallowing difficulty and possible aspiration. Stopping and reporting lets the team reassess her diet and care plan."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Lay her down to rest until the coughing settles"
+        },
+        "rationale": {
+          "en": "Incorrect. Lying flat increases the risk that food or fluid enters the lungs."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Offer larger spoonfuls so she finishes before she tires"
+        },
+        "rationale": {
+          "en": "Incorrect. Larger bites are harder to control and increase the risk of choking."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Coughing, choking or a gurgly, wet voice during or after swallowing can signal dysphagia and aspiration, which can lead to aspiration pneumonia. Stop, keep the client upright, and report so the team can reassess the texture, consistency and care plan."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/assisting-with-nutrition-needs/",
+        "section": "6.2 Swallowing and Dysphagia",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/assisting-with-eating/",
+        "section": "6.3 Assisting with Eating",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-032",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mr. Kowalski has dysphagia. After he finishes his meal, how should the PSW position him?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Help him lie down for a nap right away"
+        },
+        "rationale": {
+          "en": "Incorrect. Lying down right after a meal increases the risk of aspirating food left in the throat."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Lower the head of the bed to about 15 degrees"
+        },
+        "rationale": {
+          "en": "Incorrect. This is too low to protect a client with dysphagia from aspiration."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep him sitting upright for at least 30 minutes"
+        },
+        "rationale": {
+          "en": "Correct. Staying upright after eating helps food move down and lowers the risk of aspiration."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Turn him onto his stomach so he can rest"
+        },
+        "rationale": {
+          "en": "Incorrect. Lying prone after a meal is unsafe for a client with swallowing problems."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "For clients with dysphagia: sit upright for meals, offer small spoonfuls (about half a teaspoon), encourage a chin tuck and two swallows per bite, check for food pocketed in the cheeks, and keep the client upright for 30 to 60 minutes after eating."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/assisting-with-eating/",
+        "section": "6.3 Assisting with Eating",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: source gives 30–60 minutes upright after meals (procedure says 30); confirm wording matches current practice."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-033",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Silva's diet card says she needs a pureed diet because of swallowing difficulty. Her grandson brings her favourite deli sandwich and asks the PSW to help her eat it. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Cut the sandwich into very small pieces and help her eat it slowly"
+        },
+        "rationale": {
+          "en": "Incorrect. Small pieces of solid food are still the wrong texture and can cause choking."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain the diet keeps her safe and report the request to the nurse"
+        },
+        "rationale": {
+          "en": "Correct. The texture is ordered to protect her from choking. Reporting the request lets the team discuss safe options with the client and family."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Let her eat it, because family members may bring in any food they like"
+        },
+        "rationale": {
+          "en": "Incorrect. The diet order protects her from choking; the PSW does not set it aside."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Blend the sandwich with water in the kitchen and serve it"
+        },
+        "rationale": {
+          "en": "Incorrect. Home-blended food may not match the ordered texture; texture changes are set by the care team."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Texture-modified diets and thickened fluids are ordered for clients at risk of choking. The PSW checks that food is the right texture and fluids are the right consistency at every meal, and reports requests for changes so the team can reassess the plan of care."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/special-diets/",
+        "section": "6.4 Special Diets",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/assisting-with-nutrition-needs/",
+        "section": "6.2 Swallowing and Dysphagia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-034",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Hassan receives all his nutrition through a feeding tube and is to have nothing by mouth (NPO). He tells the PSW his mouth is very dry and asks for a glass of water. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Explain he cannot drink, give mouth care, and tell the nurse he is thirsty"
+        },
+        "rationale": {
+          "en": "Correct. This respects the NPO order, relieves his discomfort, and lets the nurse know about his thirst."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give him a few small sips of water to ease the dryness in his mouth and throat"
+        },
+        "rationale": {
+          "en": "Incorrect. A client who is NPO must not drink; even small sips could be aspirated."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Offer him a cup of ice chips, since they do not count as a drink"
+        },
+        "rationale": {
+          "en": "Incorrect. Ice chips melt into water and are given only if the care plan allows them."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Reassure him that the dryness is expected and will soon pass"
+        },
+        "rationale": {
+          "en": "Incorrect. This dismisses his discomfort. Mouth care matters for NPO clients, and the nurse should know he is thirsty."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Clients with enteral feeding are usually NPO, so frequent mouth care is essential: brush the teeth, moisten the lips, and offer ice chips or hard candy only if the care plan allows. Report the client's complaints to the nurse."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/special-diets/",
+        "section": "6.4 Special Diets",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/caring-for-clients-with-tubes-and-devices/",
+        "section": "10.2 Caring for Clients with Tubes and Devices",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-035",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Arsenault is on intake and output monitoring. At lunch she drinks a 250 mL cup of tea and half of a 200 mL carton of milk. What should the PSW record as her fluid intake?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "450 mL"
+        },
+        "rationale": {
+          "en": "Incorrect. This counts the whole carton of milk, but she drank only half."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "250 mL"
+        },
+        "rationale": {
+          "en": "Incorrect. This leaves out the milk she drank."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "350 mL"
+        },
+        "rationale": {
+          "en": "Correct. 250 mL of tea plus 100 mL of milk (half of 200 mL) equals 350 mL."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "300 mL"
+        },
+        "rationale": {
+          "en": "Incorrect. This is a calculation error; half of 200 mL is 100 mL, so the total is 350 mL."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Fluid intake is recorded in millilitres, counting only what the client actually drank. Here, 250 mL + (200 mL ÷ 2) = 350 mL. Record it on the intake and output sheet as the agency directs (1 cup = 250 mL)."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/special-diets/",
+        "section": "6.4 Special Diets",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Training Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 8, element E",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-036",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "The nurse asks the PSW to place a client in semi-Fowler's position. How high should the head of the bed be raised?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "About 45 degrees"
+        },
+        "rationale": {
+          "en": "Incorrect. About 45 degrees is Fowler's position."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "About 60 to 90 degrees"
+        },
+        "rationale": {
+          "en": "Incorrect. This is high Fowler's position."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Flat, with the feet higher than the head"
+        },
+        "rationale": {
+          "en": "Incorrect. This describes the Trendelenburg position, not semi-Fowler's."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "About 30 degrees"
+        },
+        "rationale": {
+          "en": "Correct. Semi-Fowler's position raises the head of the bed about 30 degrees."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Semi-Fowler's: head of bed about 30 degrees, often used for breathing problems or tube feeding. Fowler's: about 45 degrees. High Fowler's: about 60 to 90 degrees. Supine is flat on the back; lateral is side-lying, which relieves pressure on the coccyx."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/positioning-clients-in-bed/",
+        "section": "8.3 Positioning Clients in Bed",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-037",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "Two PSWs are moving Mrs. Delorme up in bed. Which preparation is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Leave the head of the bed raised so she is already partly sitting up"
+        },
+        "rationale": {
+          "en": "Incorrect. Moving a client uphill against gravity increases effort and the risk of injury to staff."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Lift her by placing their hands under her armpits"
+        },
+        "rationale": {
+          "en": "Incorrect. Pulling under the arms can injure the client's shoulders and the workers' backs."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Set the bed at the chest height of the taller worker"
+        },
+        "rationale": {
+          "en": "Incorrect. Safe working height is at the waist level of the shortest worker."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Flatten the bed, lock the brakes, and use a friction-reducing sheet"
+        },
+        "rationale": {
+          "en": "Correct. A flat bed and a friction-reducing sheet reduce effort, friction and shear, and locked brakes stop the bed from moving."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Moving a client up in bed takes two workers. Flatten the bed, lock the brakes, set it at the waist level of the shortest worker, put a pillow against the headboard, and use a draw sheet and friction-reducing sheet to reduce friction and shear."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/positioning-clients-in-bed/",
+        "section": "8.3 Positioning Clients in Bed",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-038",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Wong is on bed rest and can barely move his legs. Which action helps prevent a pressure injury on his heels?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Massage his heels firmly with lotion at least once each shift"
+        },
+        "rationale": {
+          "en": "Incorrect. Firm massage can damage tissue over bony areas that may already be injured."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tuck the top sheet tightly over his feet to keep them still"
+        },
+        "rationale": {
+          "en": "Incorrect. Tight linens push down on the feet and add pressure on the heels and toes."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Place a pillow under his calves so his heels float off the bed"
+        },
+        "rationale": {
+          "en": "Correct. Floating the heels removes pressure from them completely."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Rest his heels on a folded bath towel to cushion them"
+        },
+        "rationale": {
+          "en": "Incorrect. A towel still leaves the heels bearing weight; the goal is to lift them off the surface."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Bedbound clients need repositioning at least every two hours, alternating sides and back, with skin checks at each turn. Floating the heels with pillows or heel protectors relieves pressure, and supporting the feet in a neutral position helps prevent foot drop."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-4-positioning-in-bed",
+        "section": "9.4 Positioning in Bed",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: RNAO pressure injury guideline could not be opened; confirm heel offloading advice against current RNAO guidance."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-039",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "A PSW is caring for four residents. Which resident is at greatest risk of developing a pressure injury?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A resident who is incontinent, eats very little, and needs help to turn in bed"
+        },
+        "rationale": {
+          "en": "Correct. This resident has several risk factors at once: moisture, poor nutrition and limited mobility."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A resident who walks with a walker and eats most of her meals"
+        },
+        "rationale": {
+          "en": "Incorrect. She is mobile and well nourished, so her risk is lower."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A resident who uses a wheelchair all day, shifts his own weight, and is continent"
+        },
+        "rationale": {
+          "en": "Incorrect. Sitting adds some risk, but shifting his own weight and staying dry lower it."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A resident who is confused but walks around the unit all day"
+        },
+        "rationale": {
+          "en": "Incorrect. Confusion matters, but frequent walking relieves pressure on the skin."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Pressure injury risk rises with reduced mobility and activity, moisture such as incontinence, poor nutrition, reduced sensory perception, and friction and shear, which are the factors scored on the Braden Scale. PSWs report clients with these factors, and any skin changes, so the nurse can assess risk."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/8-2-wound-assessment",
+        "section": "8.2 Wound Assessment",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-4-positioning-in-bed",
+        "section": "9.4 Positioning in Bed",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-040",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "While the PSW is doing passive range-of-motion exercises on Ms. Asante's shoulder, she winces and says it hurts. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Gently push the joint a little further each time to improve her flexibility"
+        },
+        "rationale": {
+          "en": "Incorrect. Forcing a joint past the point of pain can injure it."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stop moving the joint at the point of pain and report it to the nurse"
+        },
+        "rationale": {
+          "en": "Correct. Range-of-motion exercises are never pushed into pain. The nurse needs to know so the plan can be reviewed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Move the joint faster so the exercise is over sooner"
+        },
+        "rationale": {
+          "en": "Incorrect. Fast movements increase pain and the risk of injury; range of motion is done slowly and smoothly."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Skip all of her exercises for the rest of the week"
+        },
+        "rationale": {
+          "en": "Incorrect. Stopping all exercise without direction can lead to stiffness and contractures; the nurse decides on changes."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "In passive range of motion another person moves the client's joints; in active range of motion the client moves them; active-assisted is a mix. Move each joint slowly and smoothly, support it, never force it past pain or resistance, and report pain. Range-of-motion exercise helps prevent stiffness and contractures."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-2-assessing-mobility",
+        "section": "9.2 Assessing Mobility",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/22-1-importance-of-activity-movement-and-alignment",
+        "section": "22.1 Importance of Activity, Movement, and Alignment",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Training Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 8, element H",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-041",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mr. Leblanc has a weak left leg and uses a single-point cane. In which hand should he hold the cane?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "His left hand, on the same side as the weak leg"
+        },
+        "rationale": {
+          "en": "Incorrect. Holding the cane on the weak side gives less support and causes him to lean toward that side."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Whichever hand he writes with"
+        },
+        "rationale": {
+          "en": "Incorrect. The hand is chosen by which leg is weak, not by handedness."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "His right hand"
+        },
+        "rationale": {
+          "en": "Correct. The cane is held on the strong side, opposite the weak leg, so it widens his base of support."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Both hands, with the cane in front of his body"
+        },
+        "rationale": {
+          "en": "Incorrect. A single-point cane is held in one hand at the side."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "A cane is held in the hand opposite the weak or painful leg and moves forward with the weak leg: cane, then weak leg, then strong leg. It is fitted so the elbow is slightly bent, and it needs a rubber tip to prevent slipping."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+        "section": "9.3 Transferring Patients",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/assisting-a-client-to-ambulate-using-assistive-devices/",
+        "section": "8.8 Client Ambulation Using Assistive Devices",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-042",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Moreau is learning to walk with a standard walker that has four rubber-tipped legs. Which instruction is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Step forward with both legs first, then lift the walker to catch up"
+        },
+        "rationale": {
+          "en": "Incorrect. Stepping before the walker is placed leaves her without support."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Push the walker well ahead and lean forward to reach it"
+        },
+        "rationale": {
+          "en": "Incorrect. Placing the walker too far ahead makes her lean forward and lose her balance; it is moved a short distance."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Step while the back legs of the walker are still lifted"
+        },
+        "rationale": {
+          "en": "Incorrect. She should not step until all four legs of the walker are on the floor."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Move the walker, then step with the weak leg, then the strong leg"
+        },
+        "rationale": {
+          "en": "Correct. This sequence keeps the walker in place to support her before she steps."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Walker sequence: walker, weak leg, strong leg. Move the walker a short distance, step only when all four legs are on the floor, grip both handles, and check that the top of the walker lines up with the wrist crease."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/assisting-a-client-to-ambulate-using-assistive-devices/",
+        "section": "8.8 Client Ambulation Using Assistive Devices",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-043",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "While the PSW is walking with Mrs. Kim using a gait belt, her knees suddenly buckle and she begins to fall. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Try to hold her upright until she regains her balance"
+        },
+        "rationale": {
+          "en": "Incorrect. Trying to stop a fall can injure both the client and the PSW."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hold her close and ease her to the floor, protecting her head"
+        },
+        "rationale": {
+          "en": "Correct. Controlling the fall and protecting the head reduces injury to both the client and the PSW."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Let go of the belt and step back to avoid being pulled down"
+        },
+        "rationale": {
+          "en": "Incorrect. Letting go leaves her to fall without control and increases the risk of injury, especially to the head."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Call out for help and wait for another worker to catch her"
+        },
+        "rationale": {
+          "en": "Incorrect. There is no time to wait; the PSW must control the fall now and call for help afterwards."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Never try to stop a client from falling. Widen your stance, bring the client close, bend your knees and lower the client to the floor, protecting the head. Stay with the client, do not get them up alone, call for help, and report the fall immediately."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/fall-prevention/",
+        "section": "8.10 Fall Prevention",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-044",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Novak has left-sided weakness and can bear weight on both legs with help. Where should the PSW place the wheelchair before a transfer from the bed?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "On his right side, angled about 45 degrees, with the brakes locked"
+        },
+        "rationale": {
+          "en": "Correct. He transfers toward his stronger side, the angle shortens the pivot, and locked brakes keep the chair from rolling."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "On his left side, so that his weak leg is closest to the chair"
+        },
+        "rationale": {
+          "en": "Incorrect. The client moves toward the stronger side, which can bear weight and pivot."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Facing him at the foot of the bed, with the brakes left off"
+        },
+        "rationale": {
+          "en": "Incorrect. The chair must be close and angled, and unlocked brakes let the chair roll away."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Behind the PSW, ready to be pulled closer during the transfer"
+        },
+        "rationale": {
+          "en": "Incorrect. Moving the chair during the transfer is unsafe; it is positioned and locked beforehand."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "For a one-person transfer, the client must be able to bear weight and follow directions. Lower and lock the bed, place the wheelchair on the stronger side at about 45 degrees with brakes locked, use non-slip footwear and a gait belt if required, and never let the client hold the worker's neck."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/types-of-client-transfers-transfers-without-mechanical-assistive-devices/",
+        "section": "8.6 Transfers without Mechanical Assistive Devices",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+        "section": "9.3 Transferring Patients",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-045",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Gagnon's care plan says she is a one-person transfer with a gait belt. This morning she cannot bear weight on her legs and seems drowsier than usual. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep her safely in bed and report the change before any transfer"
+        },
+        "rationale": {
+          "en": "Correct. She no longer matches her care plan, so the transfer method needs reassessment, and the change in alertness needs prompt reporting."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Do the usual one-person transfer but hold the gait belt more firmly"
+        },
+        "rationale": {
+          "en": "Incorrect. A client who cannot bear weight is not safe for a one-person transfer; both she and the PSW could be injured."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask her visiting husband to help lift her into the chair"
+        },
+        "rationale": {
+          "en": "Incorrect. Family members are not trained workers, and manual lifting is unsafe under no-lift policies."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Use the mechanical lift right away without telling anyone"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the transfer method without reassessment bypasses the team, and her drowsiness still needs reporting."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Transfer methods are based on the client's assessed level of assistance. When a client's ability changes, the PSW does not continue with the usual transfer; they keep the client safe and report the change to the nurse or supervisor for reassessment."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Training Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 8, element H",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/levels-of-assistance/",
+        "section": "8.4 Levels of Assistance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-046",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW is about to transfer Mr. Ali with a full-body mechanical lift. The sling is in place, but the PSW's coworker has been called to another room. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Do the lift alone, since the machine carries his weight"
+        },
+        "rationale": {
+          "en": "Incorrect. One person cannot safely run the lift and guide and reassure the client at the same time."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wait until a second trained worker is available"
+        },
+        "rationale": {
+          "en": "Correct. Two trained people are needed to use a mechanical lift safely."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask Mr. Ali's adult son to steady the sling during the lift"
+        },
+        "rationale": {
+          "en": "Incorrect. Family members are not trained in the equipment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Transfer him by hand with a gait belt instead"
+        },
+        "rationale": {
+          "en": "Incorrect. A client assessed for a mechanical lift should not be transferred manually; this risks injury and breaks no-lift policies."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Before using a mechanical lift, review the transfer plan, be trained, check that the lift works and that the client's weight is within its capacity, use the correct sling, and have two people. Never substitute equipment or switch to a manual lift."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/transferring-a-client-using-a-mechanical-lift/",
+        "section": "8.9 Transferring a Client Using a Mechanical Lift",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+        "section": "9.3 Transferring Patients",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-047",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "The PSW is asked to take Mrs. Benoit's temperature with an oral thermometer, but she has just finished a cup of hot tea. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Take the reading now and subtract 1 °C from the result"
+        },
+        "rationale": {
+          "en": "Incorrect. PSWs do not adjust readings; guessing a correction gives an inaccurate result."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Have her rinse her mouth with cold water, then take the reading right away"
+        },
+        "rationale": {
+          "en": "Incorrect. Cold water also changes mouth temperature and gives a false reading."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Take it now and record it as an accurate reading"
+        },
+        "rationale": {
+          "en": "Incorrect. The reading would be falsely high because of the hot tea."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wait 15 to 25 minutes, or use another route allowed by policy"
+        },
+        "rationale": {
+          "en": "Correct. Hot drinks raise the temperature in the mouth, so waiting or using another route gives an accurate reading."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Hot or cold food or drink alters oral temperature: wait 15 to 25 minutes (about 5 minutes after gum or smoking), or use another route such as tympanic or axillary if policy allows. The PSW measures, records and reports; the nurse interprets."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/temperature/",
+        "section": "9.6 Temperature",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-048",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "While taking Mr. Duval's radial pulse, the PSW notices the beats are irregular. How long should the PSW count?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "For 15 seconds, then multiply by 4"
+        },
+        "rationale": {
+          "en": "Incorrect. A short count multiplied up exaggerates errors when the rhythm is irregular."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "For 30 seconds, then multiply by 2"
+        },
+        "rationale": {
+          "en": "Incorrect. This is acceptable only when the rhythm is regular."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "For one full minute"
+        },
+        "rationale": {
+          "en": "Correct. An irregular pulse is counted for a full minute for an accurate rate."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Until the rhythm becomes regular again"
+        },
+        "rationale": {
+          "en": "Incorrect. The rhythm may not become regular; the PSW counts for one minute and reports the irregularity."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Use the pads of the first three fingers, not the thumb, on the thumb side of the wrist. Count for 30 seconds and multiply by 2 if regular, or a full minute if irregular. The normal adult resting rate is about 60 to 100 beats per minute. Record and report rate and rhythm; the nurse interprets."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/pulse/",
+        "section": "9.7 Pulse",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-049",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Yeboah has just walked back from the dining room. She sits down with her legs crossed and asks the PSW to take her blood pressure. What should the PSW do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Take the reading right away while she is settled in the chair"
+        },
+        "rationale": {
+          "en": "Incorrect. Measuring right after walking can give a falsely high reading."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Take it with her arm hanging down at her side"
+        },
+        "rationale": {
+          "en": "Incorrect. The arm should be bare and supported at heart level."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Chat with her during the reading to help her relax"
+        },
+        "rationale": {
+          "en": "Incorrect. Talking during the measurement can change the reading; she is asked not to talk or move."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Have her uncross her legs and rest quietly for about 5 minutes"
+        },
+        "rationale": {
+          "en": "Correct. Activity and crossed legs both raise blood pressure; resting with legs uncrossed gives an accurate reading."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "For an accurate blood pressure: the client rests seated for 5 minutes with legs uncrossed, the bare arm is supported at heart level, the cuff fits the arm size, and the client does not talk or move. The PSW records and reports; the nurse or physician interprets."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/blood-pressure/",
+        "section": "9.10 Blood Pressure",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-050",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Pelletier, 76, has cold hands. His finger pulse oximeter reads 88%, and he says he feels fine. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Report the reading and his cold hands to the nurse promptly"
+        },
+        "rationale": {
+          "en": "Correct. The reading is below the expected range. Cold hands can cause a falsely low result, but the nurse must decide that, so the PSW reports both."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Record the result as normal because he says he feels fine"
+        },
+        "rationale": {
+          "en": "Incorrect. Feeling fine does not make the reading normal, and the PSW does not interpret results."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Remove the probe and record that no reading was possible"
+        },
+        "rationale": {
+          "en": "Incorrect. A low reading must not be ignored or left unreported."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Turn up his oxygen flow to raise the reading"
+        },
+        "rationale": {
+          "en": "Incorrect. Adjusting oxygen is not a PSW task; it is done by the nurse as ordered."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "An oxygen saturation of about 97 to 100% is expected, and a little lower (about 95%) may be acceptable in adults over 70. Cold hands, poor circulation and nail polish can give falsely low readings, but the PSW does not judge whether a reading is true: report the value and anything that may affect accuracy."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/oxygen-saturation/",
+        "section": "9.9 Oxygen Saturation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the expected SpO2 range for older adults (source says about 95% may be acceptable over age 70)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,387 @@
+[
+  {
+    "id": "nclex-rn-pharmacology-051",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is caring for a client who receives parenteral nutrition (PN) through a PICC. Which actions are appropriate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Monitor capillary blood glucose as ordered"
+        },
+        "rationale": {
+          "en": "Correct. The high dextrose load can cause hyperglycemia, and interruptions can cause hypoglycemia, so glucose is monitored regularly."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Change the PN administration set every 24 hours"
+        },
+        "rationale": {
+          "en": "Correct. PN tubing is changed every 24 hours because the nutrient-rich solution supports microbial growth."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Use aseptic technique and new sterile tubing with each new bag"
+        },
+        "rationale": {
+          "en": "Correct. PN is a high infection risk; aseptic handling and new sterile tubing for each bag reduce CLABSI."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Record intake and output"
+        },
+        "rationale": {
+          "en": "Correct. Intake and output are monitored to detect fluid overload or deficit during PN."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Run the PN through a short peripheral catheter if the PICC becomes occluded"
+        },
+        "rationale": {
+          "en": "Incorrect. Central PN has a high osmolarity that irritates small veins and can cause phlebitis and thrombosis; it must not go through a peripheral catheter."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Check that the PN bag label matches the current prescription before hanging it"
+        },
+        "rationale": {
+          "en": "Correct. PN is reordered often based on lab values, so the nurse verifies that each bag is the right formulation for this client."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "PN care: give central PN only through a central line, at the exact prescribed rate on a pump; monitor glucose, electrolytes and intake and output; use strict asepsis; and change tubing every 24 hours. Watch for CLABSI, fluid overload and glucose imbalance."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-3-parenteral-and-enteral-nutrition",
+        "section": "19.3 Parenteral and Enteral Nutrition",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/5-3-intravenous-fluid-therapy-total-parenteral-nutrition-and-blood-products",
+        "section": "5.3 Intravenous Fluid Therapy, Total Parenteral Nutrition, and Blood Products",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion",
+        "section": "13.3 Intravenous Infusion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-052",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "Furosemide 40 mg IV push is prescribed for a client with fluid overload. How should the nurse give this dose?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "As fast as possible, in under 10 seconds"
+        },
+        "rationale": {
+          "en": "Incorrect. Rapid IV push of furosemide can cause ototoxicity (hearing loss)."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Over 30 seconds through the port farthest from the client"
+        },
+        "rationale": {
+          "en": "Incorrect. IV push medications are given through the port closest to the client, and 30 seconds is too fast for furosemide."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Over 15 seconds, followed by a rapid saline flush"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving it this quickly risks ototoxicity, and a rapid flush effectively speeds up the dose."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Over at least 2 minutes, to reduce the risk of ototoxicity"
+        },
+        "rationale": {
+          "en": "Correct. Furosemide 40 mg IV is pushed over about 2 minutes to prevent hearing loss."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Check the recommended IV push rate for every drug in a drug guide or with pharmacy. Give it through the port closest to the client and flush before and after if no fluids are running. Furosemide pushed too fast can cause hearing loss."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion",
+        "section": "13.3 Intravenous Infusion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-053",
+    "exam": "nclex-rn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client who weighs 75 kg has a heparin infusion of 25,000 units in 500 mL D5W running at 18 units/kg/h. The 6-hour aPTT is above the target range, and the protocol directs the nurse to decrease the infusion by 2 units/kg/h without holding it. What is the new rate in mL/h?"
+    },
+    "answer": {
+      "value": 24,
+      "tolerance": 0.1,
+      "unit": "mL/h"
+    },
+    "rationale": {
+      "en": "New dose: 18 − 2 = 16 units/kg/h. Hourly dose: 16 units/kg/h × 75 kg = 1,200 units/h. Concentration: 25,000 units ÷ 500 mL = 50 units/mL. Rate: 1,200 ÷ 50 = 24 mL/h. Have a second nurse independently double-check the rate change, and recheck the aPTT as the protocol directs."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations",
+        "section": "2.4 Dosage Calculations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-054",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client has received a continuous IV heparin infusion for 5 days. Which findings require the nurse's immediate follow-up? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Platelet count has fallen from 220 × 10⁹/L to 98 × 10⁹/L"
+        },
+        "rationale": {
+          "en": "Correct. A drop of more than 50% after about 5 days of heparin suggests heparin-induced thrombocytopenia."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Black, tarry stool"
+        },
+        "rationale": {
+          "en": "Correct. Melena signals gastrointestinal bleeding, the main adverse effect of anticoagulants."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "aPTT is 2 times the baseline value, within the protocol's target range"
+        },
+        "rationale": {
+          "en": "Incorrect. This is the expected therapeutic effect and needs no change."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "New severe headache with confusion"
+        },
+        "rationale": {
+          "en": "Correct. A sudden severe headache or confusion can signal intracranial hemorrhage, an emergency."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Bleeding gums when brushing and new large bruises"
+        },
+        "rationale": {
+          "en": "Correct. New bleeding signs suggest excessive anticoagulation and need prompt reporting."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Small, stable bruise at an old IV site"
+        },
+        "rationale": {
+          "en": "Incorrect. A small bruise that is not growing is expected with anticoagulation and needs only monitoring."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Monitor heparin for both therapeutic effect (aPTT or anti-Xa in target) and harm: bleeding (melena, hematuria, gum bleeding, severe headache) and HIT (platelets falling 50% or more). Tell expected findings apart from those needing urgent action."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-055",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client receiving palliative care at home has a prescription for HYDROmorphone 1 mg subcut every hour PRN. The symptom management kit contains HYDROmorphone 2 mg/mL and 10 mg/mL. Which action by the visiting RN best reduces the risk of a harmful dosing error?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use the 10 mg/mL product so that the injection volume is small and comfortable"
+        },
+        "rationale": {
+          "en": "Incorrect. A dose of 0.1 mL from a high-concentration product makes a ten-fold error much more likely, as in a fatal Canadian incident."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Prepare several doses from the 10 mg/mL product and label them on tape on the storage cup"
+        },
+        "rationale": {
+          "en": "Incorrect. Using a high concentration and labelling the container rather than each syringe both contributed to a fatal overdose reported by ISMP Canada."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Use the 2 mg/mL product, label the syringe with drug, concentration and dose in mg and mL, and complete an independent double check"
+        },
+        "rationale": {
+          "en": "Correct. Using the lowest suitable concentration, labelling each syringe clearly and doing an independent double check of high-alert opioids are ISMP Canada recommendations."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the caregiver to draw up the doses so the nurse can review their technique at the next visit"
+        },
+        "rationale": {
+          "en": "Incorrect. Unsupervised preparation without a check shifts the risk to the caregiver and gives no independent verification."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Opioids are high-alert medications. Choose the lowest concentration that fits the dose, express doses in both mg and mL, label every syringe, and perform and document an independent double check. Make naloxone available, and teach caregivers the signs of opioid toxicity."
+    },
+    "references": [
+      {
+        "title": "Palliative Care at Home, Part 2: Analysis of a Fatal Incident (Safety Bulletin 2026, Vol. 26, Issue 6)",
+        "publisher": "ISMP Canada",
+        "url": "https://ismpcanada.ca/bulletin/palliative-care-at-home-part-2/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/2-4-dosage-calculations",
+        "section": "2.4 Dosage Calculations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]
