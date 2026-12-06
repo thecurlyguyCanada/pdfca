@@ -3,6 +3,7 @@
  * Printable practice, built in the browser with jsPDF: a 100-question practice exam with answer key, skills
  * checklists (PSW) and a lab values and medication safety sheet. Needs access on this device.
  */
+import type { jsPDF as JsPDFClass } from 'jspdf';
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { FileDown } from 'lucide-react';
@@ -24,7 +25,7 @@ export interface CheatDoc { note: Loc; sources: { title: string; url: string }[]
 
 async function pdfDoc() {
     const mod = await import('jspdf');
-    const JsPDF = ((mod as unknown as { jsPDF?: typeof mod.default }).jsPDF ?? mod.default) as typeof mod.default;
+    const JsPDF = ((mod as unknown as { jsPDF?: typeof JsPDFClass }).jsPDF ?? mod.default) as typeof JsPDFClass;
     const doc = new JsPDF({ unit: 'pt', format: 'letter' });
     const W = doc.internal.pageSize.getWidth(); const H = doc.internal.pageSize.getHeight(); const M = 54;
     let y = M;

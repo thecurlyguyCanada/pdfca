@@ -62,3 +62,14 @@ export function landlordChoices(lang: Lang): CheckoutChoice[] {
     const fr = lang === 'fr';
     return [{ product: p.id, label: fr ? 'N4, N12, N9 et bail type, 90 jours' : 'N4, N12, N9 and Standard Lease, 90 days', priceCents: p.priceCents, monthlyCents: p.plan ? PLANS[p.plan].priceCents : null, note: fr ? 'Avis et baux illimités pendant 90 jours' : 'Unlimited notices and leases for 90 days' }];
 }
+
+export function lettersChoices(lang: Lang, doc: 'statdec' | 'travel'): CheckoutChoice[] {
+    const fr = lang === 'fr';
+    const one = PRODUCTS[`letters:${doc}`];
+    const both = PRODUCTS['letters:both'];
+    const name = doc === 'statdec' ? (fr ? 'Déclaration solennelle' : 'Statutory declaration') : (fr ? 'Lettre de consentement au voyage' : 'Travel consent letter');
+    return [
+        { product: one.id, label: fr ? `${name}, 90 jours` : `${name}, 90 days`, priceCents: one.priceCents, monthlyCents: null, note: fr ? 'PDF et Word, téléchargements illimités' : 'PDF and Word, unlimited downloads' },
+        { product: both.id, label: fr ? 'Les deux documents, 90 jours' : 'Both documents, 90 days', priceCents: both.priceCents, monthlyCents: null, note: fr ? 'Déclaration solennelle et lettre de consentement' : 'Statutory declaration and travel consent letter' },
+    ];
+}

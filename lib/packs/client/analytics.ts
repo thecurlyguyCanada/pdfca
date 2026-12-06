@@ -6,7 +6,7 @@
 type Gtag = (...args: unknown[]) => void;
 const gtag = (): Gtag | null => (typeof window !== 'undefined' && typeof (window as unknown as { gtag?: Gtag }).gtag === 'function' ? (window as unknown as { gtag: Gtag }).gtag : null);
 
-export function track(event: 'diagnostic_started' | 'diagnostic_completed' | 'begin_checkout' | 'purchase' | 'sample_answered' | 'mock_completed' | 'passed_clicked', params: Record<string, string | number | boolean | undefined> = {}) {
+export function track(event: 'diagnostic_started' | 'diagnostic_completed' | 'begin_checkout' | 'purchase' | 'sample_answered' | 'mock_completed' | 'passed_clicked' | 'pack_download', params: Record<string, string | number | boolean | undefined> = {}) {
     gtag()?.('event', event, params);
 }
 
