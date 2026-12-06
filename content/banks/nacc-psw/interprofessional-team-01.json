@@ -1,0 +1,1206 @@
+[
+  {
+    "id": "nacc-psw-interprofessional-team-001",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "interprofessional-team",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mr. Haddad, 74, had a stroke that weakened his right hand. He tells the PSW he wants to dress himself again but cannot manage buttons or socks. Which team member specializes in recommending adaptive equipment and techniques for dressing?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Physiotherapist"
+        },
+        "rationale": {
+          "en": "Incorrect. The physiotherapist focuses on mobility, strength, balance and walking. Adapting daily tasks such as dressing is mainly the occupational therapist's area."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Occupational therapist"
+        },
+        "rationale": {
+          "en": "Correct. Occupational therapists help clients relearn and adapt activities of daily living, such as dressing, and recommend aids like button hooks and sock aids."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Speech-language pathologist"
+        },
+        "rationale": {
+          "en": "Incorrect. The speech-language pathologist assesses communication and swallowing, not dressing skills or dressing aids."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Social worker"
+        },
+        "rationale": {
+          "en": "Incorrect. The social worker helps with social and emotional needs, transitions and community resources, not with dressing techniques."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Know each team member's main focus: the occupational therapist (OT) adapts daily activities and recommends equipment; the physiotherapist (PT) treats mobility problems; the speech-language pathologist (SLP) addresses communication and swallowing; the social worker links clients to social supports. The PSW reports the client's goal to the nurse so the team can involve the right professional, then follows the OT's recommendations as written in the plan of care."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/15-6-interprofessional-approach-to-health-care",
+        "section": "15.6 Interprofessional Approach to Health Care",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 3, Element A",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-interprofessional-team-002",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "interprofessional-team",
+    "difficulty": 1,
+    "stem": {
+      "en": "A resident in a long-term care home is recovering from hip surgery. Her plan of care includes a daily walking program using a two-wheeled walker. Which team member most likely designed the walking program and chose the walker?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Recreation therapist"
+        },
+        "rationale": {
+          "en": "Incorrect. Recreation therapists plan leisure, social and therapeutic activities based on the resident's interests; they do not prescribe walking programs or gait aids after surgery."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Registered dietitian"
+        },
+        "rationale": {
+          "en": "Incorrect. The dietitian plans nutrition, which supports healing, but does not design mobility programs or select walking aids."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Occupational therapist"
+        },
+        "rationale": {
+          "en": "Incorrect. Occupational therapists focus on daily activities such as bathing and dressing and the equipment for them. Walking programs and gait training after surgery are mainly the physiotherapist's role."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Physiotherapist"
+        },
+        "rationale": {
+          "en": "Correct. Physiotherapists evaluate and treat mobility problems, build strength and endurance, and recommend mobility aids such as walkers."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "The physiotherapist assesses mobility and designs exercise and walking programs, including the choice of mobility aid. The PSW carries out the walking program exactly as written in the plan of care and reports pain, dizziness, unsteadiness or refusals to the nurse so the team can adjust the plan."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/15-6-interprofessional-approach-to-health-care",
+        "section": "15.6 Interprofessional Approach to Health Care",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 8, Element D",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-interprofessional-team-003",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "interprofessional-team",
+    "difficulty": 2,
+    "stem": {
+      "en": "While helping Mrs. Nakamura with lunch, the PSW notices that she coughs after most sips of water and her voice sounds wet and gurgly. The PSW stops the meal and reports to the nurse. Which team member is the nurse most likely to involve to assess her swallowing and recommend safe food and fluid textures?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Speech-language pathologist"
+        },
+        "rationale": {
+          "en": "Correct. Speech-language pathologists assess swallowing as well as communication and recommend safe food and fluid textures to reduce the risk of aspiration."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Occupational therapist"
+        },
+        "rationale": {
+          "en": "Incorrect. An occupational therapist may suggest adaptive utensils or seating for meals, but swallowing assessment and texture recommendations are most often done by the speech-language pathologist."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Recreation therapist"
+        },
+        "rationale": {
+          "en": "Incorrect. Recreation therapists plan leisure and social programs; they do not assess swallowing."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Pharmacist"
+        },
+        "rationale": {
+          "en": "Incorrect. The pharmacist reviews medications and can advise whether a pill may be crushed, but does not assess a client's swallowing."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Coughing during or after drinking and a wet, gurgly voice can signal swallowing difficulty (dysphagia) and a risk of aspiration. The PSW stops feeding, keeps the client upright, reports promptly to the nurse, and then follows the texture and positioning directions the speech-language pathologist adds to the plan of care."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/15-6-interprofessional-approach-to-health-care",
+        "section": "15.6 Interprofessional Approach to Health Care",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 8, Element E",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-interprofessional-team-004",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "interprofessional-team",
+    "difficulty": 2,
+    "stem": {
+      "en": "At a care conference, the registered dietitian adds a nutritional supplement drink twice a day between meals for Mr. Mensah, who has been losing weight. What is the PSW's role in this part of the plan of care?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Choose a different supplement if he does not like the flavour"
+        },
+        "rationale": {
+          "en": "Incorrect. Switching products changes the plan of care. The PSW reports that he dislikes the flavour so the dietitian or nurse can decide on an alternative."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the supplement with his meals so he drinks it all at once"
+        },
+        "rationale": {
+          "en": "Incorrect. The dietitian scheduled it between meals, possibly so it does not reduce his appetite at meals. The PSW does not change the timing."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Offer the supplement as scheduled and record how much he drinks"
+        },
+        "rationale": {
+          "en": "Correct. The PSW carries out the plan as written, records intake accurately and reports refusals or poor intake to the nurse."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Decide whether he still needs the supplement based on his weight"
+        },
+        "rationale": {
+          "en": "Incorrect. Evaluating whether a nutrition plan is working belongs to the dietitian and nurse. The PSW contributes by reporting weights and intake."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "The dietitian plans nutrition care; the PSW implements the plan as written, measures and records intake when asked by a physician, nurse or dietitian, and reports refusals, dislikes and changes. Changing products, timing or need is a team decision, not a PSW decision."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 8, Element E",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/15-6-interprofessional-approach-to-health-care",
+        "section": "15.6 Interprofessional Approach to Health Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-interprofessional-team-005",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "interprofessional-team",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mrs. Tremblay, a home care client, tells the PSW she is worried she can no longer afford her rent and does not know what financial help exists. The PSW reports this to the supervisor. Which team member is best suited to help her explore benefits and community resources?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Physiotherapist"
+        },
+        "rationale": {
+          "en": "Incorrect. The physiotherapist treats mobility problems and does not help clients find financial or housing supports."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Registered practical nurse"
+        },
+        "rationale": {
+          "en": "Incorrect. The RPN provides nursing care and can share concerns with the team, but connecting clients with financial and community supports is the social worker's focus."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Occupational therapist"
+        },
+        "rationale": {
+          "en": "Incorrect. The occupational therapist assesses daily activities and home safety, not eligibility for financial benefits."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Social worker"
+        },
+        "rationale": {
+          "en": "Correct. Social workers support clients' social and emotional needs, help with transitions and connect clients with community resources, including financial supports."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Social workers help clients with social, emotional and practical needs such as finances, housing, transitions and community services. The PSW does not give financial advice; the PSW listens, reports the concern to the supervisor, and the team arranges a referral."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/15-6-interprofessional-approach-to-health-care",
+        "section": "15.6 Interprofessional Approach to Health Care",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/2-4-collaborative-care",
+        "section": "2.4 Collaborative Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-interprofessional-team-006",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "interprofessional-team",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Ferreira, a new resident in a long-term care home, spends most of the day alone in his room. While helping him wash, the PSW learns that he loved gardening and playing dominoes. What is the PSW's most appropriate action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Share this with the team, including the recreation staff"
+        },
+        "rationale": {
+          "en": "Correct. Passing on his interests lets the team, including recreation staff, plan activities that are meaningful to him and include them in his plan of care."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Encourage him to join whatever group activity is running today"
+        },
+        "rationale": {
+          "en": "Incorrect. An invitation is kind, but choosing any activity for him ignores his interests, and the useful information never reaches the team."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Bring plants from home to his room so he can do some gardening"
+        },
+        "rationale": {
+          "en": "Incorrect. Acting on one's own outside the plan of care can cross professional boundaries and may conflict with home policies, such as infection control or allergies."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Record in his chart that he refuses to take part in activities"
+        },
+        "rationale": {
+          "en": "Incorrect. He has not refused anything. This would be inaccurate documentation and could label him unfairly."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "PSWs often learn clients' life stories, interests and routines. Sharing them with the interprofessional team (for example, recreation therapy staff who plan leisure and social programs) supports person-centred care and helps prevent isolation. Contributing suggestions to the plan of care is part of the PSW's team role."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 3, Elements C and F",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 8, Element D",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-interprofessional-team-007",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "interprofessional-team",
+    "difficulty": 1,
+    "stem": {
+      "en": "A resident in a long-term care home has symptoms of a possible urinary tract infection. Besides a physician, which team member is authorized in Ontario to diagnose the infection, order a urine test and prescribe an antibiotic?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Registered practical nurse (RPN)"
+        },
+        "rationale": {
+          "en": "Incorrect. RPNs assess clients and provide nursing care, but they are not authorized to diagnose an infection or prescribe antibiotics."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Occupational therapist (OT)"
+        },
+        "rationale": {
+          "en": "Incorrect. Occupational therapists assess and treat problems with daily activities. Diagnosing infections and prescribing are outside their role."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Nurse practitioner (NP)"
+        },
+        "rationale": {
+          "en": "Correct. Nurse practitioners are registered nurses with advanced education who are authorized to diagnose, order and interpret diagnostic tests, and prescribe medications."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Physiotherapist (PT)"
+        },
+        "rationale": {
+          "en": "Incorrect. Physiotherapists assess and treat movement problems; they do not diagnose infections or prescribe antibiotics."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "In Ontario, physicians and nurse practitioners diagnose illnesses, order tests and prescribe treatment. The PSW's role is to observe and report changes (for example, new confusion, fever or changes in urine) to the nurse, never to suggest a diagnosis or treatment."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Nurse Practitioner",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41038_strdrnec.pdf",
+        "section": "Scope of Practice",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/15-6-interprofessional-approach-to-health-care",
+        "section": "15.6 Interprofessional Approach to Health Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-interprofessional-team-008",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "interprofessional-team",
+    "difficulty": 2,
+    "stem": {
+      "en": "At 0200 in a long-term care home, the PSW finds that Mrs. Osei, who is usually alert and oriented, is confused and restless, and her skin feels hot. What should the PSW do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Phone her daughter, who is her substitute decision-maker"
+        },
+        "rationale": {
+          "en": "Incorrect. Contacting the family or SDM is done according to policy, usually by the nurse after assessing the resident. The PSW reports through the chain of reporting first."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Report the changes right away to the nurse in charge"
+        },
+        "rationale": {
+          "en": "Correct. A sudden change in condition must be reported promptly to the nurse, who assesses the resident and decides on next steps."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Write the changes in the flow sheet and tell the day shift"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting several hours delays assessment of a possibly serious change. Documentation follows, but it does not replace a prompt verbal report."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Call the physician on call and describe the changes to them"
+        },
+        "rationale": {
+          "en": "Incorrect. This bypasses the nurse. The nurse assesses the resident and decides whether to contact the physician or nurse practitioner."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Follow the chain of reporting: the PSW reports changes in a client's condition promptly to the nurse or supervisor, then documents according to policy. The nurse assesses and contacts the physician, nurse practitioner or family as needed. A sudden change from the client's usual state, such as new confusion, is always reported right away."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 3, Element C",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 6, Element F",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-interprofessional-team-009",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "interprofessional-team",
+    "difficulty": 3,
+    "stem": {
+      "en": "The RPN assigns the PSW to walk Mr. Kowalski in the hallway after breakfast, as written in his plan of care. When the PSW helps him sit up on the side of the bed, he says he feels dizzy and he looks pale. What is the PSW's best action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Walk him a shorter distance than usual and stay close beside him"
+        },
+        "rationale": {
+          "en": "Incorrect. Walking a client who is dizzy and pale risks a fall, and shortening the walk changes the assignment without the nurse's input."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Have him stand for a minute to see whether the dizziness passes"
+        },
+        "rationale": {
+          "en": "Incorrect. Standing while dizzy increases the risk of fainting and falling. The change needs to be reported before any activity."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Skip the walk today and record that he refused the activity"
+        },
+        "rationale": {
+          "en": "Incorrect. He did not refuse; this would be inaccurate documentation, and the change in his condition would go unreported."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Help him lie back down safely and report the change to the RPN"
+        },
+        "rationale": {
+          "en": "Correct. The PSW keeps him safe, holds the assigned activity and reports the new symptoms to the nurse who made the assignment."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Accepting an assignment does not mean carrying it out no matter what. When the client's condition is not what the plan expects, the PSW makes the client safe, does not proceed, and reports to the nurse. Unregulated care providers must know when and to whom to report and when to ask for help."
+    },
+    "references": [
+      {
+        "title": "Practice Guideline: Working With Unregulated Care Providers",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41014_workingucp.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 2, Element A",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-interprofessional-team-010",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "interprofessional-team",
+    "difficulty": 3,
+    "stem": {
+      "en": "In home care, a nurse taught the PSW a procedure for Mr. Abara and confirmed that the PSW can do it safely for him. The scheduler now asks the PSW to do the same procedure for another client, Ms. Lindqvist, which no PSW has done for her before. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ask that a nurse decide on and teach it for Ms. Lindqvist first"
+        },
+        "rationale": {
+          "en": "Correct. Teaching for a procedure is often client-specific. A nurse must decide that it is appropriate for Ms. Lindqvist and that the PSW is competent to do it for her."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Do the procedure for Ms. Lindqvist exactly as it was taught for Mr. Abara"
+        },
+        "rationale": {
+          "en": "Incorrect. Being taught for one client does not mean the procedure is safe or appropriate for another client, whose condition and risks may differ."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask Ms. Lindqvist's family to show how they usually do the procedure"
+        },
+        "rationale": {
+          "en": "Incorrect. Family members may be allowed to do some procedures for a household member, but that does not give the PSW the teaching or authority to do it."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Refuse to visit Ms. Lindqvist until a different worker is assigned"
+        },
+        "rationale": {
+          "en": "Incorrect. Refusing the whole visit leaves her other care needs unmet. The PSW raises the specific concern so it can be resolved."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "When a nurse teaches a procedure to an unregulated care provider, the nurse considers the client's condition, the risks and the predictability of outcomes; the teaching may apply to one client only. The PSW performs a taught procedure only for the client(s) it was taught for and asks the supervisor or nurse before doing it for anyone else."
+    },
+    "references": [
+      {
+        "title": "Practice Guideline: Working With Unregulated Care Providers",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41014_workingucp.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 2, Element D",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-interprofessional-team-011",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "interprofessional-team",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW uses SBAR to report to the RN: \"This is Priya, the PSW on Maple unit. I'm calling about Mr. Dubois in room 12. He has had no urine in his catheter bag since 0800.\" Which part of SBAR is this?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Background"
+        },
+        "rationale": {
+          "en": "Incorrect. Background gives relevant history, such as the client's diagnosis, recent changes and what has already been done."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Assessment"
+        },
+        "rationale": {
+          "en": "Incorrect. Assessment is the reporter's view of the underlying concern; for a PSW, a description of what has changed compared with the client's usual state."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Situation"
+        },
+        "rationale": {
+          "en": "Correct. The Situation states who is calling, which client it concerns, and briefly what the problem is and when it started."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Recommendation"
+        },
+        "rationale": {
+          "en": "Incorrect. The Recommendation states what the reporter is requesting, for example, \"Can you come and check him now?\""
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "SBAR stands for Situation, Background, Assessment and Recommendation. It gives every team member, including PSWs, a predictable structure for reporting a concern clearly and briefly. The Situation opens the report with your name and unit, the client, and a short statement of the problem and when it began."
+    },
+    "references": [
+      {
+        "title": "SBAR: A Shared Structure for Effective Team Communication (Implementation Toolkit, 2nd ed.)",
+        "publisher": "Toronto Rehabilitation Institute (UHN) and Canadian Patient Safety Institute",
+        "url": "https://uhn.ca/torontorehab/education/sbar/documents/sbar_toolkit.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/1-2-intercollaborative-care",
+        "section": "1.2 Intercollaborative Care (ISBAR)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-interprofessional-team-012",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "interprofessional-team",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Ahmed, 88, usually walks to the dining room on her own, but this morning she is drowsy and has eaten almost nothing. Which report from the PSW to the RPN best follows SBAR and stays within the PSW role?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Mrs. Ahmed in room 6 seems a bit off today. She's probably just tired. You might want to look in on her later if you get a chance.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This vague \"hint and hope\" report gives no specific observations, minimizes the change and makes no clear request, so the nurse may not act in time."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"This is Leo, PSW. Mrs. Ahmed in room 6 is drowsy and ate two bites of breakfast. She usually walks to the dining room alone. Can you come and see her now?\""
+        },
+        "rationale": {
+          "en": "Correct. It states the situation, gives her usual baseline, describes the change without diagnosing it, and ends with a clear request."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"This is Leo, PSW. Mrs. Ahmed in room 6 has another urinary infection. She is drowsy and not eating. She needs a urine test and antibiotics started this morning.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Naming a diagnosis and recommending tests and medication is beyond the PSW role. The PSW reports observations; the nurse assesses."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"This is Leo, PSW. Mrs. Ahmed in room 6 is drowsy and not eating. I'll note it in her chart so the next shift can follow up on it when they arrive.\""
+        },
+        "rationale": {
+          "en": "Incorrect. A sudden change needs prompt verbal reporting now. Leaving it for the next shift delays assessment."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "SBAR helps a reporter move from hints to a clear message that leads to action. When a PSW uses SBAR, the Assessment is a factual description of what has changed compared with the client's usual state, not a diagnosis, and the Recommendation is a clear request, such as asking the nurse to assess the client now."
+    },
+    "references": [
+      {
+        "title": "SBAR: A Shared Structure for Effective Team Communication (Implementation Toolkit, 2nd ed.)",
+        "publisher": "Toronto Rehabilitation Institute (UHN) and Canadian Patient Safety Institute",
+        "url": "https://uhn.ca/torontorehab/education/sbar/documents/sbar_toolkit.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 3, Element C",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-interprofessional-team-013",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "interprofessional-team",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW arrives 15 minutes late for a day shift in a long-term care home and has missed the start-of-shift huddle. What should the PSW do before starting resident care?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Get report from the nurse on the assignment and any new risks"
+        },
+        "rationale": {
+          "en": "Correct. The huddle shares assignments, overnight changes and safety risks. The PSW needs this information from the nurse before giving care."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Start with the residents who were on the PSW's assignment yesterday"
+        },
+        "rationale": {
+          "en": "Incorrect. Assignments and residents' conditions may have changed overnight; starting without current information is unsafe."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Begin morning care and catch up on the huddle notes during break"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting until break means giving care without knowing about new risks, such as a fall overnight or new precautions."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask a coworker which residents still need help and start with them"
+        },
+        "rationale": {
+          "en": "Incorrect. A coworker may not know about changes to the assignment or residents' conditions; the nurse is the right source."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Shift reports and huddles pass on assignments, changes in clients' conditions and safety concerns, such as new diet orders, isolation precautions or falls. A PSW who misses report seeks the information from the nurse or supervisor before starting care. Not sharing or not asking for needed information is a common cause of team communication failures."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 3, Elements B and D",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/15-5-collaborative-practice",
+        "section": "15.5 Collaborative Practice",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-interprofessional-team-014",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "interprofessional-team",
+    "difficulty": 2,
+    "stem": {
+      "en": "The PSW is invited to a care conference for Mr. Lee, a resident the PSW cares for most days. Which contribution from the PSW is most helpful to the team?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A suggestion that the physician change his bedtime sleeping pill"
+        },
+        "rationale": {
+          "en": "Incorrect. Medication decisions belong to the prescriber. The PSW can describe how he sleeps but does not recommend medication changes."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "An opinion on which of his children should make his decisions"
+        },
+        "rationale": {
+          "en": "Incorrect. Who acts as substitute decision-maker is set by law and the client's own arrangements, not by the PSW's opinion."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A review of the nursing assessments recorded since admission"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse reports on nursing assessments. The PSW's value lies in first-hand observations from daily care."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "An account of his daily routines and how he responds to care"
+        },
+        "rationale": {
+          "en": "Correct. PSWs see the resident every day and can describe his routines, preferences, abilities and how he responds to care, which helps the team update the plan."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Care conferences bring the resident, family and interprofessional team together to review and update the plan of care. The PSW participates by sharing first-hand observations of daily function, preferences and responses to care, and by suggesting practical improvements, while leaving assessment, diagnosis and treatment decisions to the regulated professionals."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 3, Elements C and F",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-interprofessional-team-015",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "interprofessional-team",
+    "difficulty": 2,
+    "stem": {
+      "en": "Two PSWs share an assignment. One PSW notices that her coworker often leaves shared tasks, such as restocking linen and emptying laundry hampers, for her to finish at the end of the shift. She is starting to feel resentful. What is the best first step?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ask other coworkers whether they have noticed the same thing"
+        },
+        "rationale": {
+          "en": "Incorrect. Discussing a colleague with others behind their back is gossip; it damages trust and does not solve the problem."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Talk privately with her, using \"I\" statements about the problem"
+        },
+        "rationale": {
+          "en": "Correct. A calm, private conversation that describes the issue and its effect, without blaming, is the respectful first step. If it is not resolved, the supervisor can help."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Leave the tasks undone so the supervisor sees who is not doing them"
+        },
+        "rationale": {
+          "en": "Incorrect. This is passive-aggressive and can affect residents, for example, if clean linen runs out."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Send a written complaint to the director of care before speaking to her"
+        },
+        "rationale": {
+          "en": "Incorrect. Going straight to senior management skips direct, respectful resolution. Escalation is appropriate if the issue continues or client safety is at risk."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Respectful teamwork means raising concerns directly, privately and constructively, focusing on behaviour and shared goals rather than blame. If a conflict is not resolved, or if client safety is involved, the PSW involves the supervisor. Mutual respect and open communication are core features of effective teams."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 3, Element B",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/15-5-collaborative-practice",
+        "section": "15.5 Collaborative Practice",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-interprofessional-team-016",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "interprofessional-team",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Côté's plan of care says she needs mildly thick fluids, based on the speech-language pathologist's swallowing assessment. During lunch, a nurse who is new to the unit tells the PSW, \"Just give her regular tea, she wants it.\" What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give her the regular tea, because a nurse has given the direction"
+        },
+        "rationale": {
+          "en": "Incorrect. A direction that conflicts with the plan of care must be clarified first. Thin fluids may put her at risk of aspiration."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the regular tea in small sips while she keeps her chin tucked"
+        },
+        "rationale": {
+          "en": "Incorrect. This is the PSW changing the plan on their own. Positioning does not make thin fluids safe if thickened fluids were prescribed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hold the tea and show the nurse the care plan to clarify the direction"
+        },
+        "rationale": {
+          "en": "Correct. The PSW keeps the client safe and respectfully clarifies the conflicting direction with the nurse before acting."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Offer her plain water instead, since she does not want the thickened tea"
+        },
+        "rationale": {
+          "en": "Incorrect. Plain water is also a thin fluid, so it carries the same risk as regular tea."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "When a direction conflicts with the plan of care, the PSW does not simply comply or improvise: the PSW holds the task, points out the plan of care and clarifies with the person giving the direction (and the supervisor if needed). Asking for clarification is part of accepting direction safely. If the client wants to choose thin fluids, that is a decision for the client and the team to discuss, not one the PSW makes alone."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 3, Element B",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Working With Unregulated Care Providers",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41014_workingucp.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

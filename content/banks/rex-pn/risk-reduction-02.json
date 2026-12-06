@@ -1,0 +1,2493 @@
+[
+  {
+    "id": "rex-pn-risk-reduction-026",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "Vikram, 66, had a total knee replacement yesterday. This morning he is pale and says he feels light-headed when he sits up. The RPN reviews his results in the exhibit. Which finding is most important to report?",
+      "fr": "Vikram, 66 ans, a subi une arthroplastie totale du genou hier. Ce matin, il est pâle et dit avoir la tête légère lorsqu'il s'assoit. L'IAA examine ses résultats dans la pièce jointe. Quel résultat est le plus important à signaler?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "Results before and after surgery",
+        "fr": "Résultats avant et après la chirurgie"
+      },
+      "table": [
+        [
+          {
+            "en": "Test",
+            "fr": "Analyse"
+          },
+          {
+            "en": "Before surgery",
+            "fr": "Avant la chirurgie"
+          },
+          {
+            "en": "Postoperative day 1",
+            "fr": "Jour 1 postopératoire"
+          }
+        ],
+        [
+          {
+            "en": "Hemoglobin",
+            "fr": "Hémoglobine"
+          },
+          {
+            "en": "128 g/L",
+            "fr": "128 g/L"
+          },
+          {
+            "en": "84 g/L",
+            "fr": "84 g/L"
+          }
+        ],
+        [
+          {
+            "en": "White blood cells",
+            "fr": "Leucocytes"
+          },
+          {
+            "en": "7.4 × 10⁹/L",
+            "fr": "7,4 × 10⁹/L"
+          },
+          {
+            "en": "11.2 × 10⁹/L",
+            "fr": "11,2 × 10⁹/L"
+          }
+        ],
+        [
+          {
+            "en": "Platelets",
+            "fr": "Plaquettes"
+          },
+          {
+            "en": "245 × 10⁹/L",
+            "fr": "245 × 10⁹/L"
+          },
+          {
+            "en": "210 × 10⁹/L",
+            "fr": "210 × 10⁹/L"
+          }
+        ],
+        [
+          {
+            "en": "Potassium",
+            "fr": "Potassium"
+          },
+          {
+            "en": "4.0 mmol/L",
+            "fr": "4,0 mmol/L"
+          },
+          {
+            "en": "4.2 mmol/L",
+            "fr": "4,2 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "Heart rate",
+            "fr": "Fréquence cardiaque"
+          },
+          {
+            "en": "76/min",
+            "fr": "76/min"
+          },
+          {
+            "en": "112/min",
+            "fr": "112/min"
+          }
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The white blood cell count of 11.2 × 10⁹/L",
+          "fr": "La numération leucocytaire de 11,2 × 10⁹/L"
+        },
+        "rationale": {
+          "en": "Incorrect. A slight rise in white cells is common in the first days after surgery as part of the inflammatory response; it is monitored but is not the priority here.",
+          "fr": "Incorrect. Une légère hausse des leucocytes est fréquente dans les premiers jours après une chirurgie en raison de la réaction inflammatoire; on la surveille, mais ce n'est pas la priorité ici."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The platelet count of 210 × 10⁹/L",
+          "fr": "La numération plaquettaire de 210 × 10⁹/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This platelet count is within the typical adult range.",
+          "fr": "Incorrect. Cette numération plaquettaire se situe dans la plage habituelle chez l'adulte."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The potassium of 4.2 mmol/L",
+          "fr": "Le potassium de 4,2 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This potassium is within the typical adult range.",
+          "fr": "Incorrect. Ce potassium se situe dans la plage habituelle chez l'adulte."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The drop in hemoglobin to 84 g/L with a rising heart rate",
+          "fr": "La baisse de l'hémoglobine à 84 g/L avec une fréquence cardiaque qui augmente"
+        },
+        "rationale": {
+          "en": "Correct. A large drop in hemoglobin after surgery with tachycardia and light-headedness suggests blood loss and reduced oxygen-carrying capacity; it needs prompt reporting.",
+          "fr": "Bonne réponse. Une baisse importante de l'hémoglobine après une chirurgie, accompagnée de tachycardie et d'étourdissements, évoque une perte sanguine et une diminution de la capacité de transport de l'oxygène; il faut la signaler rapidement."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Compare postoperative results with the client's baseline, not only with the reference range. A fall in hemoglobin from about 128 to 84 g/L (typical adult male range roughly 125 to 170 g/L) with tachycardia, pallor and light-headedness suggests bleeding. Report promptly, assess the surgical site and keep the client safe from falls. Reference ranges vary between laboratories and facilities, so always interpret results against the range printed on the client's own lab report.",
+      "fr": "Il faut comparer les résultats postopératoires aux valeurs de base de la personne, et non seulement à la plage de référence. Une baisse de l'hémoglobine d'environ 128 à 84 g/L (plage habituelle chez l'homme adulte d'environ 125 à 170 g/L), accompagnée de tachycardie, de pâleur et d'étourdissements, évoque un saignement. On le signale rapidement, on évalue le site opératoire et on protège la personne contre les chutes. Les valeurs de référence varient d'un laboratoire et d'un établissement à l'autre; il faut toujours interpréter les résultats selon les valeurs indiquées dans le rapport de laboratoire de la personne."
+    },
+    "references": [
+      {
+        "title": "Normal lab values",
+        "publisher": "Medical Council of Canada",
+        "url": "https://mcc.ca/examinations-assessments/resources-to-help-with-exam-prep/normal-lab-values/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Complete Blood Count (CBC)",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/complete-blood-count-cbc",
+        "section": "Results",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing, 27.4 Postoperative Nursing Care Plan",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-4-postoperative-nursing-care-plan",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-027",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "Eight hours after a hernia repair under spinal anesthesia, Patrick, 71, has not voided. He reports lower abdominal discomfort. Which actions are appropriate for the RPN? Select all that apply.",
+      "fr": "Huit heures après la réparation d'une hernie sous rachianesthésie, Patrick, 71 ans, n'a pas uriné. Il ressent un inconfort au bas de l'abdomen. Quelles actions sont appropriées pour l'IAA? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Palpate above the pubic bone for bladder distension",
+          "fr": "Palper au-dessus du pubis pour déceler une distension de la vessie"
+        },
+        "rationale": {
+          "en": "Correct. A firm, distended bladder above the pubic bone supports urinary retention.",
+          "fr": "Bonne réponse. Une vessie ferme et distendue au-dessus du pubis appuie l'hypothèse d'une rétention urinaire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Use a bladder scanner according to agency protocol",
+          "fr": "Utiliser un échographe vésical selon le protocole de l'établissement"
+        },
+        "rationale": {
+          "en": "Correct. A bladder scan estimates the volume of retained urine noninvasively.",
+          "fr": "Bonne réponse. L'échographie vésicale estime de façon non invasive le volume d'urine retenu."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Restrict fluids until the client is able to void",
+          "fr": "Restreindre les liquides jusqu'à ce que le client puisse uriner"
+        },
+        "rationale": {
+          "en": "Incorrect. Restricting fluids does not relieve retention and can cause dehydration.",
+          "fr": "Incorrect. Restreindre les liquides ne soulage pas la rétention et peut causer une déshydratation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Help the client stand or sit in a normal position to void, with privacy",
+          "fr": "Aider le client à se tenir debout ou à s'asseoir dans une position normale pour uriner, en assurant l'intimité"
+        },
+        "rationale": {
+          "en": "Correct. A natural position, privacy and running water can help the client void.",
+          "fr": "Bonne réponse. Une position naturelle, l'intimité et le bruit de l'eau qui coule peuvent aider le client à uriner."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Report the inability to void and the scan result to the RN or prescriber",
+          "fr": "Signaler l'incapacité d'uriner et le résultat de l'échographie à l'IA ou au prescripteur"
+        },
+        "rationale": {
+          "en": "Correct. Retention after surgery needs to be reported so that catheterization can be ordered if needed.",
+          "fr": "Bonne réponse. La rétention après une chirurgie doit être signalée afin qu'un cathétérisme puisse être prescrit au besoin."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Insert an indwelling catheter right away without an order",
+          "fr": "Installer immédiatement une sonde à demeure sans ordonnance"
+        },
+        "rationale": {
+          "en": "Incorrect. Catheterization requires an order or a medical directive; indwelling catheters also increase infection risk.",
+          "fr": "Incorrect. Le cathétérisme nécessite une ordonnance ou une directive médicale; les sondes à demeure augmentent aussi le risque d'infection."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Urinary retention is a common postoperative problem, especially after spinal anesthesia, opioids or pelvic surgery. Assess for distension and discomfort, use the bladder scanner per protocol, promote normal voiding and report so that catheterization can be ordered if needed.",
+      "fr": "La rétention urinaire est un problème postopératoire fréquent, surtout après une rachianesthésie, des opioïdes ou une chirurgie pelvienne. On évalue la distension et l'inconfort, on utilise l'échographe vésical selon le protocole, on favorise une miction normale et on fait un rapport afin qu'un cathétérisme puisse être prescrit au besoin."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing, 27.4 Postoperative Nursing Care Plan",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-4-postoperative-nursing-care-plan",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing, 31.4 Postoperative Phase",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/31-4-postoperative-phase",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Skills (Open RN), 12.3 Gastrointestinal and Genitourinary Assessment",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/12%3A_Abdominal_Assessment/12.03%3A_Gastrointestinal_and_Genitourinary_Assessment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm local bladder-scan protocol thresholds and RPN authority to initiate in-and-out catheterization via medical directive."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-028",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "Siobhan, 58, is receiving oxygen by non-rebreather mask as prescribed. The RPN notices that the reservoir bag collapses completely each time she breathes in. Which action is most appropriate?",
+      "fr": "Siobhan, 58 ans, reçoit de l'oxygène par masque sans réinspiration tel que prescrit. L'IAA remarque que le sac réservoir s'affaisse complètement à chaque inspiration. Quelle action est la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Leave it as is because the bag normally empties on inspiration",
+          "fr": "Laisser tel quel parce que le sac se vide normalement à l'inspiration"
+        },
+        "rationale": {
+          "en": "Incorrect. The bag should stay at least partly inflated; complete collapse means the flow is too low.",
+          "fr": "Incorrect. Le sac doit rester au moins partiellement gonflé; un affaissement complet signifie que le débit est trop faible."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Increase the flow within the prescribed range so the bag stays inflated",
+          "fr": "Augmenter le débit dans la plage prescrite pour que le sac reste gonflé"
+        },
+        "rationale": {
+          "en": "Correct. The non-rebreather needs a flow of at least 10 to 15 L/min so the reservoir bag stays inflated; a collapsing bag means the client is not getting enough oxygen.",
+          "fr": "Bonne réponse. Le masque sans réinspiration nécessite un débit d'au moins 10 à 15 L/min pour que le sac réservoir reste gonflé; un sac qui s'affaisse signifie que la cliente ne reçoit pas assez d'oxygène."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Remove the reservoir bag so she can breathe more easily",
+          "fr": "Retirer le sac réservoir pour qu'elle respire plus facilement"
+        },
+        "rationale": {
+          "en": "Incorrect. Removing the reservoir defeats the purpose of the mask and lowers the oxygen delivered.",
+          "fr": "Incorrect. Retirer le réservoir annule l'utilité du masque et réduit l'oxygène administré."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Switch to a nasal cannula at 6 L/min",
+          "fr": "Remplacer par une lunette nasale à 6 L/min"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the device is not within the order and would deliver much less oxygen than a non-rebreather.",
+          "fr": "Incorrect. Changer de dispositif ne fait pas partie de l'ordonnance et fournirait beaucoup moins d'oxygène qu'un masque sans réinspiration."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "A non-rebreather mask delivers high oxygen concentrations (about 60% to 80%) when the flow is at least 10 to 15 L/min and the reservoir bag is inflated before and during use. Check the bag, mask fit and the client's response, and report a worsening SpO2 or work of breathing.",
+      "fr": "Le masque sans réinspiration fournit une concentration élevée d'oxygène (environ 60 % à 80 %) lorsque le débit est d'au moins 10 à 15 L/min et que le sac réservoir est gonflé avant et pendant l'utilisation. On vérifie le sac, l'ajustement du masque et la réaction de la personne, et on signale une aggravation de la SpO2 ou de l'effort respiratoire."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills (Open RN), 11.3 Oxygenation Equipment",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/11%3A_Oxygen_Therapy/11.03%3A_Oxygenation_Equipment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-029",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mohamed, 67, has been receiving oxygen by nasal cannula at 5 L/min for two days and complains that his nose is very dry and sore. Which action should the RPN take?",
+      "fr": "Mohamed, 67 ans, reçoit de l'oxygène par lunette nasale à 5 L/min depuis deux jours et se plaint d'avoir le nez très sec et douloureux. Quelle action l'IAA doit-elle poser?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Apply petroleum jelly inside the nostrils",
+          "fr": "Appliquer de la gelée de pétrole à l'intérieur des narines"
+        },
+        "rationale": {
+          "en": "Incorrect. Petroleum-based products are flammable in the presence of oxygen and should not be used.",
+          "fr": "Incorrect. Les produits à base de pétrole sont inflammables en présence d'oxygène et ne doivent pas être utilisés."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Remove the cannula for an hour to let the nose rest",
+          "fr": "Retirer la lunette pendant une heure pour laisser le nez se reposer"
+        },
+        "rationale": {
+          "en": "Incorrect. Interrupting prescribed oxygen can cause hypoxemia.",
+          "fr": "Incorrect. Interrompre l'oxygène prescrit peut causer une hypoxémie."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Add humidification according to agency policy and apply a water-based lubricant",
+          "fr": "Ajouter de l'humidification selon la politique de l'établissement et appliquer un lubrifiant à base d'eau"
+        },
+        "rationale": {
+          "en": "Correct. Humidification may be added for flows over 4 L/min or longer therapy, and water-based lubricant relieves dryness safely.",
+          "fr": "Bonne réponse. On peut ajouter de l'humidification pour un débit de plus de 4 L/min ou une thérapie prolongée, et un lubrifiant à base d'eau soulage la sécheresse de façon sécuritaire."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Reduce the flow to 2 L/min to decrease dryness",
+          "fr": "Réduire le débit à 2 L/min pour diminuer la sécheresse"
+        },
+        "rationale": {
+          "en": "Incorrect. The flow rate is prescribed and should not be lowered to manage comfort.",
+          "fr": "Incorrect. Le débit est prescrit et ne doit pas être réduit pour améliorer le confort."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Nasal cannulas deliver about 1 to 6 L/min. At higher flows or with long-term use, oxygen dries the mucous membranes; humidification and water-based lubricant help, while petroleum products are avoided. Also check the skin over the ears and nares for pressure injury.",
+      "fr": "La lunette nasale fournit environ 1 à 6 L/min. À débit élevé ou en usage prolongé, l'oxygène assèche les muqueuses; l'humidification et un lubrifiant à base d'eau aident, alors qu'on évite les produits à base de pétrole. Il faut aussi vérifier la peau derrière les oreilles et autour des narines pour prévenir les lésions de pression."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills (Open RN), 11.3 Oxygenation Equipment",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/11%3A_Oxygen_Therapy/11.03%3A_Oxygenation_Equipment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-030",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "The RPN is caring for several clients on a medical unit. Which findings are early warning signs of deterioration that should be escalated promptly? Select all that apply.",
+      "fr": "L'IAA s'occupe de plusieurs clients dans une unité de médecine. Quels résultats sont des signes précoces de détérioration qui doivent être signalés rapidement? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Respiratory rate of 28/min in a client whose rate was 16/min",
+          "fr": "Fréquence respiratoire de 28/min chez un client dont la fréquence était de 16/min"
+        },
+        "rationale": {
+          "en": "Correct. A rising respiratory rate is one of the earliest and most sensitive signs of deterioration.",
+          "fr": "Bonne réponse. Une fréquence respiratoire qui augmente est l'un des signes de détérioration les plus précoces et les plus sensibles."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "New confusion in a client who was oriented this morning",
+          "fr": "Confusion nouvelle chez une cliente qui était orientée ce matin"
+        },
+        "rationale": {
+          "en": "Correct. An acute change in mental status can signal hypoxia, sepsis or reduced perfusion to the brain.",
+          "fr": "Bonne réponse. Un changement aigu de l'état mental peut signaler une hypoxie, un sepsis ou une baisse de la perfusion cérébrale."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Urine output of 15 mL/h for 3 hours in a 70 kg adult",
+          "fr": "Débit urinaire de 15 mL/h pendant 3 heures chez un adulte de 70 kg"
+        },
+        "rationale": {
+          "en": "Correct. Output well below about 0.5 mL/kg/h suggests poor kidney perfusion or hypovolemia.",
+          "fr": "Bonne réponse. Un débit bien inférieur à environ 0,5 mL/kg/h évoque une mauvaise perfusion rénale ou une hypovolémie."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Heart rate of 76/min and regular, unchanged from baseline",
+          "fr": "Fréquence cardiaque de 76/min, régulière et inchangée par rapport à la valeur de base"
+        },
+        "rationale": {
+          "en": "Incorrect. A stable, normal heart rate is not a warning sign.",
+          "fr": "Incorrect. Une fréquence cardiaque normale et stable n'est pas un signe d'alerte."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Temperature of 37.0 °C",
+          "fr": "Température de 37,0 °C"
+        },
+        "rationale": {
+          "en": "Incorrect. This temperature is within the normal range.",
+          "fr": "Incorrect. Cette température se situe dans la plage normale."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Systolic blood pressure of 88 mm Hg in a client whose usual reading is 130",
+          "fr": "Pression artérielle systolique de 88 mm Hg chez un client dont la valeur habituelle est de 130"
+        },
+        "rationale": {
+          "en": "Correct. A significant drop in systolic pressure suggests shock or another serious problem.",
+          "fr": "Bonne réponse. Une baisse importante de la pression systolique évoque un choc ou un autre problème grave."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "Deterioration is often preceded by subtle changes in respiratory rate, mental status, blood pressure, heart rate, SpO2, temperature and urine output. Compare findings with the client's baseline, act on trends, and escalate early to the RN, prescriber or rapid response team using a structured report.",
+      "fr": "La détérioration est souvent précédée de changements subtils de la fréquence respiratoire, de l'état mental, de la pression artérielle, de la fréquence cardiaque, de la SpO2, de la température et du débit urinaire. On compare les résultats aux valeurs de base de la personne, on agit selon les tendances et on fait appel tôt à l'IA, au prescripteur ou à l'équipe d'intervention rapide au moyen d'un rapport structuré."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing, 31.4 Postoperative Phase",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/31-4-postoperative-phase",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Fundamentals (Open RN), 2.4 Communicating with Health Care Team Members",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_(OpenRN)/02%3A_Communication/2.04%3A_Communicating_with_Health_Care_Team_Members",
+        "section": "ISBARR reports",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: early-warning thresholds (e.g., urine output <0.5 mL/kg/h) reflect common early warning score criteria; confirm with the agency's EWS tool."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-031",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A stool test for occult blood is ordered for Wen, 62. Which instruction should the RPN give about collecting the sample?",
+      "fr": "Une recherche de sang occulte dans les selles est prescrite pour Wen, 62 ans. Quelle consigne l'IAA doit-elle donner sur le prélèvement?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Collect stool in a clean container or hat so it is not mixed with urine or toilet water",
+          "fr": "Recueillir les selles dans un contenant propre ou un bassin pour qu'elles ne soient pas mêlées à l'urine ou à l'eau de la toilette"
+        },
+        "rationale": {
+          "en": "Correct. Urine, toilet water and toilet paper can contaminate the specimen and alter results.",
+          "fr": "Bonne réponse. L'urine, l'eau de la toilette et le papier hygiénique peuvent contaminer l'échantillon et fausser les résultats."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Take the sample only from the outer surface of one area of stool",
+          "fr": "Prélever l'échantillon seulement à la surface d'un seul endroit des selles"
+        },
+        "rationale": {
+          "en": "Incorrect. Samples are usually taken from two different areas of the stool, as the test instructions direct.",
+          "fr": "Incorrect. On prélève habituellement à deux endroits différents des selles, selon les directives du test."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Collect the sample from the toilet bowl after flushing once",
+          "fr": "Prélever l'échantillon dans la cuvette après avoir tiré la chasse une fois"
+        },
+        "rationale": {
+          "en": "Incorrect. Flushing and toilet water contaminate the specimen.",
+          "fr": "Incorrect. La chasse d'eau et l'eau de la toilette contaminent l'échantillon."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep the specimen at room temperature for several days before sending it",
+          "fr": "Garder l'échantillon à la température ambiante pendant plusieurs jours avant de l'envoyer"
+        },
+        "rationale": {
+          "en": "Incorrect. Specimens should be handled and sent as the laboratory instructions specify; delays can affect results.",
+          "fr": "Incorrect. Les échantillons doivent être manipulés et envoyés selon les directives du laboratoire; les délais peuvent fausser les résultats."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Stool specimens test for occult blood, parasites, infection or cancer screening. Follow the laboratory's instructions, avoid contamination with urine, water or paper, sample from different areas when directed, label at the bedside and send promptly.",
+      "fr": "Les échantillons de selles servent à rechercher du sang occulte, des parasites, une infection ou à dépister un cancer. On suit les directives du laboratoire, on évite la contamination par l'urine, l'eau ou le papier, on prélève à différents endroits lorsque c'est indiqué, on étiquette au chevet et on envoie rapidement."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills (Open RN), 19.6 Stool Specimen Collection",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/19%3A_Specimen_Collection/19.06%3A_Stool_Specimen_Collection",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-032",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN who is authorized by the agency to perform venipuncture is drawing a blood sample from Alice, 39, for electrolytes. Which action best supports an accurate result?",
+      "fr": "Une IAA autorisée par l'établissement à faire des ponctions veineuses prélève un échantillon de sang chez Alice, 39 ans, pour mesurer les électrolytes. Quelle action favorise le mieux un résultat exact?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Have the client pump her fist repeatedly while the blood is drawn",
+          "fr": "Demander à la cliente de serrer et desserrer le poing à plusieurs reprises pendant le prélèvement"
+        },
+        "rationale": {
+          "en": "Incorrect. Repeated fist pumping can falsely raise potassium results.",
+          "fr": "Incorrect. Serrer et desserrer le poing à répétition peut augmenter faussement le potassium."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Draw the sample from the arm with the intravenous infusion running, just above the site",
+          "fr": "Prélever dans le bras où le soluté intraveineux est en cours, juste au-dessus du site"
+        },
+        "rationale": {
+          "en": "Incorrect. Drawing above an infusion can dilute or contaminate the sample with IV fluid.",
+          "fr": "Incorrect. Prélever au-dessus d'une perfusion peut diluer ou contaminer l'échantillon avec le soluté."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Leave the tourniquet on until all tubes are filled to keep the vein full",
+          "fr": "Laisser le garrot en place jusqu'à ce que tous les tubes soient remplis pour garder la veine pleine"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving the tourniquet on prolongs venous stasis and can alter results.",
+          "fr": "Incorrect. Laisser le garrot en place prolonge la stase veineuse et peut fausser les résultats."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Release the tourniquet as soon as blood begins to flow into the tube",
+          "fr": "Relâcher le garrot dès que le sang commence à couler dans le tube"
+        },
+        "rationale": {
+          "en": "Correct. Prolonged tourniquet use can alter blood chemistry, so it is released once blood flow is established.",
+          "fr": "Bonne réponse. Un garrot laissé en place trop longtemps peut modifier la composition chimique du sang; on le relâche donc dès que le sang coule."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Specimen quality affects results. During venipuncture, apply the tourniquet briefly, release it once blood flows, avoid the arm with an IV infusion, fill tubes as directed, label at the bedside with two identifiers and send promptly.",
+      "fr": "La qualité de l'échantillon influe sur les résultats. Lors d'une ponction veineuse, on applique le garrot brièvement, on le relâche dès que le sang coule, on évite le bras où un soluté est perfusé, on remplit les tubes selon les directives, on étiquette au chevet avec deux identificateurs et on envoie rapidement."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills (OpenStax), 10.4 Blood Sampling",
+        "publisher": "OpenStax, via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Clinical_Nursing_Skills_(OpenStax)/10%3A_Specimen_Collection_and_Lab_Testing/10.04%3A_Blood_Sampling",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: fist pumping and drawing above an IV are standard phlebotomy cautions not stated in the cited page; venipuncture authority for RPNs varies by agency."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-033",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "Doris, 84, has been vomiting for two days. Her serum sodium is 126 mmol/L. Which finding is the RPN most likely to observe?",
+      "fr": "Doris, 84 ans, vomit depuis deux jours. Sa natrémie est de 126 mmol/L. Quel signe l'IAA est-elle le plus susceptible d'observer?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tingling around the mouth and muscle spasms",
+          "fr": "Picotements autour de la bouche et spasmes musculaires"
+        },
+        "rationale": {
+          "en": "Incorrect. These are typical of low calcium, not low sodium.",
+          "fr": "Incorrect. Ces signes sont typiques d'une hypocalcémie et non d'une hyponatrémie."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Intense thirst with dry, sticky mucous membranes from high sodium",
+          "fr": "Soif intense avec muqueuses sèches et collantes dues à un sodium élevé"
+        },
+        "rationale": {
+          "en": "Incorrect. These findings are associated with high sodium; this client's sodium is low.",
+          "fr": "Incorrect. Ces signes sont associés à un sodium élevé; le sodium de cette cliente est bas."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "New confusion and headache",
+          "fr": "Confusion nouvelle et maux de tête"
+        },
+        "rationale": {
+          "en": "Correct. Low sodium causes fluid shifts into brain cells, leading to headache, confusion and, if severe, seizures.",
+          "fr": "Bonne réponse. Un sodium bas entraîne un déplacement de liquide vers les cellules du cerveau, causant maux de tête, confusion et, s'il est grave, des convulsions."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A strong, slow pulse with high blood pressure",
+          "fr": "Un pouls fort et lent avec une pression artérielle élevée"
+        },
+        "rationale": {
+          "en": "Incorrect. This is not the expected presentation of hyponatremia from vomiting.",
+          "fr": "Incorrect. Ce n'est pas le tableau attendu d'une hyponatrémie causée par des vomissements."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "A typical adult serum sodium is about 135 to 145 mmol/L. Hyponatremia mainly affects the nervous system: headache, confusion, lethargy and seizures. Report the result, monitor neurological status, use fall and seizure precautions as directed, and track intake and output. Reference ranges vary between laboratories and facilities, so always interpret results against the range printed on the client's own lab report.",
+      "fr": "La natrémie habituelle chez l'adulte est d'environ 135 à 145 mmol/L. L'hyponatrémie touche surtout le système nerveux : maux de tête, confusion, léthargie et convulsions. On signale le résultat, on surveille l'état neurologique, on applique les précautions contre les chutes et les convulsions selon les directives et on suit les ingesta et les excreta. Les valeurs de référence varient d'un laboratoire et d'un établissement à l'autre; il faut toujours interpréter les résultats selon les valeurs indiquées dans le rapport de laboratoire de la personne."
+    },
+    "references": [
+      {
+        "title": "Nursing Fundamentals (Open RN), 15.4 Electrolytes",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_(OpenRN)/15%3A_Fluids_and_Electrolytes/15.04%3A_Electrolytes",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Normal lab values",
+        "publisher": "Medical Council of Canada",
+        "url": "https://mcc.ca/examinations-assessments/resources-to-help-with-exam-prep/normal-lab-values/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-034",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "Nicole, 70, has type 2 diabetes and receives basal insulin at bedtime. Her capillary blood glucose flow sheet is shown in the exhibit. At 02:00 she was sweaty and difficult to settle. Which reading requires immediate action?",
+      "fr": "Nicole, 70 ans, a un diabète de type 2 et reçoit une insuline basale au coucher. Sa feuille de suivi de la glycémie capillaire est présentée dans la pièce jointe. À 2 h, elle était en sueur et difficile à calmer. Quelle lecture exige une action immédiate?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "Capillary blood glucose flow sheet",
+        "fr": "Feuille de suivi de la glycémie capillaire"
+      },
+      "table": [
+        [
+          {
+            "en": "Time",
+            "fr": "Heure"
+          },
+          {
+            "en": "Result",
+            "fr": "Résultat"
+          }
+        ],
+        [
+          {
+            "en": "Before supper (17:00)",
+            "fr": "Avant le souper (17 h)"
+          },
+          {
+            "en": "9.8 mmol/L",
+            "fr": "9,8 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "Bedtime (21:30)",
+            "fr": "Au coucher (21 h 30)"
+          },
+          {
+            "en": "8.1 mmol/L",
+            "fr": "8,1 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "Night (02:00)",
+            "fr": "Nuit (2 h)"
+          },
+          {
+            "en": "3.6 mmol/L",
+            "fr": "3,6 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "Before breakfast (07:30), after treatment",
+            "fr": "Avant le déjeuner (7 h 30), après traitement"
+          },
+          {
+            "en": "6.2 mmol/L",
+            "fr": "6,2 mmol/L"
+          }
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Before-supper reading of 9.8 mmol/L",
+          "fr": "Lecture avant le souper : 9,8 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This is above the usual premeal target and should be reported for follow-up, but it is not an emergency.",
+          "fr": "Incorrect. Cette lecture dépasse la cible habituelle avant les repas et doit être signalée pour un suivi, mais ce n'est pas une urgence."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "02:00 reading of 3.6 mmol/L",
+          "fr": "Lecture de 2 h : 3,6 mmol/L"
+        },
+        "rationale": {
+          "en": "Correct. A reading below 4.0 mmol/L in a client on insulin, with sweating and agitation, is hypoglycemia and must be treated at once.",
+          "fr": "Bonne réponse. Une lecture inférieure à 4,0 mmol/L chez une cliente sous insuline, accompagnée de sueurs et d'agitation, est une hypoglycémie et doit être traitée immédiatement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Bedtime reading of 8.1 mmol/L",
+          "fr": "Lecture au coucher : 8,1 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This reading is slightly elevated but not dangerous.",
+          "fr": "Incorrect. Cette lecture est légèrement élevée, mais pas dangereuse."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Before-breakfast reading of 6.2 mmol/L",
+          "fr": "Lecture avant le déjeuner : 6,2 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This reading is within the usual premeal target of 4.0 to 7.0 mmol/L.",
+          "fr": "Incorrect. Cette lecture se situe dans la cible habituelle avant les repas de 4,0 à 7,0 mmol/L."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "For most adults with diabetes, the premeal target is 4.0 to 7.0 mmol/L. A value below 4.0 mmol/L in a person on insulin is hypoglycemia; nighttime episodes may show as sweating, nightmares or restlessness. Treat immediately, recheck in about 15 minutes and report so the insulin plan can be reviewed. Reference ranges vary between laboratories and facilities, so always interpret results against the range printed on the client's own lab report.",
+      "fr": "Pour la plupart des adultes diabétiques, la cible avant les repas est de 4,0 à 7,0 mmol/L. Une valeur inférieure à 4,0 mmol/L chez une personne sous insuline est une hypoglycémie; les épisodes nocturnes peuvent se manifester par des sueurs, des cauchemars ou de l'agitation. On traite immédiatement, on revérifie dans environ 15 minutes et on fait un rapport pour que le plan d'insulinothérapie soit réévalué. Les valeurs de référence varient d'un laboratoire et d'un établissement à l'autre; il faut toujours interpréter les résultats selon les valeurs indiquées dans le rapport de laboratoire de la personne."
+    },
+    "references": [
+      {
+        "title": "Clinical Practice Guidelines, Chapter 14 (2023 update): Hypoglycemia in Adults",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/chapter-14-2023-update",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Practice Guidelines, Chapter 8: Targets for Glycemic Control",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/chapter-8",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-035",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "The day after a total thyroidectomy, Carmen, 46, tells the RPN that her lips and fingertips are tingling and her hands are cramping. Which complication should the RPN suspect and report?",
+      "fr": "Le lendemain d'une thyroïdectomie totale, Carmen, 46 ans, dit à l'IAA que ses lèvres et le bout de ses doigts picotent et que ses mains ont des crampes. Quelle complication l'IAA doit-elle soupçonner et signaler?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Low blood calcium (hypocalcemia)",
+          "fr": "Calcium sanguin bas (hypocalcémie)"
+        },
+        "rationale": {
+          "en": "Correct. The parathyroid glands can be injured or removed during thyroid surgery, lowering calcium; tingling of the lips and hands and muscle cramps are classic signs.",
+          "fr": "Bonne réponse. Les glandes parathyroïdes peuvent être lésées ou retirées pendant une chirurgie thyroïdienne, ce qui abaisse le calcium; les picotements des lèvres et des mains et les crampes musculaires en sont des signes classiques."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "High blood potassium (hyperkalemia)",
+          "fr": "Potassium sanguin élevé (hyperkaliémie)"
+        },
+        "rationale": {
+          "en": "Incorrect. Hyperkalemia mainly causes cardiac changes, and nothing in this surgery suggests it.",
+          "fr": "Incorrect. L'hyperkaliémie cause surtout des changements cardiaques, et rien dans cette chirurgie ne la laisse supposer."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Low blood glucose (hypoglycemia)",
+          "fr": "Glycémie basse (hypoglycémie)"
+        },
+        "rationale": {
+          "en": "Incorrect. Hypoglycemia causes sweating, shakiness and confusion, not carpopedal cramping after thyroid surgery.",
+          "fr": "Incorrect. L'hypoglycémie cause des sueurs, des tremblements et de la confusion, et non des crampes des mains après une chirurgie thyroïdienne."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "High blood sodium (hypernatremia)",
+          "fr": "Sodium sanguin élevé (hypernatrémie)"
+        },
+        "rationale": {
+          "en": "Incorrect. Hypernatremia causes thirst and neurological changes; it is not linked to thyroid surgery.",
+          "fr": "Incorrect. L'hypernatrémie cause de la soif et des changements neurologiques; elle n'est pas liée à la chirurgie thyroïdienne."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Hypocalcemia causes numbness and tingling of the lips, tongue, hands and feet, muscle cramps and tetany (Chvostek's and Trousseau's signs). It is a known risk after thyroid or parathyroid surgery. A typical adult total calcium is about 2.12 to 2.52 mmol/L; report symptoms promptly because severe hypocalcemia can cause laryngospasm and seizures. Reference ranges vary between laboratories and facilities, so always interpret results against the range printed on the client's own lab report.",
+      "fr": "L'hypocalcémie cause de l'engourdissement et des picotements aux lèvres, à la langue, aux mains et aux pieds, des crampes musculaires et de la tétanie (signes de Chvostek et de Trousseau). C'est un risque connu après une chirurgie thyroïdienne ou parathyroïdienne. Le calcium total habituel chez l'adulte est d'environ 2,12 à 2,52 mmol/L; on signale rapidement les symptômes, car une hypocalcémie grave peut causer un laryngospasme et des convulsions. Les valeurs de référence varient d'un laboratoire et d'un établissement à l'autre; il faut toujours interpréter les résultats selon les valeurs indiquées dans le rapport de laboratoire de la personne."
+    },
+    "references": [
+      {
+        "title": "Nursing Fundamentals (Open RN), 15.4 Electrolytes",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_(OpenRN)/15%3A_Fluids_and_Electrolytes/15.04%3A_Electrolytes",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Normal lab values",
+        "publisher": "Medical Council of Canada",
+        "url": "https://mcc.ca/examinations-assessments/resources-to-help-with-exam-prep/normal-lab-values/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: thyroidectomy as a cause of hypocalcemia (parathyroid injury) is standard teaching; cited Open RN page lists hypoparathyroidism generally."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-036",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "The RPN is reinforcing preoperative teaching with Jamal, 52, who is having abdominal surgery tomorrow. Which points will help reduce his risk of postoperative complications? Select all that apply.",
+      "fr": "L'IAA renforce l'enseignement préopératoire auprès de Jamal, 52 ans, qui subira une chirurgie abdominale demain. Quels points aideront à réduire son risque de complications postopératoires? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "How to use an incentive spirometer",
+          "fr": "Comment utiliser un spiromètre d'incitation"
+        },
+        "rationale": {
+          "en": "Correct. Incentive spirometry promotes lung expansion and helps prevent atelectasis and pneumonia.",
+          "fr": "Bonne réponse. La spirométrie d'incitation favorise l'expansion pulmonaire et aide à prévenir l'atélectasie et la pneumonie."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "How to support the incision with a pillow when coughing",
+          "fr": "Comment soutenir l'incision avec un oreiller en toussant"
+        },
+        "rationale": {
+          "en": "Correct. Splinting reduces pain and makes effective coughing possible.",
+          "fr": "Bonne réponse. Le soutien de l'incision réduit la douleur et permet une toux efficace."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ankle pumps and leg exercises while in bed",
+          "fr": "Les flexions des chevilles et les exercices des jambes au lit"
+        },
+        "rationale": {
+          "en": "Correct. Leg exercises promote venous return and help prevent deep vein thrombosis.",
+          "fr": "Bonne réponse. Les exercices des jambes favorisent le retour veineux et aident à prévenir la thrombose veineuse profonde."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Staying in bed for the first 48 hours to protect the incision",
+          "fr": "Rester au lit les 48 premières heures pour protéger l'incision"
+        },
+        "rationale": {
+          "en": "Incorrect. Early mobilization, as ordered, reduces respiratory, circulatory and bowel complications.",
+          "fr": "Incorrect. La mobilisation précoce, selon l'ordonnance, réduit les complications respiratoires, circulatoires et intestinales."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Telling the nurse when pain limits breathing or moving",
+          "fr": "Dire à l'infirmière quand la douleur limite la respiration ou les mouvements"
+        },
+        "rationale": {
+          "en": "Correct. Good pain control lets the client breathe deeply, cough and walk.",
+          "fr": "Bonne réponse. Un bon contrôle de la douleur permet à la personne de respirer profondément, de tousser et de marcher."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Avoiding pain medication to prevent becoming dependent",
+          "fr": "Éviter les analgésiques pour ne pas devenir dépendant"
+        },
+        "rationale": {
+          "en": "Incorrect. Short-term analgesia after surgery is needed for recovery; uncontrolled pain increases complications.",
+          "fr": "Incorrect. Une analgésie de courte durée après la chirurgie est nécessaire au rétablissement; une douleur mal contrôlée augmente les complications."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Preoperative teaching prepares the client to take part in preventing complications: deep breathing, coughing with splinting, incentive spirometry, leg exercises, early ambulation and reporting pain. Teaching also reduces anxiety.",
+      "fr": "L'enseignement préopératoire prépare la personne à participer à la prévention des complications : respiration profonde, toux avec soutien de l'incision, spirométrie d'incitation, exercices des jambes, mobilisation précoce et signalement de la douleur. L'enseignement réduit aussi l'anxiété."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing, 31.2 Preoperative Phase",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/31-2-preoperative-phase",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing, 27.3 Hospitalized Postoperative Patient",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-3-hospitalized-postoperative-patient",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing, 27.4 Postoperative Nursing Care Plan",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/27-4-postoperative-nursing-care-plan",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-037",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "Two hours after receiving hydromorphone for postoperative pain, Henri, 78, is difficult to rouse and falls asleep in the middle of answering. His respiratory rate is 8/min and SpO2 is 87%. Which action should the RPN take first?",
+      "fr": "Deux heures après avoir reçu de l'hydromorphone pour une douleur postopératoire, Henri, 78 ans, est difficile à réveiller et s'endort au milieu de ses réponses. Sa fréquence respiratoire est de 8/min et sa SpO2 de 87 %. Quelle action l'IAA doit-elle poser en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Let him sleep because he finally has good pain control",
+          "fr": "Le laisser dormir parce qu'il a enfin un bon contrôle de la douleur"
+        },
+        "rationale": {
+          "en": "Incorrect. Sedation progresses before respiratory depression; a client who cannot stay awake is at risk, not comfortable.",
+          "fr": "Incorrect. La sédation progresse avant la dépression respiratoire; un client qui ne peut rester éveillé est en danger, et non confortable."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stimulate the client, stop any running opioid, and call for immediate help while staying at the bedside",
+          "fr": "Stimuler le client, arrêter tout opioïde en cours et appeler de l'aide immédiate en restant au chevet"
+        },
+        "rationale": {
+          "en": "Correct. Excessive sedation with a respiratory rate of 8/min and low SpO2 is opioid-induced respiratory depression; the client needs stimulation, support of breathing and urgent help (naloxone may be ordered).",
+          "fr": "Bonne réponse. Une sédation excessive avec une fréquence respiratoire de 8/min et une SpO2 basse indique une dépression respiratoire causée par les opioïdes; le client a besoin de stimulation, de soutien respiratoire et d'aide urgente (de la naloxone peut être prescrite)."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Reposition him on his side and recheck in 30 minutes",
+          "fr": "Le tourner sur le côté et revérifier dans 30 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting 30 minutes with these findings could allow respiratory arrest.",
+          "fr": "Incorrect. Attendre 30 minutes avec ces résultats pourrait mener à un arrêt respiratoire."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Document the sedation level and notify the prescriber at morning rounds",
+          "fr": "Consigner le niveau de sédation et aviser le prescripteur à la tournée du matin"
+        },
+        "rationale": {
+          "en": "Incorrect. This is an emergency that needs immediate escalation, not delayed reporting.",
+          "fr": "Incorrect. Il s'agit d'une urgence qui exige une escalade immédiate, et non un rapport différé."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Monitor sedation level and respiratory status after opioids, especially in older adults. Increasing sedation is an early warning of respiratory depression. If the client is hard to rouse with slow, shallow breathing or low SpO2, stimulate, support airway and breathing, stop the opioid and get immediate help.",
+      "fr": "Il faut surveiller le niveau de sédation et l'état respiratoire après l'administration d'opioïdes, surtout chez les personnes âgées. Une sédation croissante est un signe précoce de dépression respiratoire. Si la personne est difficile à réveiller et que sa respiration est lente et superficielle ou que sa SpO2 est basse, on la stimule, on soutient les voies respiratoires et la respiration, on arrête l'opioïde et on obtient de l'aide immédiate."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing, 31.4 Postoperative Phase",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/31-4-postoperative-phase",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Skills (Open RN), 11.2 Basic Concepts of Oxygenation",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/11%3A_Oxygen_Therapy/11.02%3A_Basic_Concepts_of_Oxygenation",
+        "section": "Pulse oximetry and SpO2 targets",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm RPN role with PCA/naloxone per agency medical directive."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-038",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "Peter, 69, returned to the unit 1 hour ago after a cardiac catheterization through the right femoral artery. Which finding should the RPN report immediately?",
+      "fr": "Peter, 69 ans, est revenu à l'unité il y a 1 heure après un cathétérisme cardiaque par l'artère fémorale droite. Quel résultat l'IAA doit-elle signaler immédiatement?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Mild stiffness in the back from lying flat",
+          "fr": "Une légère raideur au dos causée par le décubitus dorsal"
+        },
+        "rationale": {
+          "en": "Incorrect. Back discomfort from bed rest is common and can be eased with comfort measures as allowed.",
+          "fr": "Incorrect. L'inconfort au dos causé par le repos au lit est fréquent et peut être soulagé par des mesures de confort permises."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Strong, equal pedal pulses with warm feet",
+          "fr": "Des pouls pédieux forts et égaux, avec des pieds chauds"
+        },
+        "rationale": {
+          "en": "Incorrect. These findings show good circulation to the affected leg.",
+          "fr": "Incorrect. Ces résultats démontrent une bonne circulation dans la jambe touchée."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A dry dressing with a small, unchanged spot of old blood",
+          "fr": "Un pansement sec avec une petite tache de sang ancien, inchangée"
+        },
+        "rationale": {
+          "en": "Incorrect. A small, stable mark that is not growing is not a sign of active bleeding.",
+          "fr": "Incorrect. Une petite tache stable qui ne s'agrandit pas n'est pas un signe de saignement actif."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Swelling at the puncture site that is getting larger, with new pain there",
+          "fr": "Une enflure au site de ponction qui grossit, avec une douleur nouvelle à cet endroit"
+        },
+        "rationale": {
+          "en": "Correct. An expanding swelling at the arterial puncture site suggests bleeding into the tissue (hematoma) and needs immediate pressure and reporting.",
+          "fr": "Bonne réponse. Une enflure qui grossit au site de ponction artérielle évoque un saignement dans les tissus (hématome) et exige une compression et un rapport immédiats."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "After a procedure using arterial access, monitor the puncture site for bleeding or hematoma, check distal pulses, colour, temperature and sensation of the limb, and monitor vital signs as ordered. Bleeding, an expanding hematoma or a cool, pale, pulseless limb must be reported immediately.",
+      "fr": "Après une intervention par accès artériel, on surveille le site de ponction pour déceler un saignement ou un hématome, on vérifie les pouls distaux, la couleur, la température et la sensibilité du membre, et on surveille les signes vitaux selon l'ordonnance. Un saignement, un hématome qui grossit ou un membre froid, pâle et sans pouls doivent être signalés immédiatement."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills (OpenStax), 24.3 Nursing Assessment (Cardiovascular and Peripheral Vascular System)",
+        "publisher": "OpenStax, via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Clinical_Nursing_Skills_(OpenStax)/24%3A_Assessment_of_the_Cardiovascular_and_Peripheral_Vascular_System/24.03%3A_Nursing_Assessment",
+        "section": "Diagnostic testing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: post-catheterization site care details are standard practice; cited page lists cardiac catheterization as a diagnostic test but does not give post-procedure care."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-039",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "Two days after a stroke, Ruth, 77, coughs and her voice sounds wet each time she drinks thin fluids at lunch. Which action should the RPN take?",
+      "fr": "Deux jours après un AVC, Ruth, 77 ans, tousse et sa voix devient mouillée chaque fois qu'elle boit des liquides clairs au dîner. Quelle action l'IAA doit-elle poser?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stop oral intake and report the findings so a swallowing assessment can be arranged",
+          "fr": "Cesser l'alimentation par la bouche et signaler les résultats afin qu'une évaluation de la déglutition soit organisée"
+        },
+        "rationale": {
+          "en": "Correct. Coughing and a wet voice with fluids suggest aspiration; oral intake should stop until the client's swallowing is assessed.",
+          "fr": "Bonne réponse. La toux et une voix mouillée avec les liquides évoquent une aspiration; l'alimentation orale doit cesser jusqu'à l'évaluation de la déglutition."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Offer fluids through a straw so she can take smaller sips",
+          "fr": "Offrir les liquides avec une paille pour qu'elle prenne de plus petites gorgées"
+        },
+        "rationale": {
+          "en": "Incorrect. Straws can increase the speed and volume of fluid and raise aspiration risk; diet changes need assessment first.",
+          "fr": "Incorrect. La paille peut augmenter la vitesse et le volume des liquides et accroître le risque d'aspiration; les changements d'alimentation exigent d'abord une évaluation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Lower the head of the bed so the fluid flows more slowly",
+          "fr": "Abaisser la tête du lit pour que le liquide s'écoule plus lentement"
+        },
+        "rationale": {
+          "en": "Incorrect. Clients should be sitting upright to eat and drink; lowering the head of the bed increases aspiration risk.",
+          "fr": "Incorrect. La personne doit être assise droite pour manger et boire; abaisser la tête du lit augmente le risque d'aspiration."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage her to finish the fluids quickly before she tires",
+          "fr": "L'encourager à finir rapidement ses liquides avant qu'elle se fatigue"
+        },
+        "rationale": {
+          "en": "Incorrect. Rushing increases the risk of aspiration in a client with impaired swallowing.",
+          "fr": "Incorrect. Se presser augmente le risque d'aspiration chez une personne dont la déglutition est altérée."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Coughing, choking, a wet or gurgly voice and pocketing food are signs of dysphagia and aspiration risk, common after stroke. Sit the client upright for meals, stop oral intake if signs appear, and report so a swallowing assessment (for example, by a speech-language pathologist) and diet modification can be ordered.",
+      "fr": "La toux, l'étouffement, une voix mouillée ou gargouillante et la rétention d'aliments dans la bouche sont des signes de dysphagie et de risque d'aspiration, fréquents après un AVC. On assoit la personne droite pour les repas, on cesse l'alimentation orale si des signes apparaissent et on fait un rapport afin qu'une évaluation de la déglutition (par exemple par une orthophoniste) et une modification du régime soient prescrites."
+    },
+    "references": [
+      {
+        "title": "Nursing Fundamentals (Open RN), 14.3 Applying the Nursing Process (Nutrition)",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_(OpenRN)/14%3A_Nutrition/14.03%3A_Applying_the_Nursing_Process",
+        "section": "Enteral nutrition safety; aspiration prevention",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Skills (Open RN), 12.3 Gastrointestinal and Genitourinary Assessment",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/12%3A_Abdominal_Assessment/12.03%3A_Gastrointestinal_and_Genitourinary_Assessment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-040",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "The RPN is performing a focused abdominal assessment on Antoine, 60, after surgery. In which order should the techniques be performed?",
+      "fr": "L'IAA effectue une évaluation abdominale ciblée chez Antoine, 60 ans, après une chirurgie. Dans quel ordre les techniques doivent-elles être effectuées?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Palpation, inspection, then auscultation",
+          "fr": "Palpation, inspection, puis auscultation"
+        },
+        "rationale": {
+          "en": "Incorrect. Palpating first can change bowel sounds and cause discomfort before the abdomen is inspected.",
+          "fr": "Incorrect. Palper en premier peut modifier les bruits intestinaux et causer de l'inconfort avant que l'abdomen soit inspecté."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Auscultation, palpation, then inspection",
+          "fr": "Auscultation, palpation, puis inspection"
+        },
+        "rationale": {
+          "en": "Incorrect. Inspection always comes first so that visible abnormalities are noted before touching.",
+          "fr": "Incorrect. L'inspection vient toujours en premier pour noter les anomalies visibles avant de toucher."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Inspection, auscultation, then palpation",
+          "fr": "Inspection, auscultation, puis palpation"
+        },
+        "rationale": {
+          "en": "Correct. In the abdomen, auscultation comes before palpation because touching the abdomen can alter bowel sounds.",
+          "fr": "Bonne réponse. À l'abdomen, l'auscultation précède la palpation, car toucher l'abdomen peut modifier les bruits intestinaux."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Inspection, palpation, then auscultation",
+          "fr": "Inspection, palpation, puis auscultation"
+        },
+        "rationale": {
+          "en": "Incorrect. This is the order for most other body systems, but in the abdomen palpation can stimulate the bowel and alter sounds.",
+          "fr": "Incorrect. C'est l'ordre utilisé pour la plupart des autres systèmes, mais à l'abdomen, la palpation peut stimuler l'intestin et modifier les bruits."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "For the abdomen, inspect first, then auscultate bowel sounds, then palpate (percussion, if done, follows auscultation). After surgery, note distension, bowel sounds, flatus, tenderness and the incision, and report findings such as absent bowel sounds with distension, rigidity or increasing pain.",
+      "fr": "Pour l'abdomen, on inspecte d'abord, on ausculte ensuite les bruits intestinaux, puis on palpe (la percussion, si elle est faite, suit l'auscultation). Après une chirurgie, on note la distension, les bruits intestinaux, les gaz, la sensibilité et l'incision, et on signale des résultats comme l'absence de bruits intestinaux avec distension, la rigidité ou une douleur croissante."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills (Open RN), 12.3 Gastrointestinal and Genitourinary Assessment",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/12%3A_Abdominal_Assessment/12.03%3A_Gastrointestinal_and_Genitourinary_Assessment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-041",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "Liam, 24, has a new plaster cast on his lower leg after a fracture. Which assessments should the RPN include in his neurovascular checks? Select all that apply.",
+      "fr": "Liam, 24 ans, porte un nouveau plâtre à la jambe à la suite d'une fracture. Quelles évaluations l'IAA doit-elle inclure dans ses vérifications neurovasculaires? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Capillary refill, colour and temperature of the toes",
+          "fr": "Remplissage capillaire, couleur et température des orteils"
+        },
+        "rationale": {
+          "en": "Correct. These reflect circulation distal to the cast.",
+          "fr": "Bonne réponse. Ces éléments reflètent la circulation en aval du plâtre."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Pain that is increasing or not relieved by the prescribed analgesic",
+          "fr": "Douleur qui augmente ou qui n'est pas soulagée par l'analgésique prescrit"
+        },
+        "rationale": {
+          "en": "Correct. Pain out of proportion to the injury, especially on passive movement, is an early sign of compartment syndrome.",
+          "fr": "Bonne réponse. Une douleur disproportionnée par rapport à la blessure, surtout au mouvement passif, est un signe précoce du syndrome du compartiment."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Numbness or tingling in the foot",
+          "fr": "Engourdissement ou picotements au pied"
+        },
+        "rationale": {
+          "en": "Correct. Altered sensation can indicate nerve compression.",
+          "fr": "Bonne réponse. Une sensibilité altérée peut indiquer une compression nerveuse."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Blood pressure taken on the casted leg",
+          "fr": "Pression artérielle mesurée sur la jambe plâtrée"
+        },
+        "rationale": {
+          "en": "Incorrect. Blood pressure is not part of a neurovascular check and cannot be measured on a casted limb.",
+          "fr": "Incorrect. La pression artérielle ne fait pas partie d'une vérification neurovasculaire et ne peut être mesurée sur un membre plâtré."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Bowel sounds in all four quadrants",
+          "fr": "Bruits intestinaux dans les quatre quadrants"
+        },
+        "rationale": {
+          "en": "Incorrect. Bowel sounds are part of an abdominal assessment, not a neurovascular check.",
+          "fr": "Incorrect. Les bruits intestinaux font partie de l'évaluation abdominale, et non de la vérification neurovasculaire."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Ability to move the toes",
+          "fr": "Capacité de bouger les orteils"
+        },
+        "rationale": {
+          "en": "Correct. Motor function is part of the neurovascular check.",
+          "fr": "Bonne réponse. La fonction motrice fait partie de la vérification neurovasculaire."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "Neurovascular checks compare the affected limb with the other limb: colour, temperature, capillary refill, distal pulses, sensation, movement and pain. Increasing pain, pallor, numbness, coolness or reduced movement suggest compromised circulation or compartment syndrome and must be reported immediately.",
+      "fr": "Les vérifications neurovasculaires comparent le membre atteint à l'autre membre : couleur, température, remplissage capillaire, pouls distaux, sensibilité, mouvement et douleur. Une douleur croissante, une pâleur, un engourdissement, une froideur ou une diminution du mouvement évoquent une circulation compromise ou un syndrome du compartiment et doivent être signalés immédiatement."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills (Open RN), 13.4 Musculoskeletal Assessment",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/13%3A_Musculoskeletal_Assessment/13.04%3A_Musculoskeletal_Assessment",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills (OpenStax), 24.3 Nursing Assessment (Cardiovascular and Peripheral Vascular System)",
+        "publisher": "OpenStax, via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Clinical_Nursing_Skills_(OpenStax)/24%3A_Assessment_of_the_Cardiovascular_and_Peripheral_Vascular_System/24.03%3A_Nursing_Assessment",
+        "section": "Diagnostic testing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: compartment syndrome warning signs are standard teaching; confirm against a musculoskeletal nursing source."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-042",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "Edward, 81, was admitted with pneumonia and has had poor oral intake. His results over three days are shown in the exhibit. Which finding is most important for the RPN to report?",
+      "fr": "Edward, 81 ans, a été hospitalisé pour une pneumonie et boit et mange peu. Ses résultats sur trois jours sont présentés dans la pièce jointe. Quel résultat l'IAA doit-elle surtout signaler?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "Results over three days",
+        "fr": "Résultats sur trois jours"
+      },
+      "table": [
+        [
+          {
+            "en": "Finding",
+            "fr": "Résultat"
+          },
+          {
+            "en": "Day 1",
+            "fr": "Jour 1"
+          },
+          {
+            "en": "Day 2",
+            "fr": "Jour 2"
+          },
+          {
+            "en": "Day 3",
+            "fr": "Jour 3"
+          }
+        ],
+        [
+          {
+            "en": "Creatinine",
+            "fr": "Créatinine"
+          },
+          {
+            "en": "85 µmol/L",
+            "fr": "85 µmol/L"
+          },
+          {
+            "en": "132 µmol/L",
+            "fr": "132 µmol/L"
+          },
+          {
+            "en": "190 µmol/L",
+            "fr": "190 µmol/L"
+          }
+        ],
+        [
+          {
+            "en": "Sodium",
+            "fr": "Sodium"
+          },
+          {
+            "en": "140 mmol/L",
+            "fr": "140 mmol/L"
+          },
+          {
+            "en": "141 mmol/L",
+            "fr": "141 mmol/L"
+          },
+          {
+            "en": "140 mmol/L",
+            "fr": "140 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "Fasting glucose",
+            "fr": "Glycémie à jeun"
+          },
+          {
+            "en": "6.1 mmol/L",
+            "fr": "6,1 mmol/L"
+          },
+          {
+            "en": "6.4 mmol/L",
+            "fr": "6,4 mmol/L"
+          },
+          {
+            "en": "6.3 mmol/L",
+            "fr": "6,3 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "Urine output",
+            "fr": "Débit urinaire"
+          },
+          {
+            "en": "55 mL/h",
+            "fr": "55 mL/h"
+          },
+          {
+            "en": "35 mL/h",
+            "fr": "35 mL/h"
+          },
+          {
+            "en": "20 mL/h",
+            "fr": "20 mL/h"
+          }
+        ],
+        [
+          {
+            "en": "Temperature",
+            "fr": "Température"
+          },
+          {
+            "en": "38.5 °C",
+            "fr": "38,5 °C"
+          },
+          {
+            "en": "37.9 °C",
+            "fr": "37,9 °C"
+          },
+          {
+            "en": "37.4 °C",
+            "fr": "37,4 °C"
+          }
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Sodium remaining at 140 mmol/L",
+          "fr": "Le sodium qui demeure à 140 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This sodium is stable and within the typical range.",
+          "fr": "Incorrect. Ce sodium est stable et dans la plage habituelle."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Temperature decreasing to 37.4 °C",
+          "fr": "La température qui baisse à 37,4 °C"
+        },
+        "rationale": {
+          "en": "Incorrect. A falling temperature suggests the infection is responding to treatment.",
+          "fr": "Incorrect. Une température qui baisse laisse croire que l'infection répond au traitement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Creatinine more than doubling with urine output falling to 20 mL/h",
+          "fr": "La créatinine qui a plus que doublé, avec un débit urinaire qui baisse à 20 mL/h"
+        },
+        "rationale": {
+          "en": "Correct. A rapid rise in creatinine with falling urine output suggests acute kidney injury, which needs prompt assessment and treatment.",
+          "fr": "Bonne réponse. Une hausse rapide de la créatinine avec un débit urinaire qui baisse évoque une lésion rénale aiguë, qui exige une évaluation et un traitement rapides."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Fasting glucose of 6.3 mmol/L",
+          "fr": "La glycémie à jeun de 6,3 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This glucose is only slightly above the typical fasting range and is not the priority.",
+          "fr": "Incorrect. Cette glycémie est à peine au-dessus de la plage habituelle à jeun et n'est pas la priorité."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Serum creatinine reflects kidney function. Older adults with infection and poor intake are at risk of acute kidney injury. A rising creatinine (here from 85 to 190 µmol/L) together with urine output below about 0.5 mL/kg/h must be reported promptly; monitor intake and output closely. Kidney function also affects the dosing of many medications. Reference ranges vary between laboratories and facilities, so always interpret results against the range printed on the client's own lab report.",
+      "fr": "La créatinine sérique reflète la fonction rénale. Les personnes âgées atteintes d'une infection qui boivent et mangent peu risquent une lésion rénale aiguë. Une créatinine qui augmente (ici de 85 à 190 µmol/L) avec un débit urinaire inférieur à environ 0,5 mL/kg/h doit être signalée rapidement; on surveille de près les ingesta et les excreta. La fonction rénale influe aussi sur la posologie de nombreux médicaments. Les valeurs de référence varient d'un laboratoire et d'un établissement à l'autre; il faut toujours interpréter les résultats selon les valeurs indiquées dans le rapport de laboratoire de la personne."
+    },
+    "references": [
+      {
+        "title": "Normal lab values",
+        "publisher": "Medical Council of Canada",
+        "url": "https://mcc.ca/examinations-assessments/resources-to-help-with-exam-prep/normal-lab-values/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills (OpenStax), Appendix A: Adult Lab Values",
+        "publisher": "OpenStax, via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Clinical_Nursing_Skills_(OpenStax)/29:_Appendix_A-_Adult_Lab_Values",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: creatinine reference ranges differ between sources (MCC male 49-93 µmol/L); values chosen to be clearly abnormal."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-043",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "Yolanda, 73, has heart failure. Her weight this morning is 2 kg higher than yesterday, and she has new ankle swelling. Which action by the RPN is most appropriate?",
+      "fr": "Yolanda, 73 ans, a une insuffisance cardiaque. Son poids ce matin est de 2 kg de plus qu'hier, et ses chevilles sont nouvellement enflées. Quelle action de l'IAA est la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Confirm the weight was taken the usual way, assess her breathing and lung sounds, and report the gain",
+          "fr": "Confirmer que le poids a été pris de la façon habituelle, évaluer sa respiration et ses bruits pulmonaires, et signaler le gain"
+        },
+        "rationale": {
+          "en": "Correct. A rapid weight gain with edema suggests fluid retention from worsening heart failure; it should be verified, assessed and reported.",
+          "fr": "Bonne réponse. Un gain de poids rapide avec de l'œdème évoque une rétention liquidienne causée par une aggravation de l'insuffisance cardiaque; il faut le vérifier, l'évaluer et le signaler."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Record the weight and recheck it in one week",
+          "fr": "Consigner le poids et le revérifier dans une semaine"
+        },
+        "rationale": {
+          "en": "Incorrect. A gain this rapid needs prompt follow-up, not a weekly recheck.",
+          "fr": "Incorrect. Un gain aussi rapide exige un suivi rapide, et non une nouvelle pesée dans une semaine."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Encourage extra fluids to prevent dehydration from her diuretic",
+          "fr": "Encourager la prise de liquides supplémentaires pour prévenir la déshydratation due au diurétique"
+        },
+        "rationale": {
+          "en": "Incorrect. Extra fluids could worsen fluid overload in heart failure.",
+          "fr": "Incorrect. Des liquides supplémentaires pourraient aggraver la surcharge liquidienne dans l'insuffisance cardiaque."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Attribute the change to a large supper and reassure her",
+          "fr": "Attribuer le changement à un gros souper et la rassurer"
+        },
+        "rationale": {
+          "en": "Incorrect. A 2 kg overnight gain is far more than a meal and reflects fluid.",
+          "fr": "Incorrect. Un gain de 2 kg en une nuit dépasse largement l'effet d'un repas et reflète du liquide."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Daily weight is the most sensitive bedside measure of fluid balance in heart failure. Weigh at the same time, on the same scale, in similar clothing. Rapid gain, edema, crackles, increasing shortness of breath or activity intolerance suggest worsening heart failure and should be reported promptly.",
+      "fr": "La pesée quotidienne est la mesure au chevet la plus sensible de l'équilibre liquidien dans l'insuffisance cardiaque. On pèse à la même heure, sur la même balance, avec des vêtements semblables. Un gain rapide, de l'œdème, des crépitants, un essoufflement croissant ou une intolérance à l'activité évoquent une aggravation de l'insuffisance cardiaque et doivent être signalés rapidement."
+    },
+    "references": [
+      {
+        "title": "Nursing Fundamentals (Open RN), 8.3 Applying the Nursing Process (Oxygenation)",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_(OpenRN)/08%3A_Oxygenation/8.03%3A_Applying_the_Nursing_Process",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills (OpenStax), 24.3 Nursing Assessment (Cardiovascular and Peripheral Vascular System)",
+        "publisher": "OpenStax, via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Clinical_Nursing_Skills_(OpenStax)/24%3A_Assessment_of_the_Cardiovascular_and_Peripheral_Vascular_System/24.03%3A_Nursing_Assessment",
+        "section": "Diagnostic testing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm current Canadian heart failure guidance on weight-gain reporting thresholds (often about 2 kg in 2-3 days)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-044",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "Sung-min, 80, is on a cardiac monitor. The RPN notes a regular rhythm at 44/min. He says he feels dizzy, and his blood pressure is 86/50 mm Hg. Which action should the RPN take first?",
+      "fr": "Sung-min, 80 ans, est sous moniteur cardiaque. L'IAA note un rythme régulier à 44/min. Il dit se sentir étourdi, et sa pression artérielle est de 86/50 mm Hg. Quelle action l'IAA doit-elle poser en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Help him walk to the bathroom to see if the dizziness passes",
+          "fr": "L'aider à marcher jusqu'à la salle de bain pour voir si les étourdissements passent"
+        },
+        "rationale": {
+          "en": "Incorrect. Walking with hypotension and dizziness risks a fall and delays treatment.",
+          "fr": "Incorrect. Marcher avec de l'hypotension et des étourdissements expose à une chute et retarde le traitement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep him lying down, stay with him and notify the RN or prescriber immediately",
+          "fr": "Le garder allongé, rester auprès de lui et aviser immédiatement l'IA ou le prescripteur"
+        },
+        "rationale": {
+          "en": "Correct. A heart rate below the normal 60 to 100/min with dizziness and hypotension is symptomatic bradycardia and needs urgent assessment while the client is kept safe.",
+          "fr": "Bonne réponse. Une fréquence cardiaque inférieure à la normale de 60 à 100/min, avec étourdissements et hypotension, est une bradycardie symptomatique qui exige une évaluation urgente pendant qu'on assure la sécurité du client."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Record the rhythm strip and review it at the end of the shift",
+          "fr": "Imprimer le tracé du rythme et l'examiner à la fin du quart"
+        },
+        "rationale": {
+          "en": "Incorrect. A symptomatic slow rhythm needs immediate reporting, not later review.",
+          "fr": "Incorrect. Un rythme lent symptomatique doit être signalé immédiatement, et non examiné plus tard."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give his scheduled metoprolol so his heart rhythm stays controlled",
+          "fr": "Administrer le métoprolol prévu pour que son rythme cardiaque reste contrôlé"
+        },
+        "rationale": {
+          "en": "Incorrect. A beta-blocker slows the heart further and should be held and reported in a client with bradycardia and hypotension.",
+          "fr": "Incorrect. Un bêtabloquant ralentit encore plus le cœur et doit être suspendu et signalé chez une personne qui présente une bradycardie et de l'hypotension."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Normal sinus rhythm originates in the SA node at 60 to 100 beats per minute. A slow rate with symptoms of poor perfusion (dizziness, hypotension, confusion, chest pain) is an urgent finding: keep the client safe and lying down, stay with them, check vital signs and escalate immediately.",
+      "fr": "Le rythme sinusal normal prend naissance dans le nœud sinusal à une fréquence de 60 à 100 battements par minute. Une fréquence lente accompagnée de signes de mauvaise perfusion (étourdissements, hypotension, confusion, douleur thoracique) est un résultat urgent : on assure la sécurité de la personne en la gardant allongée, on reste auprès d'elle, on vérifie les signes vitaux et on fait appel immédiatement à l'aide."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills (OpenStax), 18.2 Cardiovascular System",
+        "publisher": "OpenStax, via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Clinical_Nursing_Skills_(OpenStax)/18%3A_Oxygenation_and_Perfusion/18.02%3A_Cardiovascular_System",
+        "section": "Electrical conduction; ECG",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-045",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which signs and symptoms are consistent with hypoglycemia? Select all that apply.",
+      "fr": "Quels signes et symptômes correspondent à une hypoglycémie? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Trembling",
+          "fr": "Tremblements"
+        },
+        "rationale": {
+          "en": "Correct. Trembling is an autonomic (adrenergic) symptom of hypoglycemia.",
+          "fr": "Bonne réponse. Les tremblements sont un symptôme autonome (adrénergique) de l'hypoglycémie."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Sweating",
+          "fr": "Transpiration"
+        },
+        "rationale": {
+          "en": "Correct. Sweating is an autonomic symptom of hypoglycemia.",
+          "fr": "Bonne réponse. La transpiration est un symptôme autonome de l'hypoglycémie."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Confusion or difficulty concentrating",
+          "fr": "Confusion ou difficulté à se concentrer"
+        },
+        "rationale": {
+          "en": "Correct. These are neuroglycopenic symptoms caused by low glucose in the brain.",
+          "fr": "Bonne réponse. Ce sont des symptômes neuroglycopéniques causés par un manque de glucose au cerveau."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Frequent urination and excessive thirst",
+          "fr": "Mictions fréquentes et soif excessive"
+        },
+        "rationale": {
+          "en": "Incorrect. These are signs of hyperglycemia.",
+          "fr": "Incorrect. Ce sont des signes d'hyperglycémie."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Palpitations",
+          "fr": "Palpitations"
+        },
+        "rationale": {
+          "en": "Correct. Palpitations are an autonomic symptom of hypoglycemia.",
+          "fr": "Bonne réponse. Les palpitations sont un symptôme autonome de l'hypoglycémie."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Fruity-smelling breath",
+          "fr": "Haleine à odeur fruitée"
+        },
+        "rationale": {
+          "en": "Incorrect. A fruity breath odour suggests ketoacidosis from high glucose, not hypoglycemia.",
+          "fr": "Incorrect. Une haleine fruitée évoque une acidocétose liée à une glycémie élevée, et non une hypoglycémie."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Hypoglycemia causes autonomic symptoms (trembling, palpitations, sweating, anxiety, hunger, nausea, tingling) and neuroglycopenic symptoms (difficulty concentrating, confusion, weakness, drowsiness, vision changes, slurred speech, headache, dizziness). Not every person has every symptom; confirm with a capillary glucose and treat promptly.",
+      "fr": "L'hypoglycémie cause des symptômes autonomes (tremblements, palpitations, transpiration, anxiété, faim, nausées, picotements) et des symptômes neuroglycopéniques (difficulté à se concentrer, confusion, faiblesse, somnolence, troubles de la vision, élocution pâteuse, maux de tête, étourdissements). Les symptômes varient d'une personne à l'autre; on confirme par une glycémie capillaire et on traite rapidement."
+    },
+    "references": [
+      {
+        "title": "Clinical Practice Guidelines, Chapter 14 (2023 update): Hypoglycemia in Adults",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/chapter-14-2023-update",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-046",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "In a long-term care home, the RPN finds Marguerite, 88, who has diabetes and takes insulin, very drowsy and unable to swallow safely. Her capillary blood glucose is 2.4 mmol/L. After calling for help, which action is most appropriate?",
+      "fr": "Dans un foyer de soins de longue durée, l'IAA trouve Marguerite, 88 ans, diabétique sous insuline, très somnolente et incapable d'avaler en toute sécurité. Sa glycémie capillaire est de 2,4 mmol/L. Après avoir appelé de l'aide, quelle action est la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Pour 150 mL of orange juice slowly into her mouth",
+          "fr": "Verser lentement 150 mL de jus d'orange dans sa bouche"
+        },
+        "rationale": {
+          "en": "Incorrect. Oral fluids in a client who cannot swallow safely may be aspirated.",
+          "fr": "Incorrect. Des liquides par la bouche chez une personne qui ne peut avaler en sécurité risquent d'être aspirés."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Recheck the glucose in 15 minutes before treating",
+          "fr": "Revérifier la glycémie dans 15 minutes avant de traiter"
+        },
+        "rationale": {
+          "en": "Incorrect. Severe hypoglycemia must be treated immediately; delay risks seizures and brain injury.",
+          "fr": "Incorrect. L'hypoglycémie grave doit être traitée immédiatement; un délai expose à des convulsions et à des lésions cérébrales."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give her scheduled insulin with a meal tray when she wakes",
+          "fr": "Administrer l'insuline prévue avec un plateau-repas à son réveil"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving insulin would lower the glucose further and is dangerous.",
+          "fr": "Incorrect. Administrer de l'insuline abaisserait encore la glycémie et serait dangereux."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give glucagon as ordered in the hypoglycemia protocol and place her on her side",
+          "fr": "Administrer du glucagon selon l'ordonnance du protocole d'hypoglycémie et l'installer sur le côté"
+        },
+        "rationale": {
+          "en": "Correct. A person who cannot swallow safely needs glucagon (or IV dextrose where available) rather than oral treatment; side-lying protects the airway.",
+          "fr": "Bonne réponse. Une personne qui ne peut pas avaler en toute sécurité a besoin de glucagon (ou de dextrose IV, lorsque c'est possible) plutôt que d'un traitement oral; la position latérale protège les voies respiratoires."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Level 3 hypoglycemia means the person needs help from someone else to recover. If the person cannot swallow safely, do not give anything by mouth; give glucagon per the order or protocol (or IV dextrose where available), protect the airway, call for help and recheck glucose. Once alert and able to swallow, give carbohydrate and report the event.",
+      "fr": "L'hypoglycémie de niveau 3 signifie que la personne a besoin de l'aide d'une autre personne pour se rétablir. Si elle ne peut pas avaler en sécurité, on ne lui donne rien par la bouche; on administre du glucagon selon l'ordonnance ou le protocole (ou du dextrose IV lorsque c'est possible), on protège les voies respiratoires, on appelle de l'aide et on revérifie la glycémie. Une fois la personne alerte et capable d'avaler, on lui donne des glucides et on signale l'événement."
+    },
+    "references": [
+      {
+        "title": "Clinical Practice Guidelines, Chapter 14 (2023 update): Hypoglycemia in Adults",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/chapter-14-2023-update",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm glucagon availability and RPN authority to administer per LTC home protocol."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-047",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "The RPN is about to help Ignatius, 70, walk for the first time after surgery this morning. Which action best reduces his risk of falling from orthostatic hypotension?",
+      "fr": "L'IAA s'apprête à aider Ignatius, 70 ans, à marcher pour la première fois après sa chirurgie de ce matin. Quelle action réduit le mieux son risque de chute causé par l'hypotension orthostatique?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Have him sit at the edge of the bed for a few minutes and ask about dizziness before he stands",
+          "fr": "Le faire asseoir au bord du lit quelques minutes et lui demander s'il est étourdi avant qu'il se lève"
+        },
+        "rationale": {
+          "en": "Correct. Changing position in stages lets blood pressure adjust, and checking for dizziness identifies orthostatic hypotension before he stands.",
+          "fr": "Bonne réponse. Changer de position par étapes permet à la pression artérielle de s'ajuster, et vérifier les étourdissements permet de déceler une hypotension orthostatique avant qu'il se lève."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Have him stand up quickly to reduce the time spent upright",
+          "fr": "Le faire se lever rapidement pour réduire le temps passé debout"
+        },
+        "rationale": {
+          "en": "Incorrect. Rapid position changes increase the risk of a sudden drop in blood pressure and a fall.",
+          "fr": "Incorrect. Les changements de position rapides augmentent le risque de baisse soudaine de la pression artérielle et de chute."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give his PRN opioid just before he stands",
+          "fr": "Lui administrer son opioïde PRN juste avant qu'il se lève"
+        },
+        "rationale": {
+          "en": "Incorrect. Pain control helps mobility, but an opioid given immediately before standing can add dizziness; timing should allow onset and assessment.",
+          "fr": "Incorrect. Le contrôle de la douleur favorise la mobilité, mais un opioïde donné juste avant de se lever peut accroître les étourdissements; il faut prévoir le temps d'action et l'évaluation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Walk ahead of him so he can follow at his own pace",
+          "fr": "Marcher devant lui pour qu'il suive à son propre rythme"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse should stay beside the client, ready to support him, not walk ahead.",
+          "fr": "Incorrect. L'infirmière doit rester à côté du client, prête à le soutenir, et non marcher devant lui."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Anesthesia, fluid shifts, blood loss and analgesics can cause orthostatic hypotension after surgery. Before first ambulation, move the client in stages (head of bed up, dangle, stand), assess for dizziness and vital sign changes, use a gait belt or assistive device as needed and stay at the client's side.",
+      "fr": "L'anesthésie, les déplacements liquidiens, la perte sanguine et les analgésiques peuvent causer une hypotension orthostatique après une chirurgie. Avant la première mobilisation, on fait changer la personne de position par étapes (tête du lit relevée, position assise au bord du lit, debout), on évalue les étourdissements et les changements des signes vitaux, on utilise une ceinture de marche ou une aide technique au besoin et on reste à côté de la personne."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing, 31.4 Postoperative Phase",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/31-4-postoperative-phase",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills (OpenStax), 15.7 Blood Pressure",
+        "publisher": "OpenStax, via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Clinical_Nursing_Skills_(OpenStax)/15%3A_General_Survey_Anthropometric_Measurement_and_Vital_Signs/15.07%3A_Blood_Pressure",
+        "section": "Blood Pressure Cuff and Size",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-048",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "According to Diabetes Canada, which result is consistent with a diagnosis of diabetes (with confirmation by a repeat test in a person without symptoms)?",
+      "fr": "Selon Diabetes Canada, quel résultat correspond à un diagnostic de diabète (avec confirmation par un test répété chez une personne sans symptômes)?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A1C of 5.8%",
+          "fr": "A1C de 5,8 %"
+        },
+        "rationale": {
+          "en": "Incorrect. An A1C below 6.0% is not in the diabetes or prediabetes range.",
+          "fr": "Incorrect. Une A1C inférieure à 6,0 % ne se situe ni dans la plage du diabète ni dans celle du prédiabète."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Fasting plasma glucose of 5.4 mmol/L",
+          "fr": "Glycémie plasmatique à jeun de 5,4 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This fasting value is within the typical normal range.",
+          "fr": "Incorrect. Cette valeur à jeun se situe dans la plage normale habituelle."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A1C of 6.2%",
+          "fr": "A1C de 6,2 %"
+        },
+        "rationale": {
+          "en": "Incorrect. An A1C of 6.0% to 6.4% indicates prediabetes, not diabetes.",
+          "fr": "Incorrect. Une A1C de 6,0 % à 6,4 % indique un prédiabète, et non un diabète."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Fasting plasma glucose of 7.4 mmol/L",
+          "fr": "Glycémie plasmatique à jeun de 7,4 mmol/L"
+        },
+        "rationale": {
+          "en": "Correct. A fasting plasma glucose of 7.0 mmol/L or more meets the diagnostic threshold for diabetes.",
+          "fr": "Bonne réponse. Une glycémie plasmatique à jeun de 7,0 mmol/L ou plus atteint le seuil diagnostique du diabète."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Diabetes Canada diagnostic thresholds include a fasting plasma glucose of 7.0 mmol/L or more, a 2-hour plasma glucose of 11.1 mmol/L or more on a 75 g oral glucose tolerance test, or an A1C of 6.5% or more; in a person without symptoms, a confirmatory test is needed. An A1C of 6.0% to 6.4% is in the prediabetes range. Reference ranges vary between laboratories and facilities, so always interpret results against the range printed on the client's own lab report.",
+      "fr": "Les seuils diagnostiques de Diabetes Canada comprennent une glycémie plasmatique à jeun de 7,0 mmol/L ou plus, une glycémie plasmatique de 11,1 mmol/L ou plus 2 heures après une épreuve d'hyperglycémie provoquée par voie orale de 75 g, ou une A1C de 6,5 % ou plus; chez une personne sans symptômes, un test de confirmation est nécessaire. Une A1C de 6,0 % à 6,4 % se situe dans la plage du prédiabète. Les valeurs de référence varient d'un laboratoire et d'un établissement à l'autre; il faut toujours interpréter les résultats selon les valeurs indiquées dans le rapport de laboratoire de la personne."
+    },
+    "references": [
+      {
+        "title": "Clinical Practice Guidelines, Chapter 3: Definition, Classification and Diagnosis of Diabetes, Prediabetes and Metabolic Syndrome",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/chapter-3",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-049",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which factors can cause an inaccurate bedside capillary blood glucose result? Select all that apply.",
+      "fr": "Quels facteurs peuvent fausser un résultat de glycémie capillaire au chevet? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Test strips that are past their expiry date",
+          "fr": "Bandelettes dont la date de péremption est dépassée"
+        },
+        "rationale": {
+          "en": "Correct. Expired or improperly stored strips can give inaccurate results.",
+          "fr": "Bonne réponse. Des bandelettes périmées ou mal entreposées peuvent donner des résultats inexacts."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Puncturing the finger before the alcohol has dried",
+          "fr": "Piquer le doigt avant que l'alcool soit sec"
+        },
+        "rationale": {
+          "en": "Correct. Alcohol mixing with the blood can alter the reading.",
+          "fr": "Bonne réponse. L'alcool mélangé au sang peut fausser la lecture."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Squeezing and milking the finger to get enough blood",
+          "fr": "Presser et traire le doigt pour obtenir assez de sang"
+        },
+        "rationale": {
+          "en": "Correct. Milking adds tissue fluid and can hemolyze the sample.",
+          "fr": "Bonne réponse. Traire le doigt ajoute du liquide tissulaire et peut hémolyser l'échantillon."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Washing the client's hands with warm water before the test",
+          "fr": "Laver les mains de la personne à l'eau tiède avant le test"
+        },
+        "rationale": {
+          "en": "Incorrect. Warm water cleans the site and improves blood flow; it supports an accurate result.",
+          "fr": "Incorrect. L'eau tiède nettoie le site et améliore la circulation; elle favorise un résultat exact."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Using a meter that has not had its quality-control check per agency policy",
+          "fr": "Utiliser un lecteur dont le contrôle de qualité n'a pas été fait selon la politique de l'établissement"
+        },
+        "rationale": {
+          "en": "Correct. Meters must be checked or calibrated per policy to ensure accurate readings.",
+          "fr": "Bonne réponse. Les lecteurs doivent être vérifiés ou étalonnés selon la politique pour assurer des lectures exactes."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Using the side of the fingertip for the puncture",
+          "fr": "Piquer le côté du bout du doigt"
+        },
+        "rationale": {
+          "en": "Incorrect. The side of the fingertip is the recommended site and does not reduce accuracy.",
+          "fr": "Incorrect. Le côté du bout du doigt est le site recommandé et ne réduit pas la précision."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Bedside glucose results guide insulin and hypoglycemia treatment, so accuracy matters. Follow the manufacturer's instructions and agency policy: check strip expiry and storage, complete meter quality control or calibration, let alcohol dry, avoid milking the finger and use an adequate drop.",
+      "fr": "Les résultats de glycémie au chevet orientent l'administration d'insuline et le traitement de l'hypoglycémie; leur exactitude est donc importante. On suit les directives du fabricant et la politique de l'établissement : vérifier la date de péremption et l'entreposage des bandelettes, faire le contrôle de qualité ou l'étalonnage du lecteur, laisser sécher l'alcool, éviter de traire le doigt et utiliser une goutte suffisante."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills (Open RN), 19.2 Blood Glucose Monitoring",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/19%3A_Specimen_Collection/19.02%3A_Blood_Glucose_Monitoring",
+        "section": "Glucometer Use",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-risk-reduction-050",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "Tobias, 65, has a nasogastric feeding tube whose position was confirmed by X-ray when it was inserted yesterday. Before giving a medication through the tube, which action should the RPN take to check placement?",
+      "fr": "Tobias, 65 ans, a une sonde d'alimentation nasogastrique dont la position a été confirmée par radiographie lors de son insertion hier. Avant d'administrer un médicament par la sonde, quelle action l'IAA doit-elle poser pour vérifier la position?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Inject air with a syringe while listening over the stomach for a whoosh",
+          "fr": "Injecter de l'air avec une seringue en écoutant le bruit au-dessus de l'estomac"
+        },
+        "rationale": {
+          "en": "Incorrect. The auscultation method is unreliable and should no longer be used to verify placement.",
+          "fr": "Incorrect. La méthode d'auscultation est peu fiable et ne doit plus être utilisée pour vérifier la position."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Compare the external tube length with the length documented after X-ray confirmation, and follow agency policy for any additional check",
+          "fr": "Comparer la longueur externe de la sonde avec la longueur consignée après la confirmation radiographique et suivre la politique de l'établissement pour toute vérification supplémentaire"
+        },
+        "rationale": {
+          "en": "Correct. Measuring the visible tube length against the documented length is the recommended routine check, done before each medication or feeding.",
+          "fr": "Bonne réponse. Mesurer la longueur visible de la sonde et la comparer à la longueur consignée est la vérification courante recommandée avant chaque médicament ou alimentation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the client to speak; if he can talk, the tube is in the stomach",
+          "fr": "Demander au client de parler; s'il peut parler, la sonde est dans l'estomac"
+        },
+        "rationale": {
+          "en": "Incorrect. The ability to speak does not confirm the tube is in the stomach rather than the airway or esophagus.",
+          "fr": "Incorrect. La capacité de parler ne confirme pas que la sonde est dans l'estomac plutôt que dans les voies respiratoires ou l'œsophage."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Place the end of the tube in a cup of water and watch for bubbles",
+          "fr": "Placer l'extrémité de la sonde dans un verre d'eau et surveiller la présence de bulles"
+        },
+        "rationale": {
+          "en": "Incorrect. This is not a valid method and can lead to aspiration of water.",
+          "fr": "Incorrect. Ce n'est pas une méthode valide et cela peut entraîner l'aspiration d'eau."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "X-ray confirms initial placement of a feeding tube. Afterward, verify placement before every feeding or medication and regularly (for example, every 4 hours) by comparing the visible tube length with the documented length, plus any other check required by agency policy. Air auscultation and observing aspirate appearance are unreliable.",
+      "fr": "La radiographie confirme la position initiale d'une sonde d'alimentation. Ensuite, on vérifie la position avant chaque alimentation ou médicament et régulièrement (par exemple toutes les 4 heures) en comparant la longueur visible de la sonde avec la longueur consignée, en plus de toute autre vérification exigée par la politique de l'établissement. L'auscultation de l'air et l'observation de l'apparence du liquide aspiré sont peu fiables."
+    },
+    "references": [
+      {
+        "title": "Nursing Fundamentals (Open RN), 14.3 Applying the Nursing Process (Nutrition)",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_(OpenRN)/14%3A_Nutrition/14.03%3A_Applying_the_Nursing_Process",
+        "section": "Enteral nutrition safety; aspiration prevention",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Skills (Open RN), 17.3 Assessments Related to Enteral Tubes",
+        "publisher": "Open RN (Chippewa Valley Technical College), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/17%3A_Enteral_Tube_Management/17.03%3A_Assessments_Related_to_Enteral_Tubes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,378 @@
+[
+  {
+    "id": "rex-pn-physiological-adaptation-051",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Fifteen minutes into a unit of packed red blood cells, Mrs. Morin, 70, reports chills and low back pain. Her temperature has risen from 36.8 °C to 38.2 °C and she is anxious. What should the RPN do first?",
+      "fr": "Quinze minutes après le début de la transfusion d'un culot globulaire, Mme Morin, 70 ans, se plaint de frissons et de douleur au bas du dos. Sa température est passée de 36,8 °C à 38,2 °C et elle est anxieuse. Que doit faire l'IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stop the transfusion",
+          "fr": "Arrêter la transfusion"
+        },
+        "rationale": {
+          "en": "Correct. Stopping the blood limits how much incompatible or contaminated product enters her circulation.",
+          "fr": "Bonne réponse. Arrêter la transfusion limite la quantité de produit incompatible ou contaminé qui entre dans sa circulation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Slow the transfusion and recheck her vital signs in 15 minutes",
+          "fr": "Ralentir la transfusion et revérifier ses signes vitaux dans 15 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Any suspected reaction means stopping, not slowing; more blood can worsen a hemolytic reaction.",
+          "fr": "Incorrect. Toute réaction soupçonnée exige l'arrêt, et non le ralentissement; davantage de sang peut aggraver une réaction hémolytique."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give acetaminophen and continue the transfusion",
+          "fr": "Administrer de l'acétaminophène et poursuivre la transfusion"
+        },
+        "rationale": {
+          "en": "Incorrect. Treating the fever while the blood keeps running can mask a serious reaction.",
+          "fr": "Incorrect. Traiter la fièvre pendant que la transfusion se poursuit peut masquer une réaction grave."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Flush the line through the blood tubing with normal saline",
+          "fr": "Rincer la ligne avec du soluté physiologique par la tubulure de sang"
+        },
+        "rationale": {
+          "en": "Incorrect. Flushing through the blood tubing pushes the remaining blood into the client; new tubing is used.",
+          "fr": "Incorrect. Rincer par la tubulure de sang pousse le reste du sang dans la circulation de la cliente; on utilise une nouvelle tubulure."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "For any suspected transfusion reaction (fever, chills, back pain, itching, dyspnea, hypotension), stop the transfusion first. Then disconnect the blood tubing, keep the vein open with normal saline through new tubing, stay with the client, monitor vital signs and notify the RN and prescriber.",
+      "fr": "En cas de réaction transfusionnelle soupçonnée (fièvre, frissons, douleur lombaire, démangeaisons, dyspnée, hypotension), il faut d'abord arrêter la transfusion. Ensuite, débrancher la tubulure de sang, garder la veine ouverte avec du soluté physiologique au moyen d'une nouvelle tubulure, rester avec la cliente, surveiller les signes vitaux et aviser l'IA et le prescripteur."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-7-blood-products-and-transfusion-principles",
+        "section": "16.7 Blood Products and Transfusion Principles",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: RPN role in blood transfusion varies by employer and province; confirm the scenario fits RPN/LPN scope for the reviewer's jurisdiction."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-052",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "The RPN has stopped a blood transfusion because of a suspected reaction. Which actions should follow? Select all that apply.",
+      "fr": "L'IAA a arrêté une transfusion sanguine en raison d'une réaction soupçonnée. Quelles interventions doivent suivre? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Disconnect the blood tubing and keep the vein open with normal saline through new tubing",
+          "fr": "Débrancher la tubulure de sang et garder la veine ouverte avec du soluté physiologique au moyen d'une nouvelle tubulure"
+        },
+        "rationale": {
+          "en": "Correct. New tubing avoids giving more blood while keeping IV access for treatment.",
+          "fr": "Bonne réponse. Une nouvelle tubulure évite d'administrer plus de sang tout en conservant l'accès intraveineux pour le traitement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stay with the client and monitor vital signs",
+          "fr": "Rester avec le client et surveiller ses signes vitaux"
+        },
+        "rationale": {
+          "en": "Correct. Reactions can progress quickly to shock and need close observation.",
+          "fr": "Bonne réponse. Les réactions peuvent évoluer rapidement vers un choc et exigent une surveillance étroite."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Notify the RN and the prescriber",
+          "fr": "Aviser l'IA et le prescripteur"
+        },
+        "rationale": {
+          "en": "Correct. The prescriber directs treatment, and the team must be aware of the reaction.",
+          "fr": "Bonne réponse. Le prescripteur oriente le traitement, et l'équipe doit être informée de la réaction."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Restart the transfusion at a slower rate once the chills settle",
+          "fr": "Reprendre la transfusion à un débit plus lent une fois les frissons calmés"
+        },
+        "rationale": {
+          "en": "Incorrect. The unit is not restarted without the prescriber's assessment; most suspected reactions mean the unit is not resumed.",
+          "fr": "Incorrect. On ne reprend pas l'unité sans l'évaluation du prescripteur; la plupart des réactions soupçonnées signifient que l'unité n'est pas reprise."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Send the blood bag and tubing to the blood bank as per policy",
+          "fr": "Envoyer le sac de sang et la tubulure à la banque de sang selon la politique"
+        },
+        "rationale": {
+          "en": "Correct. The blood bank tests the product to find the cause of the reaction.",
+          "fr": "Bonne réponse. La banque de sang analyse le produit pour trouver la cause de la réaction."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Discard the blood bag in the biohazard container",
+          "fr": "Jeter le sac de sang dans le contenant pour déchets biomédicaux"
+        },
+        "rationale": {
+          "en": "Incorrect. Discarding the bag prevents testing that is needed to identify the reaction.",
+          "fr": "Incorrect. Jeter le sac empêche les analyses nécessaires pour déterminer la cause de la réaction."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "After stopping a transfusion for a suspected reaction: disconnect the blood tubing, run normal saline through new tubing to keep the vein open, stay and monitor, notify the prescriber, prepare to collect blood and urine samples and return the bag and tubing to the blood bank.",
+      "fr": "Après l'arrêt d'une transfusion en raison d'une réaction soupçonnée : débrancher la tubulure de sang, perfuser du soluté physiologique par une nouvelle tubulure pour garder la veine ouverte, rester auprès du client et le surveiller, aviser le prescripteur, se préparer à prélever des échantillons de sang et d'urine, et retourner le sac et la tubulure à la banque de sang."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-7-blood-products-and-transfusion-principles",
+        "section": "16.7 Blood Products and Transfusion Principles",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-053",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Paquette, 55, was admitted for observation after a fall in which he hit his head. Which findings should the RPN report immediately as possible signs of increased intracranial pressure? Select all that apply.",
+      "fr": "M. Paquette, 55 ans, a été admis en observation après une chute au cours de laquelle il s'est cogné la tête. Quelles constatations l'IAA doit-elle signaler immédiatement comme des signes possibles d'augmentation de la pression intracrânienne? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "He is harder to wake than he was an hour ago",
+          "fr": "Il est plus difficile à réveiller qu'il y a une heure"
+        },
+        "rationale": {
+          "en": "Correct. A falling level of consciousness is often the earliest and most important sign of rising intracranial pressure.",
+          "fr": "Bonne réponse. La baisse de l'état de conscience est souvent le signe le plus précoce et le plus important de l'augmentation de la pression intracrânienne."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "One pupil is now larger and slower to react than the other",
+          "fr": "Une pupille est maintenant plus grande et plus lente à réagir que l'autre"
+        },
+        "rationale": {
+          "en": "Correct. New unequal or sluggish pupils signal pressure on the cranial nerves.",
+          "fr": "Bonne réponse. De nouvelles pupilles inégales ou lentes indiquent une pression sur les nerfs crâniens."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "He is oriented to person, place and time, as at admission",
+          "fr": "Il est orienté dans les trois sphères (personne, lieu, temps), comme à l'admission"
+        },
+        "rationale": {
+          "en": "Incorrect. Unchanged orientation is a reassuring, baseline finding.",
+          "fr": "Incorrect. Une orientation inchangée est une constatation rassurante qui correspond à son état de départ."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "New, worsening headache with repeated vomiting",
+          "fr": "Nouveau mal de tête qui s'aggrave avec des vomissements répétés"
+        },
+        "rationale": {
+          "en": "Correct. Headache and vomiting are common manifestations of increased intracranial pressure.",
+          "fr": "Bonne réponse. La céphalée et les vomissements sont des manifestations fréquentes de l'augmentation de la pression intracrânienne."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Mild tenderness over the bruise on his forehead",
+          "fr": "Légère sensibilité au niveau de l'ecchymose sur son front"
+        },
+        "rationale": {
+          "en": "Incorrect. Local tenderness at the bruise is expected after the injury.",
+          "fr": "Incorrect. Une sensibilité locale au niveau de l'ecchymose est attendue après la blessure."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Strong, equal hand grips",
+          "fr": "Force de préhension forte et égale des deux mains"
+        },
+        "rationale": {
+          "en": "Incorrect. Equal, strong grips are a normal motor finding.",
+          "fr": "Incorrect. Une préhension forte et égale est une constatation motrice normale."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": {
+      "en": "After a head injury, compare neurological checks with baseline: level of consciousness (Glasgow Coma Scale), pupils, motor function, speech and vital signs. A decreasing level of consciousness, pupil changes, worsening headache, vomiting or seizures suggest increased intracranial pressure and need immediate reporting.",
+      "fr": "Après un traumatisme crânien, il faut comparer les évaluations neurologiques à l'état de départ : état de conscience (échelle de coma de Glasgow), pupilles, fonction motrice, parole et signes vitaux. Une baisse de l'état de conscience, des changements pupillaires, une céphalée qui s'aggrave, des vomissements ou des convulsions évoquent une augmentation de la pression intracrânienne et doivent être signalés immédiatement."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/17-1-intracranial-pressure-changes",
+        "section": "17.1 Intracranial Pressure Changes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-054",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RPN is caring for Mrs. Kaur, 77, who was stable after a hip fracture repair. Over 2 hours her BP has gone from 132/78 to 100/60 mm Hg, her heart rate from 84 to 112, and she is newly restless. The RN is in another room with a client. What is the RPN's most appropriate action?",
+      "fr": "Une IAA prend soin de Mme Kaur, 77 ans, qui était stable après la réparation d'une fracture de la hanche. En 2 heures, sa PA est passée de 132/78 à 100/60 mm Hg, sa fréquence cardiaque de 84 à 112, et elle est nouvellement agitée. L'IA est dans une autre chambre avec un client. Quelle est l'intervention la plus appropriée de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Continue to monitor and include the trend in the end-of-shift report",
+          "fr": "Continuer à surveiller et inclure la tendance dans le rapport de fin de quart"
+        },
+        "rationale": {
+          "en": "Incorrect. A falling BP, rising heart rate and new restlessness show deterioration; waiting until the end of the shift delays care.",
+          "fr": "Incorrect. Une baisse de la PA, une hausse de la fréquence cardiaque et une nouvelle agitation indiquent une détérioration; attendre la fin du quart retarde les soins."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stay with the client and immediately call the RN or rapid response team, giving an SBAR report",
+          "fr": "Rester avec la cliente et appeler immédiatement l'IA ou l'équipe d'intervention rapide en transmettant un rapport SBAR"
+        },
+        "rationale": {
+          "en": "Correct. The RPN recognizes deterioration and responds immediately by escalating with clear, structured communication.",
+          "fr": "Bonne réponse. L'IAA reconnaît la détérioration et y répond immédiatement en demandant de l'aide au moyen d'une communication claire et structurée."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give her a sedative from her as-needed orders to settle the restlessness",
+          "fr": "Lui administrer un sédatif prescrit au besoin pour calmer son agitation"
+        },
+        "rationale": {
+          "en": "Incorrect. Restlessness may reflect poor perfusion or hypoxia; sedating her could mask deterioration.",
+          "fr": "Incorrect. L'agitation peut refléter une mauvaise perfusion ou une hypoxie; la sédation pourrait masquer la détérioration."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Increase her IV rate to raise her blood pressure",
+          "fr": "Augmenter le débit de sa perfusion intraveineuse pour faire monter sa pression artérielle"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the IV rate needs an order; the RPN escalates so the client can be assessed and treated.",
+          "fr": "Incorrect. Modifier le débit de la perfusion exige une ordonnance; l'IAA demande de l'aide pour que la cliente soit évaluée et traitée."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "CNO entry-to-practice competencies expect RPNs to recognize and respond immediately when a client's condition is deteriorating. When a stable client becomes unstable, the RPN stays with the client, escalates to the RN, physician or rapid response team using a structured tool such as SBAR, and continues monitoring.",
+      "fr": "Les compétences de début de pratique de l'Ordre des infirmières et infirmiers de l'Ontario exigent que les IAA reconnaissent la détérioration de l'état d'un client et y répondent immédiatement. Lorsqu'un client stable devient instable, l'IAA reste avec lui, demande de l'aide à l'IA, au médecin ou à l'équipe d'intervention rapide au moyen d'un outil structuré comme SBAR et poursuit la surveillance."
+    },
+    "references": [
+      {
+        "title": "Entry-to-Practice Competencies for Registered Practical Nurses",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Become-a-Nurse/41042_entrypracrpn-2020.pdf",
+        "section": "Foundations of Practice, competency 60",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-2-hypovolemic-shock",
+        "section": "23.2 Hypovolemic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

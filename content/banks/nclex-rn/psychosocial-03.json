@@ -1,0 +1,857 @@
+[
+  {
+    "id": "nclex-rn-psychosocial-051",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 70-year-old client has been on contact precautions in a private room for 10 days. The client is bored, sleeps much of the day, has lost track of the date and says, “Nobody comes in here anymore.” Which intervention best addresses this sensory-perceptual alteration?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Plan regular contact: scheduled staff visits, a clock and calendar, daylight and video calls with family"
+        },
+        "rationale": {
+          "en": "Correct. Isolation can cause sensory deprivation; planned social contact and orientation cues restore meaningful stimulation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep the lights dimmed throughout the day so the client can rest as much as possible"
+        },
+        "rationale": {
+          "en": "Incorrect. Dim lighting all day worsens disorientation and disrupts the sleep-wake cycle."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Limit staff entries to essential care only to reduce the risk of spreading infection"
+        },
+        "rationale": {
+          "en": "Incorrect. Precautions allow safe entry with PPE; reducing contact further increases deprivation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the provider for a sedative so the client sleeps through the isolation period"
+        },
+        "rationale": {
+          "en": "Incorrect. Sedation increases confusion and delirium risk and does not meet the client's needs."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Sensory deprivation (too little meaningful stimulation) can occur with isolation, sensory impairment or long hospital stays and may cause boredom, disorientation and delirium. Nurses provide orientation cues, natural daylight, regular interaction and family contact, and make sure glasses and hearing aids are used."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/14-2-delirium",
+        "section": "14.2 Delirium",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-052",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is assessing a 19-year-old client with suspected bulimia nervosa. Which findings are consistent with this diagnosis? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Erosion of the dental enamel"
+        },
+        "rationale": {
+          "en": "Correct. Repeated exposure to stomach acid from vomiting erodes tooth enamel."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Calluses on the back of the dominant hand (Russell sign)"
+        },
+        "rationale": {
+          "en": "Correct. Calluses form from contact with the teeth during self-induced vomiting."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Severely low body weight with a BMI of 15"
+        },
+        "rationale": {
+          "en": "Incorrect. Most people with bulimia are of normal weight or overweight, so weight is not a reliable sign."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Swollen parotid glands"
+        },
+        "rationale": {
+          "en": "Correct. Parotid enlargement (sialadenosis) is associated with repeated vomiting."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Serum potassium 3.0 mmol/L"
+        },
+        "rationale": {
+          "en": "Correct. Purging causes potassium loss; hypokalemia can lead to arrhythmias."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Fine downy hair (lanugo) over the trunk"
+        },
+        "rationale": {
+          "en": "Incorrect. Lanugo is typical of the starvation seen in anorexia nervosa."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Bulimia nervosa involves binge eating followed by compensatory behaviours such as vomiting. Signs include dental erosion, Russell sign, parotid enlargement, hypokalemia and other electrolyte imbalances, and arrhythmias. Most clients are of normal weight. Nursing care includes monitoring for purging for about 1 hour after meals and small, frequent meals."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/20-4-bulimia-nervosa",
+        "section": "20.4 Bulimia Nervosa",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-053",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client is admitted to an inpatient mental health unit after a suicide attempt by overdose and is assessed as high risk. Which actions should the RN include in the plan of care? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Remove belts, shoelaces, cords and other items that could be used for self-harm"
+        },
+        "rationale": {
+          "en": "Correct. Removing potential means is a core safety measure."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Check items brought in by visitors before they are given to the client"
+        },
+        "rationale": {
+          "en": "Correct. Visitors may unknowingly bring items that can be used for self-harm."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Do room checks at the same predictable times every 15 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Checks should be frequent and at unpredictable intervals so the client cannot plan around them."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Watch the client swallow each oral medication"
+        },
+        "rationale": {
+          "en": "Correct. Clients may hoard medications for a later overdose."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Maintain continuous one-to-one observation as ordered, including during bathroom use"
+        },
+        "rationale": {
+          "en": "Correct. High-risk clients need continuous observation, sometimes during personal care."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Let the client keep a razor after promising not to use it for self-harm"
+        },
+        "rationale": {
+          "en": "Incorrect. A promise does not make access to lethal means safe."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "For high suicide risk, the nurse restricts access to means, checks belongings, supervises medication administration and maintains the ordered level of observation (continuous one-to-one for high risk, frequent unpredictable checks for lower risk). Risk is reassessed regularly and at transitions."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3 Self-Harm and Suicide",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-054",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN student practises responses with a client who is anxious about an upcoming discharge. For each statement, indicate whether it is therapeutic or nontherapeutic."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "“Go on. I'm listening.”"
+        },
+        "rationale": {
+          "en": "A general lead encourages the client to continue and shows active listening."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "“Why didn't you tell us you were worried sooner?”"
+        },
+        "rationale": {
+          "en": "“Why” questions can sound accusatory and make the client defensive."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "“You seem tense when you mention going home.”"
+        },
+        "rationale": {
+          "en": "Making an observation invites the client to explore feelings behind nonverbal cues."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "“At least you have a place to go.”"
+        },
+        "rationale": {
+          "en": "Statements beginning with “at least” minimize the client's concern."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "“Don't worry. Everything will be fine.”"
+        },
+        "rationale": {
+          "en": "False reassurance discounts the client's feelings and closes discussion."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Therapeutic"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Nontherapeutic"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c2"
+    },
+    "rationale": {
+      "en": "Therapeutic communication uses active listening, general leads, observations, reflection and clarification. Nontherapeutic responses include “why” questions, minimizing (“at least”), false reassurance, giving advice, judging and changing the subject."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/3-1-therapeutic-communication-and-relationships",
+        "section": "3.1 Therapeutic Communication and Relationships",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-055",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "On the day before discharge, a client who has worked with the same RN throughout a 3-week admission says, “Can I have your personal phone number so we can stay friends?” Which response is best?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“Sure, I can give you my number, but please only call me if it's an emergency.”"
+        },
+        "rationale": {
+          "en": "Incorrect. Sharing personal contact information crosses professional boundaries and blurs the therapeutic relationship."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“Our relationship is professional and ends at discharge. How do you feel about leaving, and who can you call for support?”"
+        },
+        "rationale": {
+          "en": "Correct. The RN maintains the boundary, explores the client's feelings about ending and focuses on supports, which are tasks of the termination phase."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“I'm not allowed to do that. Those are the hospital's rules, and rules are rules.”"
+        },
+        "rationale": {
+          "en": "Incorrect. This refuses without exploring the client's feelings about the relationship ending."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“Let's not think about discharge yet. We still have a whole day left together.”"
+        },
+        "rationale": {
+          "en": "Incorrect. Avoiding the topic prevents the client from working through feelings about termination."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "In Peplau's model, the termination phase includes reviewing progress toward goals, exploring feelings about the relationship ending and planning for continued support. A therapeutic relationship is professional, has a planned ending and does not become a social relationship."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/3-1-therapeutic-communication-and-relationships",
+        "section": "3.1 Therapeutic Communication and Relationships",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-056",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is teaching a client about the body's response to acute stress. Which change should the RN describe as expected?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Slower heart rate and lower blood pressure"
+        },
+        "rationale": {
+          "en": "Incorrect. These changes reflect parasympathetic (rest-and-digest) activity, not the stress response."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Constricted pupils and increased salivation"
+        },
+        "rationale": {
+          "en": "Incorrect. Sympathetic activation dilates the pupils and reduces salivation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Faster heart rate and higher blood pressure"
+        },
+        "rationale": {
+          "en": "Correct. Release of adrenaline and cortisol in the fight-or-flight response raises heart rate and blood pressure."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Lower blood glucose from increased insulin release"
+        },
+        "rationale": {
+          "en": "Incorrect. Stress hormones raise blood glucose to provide energy."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "In the stress response, the hypothalamus triggers release of cortisol and adrenaline, producing fight-or-flight changes such as faster heart rate, higher blood pressure, rapid breathing and muscle tension. Short-term activation is adaptive, but chronic stress harms physical and mental health."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/17-1-stress-and-anxiety",
+        "section": "17.1 Stress and Anxiety",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-057",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "Read the intake note for a 32-year-old client brought to the emergency department by her sister. Highlight the findings consistent with a manic episode."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Client has a history of bipolar I disorder and stopped her medication 3 weeks ago. "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "She has slept about 2 hours a night for 4 nights and says she is not tired. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A decreased need for sleep without fatigue is a classic sign of mania."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "She ate a full sandwich in triage. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Eating a meal is not a sign of mania."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "She spent her savings on three used cars this week. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Impulsive, risky spending is a common manic behaviour."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "She takes levothyroxine daily. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "This is relevant history, but not a symptom of mania."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Her speech is rapid and hard to interrupt, and she jumps from topic to topic. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Pressured speech and flight of ideas are typical of mania."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "She says she has been chosen to advise the prime minister on the economy. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Grandiose beliefs are common in mania and should not be challenged directly."
+        }
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "Her sister lives nearby and is willing to help."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A supportive family member is a protective factor, not a symptom."
+        }
+      }
+    ],
+    "answer": [
+      "s2",
+      "s4",
+      "s6",
+      "s7"
+    ],
+    "rationale": {
+      "en": "Mania includes elevated or irritable mood, decreased need for sleep, pressured speech, flight of ideas, grandiosity, distractibility and risky behaviour such as overspending. Stopping mood-stabilizing medication is a common trigger for relapse. Safety is the priority in the acute phase."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-4-bipolar-disorders",
+        "section": "16.4 Bipolar Disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-058",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A voluntary client on an Ontario inpatient mental health unit packs her bag and tells the RN, “I'm leaving now. I know how I'm going to end things tonight.” What should the RN do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Have the client sign a form stating she is leaving against medical advice and let her go"
+        },
+        "rationale": {
+          "en": "Incorrect. The client has stated suicidal intent and a plan; letting her leave without a physician's assessment is unsafe."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell the client she is now an involuntary patient and lock the unit door"
+        },
+        "rationale": {
+          "en": "Incorrect. Only a physician can change a client's status to involuntary under the Mental Health Act; the RN cannot decide this alone."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Call the police and ask them to take the client into custody for her own protection"
+        },
+        "rationale": {
+          "en": "Incorrect. The client is in hospital; the immediate step is a physician's assessment, not arrest."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Stay with the client, encourage her to stay and notify the physician immediately for an assessment"
+        },
+        "rationale": {
+          "en": "Correct. The RN keeps the client safe and gets an urgent physician assessment; a physician may change her status if Mental Health Act criteria are met."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "A voluntary client may usually leave, but a client who expresses imminent suicidal intent needs urgent assessment. In Ontario, a physician decides whether criteria for involuntary status under the Mental Health Act are met. The RN maintains safety and observation, notifies the physician immediately and documents the client's words and actions."
+    },
+    "references": [
+      {
+        "title": "Mental Health Act, R.S.O. 1990, c. M.7",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/90m07",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3: Planning Nursing Care for a Suicidal Client",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: verify Mental Health Act process for changing a voluntary/informal inpatient to involuntary status (Form 3 by attending physician) and any agency policy on detaining while awaiting assessment."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-059",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is completing a CIWA-Ar assessment for a client in alcohol withdrawal. Which items are part of the CIWA-Ar? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Nausea and vomiting"
+        },
+        "rationale": {
+          "en": "Correct. Nausea and vomiting is one of the 10 CIWA-Ar items."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Pupil size"
+        },
+        "rationale": {
+          "en": "Incorrect. Pupil size is scored on the COWS for opioid withdrawal, not the CIWA-Ar."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tremor"
+        },
+        "rationale": {
+          "en": "Correct. Tremor is scored on the CIWA-Ar."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tactile disturbances"
+        },
+        "rationale": {
+          "en": "Correct. Itching, pins and needles or a feeling of bugs on the skin are scored as tactile disturbances."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Yawning"
+        },
+        "rationale": {
+          "en": "Incorrect. Yawning is a COWS item for opioid withdrawal."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Orientation and clouding of sensorium"
+        },
+        "rationale": {
+          "en": "Correct. Orientation is the final CIWA-Ar item."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "The CIWA-Ar has 10 items: nausea and vomiting, tremor, paroxysmal sweats, anxiety, agitation, tactile, auditory and visual disturbances, headache, and orientation. It is used with symptom-triggered medication protocols; scores below about 10 usually do not need medical management."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-2-alcohol-use-disorder",
+        "section": "19.2 Alcohol Use Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-060",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 66-year-old client is being discharged after treatment for a first episode of major depression. Her spouse died 4 months ago, and she now lives alone. Which discharge plan best strengthens her support system?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Link her with a bereavement group and prompt community mental health follow-up, and list friends to call"
+        },
+        "rationale": {
+          "en": "Correct. Combining peer support, professional follow-up and personal contacts builds a network for the high-risk period after discharge."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Advise her to sell her home and move in with her adult son in another province"
+        },
+        "rationale": {
+          "en": "Incorrect. This is a major decision that is not the nurse's to make and may cut her off from her existing supports."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Suggest that she rely on online forums as her main source of support from now on"
+        },
+        "rationale": {
+          "en": "Incorrect. Online resources can help but should not replace personal and professional supports."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Schedule a community follow-up appointment with her family physician in 6 months"
+        },
+        "rationale": {
+          "en": "Incorrect. The period right after discharge carries high risk; follow-up should be much sooner."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Social isolation and loss are risk factors for depression and suicide in older adults. The period after discharge is a time of elevated risk, so plans include prompt follow-up, peer and bereavement support, community resources and the client's own network, along with crisis contacts such as 9-8-8."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/24-2-depression",
+        "section": "24.2 Depression (older adults)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3: Suicide Risks in Care Settings",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Mental health support: Get help",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html",
+        "section": "9-8-8 Suicide Crisis Helpline",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

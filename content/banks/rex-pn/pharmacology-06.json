@@ -1,0 +1,46 @@
+[
+  {
+    "id": "rex-pn-pharmacology-102",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A unit of packed red blood cells (300 mL) is ordered to infuse over 2.5 hours by gravity. The blood administration set has a drop factor of 10 gtt/mL. How many drops per minute should the RPN verify?",
+      "fr": "Une unité de culot globulaire (300 mL) doit être perfusée en 2,5 heures par gravité. La tubulure à transfusion a un facteur d'égouttement de 10 gtt/mL. Combien de gouttes par minute l'IAA doit-elle vérifier?"
+    },
+    "answer": {
+      "value": 20,
+      "tolerance": 0,
+      "unit": "gtt/min"
+    },
+    "rationale": {
+      "en": "2.5 hours = 150 minutes. gtt/min = 300 mL × 10 gtt/mL ÷ 150 min = 20 gtt/min. Blood must be completed within 4 hours of leaving the blood bank; start slowly and stay with the client for the first 15 minutes, per agency policy.",
+      "fr": "2,5 heures = 150 minutes. gtt/min = 300 mL × 10 gtt/mL ÷ 150 min = 20 gtt/min. Le sang doit être transfusé en entier dans les 4 heures suivant sa sortie de la banque de sang; commencer lentement et rester auprès de la personne pendant les 15 premières minutes, selon la politique de l'établissement."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-4-blood-transfusions",
+        "section": "13.4 Blood Transfusions",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/13-3-intravenous-infusion",
+        "section": "13.3 Intravenous Infusion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

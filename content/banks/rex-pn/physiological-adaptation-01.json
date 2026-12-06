@@ -1,0 +1,2176 @@
+[
+  {
+    "id": "rex-pn-physiological-adaptation-001",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN is caring for Mr. Tremblay, 78, who was admitted with heart failure. At 0300 he is sitting on the edge of the bed and says he cannot catch his breath when he lies down. The RPN hears new crackles in both lung bases, and his SpO2 is 89% on room air. Which action should the RPN take first?",
+      "fr": "Une IAA prend soin de M. Tremblay, 78 ans, hospitalisé pour une insuffisance cardiaque. À 3 h, il est assis au bord du lit et dit qu'il n'arrive pas à reprendre son souffle lorsqu'il est couché. L'IAA ausculte de nouveaux crépitants aux deux bases pulmonaires et sa SpO2 est de 89 % à l'air ambiant. Quelle intervention l'IAA doit-elle effectuer en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage him to walk in the hallway to help open up his lungs",
+          "fr": "L'encourager à marcher dans le corridor pour aider à dégager ses poumons"
+        },
+        "rationale": {
+          "en": "Incorrect. Activity increases oxygen demand and worsens dyspnea in a client with pulmonary congestion; it is not a first action.",
+          "fr": "Incorrect. L'activité augmente la demande en oxygène et aggrave la dyspnée chez un client présentant une congestion pulmonaire; ce n'est pas une intervention prioritaire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Raise the head of the bed to high Fowler's position and apply oxygen as ordered",
+          "fr": "Relever la tête du lit en position Fowler haute et administrer l'oxygène selon l'ordonnance"
+        },
+        "rationale": {
+          "en": "Correct. Oxygenation is the priority in heart failure; high Fowler's position eases breathing and ordered oxygen treats the low saturation. The RPN then reports the change.",
+          "fr": "Bonne réponse. L'oxygénation est la priorité en insuffisance cardiaque; la position Fowler haute facilite la respiration et l'oxygène prescrit corrige la désaturation. L'IAA signale ensuite le changement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Offer him a glass of water to help loosen his secretions",
+          "fr": "Lui offrir un verre d'eau pour aider à liquéfier ses sécrétions"
+        },
+        "rationale": {
+          "en": "Incorrect. The crackles come from fluid overload, not thick secretions; extra fluid can worsen congestion, and fluid may be restricted.",
+          "fr": "Incorrect. Les crépitants sont dus à une surcharge liquidienne et non à des sécrétions épaisses; un apport supplémentaire peut aggraver la congestion, et les liquides peuvent être restreints."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Document the findings and reassess him at the next scheduled check",
+          "fr": "Consigner les constatations et le réévaluer à la prochaine vérification prévue"
+        },
+        "rationale": {
+          "en": "Incorrect. New crackles, orthopnea and hypoxemia show deterioration; delaying action is unsafe.",
+          "fr": "Incorrect. De nouveaux crépitants, une orthopnée et une hypoxémie indiquent une détérioration; retarder l'intervention n'est pas sécuritaire."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "In acute heart failure, airway, breathing and oxygenation come first: position the client upright (high Fowler's), give ordered oxygen, then report the deterioration to the RN or physician. Orthopnea, crackles and SpO2 below about 92% are cues of pulmonary congestion.",
+      "fr": "En insuffisance cardiaque aiguë, les voies respiratoires, la respiration et l'oxygénation passent en premier : installer le client en position assise (Fowler haute), administrer l'oxygène prescrit, puis signaler la détérioration à l'IA ou au médecin. L'orthopnée, les crépitants et une SpO2 inférieure à environ 92 % sont des signes de congestion pulmonaire."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-3-heart-failure",
+        "section": "12.3 Heart Failure",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-002",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "Amira Haddad, 66, has heart failure and is going home with a new prescription for furosemide. Which instruction about daily weights should the RPN give?",
+      "fr": "Amira Haddad, 66 ans, est atteinte d'insuffisance cardiaque et retourne à domicile avec une nouvelle ordonnance de furosémide. Quelle consigne l'IAA doit-elle lui donner au sujet de la pesée quotidienne?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Weigh yourself once a week at any time of day that is convenient",
+          "fr": "Vous peser une fois par semaine, au moment qui vous convient"
+        },
+        "rationale": {
+          "en": "Incorrect. Weekly weights at varying times miss the rapid day-to-day fluid gain that signals worsening heart failure.",
+          "fr": "Incorrect. Une pesée hebdomadaire à des heures variables ne permet pas de déceler le gain liquidien rapide qui signale une aggravation de l'insuffisance cardiaque."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Weigh yourself after breakfast so the number reflects your usual intake",
+          "fr": "Vous peser après le déjeuner pour que le résultat reflète votre apport habituel"
+        },
+        "rationale": {
+          "en": "Incorrect. Weighing after eating adds the weight of food and fluids and makes readings less comparable.",
+          "fr": "Incorrect. Se peser après avoir mangé ajoute le poids des aliments et des liquides et rend les résultats moins comparables."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Use any scale that is available, as long as you write the number down",
+          "fr": "Utiliser n'importe quel pèse-personne disponible, pourvu que vous notiez le résultat"
+        },
+        "rationale": {
+          "en": "Incorrect. Different scales give different readings; the same scale should be used to detect true changes.",
+          "fr": "Incorrect. Des pèse-personnes différents donnent des résultats différents; il faut utiliser le même pour déceler les vrais changements."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Weigh yourself each morning after voiding and before eating, in similar clothing, on the same scale",
+          "fr": "Vous peser chaque matin après avoir uriné et avant de manger, avec des vêtements semblables, sur le même pèse-personne"
+        },
+        "rationale": {
+          "en": "Correct. Consistent conditions make daily weights a reliable measure of fluid retention and of the response to diuretics.",
+          "fr": "Bonne réponse. Des conditions constantes font de la pesée quotidienne une mesure fiable de la rétention liquidienne et de la réponse aux diurétiques."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Daily weight is the best home measure of fluid balance in heart failure. Weigh at the same time each morning after voiding, before eating, in similar clothing and on the same scale, and report a sudden gain as instructed by the care team.",
+      "fr": "La pesée quotidienne est la meilleure mesure à domicile de l'équilibre liquidien en insuffisance cardiaque. Il faut se peser à la même heure chaque matin après avoir uriné, avant de manger, avec des vêtements semblables et sur le même pèse-personne, et signaler tout gain soudain selon les consignes de l'équipe."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-3-heart-failure",
+        "section": "12.3 Heart Failure",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-003",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN is assessing Mrs. Dubois, 81, who has heart failure, for fluid volume excess. Which findings support fluid volume excess? Select all that apply.",
+      "fr": "Une IAA évalue Mme Dubois, 81 ans, atteinte d'insuffisance cardiaque, à la recherche d'un excès de volume liquidien. Quelles constatations appuient la présence d'un excès de volume liquidien? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Crackles in both lung bases",
+          "fr": "Crépitants aux deux bases pulmonaires"
+        },
+        "rationale": {
+          "en": "Correct. Fluid backing up into the lungs produces crackles, a classic sign of fluid overload.",
+          "fr": "Bonne réponse. Le liquide qui reflue dans les poumons produit des crépitants, signe classique de surcharge liquidienne."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Bounding peripheral pulses",
+          "fr": "Pouls périphériques bondissants"
+        },
+        "rationale": {
+          "en": "Correct. Increased circulating volume makes pulses full and bounding.",
+          "fr": "Bonne réponse. L'augmentation du volume circulant rend les pouls amples et bondissants."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Weight gain of 2 kg over 2 days",
+          "fr": "Gain de poids de 2 kg en 2 jours"
+        },
+        "rationale": {
+          "en": "Correct. Rapid weight gain reflects retained fluid rather than tissue gain.",
+          "fr": "Bonne réponse. Un gain de poids rapide reflète une rétention de liquide plutôt qu'un gain de tissu."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Skin that stays tented after being pinched",
+          "fr": "Peau qui reste plissée après avoir été pincée"
+        },
+        "rationale": {
+          "en": "Incorrect. Poor skin turgor (tenting) points to fluid volume deficit, not excess.",
+          "fr": "Incorrect. Une diminution de la turgescence de la peau (pli persistant) indique un déficit de volume liquidien, et non un excès."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Flat neck veins with the head of the bed at 45 degrees",
+          "fr": "Veines jugulaires plates avec la tête du lit à 45 degrés"
+        },
+        "rationale": {
+          "en": "Incorrect. Flat neck veins suggest low volume; fluid excess causes distended neck veins.",
+          "fr": "Incorrect. Des veines jugulaires plates suggèrent un faible volume; l'excès liquidien entraîne plutôt une distension des jugulaires."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Pitting edema of both ankles",
+          "fr": "Œdème à godet aux deux chevilles"
+        },
+        "rationale": {
+          "en": "Correct. Excess fluid shifts into the interstitial space and causes dependent pitting edema.",
+          "fr": "Bonne réponse. L'excès de liquide passe dans l'espace interstitiel et cause un œdème déclive à godet."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "Fluid volume excess shows as crackles, bounding pulses, distended neck veins, edema and rapid weight gain. Tenting skin, flat neck veins and concentrated urine point the other way, to a fluid volume deficit.",
+      "fr": "L'excès de volume liquidien se manifeste par des crépitants, des pouls bondissants, une distension des jugulaires, de l'œdème et un gain de poids rapide. Le pli cutané persistant, des jugulaires plates et une urine concentrée indiquent plutôt un déficit de volume liquidien."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-2-fluid-disturbances-and-replacement",
+        "section": "10.2 Fluid Disturbances and Replacement",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-3-heart-failure",
+        "section": "12.3 Heart Failure",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-004",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "In a community health clinic, Gloria Mensah, 61, is waiting for a foot-care appointment. She tells the RPN that for the last 30 minutes she has felt extremely tired and nauseated and has pressure in her upper back. She has no chest pain. What is the RPN's best action?",
+      "fr": "Dans un centre de santé communautaire, Gloria Mensah, 61 ans, attend un rendez-vous de soins des pieds. Elle dit à l'IAA que depuis 30 minutes, elle ressent une fatigue extrême, des nausées et une pression dans le haut du dos. Elle n'a pas de douleur thoracique. Quelle est la meilleure intervention de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Treat this as a possible heart attack: call 9-1-1, have her stop and rest, and stay with her",
+          "fr": "Traiter la situation comme une possible crise cardiaque : composer le 9-1-1, la faire cesser toute activité et se reposer, et rester avec elle"
+        },
+        "rationale": {
+          "en": "Correct. Women may have heart attack signs such as upper back pressure, nausea and extreme fatigue without chest pressure; this is an emergency.",
+          "fr": "Bonne réponse. Chez les femmes, une crise cardiaque peut se manifester par une pression dans le haut du dos, des nausées et une fatigue extrême, sans pression thoracique; c'est une urgence."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Reassure her that a heart attack causes chest pain and book a follow-up visit",
+          "fr": "La rassurer en lui disant qu'une crise cardiaque cause de la douleur thoracique et lui fixer un rendez-vous de suivi"
+        },
+        "rationale": {
+          "en": "Incorrect. Absence of chest pain does not rule out a heart attack, especially in women; false reassurance delays care.",
+          "fr": "Incorrect. L'absence de douleur thoracique n'exclut pas une crise cardiaque, surtout chez les femmes; une fausse réassurance retarde les soins."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Suggest she take an antacid and lie down until her stomach settles",
+          "fr": "Lui suggérer de prendre un antiacide et de s'allonger jusqu'à ce que son estomac se calme"
+        },
+        "rationale": {
+          "en": "Incorrect. Treating the symptoms as indigestion delays emergency care for a possible heart attack.",
+          "fr": "Incorrect. Traiter les symptômes comme une indigestion retarde les soins d'urgence pour une possible crise cardiaque."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Advise her to drive herself to the emergency department after her appointment",
+          "fr": "Lui conseiller de se rendre elle-même en voiture à l'urgence après son rendez-vous"
+        },
+        "rationale": {
+          "en": "Incorrect. She should not wait or drive; emergency services can start care on the way to hospital.",
+          "fr": "Incorrect. Elle ne doit ni attendre ni conduire; les services d'urgence peuvent amorcer les soins en route vers l'hôpital."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Heart & Stroke lists warning signs that differ between people: women may have shortness of breath, upper back pressure, lower chest or upper abdominal pain, dizziness or extreme fatigue, sometimes without chest pressure. Call 9-1-1 right away, stop activity and rest.",
+      "fr": "Cœur + AVC décrit des signes avant-coureurs qui varient d'une personne à l'autre : les femmes peuvent présenter un essoufflement, une pression dans le haut du dos, une douleur au bas de la poitrine ou au haut de l'abdomen, des étourdissements ou une fatigue extrême, parfois sans pression thoracique. Il faut composer le 9-1-1 immédiatement, cesser toute activité et se reposer."
+    },
+    "references": [
+      {
+        "title": "Signs of a heart attack",
+        "publisher": "Heart and Stroke Foundation of Canada",
+        "url": "https://www.heartandstroke.ca/heart-disease/emergency-signs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-005",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN is teaching a cardiac rehabilitation group which signs of a heart attack mean they should call 9-1-1. Which signs should the RPN include? Select all that apply.",
+      "fr": "Une IAA enseigne à un groupe de réadaptation cardiaque les signes d'une crise cardiaque qui exigent un appel au 9-1-1. Quels signes l'IAA doit-elle inclure? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Chest pressure, squeezing, fullness or heaviness",
+          "fr": "Pression, serrement, sensation de plénitude ou lourdeur à la poitrine"
+        },
+        "rationale": {
+          "en": "Correct. Chest discomfort in any of these forms is a classic heart attack sign.",
+          "fr": "Bonne réponse. Une gêne thoracique sous l'une de ces formes est un signe classique de crise cardiaque."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Discomfort in the neck, jaw, shoulders, arms or back",
+          "fr": "Gêne au cou, à la mâchoire, aux épaules, aux bras ou au dos"
+        },
+        "rationale": {
+          "en": "Correct. Upper body discomfort is a listed warning sign, with or without chest pain.",
+          "fr": "Bonne réponse. Une gêne au haut du corps est un signe avant-coureur reconnu, avec ou sans douleur thoracique."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Sweating and light-headedness",
+          "fr": "Transpiration et sensation de tête légère"
+        },
+        "rationale": {
+          "en": "Correct. Both are warning signs that can accompany a heart attack.",
+          "fr": "Bonne réponse. Ces deux signes avant-coureurs peuvent accompagner une crise cardiaque."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Sudden drooping on one side of the face",
+          "fr": "Affaissement soudain d'un côté du visage"
+        },
+        "rationale": {
+          "en": "Incorrect. Facial drooping is a FAST sign of stroke, not a heart attack sign; it also needs 9-1-1, but it is not what was asked.",
+          "fr": "Incorrect. L'affaissement du visage est un signe VITE de l'AVC et non de la crise cardiaque; il exige aussi le 9-1-1, mais ce n'est pas ce qui est demandé."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Shortness of breath",
+          "fr": "Essoufflement"
+        },
+        "rationale": {
+          "en": "Correct. Shortness of breath is a common heart attack sign and may be the main sign in some people.",
+          "fr": "Bonne réponse. L'essoufflement est un signe fréquent de crise cardiaque et peut être le principal signe chez certaines personnes."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Ankle swelling that has slowly increased over several weeks",
+          "fr": "Enflure des chevilles qui augmente lentement depuis plusieurs semaines"
+        },
+        "rationale": {
+          "en": "Incorrect. Gradual ankle swelling suggests chronic fluid retention, which needs follow-up but is not a heart attack warning sign.",
+          "fr": "Incorrect. Une enflure graduelle des chevilles suggère une rétention liquidienne chronique, qui exige un suivi, mais ce n'est pas un signe avant-coureur de crise cardiaque."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Heart & Stroke heart attack warning signs: chest discomfort, sweating, upper body discomfort (neck, jaw, shoulders, arms, back), nausea, shortness of breath and light-headedness. Call 9-1-1 right away.",
+      "fr": "Signes avant-coureurs de la crise cardiaque selon Cœur + AVC : gêne thoracique, transpiration, gêne au haut du corps (cou, mâchoire, épaules, bras, dos), nausées, essoufflement et sensation de tête légère. Il faut composer le 9-1-1 immédiatement."
+    },
+    "references": [
+      {
+        "title": "Signs of a heart attack",
+        "publisher": "Heart and Stroke Foundation of Canada",
+        "url": "https://www.heartandstroke.ca/heart-disease/emergency-signs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-006",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Okafor, 58, on a medical unit, tells the RPN he has crushing chest pain that spreads to his left arm. He is pale and sweating. What should the RPN do first?",
+      "fr": "M. Okafor, 58 ans, hospitalisé dans une unité de médecine, dit à l'IAA qu'il ressent une douleur thoracique écrasante qui irradie dans le bras gauche. Il est pâle et en sueur. Que doit faire l'IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Apply a warm pack to his chest and reassess in 30 minutes",
+          "fr": "Appliquer une compresse chaude sur sa poitrine et le réévaluer dans 30 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Heat does not treat cardiac ischemia, and waiting 30 minutes delays emergency care.",
+          "fr": "Incorrect. La chaleur ne traite pas l'ischémie cardiaque, et attendre 30 minutes retarde les soins d'urgence."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Finish the medication pass and then return to reassess his pain",
+          "fr": "Terminer la tournée des médicaments, puis revenir réévaluer sa douleur"
+        },
+        "rationale": {
+          "en": "Incorrect. Possible myocardial infarction takes priority over routine tasks; leaving him is unsafe.",
+          "fr": "Incorrect. Un possible infarctus du myocarde a priorité sur les tâches courantes; le laisser seul n'est pas sécuritaire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Stay with him, have him rest, and call for immediate help from the RN or rapid response team",
+          "fr": "Rester avec lui, le faire se reposer et demander l'aide immédiate de l'IA ou de l'équipe d'intervention rapide"
+        },
+        "rationale": {
+          "en": "Correct. Crushing chest pain with diaphoresis suggests a heart attack; the RPN stops activity, stays and escalates immediately per policy.",
+          "fr": "Bonne réponse. Une douleur thoracique écrasante accompagnée de diaphorèse évoque une crise cardiaque; l'IAA fait cesser l'activité, reste auprès du client et demande de l'aide immédiatement selon la politique."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask him to rate his anxiety and teach him slow breathing",
+          "fr": "Lui demander d'évaluer son anxiété et lui enseigner la respiration lente"
+        },
+        "rationale": {
+          "en": "Incorrect. Attributing the pain to anxiety misses a possible cardiac emergency.",
+          "fr": "Incorrect. Attribuer la douleur à l'anxiété fait manquer une possible urgence cardiaque."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Chest pain with diaphoresis, pallor or radiation to the arm is treated as acute coronary syndrome until proven otherwise. Stop activity, stay with the client and escalate at once so that emergency treatment (oxygen if needed, ECG, ordered nitroglycerin and ASA) can begin quickly.",
+      "fr": "Une douleur thoracique accompagnée de diaphorèse, de pâleur ou d'une irradiation au bras est traitée comme un syndrome coronarien aigu jusqu'à preuve du contraire. Il faut faire cesser l'activité, rester avec le client et demander de l'aide immédiatement afin que le traitement d'urgence (oxygène au besoin, ECG, nitroglycérine et AAS prescrits) commence rapidement."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-5-myocardial-infarction",
+        "section": "12.5 Myocardial Infarction",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Signs of a heart attack",
+        "publisher": "Heart and Stroke Foundation of Canada",
+        "url": "https://www.heartandstroke.ca/heart-disease/emergency-signs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-007",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "At breakfast in a long-term care home, the RPN notices that Mrs. Nguyen, 81, suddenly has a drooping right side of her mouth and slurred speech. A PSW says she was talking normally 20 minutes ago. What is the RPN's priority action?",
+      "fr": "Au déjeuner, dans un foyer de soins de longue durée, l'IAA remarque que Mme Nguyen, 81 ans, présente soudainement un affaissement du côté droit de la bouche et une élocution confuse. Une PSSP affirme qu'elle parlait normalement il y a 20 minutes. Quelle est l'intervention prioritaire de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ask the PSW to take her back to her room to lie down and rest",
+          "fr": "Demander à la PSSP de la ramener à sa chambre pour qu'elle s'allonge et se repose"
+        },
+        "rationale": {
+          "en": "Incorrect. Rest does not treat a stroke, and moving her away from observation delays emergency care.",
+          "fr": "Incorrect. Le repos ne traite pas un AVC, et l'éloigner de toute surveillance retarde les soins d'urgence."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Reassess her in one hour to see whether the symptoms go away",
+          "fr": "La réévaluer dans une heure pour voir si les symptômes disparaissent"
+        },
+        "rationale": {
+          "en": "Incorrect. Stroke treatment depends on time from onset; waiting can make her ineligible for clot-dissolving therapy.",
+          "fr": "Incorrect. Le traitement de l'AVC dépend du temps écoulé depuis le début des symptômes; attendre peut la rendre inadmissible à un traitement thrombolytique."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give her sips of orange juice in case her blood glucose is low",
+          "fr": "Lui donner des gorgées de jus d'orange au cas où sa glycémie serait basse"
+        },
+        "rationale": {
+          "en": "Incorrect. Slurred speech and facial droop suggest possible dysphagia; giving fluids risks aspiration before a swallow screen.",
+          "fr": "Incorrect. L'élocution confuse et l'affaissement du visage suggèrent une possible dysphagie; donner des liquides avant un dépistage de la déglutition expose à l'aspiration."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Note the time she was last known well and call 9-1-1 per the home's stroke protocol",
+          "fr": "Noter l'heure à laquelle elle a été vue en bonne santé pour la dernière fois et composer le 9-1-1 selon le protocole d'AVC du foyer"
+        },
+        "rationale": {
+          "en": "Correct. Sudden face drooping and speech changes are FAST signs; calling 9-1-1 and recording last known well supports time-sensitive treatment.",
+          "fr": "Bonne réponse. Un affaissement soudain du visage et des troubles de la parole sont des signes VITE; composer le 9-1-1 et noter l'heure où elle a été vue normale pour la dernière fois soutient un traitement urgent."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Stroke is a medical emergency: call 9-1-1 right away (do not drive) so the client goes to a hospital that provides stroke care. The time the person was last known well guides eligibility for clot-dissolving drugs, which are given within a few hours of onset.",
+      "fr": "L'AVC est une urgence médicale : il faut composer le 9-1-1 immédiatement (ne pas conduire) pour que la personne soit transportée vers un hôpital offrant des soins de l'AVC. L'heure à laquelle la personne a été vue normale pour la dernière fois détermine l'admissibilité aux médicaments thrombolytiques, administrés dans les quelques heures suivant le début."
+    },
+    "references": [
+      {
+        "title": "Signs of stroke",
+        "publisher": "Heart and Stroke Foundation of Canada",
+        "url": "https://www.heartandstroke.ca/stroke/signs-of-stroke",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/15-2-ischemic-stroke",
+        "section": "15.2 Ischemic Stroke",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-008",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Gill, 70, was admitted 2 hours ago with an acute ischemic stroke. He asks the RPN for a glass of water. A swallowing screen has not been done yet. Which response by the RPN is best?",
+      "fr": "M. Gill, 70 ans, a été admis il y a 2 heures pour un AVC ischémique aigu. Il demande un verre d'eau à l'IAA. Le dépistage de la déglutition n'a pas encore été fait. Quelle est la meilleure réponse de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Explain that he must stay NPO until a swallowing screen shows it is safe to drink",
+          "fr": "Lui expliquer qu'il doit rester à jeun jusqu'à ce qu'un dépistage de la déglutition montre qu'il peut boire sans danger"
+        },
+        "rationale": {
+          "en": "Correct. Dysphagia is common after stroke; no food, fluids or oral medications are given until a swallow screen is done.",
+          "fr": "Bonne réponse. La dysphagie est fréquente après un AVC; aucun aliment, liquide ou médicament par la bouche n'est donné avant le dépistage de la déglutition."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give him small sips of water through a straw",
+          "fr": "Lui donner de petites gorgées d'eau avec une paille"
+        },
+        "rationale": {
+          "en": "Incorrect. Thin fluids through a straw are a high aspiration risk when swallowing has not been assessed.",
+          "fr": "Incorrect. Les liquides clairs pris avec une paille présentent un risque élevé d'aspiration lorsque la déglutition n'a pas été évaluée."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Offer ice chips, because they do not count as oral fluids",
+          "fr": "Lui offrir des copeaux de glace, puisqu'ils ne comptent pas comme des liquides oraux"
+        },
+        "rationale": {
+          "en": "Incorrect. Ice chips melt into thin water and can still be aspirated.",
+          "fr": "Incorrect. Les copeaux de glace fondent en eau et peuvent tout de même être aspirés."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give him water as long as he sits fully upright at 90 degrees",
+          "fr": "Lui donner de l'eau pourvu qu'il soit assis bien droit à 90 degrés"
+        },
+        "rationale": {
+          "en": "Incorrect. Upright positioning lowers risk but does not replace a swallow screen before any oral intake.",
+          "fr": "Incorrect. La position assise réduit le risque mais ne remplace pas le dépistage de la déglutition avant tout apport oral."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "After a suspected or confirmed stroke, keep the client NPO until a trained nurse or speech-language pathologist completes an evidence-based swallow screen. This prevents aspiration pneumonia, a common and serious complication.",
+      "fr": "Après un AVC soupçonné ou confirmé, le client reste à jeun jusqu'à ce qu'une infirmière formée ou un orthophoniste effectue un dépistage de la déglutition fondé sur des données probantes. Cela prévient la pneumonie d'aspiration, une complication fréquente et grave."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/15-2-ischemic-stroke",
+        "section": "15.2 Ischemic Stroke",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-009",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "The daughter of a client with atrial fibrillation asks the RPN which sudden signs of stroke should make her call 9-1-1. Which signs should the RPN include? Select all that apply.",
+      "fr": "La fille d'un client atteint de fibrillation auriculaire demande à l'IAA quels signes soudains d'AVC devraient l'amener à composer le 9-1-1. Quels signes l'IAA doit-elle inclure? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The face is drooping on one side",
+          "fr": "Le visage est affaissé d'un côté"
+        },
+        "rationale": {
+          "en": "Correct. Face drooping is the F in FAST.",
+          "fr": "Bonne réponse. L'affaissement du visage est un des signes VITE (Visage)."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The person cannot raise both arms",
+          "fr": "La personne est incapable de lever les deux bras"
+        },
+        "rationale": {
+          "en": "Correct. Arm weakness is the A in FAST.",
+          "fr": "Bonne réponse. La faiblesse d'un bras est un des signes VITE (Incapacité)."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Speech is jumbled or slurred",
+          "fr": "La parole est confuse ou mal articulée"
+        },
+        "rationale": {
+          "en": "Correct. Speech change is the S in FAST.",
+          "fr": "Bonne réponse. Le trouble de la parole est un des signes VITE (Trouble de la parole)."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A sudden, severe headache along with other signs",
+          "fr": "Un mal de tête soudain et intense accompagné d'autres signes"
+        },
+        "rationale": {
+          "en": "Correct. Heart & Stroke lists sudden severe headache, vision changes, one-sided numbness and balance problems as other stroke signs.",
+          "fr": "Bonne réponse. Cœur + AVC mentionne un mal de tête soudain et intense, des troubles de la vision, un engourdissement d'un côté et des problèmes d'équilibre comme autres signes d'AVC."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Forgetfulness that has slowly increased over several months",
+          "fr": "Des oublis qui augmentent lentement depuis plusieurs mois"
+        },
+        "rationale": {
+          "en": "Incorrect. Gradual memory change needs assessment but is not a sudden stroke sign requiring 9-1-1.",
+          "fr": "Incorrect. Un changement graduel de la mémoire exige une évaluation, mais ce n'est pas un signe soudain d'AVC qui nécessite le 9-1-1."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Mild swelling of both ankles at the end of the day",
+          "fr": "Une légère enflure des deux chevilles en fin de journée"
+        },
+        "rationale": {
+          "en": "Incorrect. Dependent ankle swelling is not a stroke sign.",
+          "fr": "Incorrect. L'enflure déclive des chevilles n'est pas un signe d'AVC."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "FAST (in French, VITE): Face drooping, Arms cannot be raised, Speech jumbled or slurred, Time to call 9-1-1. Other sudden signs include vision changes, severe headache, one-sided numbness and loss of balance. Call 9-1-1 right away.",
+      "fr": "VITE (en anglais, FAST) : Visage affaissé, Incapacité à lever les deux bras, Trouble de la parole, Extrême urgence – composer le 9-1-1. D'autres signes soudains comprennent des troubles de la vision, un mal de tête intense, un engourdissement d'un côté et une perte d'équilibre. Il faut composer le 9-1-1 immédiatement."
+    },
+    "references": [
+      {
+        "title": "Signs of stroke",
+        "publisher": "Heart and Stroke Foundation of Canada",
+        "url": "https://www.heartandstroke.ca/stroke/signs-of-stroke",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "FAST signs of stroke: are there other signs?",
+        "publisher": "Heart and Stroke Foundation of Canada",
+        "url": "https://www.heartandstroke.ca/stroke/signs-of-stroke/fast-signs-of-stroke-are-there-other-signs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the official Heart & Stroke French acronym (VITE) and its wording for the fr text."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-010",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mr. Romero, 34, begins a generalized tonic-clonic seizure while sitting in a chair in his room. Which actions by the RPN are appropriate? Select all that apply.",
+      "fr": "M. Romero, 34 ans, commence à faire une crise tonico-clonique généralisée alors qu'il est assis sur une chaise dans sa chambre. Quelles interventions de l'IAA sont appropriées? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ease him to the floor and turn him onto his side",
+          "fr": "L'aider à descendre au sol et le tourner sur le côté"
+        },
+        "rationale": {
+          "en": "Correct. Lowering him prevents a fall, and the side-lying position keeps the airway clear.",
+          "fr": "Bonne réponse. L'amener au sol prévient une chute, et la position latérale garde les voies respiratoires dégagées."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Note the time the seizure started",
+          "fr": "Noter l'heure du début de la crise"
+        },
+        "rationale": {
+          "en": "Correct. Seizure duration guides when emergency treatment is needed and must be reported.",
+          "fr": "Bonne réponse. La durée de la crise détermine le moment où un traitement d'urgence est requis et doit être signalée."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Place something soft under his head",
+          "fr": "Placer un objet mou sous sa tête"
+        },
+        "rationale": {
+          "en": "Correct. Cushioning the head prevents injury during jerking movements.",
+          "fr": "Bonne réponse. Coussiner la tête prévient les blessures pendant les mouvements saccadés."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Insert a bite block or oral airway between his teeth",
+          "fr": "Insérer un bloc de morsure ou une canule oropharyngée entre ses dents"
+        },
+        "rationale": {
+          "en": "Incorrect. Nothing is placed in the mouth during a seizure; it can break teeth, injure the client or the nurse, and obstruct the airway.",
+          "fr": "Incorrect. On ne place rien dans la bouche pendant une crise; cela peut briser des dents, blesser le client ou l'infirmière et obstruer les voies respiratoires."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Hold his arms and legs firmly to stop the jerking",
+          "fr": "Tenir fermement ses bras et ses jambes pour arrêter les mouvements"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraint does not stop a seizure and can cause fractures or soft tissue injury.",
+          "fr": "Incorrect. La contention n'arrête pas la crise et peut causer des fractures ou des lésions des tissus mous."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Loosen or remove anything tight around his neck",
+          "fr": "Desserrer ou retirer tout ce qui serre autour de son cou"
+        },
+        "rationale": {
+          "en": "Correct. Removing necklaces or tight collars protects the airway.",
+          "fr": "Bonne réponse. Retirer les colliers ou desserrer les cols protège les voies respiratoires."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "During a seizure, protect the client from injury: remove hazards, cushion the head, turn to the side, loosen items around the neck, time the seizure and let the body move freely. Never restrain the client or put anything in the mouth.",
+      "fr": "Pendant une crise, il faut protéger le client contre les blessures : éloigner les dangers, coussiner la tête, le tourner sur le côté, desserrer ce qui serre le cou, chronométrer la crise et laisser le corps bouger librement. Il ne faut jamais immobiliser le client ni mettre quoi que ce soit dans sa bouche."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/17-5-seizures",
+        "section": "17.5 Seizures",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-011",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client's generalized tonic-clonic seizure has now lasted 5 minutes and shows no sign of stopping. The client is on the side and the area is safe. What should the RPN do next?",
+      "fr": "La crise tonico-clonique généralisée d'un client dure maintenant depuis 5 minutes et ne montre aucun signe d'arrêt. Le client est sur le côté et l'environnement est sécuritaire. Que doit faire l'IAA ensuite?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep observing, since most seizures stop on their own within 15 minutes",
+          "fr": "Continuer d'observer, puisque la plupart des crises cessent d'elles-mêmes en moins de 15 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. A seizure lasting 5 minutes or more may be status epilepticus and needs emergency treatment, not prolonged observation.",
+          "fr": "Incorrect. Une crise de 5 minutes ou plus peut être un état de mal épileptique et exige un traitement d'urgence, et non une observation prolongée."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Try to give the client's oral antiseizure medication with a little water",
+          "fr": "Essayer de donner au client son anticonvulsivant oral avec un peu d'eau"
+        },
+        "rationale": {
+          "en": "Incorrect. Nothing is given by mouth during a seizure because of aspiration and injury risk.",
+          "fr": "Incorrect. Rien n'est donné par la bouche pendant une crise en raison du risque d'aspiration et de blessure."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Call for emergency help, such as the rapid response team or 9-1-1, as this may be status epilepticus",
+          "fr": "Demander de l'aide d'urgence, comme l'équipe d'intervention rapide ou le 9-1-1, car il pourrait s'agir d'un état de mal épileptique"
+        },
+        "rationale": {
+          "en": "Correct. A prolonged seizure is a medical emergency that needs rescue medication and airway support.",
+          "fr": "Bonne réponse. Une crise prolongée est une urgence médicale qui exige un médicament de secours et un soutien des voies respiratoires."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Move the client into a cool shower to help stop the seizure",
+          "fr": "Amener le client sous une douche fraîche pour aider à arrêter la crise"
+        },
+        "rationale": {
+          "en": "Incorrect. Moving a seizing client is dangerous and a shower does not stop a seizure.",
+          "fr": "Incorrect. Déplacer un client en crise est dangereux et une douche n'arrête pas une crise."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Time every seizure. A seizure that lasts 5 minutes or longer, or repeated seizures without recovery in between, may be status epilepticus: call for emergency help immediately while protecting the airway.",
+      "fr": "Il faut chronométrer chaque crise. Une crise qui dure 5 minutes ou plus, ou des crises répétées sans reprise de conscience entre elles, peuvent constituer un état de mal épileptique : il faut demander de l'aide d'urgence immédiatement tout en protégeant les voies respiratoires."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/17-5-seizures",
+        "section": "17.5 Seizures",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: the cited OpenStax section does not state the 5-minute threshold; confirm against a current Canadian seizure first-aid source and add it as a reference."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-012",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mrs. Kowalski, 72, uses insulin. She is shaky and sweaty, and her capillary blood glucose is 3.2 mmol/L. She is alert and can swallow safely. What should the RPN do first?",
+      "fr": "Mme Kowalski, 72 ans, utilise de l'insuline. Elle tremble et transpire, et sa glycémie capillaire est de 3,2 mmol/L. Elle est alerte et peut avaler sans danger. Que doit faire l'IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Serve her a full meal now and recheck her glucose in 2 hours",
+          "fr": "Lui servir un repas complet maintenant et revérifier sa glycémie dans 2 heures"
+        },
+        "rationale": {
+          "en": "Incorrect. A meal absorbs too slowly to correct hypoglycemia, and a 2-hour recheck is far too late.",
+          "fr": "Incorrect. Un repas est absorbé trop lentement pour corriger l'hypoglycémie, et une vérification après 2 heures est beaucoup trop tardive."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give 15 g of fast-acting carbohydrate, such as glucose tablets, and recheck in 15 minutes",
+          "fr": "Lui donner 15 g de glucides à action rapide, comme des comprimés de glucose, et revérifier dans 15 minutes"
+        },
+        "rationale": {
+          "en": "Correct. Diabetes Canada recommends 15 g of glucose or sucrose for mild to moderate hypoglycemia, with a recheck in 15 minutes.",
+          "fr": "Bonne réponse. Diabète Canada recommande 15 g de glucose ou de saccharose pour une hypoglycémie légère à modérée, avec une nouvelle vérification après 15 minutes."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give her scheduled insulin first, then offer her a glass of juice",
+          "fr": "Lui administrer d'abord son insuline prévue, puis lui offrir un verre de jus"
+        },
+        "rationale": {
+          "en": "Incorrect. Insulin lowers glucose further; treat the low first.",
+          "fr": "Incorrect. L'insuline abaisse davantage la glycémie; il faut d'abord traiter l'hypoglycémie."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Help her lie down and recheck her glucose in 1 hour",
+          "fr": "L'aider à s'allonger et revérifier sa glycémie dans 1 heure"
+        },
+        "rationale": {
+          "en": "Incorrect. Rest does not raise glucose; untreated hypoglycemia can progress to confusion and seizures.",
+          "fr": "Incorrect. Le repos n'augmente pas la glycémie; une hypoglycémie non traitée peut évoluer vers la confusion et les convulsions."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Hypoglycemia in people using insulin or insulin secretagogues is a glucose below 4.0 mmol/L. If the person is conscious, give 15 g of fast-acting carbohydrate (glucose tablets preferred), recheck in 15 minutes and repeat if still below 4.0 mmol/L.",
+      "fr": "L'hypoglycémie chez les personnes qui prennent de l'insuline ou un sécrétagogue de l'insuline correspond à une glycémie inférieure à 4,0 mmol/L. Si la personne est consciente, donner 15 g de glucides à action rapide (comprimés de glucose de préférence), revérifier après 15 minutes et répéter si la glycémie reste inférieure à 4,0 mmol/L."
+    },
+    "references": [
+      {
+        "title": "Diabetes Canada Clinical Practice Guidelines, Chapter 14: Hypoglycemia",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-14",
+        "section": "Treatment of hypoglycemia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-013",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Begay, 55, has type 1 diabetes. The RPN finds him unresponsive but breathing, with a capillary blood glucose of 2.1 mmol/L. He has no IV access, and his orders include glucagon for severe hypoglycemia. Which action is most appropriate?",
+      "fr": "M. Begay, 55 ans, est atteint de diabète de type 1. L'IAA le trouve inconscient mais respirant, avec une glycémie capillaire de 2,1 mmol/L. Il n'a pas d'accès intraveineux, et ses ordonnances comprennent du glucagon en cas d'hypoglycémie grave. Quelle intervention est la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Rub glucose gel inside his cheek and wait 15 minutes",
+          "fr": "Appliquer du gel de glucose à l'intérieur de sa joue et attendre 15 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Oral products are unsafe in an unresponsive person because of aspiration risk, and waiting delays effective treatment.",
+          "fr": "Incorrect. Les produits oraux sont dangereux chez une personne inconsciente en raison du risque d'aspiration, et attendre retarde un traitement efficace."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Raise the head of the bed and give him 15 g of juice by mouth",
+          "fr": "Relever la tête du lit et lui donner 15 g de jus par la bouche"
+        },
+        "rationale": {
+          "en": "Incorrect. An unresponsive client cannot protect his airway; nothing is given by mouth.",
+          "fr": "Incorrect. Un client inconscient ne peut pas protéger ses voies respiratoires; rien n'est donné par la bouche."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give his scheduled rapid-acting insulin to stabilize his glucose",
+          "fr": "Lui administrer son insuline à action rapide prévue pour stabiliser sa glycémie"
+        },
+        "rationale": {
+          "en": "Incorrect. Insulin would lower his glucose further and could be fatal.",
+          "fr": "Incorrect. L'insuline abaisserait encore sa glycémie et pourrait être mortelle."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give glucagon 1 mg subcutaneously or intramuscularly as ordered, call for help and place him on his side",
+          "fr": "Administrer 1 mg de glucagon par voie sous-cutanée ou intramusculaire selon l'ordonnance, demander de l'aide et le placer sur le côté"
+        },
+        "rationale": {
+          "en": "Correct. Glucagon is the treatment for severe hypoglycemia in an unconscious person without IV access; side-lying protects the airway if he vomits.",
+          "fr": "Bonne réponse. Le glucagon est le traitement de l'hypoglycémie grave chez une personne inconsciente sans accès intraveineux; la position latérale protège les voies respiratoires en cas de vomissements."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "For severe hypoglycemia in an unconscious person without IV access, Diabetes Canada recommends glucagon 1 mg subcutaneously or intramuscularly and calling for emergency help. Nothing is given by mouth until the person is awake and can swallow.",
+      "fr": "Pour une hypoglycémie grave chez une personne inconsciente sans accès intraveineux, Diabète Canada recommande 1 mg de glucagon par voie sous-cutanée ou intramusculaire et un appel à l'aide d'urgence. Rien n'est donné par la bouche avant que la personne soit éveillée et capable d'avaler."
+    },
+    "references": [
+      {
+        "title": "Diabetes Canada Clinical Practice Guidelines, Chapter 14: Hypoglycemia",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-14",
+        "section": "Treatment of hypoglycemia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-014",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "At 1515, Ms. Ferreira's glucose was 3.4 mmol/L and the RPN gave her 15 g of glucose tablets. At 1530 her glucose is 4.9 mmol/L and she feels better. Supper is served at 1730. What should the RPN do next?",
+      "fr": "À 15 h 15, la glycémie de Mme Ferreira était de 3,4 mmol/L et l'IAA lui a donné 15 g de comprimés de glucose. À 15 h 30, sa glycémie est de 4,9 mmol/L et elle se sent mieux. Le souper est servi à 17 h 30. Que doit faire l'IAA ensuite?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Offer a snack with 15 g of carbohydrate and a protein source",
+          "fr": "Lui offrir une collation contenant 15 g de glucides et une source de protéines"
+        },
+        "rationale": {
+          "en": "Correct. When the next meal is more than 1 hour away, a snack with carbohydrate and protein helps prevent another low.",
+          "fr": "Bonne réponse. Lorsque le prochain repas est dans plus d'une heure, une collation avec glucides et protéines aide à prévenir une nouvelle hypoglycémie."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give another 15 g of glucose tablets to be safe",
+          "fr": "Lui donner 15 g de comprimés de glucose de plus, par précaution"
+        },
+        "rationale": {
+          "en": "Incorrect. Her glucose is now above 4.0 mmol/L; extra glucose is overtreatment and can cause rebound hyperglycemia.",
+          "fr": "Incorrect. Sa glycémie est maintenant supérieure à 4,0 mmol/L; du glucose supplémentaire constitue un surtraitement et peut causer une hyperglycémie de rebond."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "No further action is needed until supper is served",
+          "fr": "Aucune autre intervention n'est nécessaire avant le souper"
+        },
+        "rationale": {
+          "en": "Incorrect. With supper 2 hours away, the effect of the glucose tablets may wear off and her glucose may fall again.",
+          "fr": "Incorrect. Le souper étant dans 2 heures, l'effet des comprimés de glucose peut s'estomper et sa glycémie peut baisser de nouveau."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hold her supper-time insulin without consulting the prescriber",
+          "fr": "Suspendre son insuline du souper sans consulter le prescripteur"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing or holding insulin requires a prescriber's order; the RPN reports the event so the plan can be reviewed.",
+          "fr": "Incorrect. Modifier ou suspendre l'insuline exige une ordonnance du prescripteur; l'IAA signale l'épisode pour que le plan soit révisé."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "After hypoglycemia is corrected, the person should have the usual meal or snack due at that time; if the next meal is more than 1 hour away, give a snack with 15 g of carbohydrate and a protein source. Avoid overtreating, and report the episode.",
+      "fr": "Une fois l'hypoglycémie corrigée, la personne devrait prendre le repas ou la collation habituellement prévu à ce moment; si le prochain repas est dans plus d'une heure, donner une collation contenant 15 g de glucides et une source de protéines. Il faut éviter le surtraitement et signaler l'épisode."
+    },
+    "references": [
+      {
+        "title": "Diabetes Canada Clinical Practice Guidelines, Chapter 14: Hypoglycemia",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-14",
+        "section": "Treatment of hypoglycemia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-015",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Jordan Lee, 19, has type 1 diabetes and has had a stomach virus for 2 days. Which findings should the RPN recognize as possible signs of diabetic ketoacidosis (DKA) that need urgent reporting? Select all that apply.",
+      "fr": "Jordan Lee, 19 ans, est atteint de diabète de type 1 et a une gastro-entérite depuis 2 jours. Quelles constatations l'IAA doit-elle reconnaître comme des signes possibles d'acidocétose diabétique (ACD) à signaler d'urgence? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Nausea, vomiting and abdominal pain",
+          "fr": "Nausées, vomissements et douleur abdominale"
+        },
+        "rationale": {
+          "en": "Correct. These reflect acidosis in DKA and can be mistaken for the stomach virus alone.",
+          "fr": "Bonne réponse. Ces symptômes reflètent l'acidose de l'ACD et peuvent être confondus avec la seule gastro-entérite."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Rapid, deep breathing (air hunger)",
+          "fr": "Respiration rapide et profonde (soif d'air)"
+        },
+        "rationale": {
+          "en": "Correct. Deep, rapid (Kussmaul) breathing is the body's attempt to blow off acid.",
+          "fr": "Bonne réponse. La respiration rapide et profonde (de Kussmaul) est la tentative de l'organisme d'éliminer l'acide."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Increased thirst and urination",
+          "fr": "Soif et mictions accrues"
+        },
+        "rationale": {
+          "en": "Correct. Polydipsia and polyuria result from hyperglycemia and osmotic diuresis.",
+          "fr": "Bonne réponse. La polydipsie et la polyurie résultent de l'hyperglycémie et de la diurèse osmotique."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "New drowsiness or confusion",
+          "fr": "Nouvelle somnolence ou confusion"
+        },
+        "rationale": {
+          "en": "Correct. Altered sensorium is a feature of DKA and signals severity.",
+          "fr": "Bonne réponse. L'altération de l'état de conscience est une caractéristique de l'ACD et en indique la gravité."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Shakiness, sweating and hunger",
+          "fr": "Tremblements, transpiration et faim"
+        },
+        "rationale": {
+          "en": "Incorrect. These are typical signs of hypoglycemia, not DKA.",
+          "fr": "Incorrect. Ce sont des signes typiques d'hypoglycémie, et non d'ACD."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Slow heart rate with warm, moist skin",
+          "fr": "Fréquence cardiaque lente avec peau chaude et moite"
+        },
+        "rationale": {
+          "en": "Incorrect. DKA causes volume loss, so the heart rate is usually fast and the skin and mucous membranes dry.",
+          "fr": "Incorrect. L'ACD entraîne une perte de volume; la fréquence cardiaque est donc habituellement rapide, et la peau et les muqueuses sont sèches."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "DKA presents with hyperglycemia (polyuria, polydipsia, weakness), volume depletion, acidosis (air hunger, nausea, vomiting, abdominal pain) and altered sensorium. Illness and missed insulin are common triggers; report these findings urgently.",
+      "fr": "L'ACD se manifeste par une hyperglycémie (polyurie, polydipsie, faiblesse), une déplétion volémique, une acidose (soif d'air, nausées, vomissements, douleur abdominale) et une altération de l'état de conscience. La maladie et l'omission d'insuline en sont des déclencheurs fréquents; il faut signaler ces constatations d'urgence."
+    },
+    "references": [
+      {
+        "title": "Diabetes Canada Clinical Practice Guidelines, Chapter 15: Hyperglycemic Emergencies in Adults",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-15",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/21-2-diabetes-mellitus",
+        "section": "21.2 Diabetes Mellitus",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-016",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Santos, 60, has type 2 diabetes treated with metformin and empagliflozin, an SGLT2 inhibitor. After 2 days of vomiting and poor intake, she reports abdominal pain and is breathing deeply and quickly. Her capillary glucose is 9.6 mmol/L. Which interpretation by the RPN is correct?",
+      "fr": "Mme Santos, 60 ans, est atteinte de diabète de type 2 traité par metformine et empagliflozine, un inhibiteur du SGLT2. Après 2 jours de vomissements et d'apport alimentaire faible, elle se plaint de douleur abdominale et respire profondément et rapidement. Sa glycémie capillaire est de 9,6 mmol/L. Quelle interprétation de l'IAA est juste?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "DKA is ruled out because her glucose is below 14 mmol/L",
+          "fr": "L'ACD est exclue parce que sa glycémie est inférieure à 14 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. With SGLT2 inhibitors, DKA can occur with normal or only mildly raised glucose.",
+          "fr": "Incorrect. Avec les inhibiteurs du SGLT2, l'ACD peut survenir avec une glycémie normale ou à peine élevée."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Her symptoms are expected with a stomach virus and need no report",
+          "fr": "Ses symptômes sont attendus avec une gastro-entérite et n'ont pas à être signalés"
+        },
+        "rationale": {
+          "en": "Incorrect. Deep, rapid breathing and abdominal pain suggest acidosis; dismissing them delays treatment.",
+          "fr": "Incorrect. Une respiration rapide et profonde et une douleur abdominale suggèrent une acidose; les ignorer retarde le traitement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "She may have DKA despite a near-normal glucose and needs urgent assessment",
+          "fr": "Elle pourrait avoir une ACD malgré une glycémie presque normale et a besoin d'une évaluation urgente"
+        },
+        "rationale": {
+          "en": "Correct. Diabetes Canada warns that normal or mildly elevated glucose does not rule out DKA in people taking SGLT2 inhibitors.",
+          "fr": "Bonne réponse. Diabète Canada précise qu'une glycémie normale ou légèrement élevée n'exclut pas l'ACD chez les personnes qui prennent un inhibiteur du SGLT2."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "She should take an extra dose of empagliflozin to lower her glucose",
+          "fr": "Elle devrait prendre une dose supplémentaire d'empagliflozine pour abaisser sa glycémie"
+        },
+        "rationale": {
+          "en": "Incorrect. Extra SGLT2 inhibitor could worsen ketoacidosis, and dose changes need a prescriber.",
+          "fr": "Incorrect. Une dose supplémentaire d'inhibiteur du SGLT2 pourrait aggraver l'acidocétose, et tout changement de dose exige un prescripteur."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "SGLT2 inhibitors lower the threshold for DKA, and glucose may be only mildly raised (euglycemic DKA). Vomiting, reduced intake, surgery or insulin reduction are common triggers. Assess and report DKA symptoms even when glucose is not high.",
+      "fr": "Les inhibiteurs du SGLT2 abaissent le seuil de l'ACD, et la glycémie peut n'être que légèrement élevée (ACD euglycémique). Les vomissements, un apport réduit, une chirurgie ou une diminution de l'insuline en sont des déclencheurs fréquents. Il faut évaluer et signaler les symptômes d'ACD même si la glycémie n'est pas élevée."
+    },
+    "references": [
+      {
+        "title": "Diabetes Canada Clinical Practice Guidelines, Chapter 15: Hyperglycemic Emergencies in Adults",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-15",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-017",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Cardinal, 74, is in hospital with a COPD exacerbation. His order is to titrate oxygen to a target SpO2 of 88% to 92%. A visitor turned the flow up because he looked tired. The RPN now finds his SpO2 at 98%; he has a headache and is hard to rouse. What should the RPN do?",
+      "fr": "M. Cardinal, 74 ans, est hospitalisé pour une exacerbation de MPOC. L'ordonnance prévoit d'ajuster l'oxygène pour une SpO2 cible de 88 % à 92 %. Un visiteur a augmenté le débit parce qu'il avait l'air fatigué. L'IAA constate maintenant une SpO2 de 98 %; il a mal à la tête et est difficile à réveiller. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Leave the flow as it is, since a higher saturation is always better",
+          "fr": "Laisser le débit tel quel, puisqu'une saturation plus élevée est toujours préférable"
+        },
+        "rationale": {
+          "en": "Incorrect. Above the ordered target, some clients with COPD retain carbon dioxide, which can cause drowsiness and respiratory failure.",
+          "fr": "Incorrect. Au-delà de la cible prescrite, certains clients atteints de MPOC retiennent du dioxyde de carbone, ce qui peut causer de la somnolence et une insuffisance respiratoire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Return the flow to the ordered target range, stay with him and urgently report his decreased level of consciousness",
+          "fr": "Ramener le débit dans la plage cible prescrite, rester avec lui et signaler d'urgence la diminution de son état de conscience"
+        },
+        "rationale": {
+          "en": "Correct. Following the ordered target and escalating a change in consciousness addresses possible carbon dioxide retention.",
+          "fr": "Bonne réponse. Respecter la cible prescrite et signaler une altération de l'état de conscience répond à une possible rétention de dioxyde de carbone."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Remove the oxygen completely until he wakes up",
+          "fr": "Retirer complètement l'oxygène jusqu'à ce qu'il se réveille"
+        },
+        "rationale": {
+          "en": "Incorrect. Stopping oxygen abruptly can cause dangerous hypoxemia; titrate to the ordered range instead.",
+          "fr": "Incorrect. Cesser brusquement l'oxygène peut entraîner une hypoxémie dangereuse; il faut plutôt l'ajuster à la plage prescrite."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Let him sleep, as he is tired from the exacerbation",
+          "fr": "Le laisser dormir, puisqu'il est fatigué par l'exacerbation"
+        },
+        "rationale": {
+          "en": "Incorrect. Difficulty rousing is a change in level of consciousness, not normal fatigue, and needs urgent action.",
+          "fr": "Incorrect. La difficulté à le réveiller est une altération de l'état de conscience, et non une fatigue normale; elle exige une intervention urgente."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "In a COPD exacerbation, the nurse works with respiratory therapy and the prescriber to keep SpO2 within the ordered target and watches for signs of carbon dioxide retention (headache, drowsiness, confusion) after oxygen is started or increased. A change in level of consciousness is escalated immediately.",
+      "fr": "Lors d'une exacerbation de MPOC, l'infirmière collabore avec l'inhalothérapeute et le prescripteur pour maintenir la SpO2 dans la cible prescrite et surveille les signes de rétention de dioxyde de carbone (céphalée, somnolence, confusion) après le début ou l'augmentation de l'oxygène. Toute altération de l'état de conscience est signalée immédiatement."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-5-disorders-of-the-lower-respiratory-system-chronic-obstructive-pulmonary-disease",
+        "section": "11.5 Disorders of the Lower Respiratory System: Chronic Obstructive Pulmonary Disease",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: 88-92% SpO2 target for clients at risk of hypercapnia; confirm against current Canadian Thoracic Society guidance and local policy."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-018",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "The RPN is teaching Mrs. Walker, 69, who has COPD, how to do pursed-lip breathing. Which instruction is correct?",
+      "fr": "L'IAA enseigne la respiration à lèvres pincées à Mme Walker, 69 ans, atteinte de MPOC. Quelle consigne est juste?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Breathe in through your mouth and breathe out quickly through your nose",
+          "fr": "Inspirez par la bouche et expirez rapidement par le nez"
+        },
+        "rationale": {
+          "en": "Incorrect. A quick exhalation does not prolong expiration or keep the airways open.",
+          "fr": "Incorrect. Une expiration rapide ne prolonge pas l'expiration et ne garde pas les voies respiratoires ouvertes."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Take quick, shallow breaths to let your lungs rest",
+          "fr": "Prenez des respirations rapides et superficielles pour laisser vos poumons se reposer"
+        },
+        "rationale": {
+          "en": "Incorrect. Rapid shallow breathing increases air trapping and the work of breathing.",
+          "fr": "Incorrect. Une respiration rapide et superficielle augmente l'emprisonnement de l'air et le travail respiratoire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hold your breath for 10 seconds after every breath in",
+          "fr": "Retenez votre souffle pendant 10 secondes après chaque inspiration"
+        },
+        "rationale": {
+          "en": "Incorrect. Breath holding is not part of pursed-lip breathing and can increase breathlessness.",
+          "fr": "Incorrect. Retenir son souffle ne fait pas partie de la respiration à lèvres pincées et peut augmenter l'essoufflement."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Breathe in through your nose and breathe out slowly through pursed lips",
+          "fr": "Inspirez par le nez et expirez lentement par les lèvres pincées"
+        },
+        "rationale": {
+          "en": "Correct. Slow exhalation through pursed lips creates back-pressure that keeps small airways open and empties trapped air.",
+          "fr": "Bonne réponse. L'expiration lente par les lèvres pincées crée une contre-pression qui garde les petites voies aériennes ouvertes et vide l'air emprisonné."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Pursed-lip breathing (in through the nose, out slowly through pursed lips) prolongs exhalation and creates a small positive end-expiratory pressure. It helps people with COPD control dyspnea and reduce air trapping.",
+      "fr": "La respiration à lèvres pincées (inspiration par le nez, expiration lente par les lèvres pincées) prolonge l'expiration et crée une légère pression positive en fin d'expiration. Elle aide les personnes atteintes de MPOC à maîtriser la dyspnée et à réduire l'emprisonnement de l'air."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/18-4-management-of-impaired-cardiopulmonary-functioning",
+        "section": "18.4 Management of Impaired Cardiopulmonary Functioning",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-019",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "Sophie, 24, is admitted with an asthma exacerbation. An hour ago she had loud expiratory wheezes despite salbutamol. Now she speaks only one or two words at a time, her wheezes are much quieter, and her SpO2 has dropped from 93% to 88%. How should the RPN interpret these findings?",
+      "fr": "Sophie, 24 ans, est hospitalisée pour une exacerbation d'asthme. Il y a une heure, elle présentait des sibilances expiratoires fortes malgré le salbutamol. Elle ne prononce maintenant qu'un ou deux mots à la fois, ses sibilances sont beaucoup plus faibles et sa SpO2 est passée de 93 % à 88 %. Comment l'IAA doit-elle interpréter ces constatations?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Worsening airflow obstruction that needs immediate escalation",
+          "fr": "Une aggravation de l'obstruction des voies aériennes qui exige une demande d'aide immédiate"
+        },
+        "rationale": {
+          "en": "Correct. Quieter wheezes with falling SpO2 and inability to speak mean less air is moving; this is life-threatening.",
+          "fr": "Bonne réponse. Des sibilances plus faibles avec une SpO2 qui baisse et une incapacité à parler signifient que moins d'air circule; c'est une situation potentiellement mortelle."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Improvement, because her wheezing has decreased",
+          "fr": "Une amélioration, puisque ses sibilances ont diminué"
+        },
+        "rationale": {
+          "en": "Incorrect. Wheezing can fade because airflow is falling, not because the airways are opening.",
+          "fr": "Incorrect. Les sibilances peuvent diminuer parce que le débit d'air baisse, et non parce que les voies respiratoires s'ouvrent."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Anxiety that should settle with calm reassurance",
+          "fr": "De l'anxiété qui devrait se calmer avec un soutien rassurant"
+        },
+        "rationale": {
+          "en": "Incorrect. Anxiety does not explain falling oxygen saturation and diminished breath sounds.",
+          "fr": "Incorrect. L'anxiété n'explique pas la baisse de la saturation en oxygène et la diminution des bruits respiratoires."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "An expected effect of the salbutamol she received",
+          "fr": "Un effet attendu du salbutamol qu'elle a reçu"
+        },
+        "rationale": {
+          "en": "Incorrect. Salbutamol should improve airflow and oxygenation, not reduce them.",
+          "fr": "Incorrect. Le salbutamol devrait améliorer le débit d'air et l'oxygénation, et non les diminuer."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "In acute asthma, signs of respiratory distress and poor oxygenation are the top priority. Decreasing wheeze with worsening SpO2, inability to speak in sentences or a quiet chest signals severe obstruction and impending respiratory failure; escalate immediately.",
+      "fr": "Dans l'asthme aigu, les signes de détresse respiratoire et d'oxygénation insuffisante sont la priorité absolue. Une diminution des sibilances avec une SpO2 qui se détériore, l'incapacité à faire des phrases ou un thorax silencieux indiquent une obstruction grave et une insuffisance respiratoire imminente; il faut demander de l'aide immédiatement."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-4-disorders-of-the-lower-respiratory-system-asthma",
+        "section": "11.4 Disorders of the Lower Respiratory System: Asthma",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: the cited OpenStax asthma section stresses respiratory distress as priority but does not describe the 'quiet/silent chest' sign; add a supporting reference."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-020",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mr. Bouchard, 86, lives in a long-term care home. Which findings should the RPN recognize as possible signs of pneumonia in an older adult? Select all that apply.",
+      "fr": "M. Bouchard, 86 ans, vit dans un foyer de soins de longue durée. Quelles constatations l'IAA doit-elle reconnaître comme des signes possibles de pneumonie chez une personne âgée? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "New confusion",
+          "fr": "Nouvelle confusion"
+        },
+        "rationale": {
+          "en": "Correct. In older adults, confusion may be the first or only sign of pneumonia.",
+          "fr": "Bonne réponse. Chez la personne âgée, la confusion peut être le premier ou le seul signe de pneumonie."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Increased respiratory rate",
+          "fr": "Fréquence respiratoire accrue"
+        },
+        "rationale": {
+          "en": "Correct. Tachypnea is an early sign of respiratory infection.",
+          "fr": "Bonne réponse. La tachypnée est un signe précoce d'infection respiratoire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Lower oxygen saturation than his baseline",
+          "fr": "Saturation en oxygène plus basse que ses valeurs habituelles"
+        },
+        "rationale": {
+          "en": "Correct. Infection in the alveoli impairs gas exchange.",
+          "fr": "Bonne réponse. L'infection des alvéoles nuit aux échanges gazeux."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A normal temperature, which rules out pneumonia",
+          "fr": "Une température normale, qui exclut la pneumonie"
+        },
+        "rationale": {
+          "en": "Incorrect. Older adults may have little or no fever even with significant infection.",
+          "fr": "Incorrect. Les personnes âgées peuvent avoir peu ou pas de fièvre, même en présence d'une infection importante."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Increased appetite at meals",
+          "fr": "Appétit accru aux repas"
+        },
+        "rationale": {
+          "en": "Incorrect. Infection usually decreases appetite.",
+          "fr": "Incorrect. L'infection diminue habituellement l'appétit."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Pneumonia in older adults is often atypical: confusion, tachypnea, falling SpO2 and functional decline may appear before, or without, fever and cough. Compare with the person's baseline and report changes early.",
+      "fr": "La pneumonie chez la personne âgée est souvent atypique : confusion, tachypnée, baisse de la SpO2 et déclin fonctionnel peuvent apparaître avant la fièvre et la toux, ou sans elles. Il faut comparer avec l'état habituel de la personne et signaler tôt les changements."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-7-disorders-of-the-lower-respiratory-system-pneumonia-and-aspiration",
+        "section": "11.7 Disorders of the Lower Respiratory System: Pneumonia and Aspiration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-021",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "Liam, 40, was admitted with rib fractures after a fall from a ladder. He suddenly reports sharp chest pain and shortness of breath. His respiratory rate is 30, SpO2 is 88%, breath sounds are absent on the right, and his chest does not rise evenly. What should the RPN do first?",
+      "fr": "Liam, 40 ans, a été admis pour des fractures de côtes après une chute d'une échelle. Il se plaint soudainement d'une douleur thoracique aiguë et d'essoufflement. Sa fréquence respiratoire est de 30, sa SpO2 de 88 %, les bruits respiratoires sont absents à droite et son thorax ne se soulève pas de façon symétrique. Que doit faire l'IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give his ordered oral analgesic and reassess in 1 hour",
+          "fr": "Lui administrer l'analgésique oral prescrit et le réévaluer dans 1 heure"
+        },
+        "rationale": {
+          "en": "Incorrect. Pain control matters, but the findings suggest a pneumothorax, which needs urgent escalation, not a 1-hour wait.",
+          "fr": "Incorrect. Le soulagement de la douleur est important, mais les constatations évoquent un pneumothorax, qui exige une intervention urgente et non une attente d'une heure."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Encourage him to use his incentive spirometer every hour",
+          "fr": "L'encourager à utiliser son spiromètre d'incitation toutes les heures"
+        },
+        "rationale": {
+          "en": "Incorrect. Deep-breathing exercises do not treat a collapsed lung.",
+          "fr": "Incorrect. Les exercices de respiration profonde ne traitent pas un poumon affaissé."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Stay with him, apply oxygen per protocol and call for immediate help for a possible pneumothorax",
+          "fr": "Rester avec lui, administrer l'oxygène selon le protocole et demander de l'aide immédiate pour un possible pneumothorax"
+        },
+        "rationale": {
+          "en": "Correct. Sudden pleuritic pain, absent breath sounds and unequal chest expansion after trauma suggest pneumothorax, a time-sensitive emergency.",
+          "fr": "Bonne réponse. Une douleur pleurétique soudaine, des bruits respiratoires absents et une expansion thoracique asymétrique après un traumatisme évoquent un pneumothorax, une urgence qui ne peut attendre."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Lay him flat to reduce the pain from his rib fractures",
+          "fr": "L'allonger à plat pour réduire la douleur de ses fractures de côtes"
+        },
+        "rationale": {
+          "en": "Incorrect. Lying flat worsens breathing; an upright position supports ventilation.",
+          "fr": "Incorrect. La position à plat aggrave la respiration; la position assise favorise la ventilation."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Pneumothorax presents with sudden sharp chest pain, dyspnea, tachypnea, low SpO2, decreased or absent breath sounds on the affected side and unequal chest expansion. Support oxygenation and escalate immediately; treatment may need a chest tube.",
+      "fr": "Le pneumothorax se manifeste par une douleur thoracique aiguë soudaine, de la dyspnée, de la tachypnée, une SpO2 basse, des bruits respiratoires diminués ou absents du côté atteint et une expansion thoracique asymétrique. Il faut soutenir l'oxygénation et demander de l'aide immédiatement; le traitement peut nécessiter un drain thoracique."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-6-disorders-of-the-lower-respiratory-system-pneumothorax",
+        "section": "11.6 Disorders of the Lower Respiratory System: Pneumothorax",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-022",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "On day 3 after hip replacement surgery, Mr. Roy, 71, suddenly becomes anxious and short of breath. He reports sharp chest pain that is worse when he breathes in. His heart rate is 122 and SpO2 is 87%. What should the RPN do first?",
+      "fr": "Au jour 3 après une arthroplastie de la hanche, M. Roy, 71 ans, devient soudainement anxieux et essoufflé. Il se plaint d'une douleur thoracique aiguë qui augmente à l'inspiration. Sa fréquence cardiaque est de 122 et sa SpO2 de 87 %. Que doit faire l'IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ask whether his calves are sore and document the findings",
+          "fr": "Lui demander s'il a mal aux mollets et consigner les constatations"
+        },
+        "rationale": {
+          "en": "Incorrect. Gathering more history and documenting delays emergency care for a likely pulmonary embolism.",
+          "fr": "Incorrect. Recueillir d'autres renseignements et documenter retarde les soins d'urgence pour une probable embolie pulmonaire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Raise the head of the bed, apply oxygen per protocol and call for urgent help",
+          "fr": "Relever la tête du lit, administrer l'oxygène selon le protocole et demander de l'aide d'urgence"
+        },
+        "rationale": {
+          "en": "Correct. These findings suggest pulmonary embolism; supporting oxygenation and escalating immediately are the priorities.",
+          "fr": "Bonne réponse. Ces constatations évoquent une embolie pulmonaire; soutenir l'oxygénation et demander de l'aide immédiatement sont les priorités."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Help him walk in the hallway to improve his circulation",
+          "fr": "L'aider à marcher dans le corridor pour améliorer sa circulation"
+        },
+        "rationale": {
+          "en": "Incorrect. Activity increases oxygen demand and is unsafe in acute respiratory distress.",
+          "fr": "Incorrect. L'activité augmente la demande en oxygène et n'est pas sécuritaire en cas de détresse respiratoire aiguë."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give his next scheduled dose of acetaminophen for the chest pain",
+          "fr": "Lui administrer sa prochaine dose prévue d'acétaminophène pour la douleur thoracique"
+        },
+        "rationale": {
+          "en": "Incorrect. Analgesia does not address the cause and delays treatment of a life-threatening problem.",
+          "fr": "Incorrect. L'analgésie ne traite pas la cause et retarde le traitement d'un problème potentiellement mortel."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Pulmonary embolism is a medical emergency, often from a deep vein thrombosis after surgery or immobility. Sudden dyspnea, anxiety, pleuritic chest pain and tachycardia call for high Fowler's position, ordered oxygen and immediate escalation.",
+      "fr": "L'embolie pulmonaire est une urgence médicale, souvent causée par une thrombose veineuse profonde après une chirurgie ou une immobilisation. Une dyspnée soudaine, de l'anxiété, une douleur thoracique pleurétique et de la tachycardie exigent la position Fowler haute, l'oxygène prescrit et une demande d'aide immédiate."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-6-thrombotic-disorder",
+        "section": "16.6 Thrombotic Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-023",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "During morning care, Ms. Ibrahim, 58, who is recovering from abdominal surgery, says her right calf hurts. The RPN finds the calf warm, red and swollen compared with the left. What should the RPN do?",
+      "fr": "Pendant les soins du matin, Mme Ibrahim, 58 ans, qui se remet d'une chirurgie abdominale, dit avoir mal au mollet droit. L'IAA constate que le mollet est chaud, rouge et enflé comparativement au gauche. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Massage the calf gently to relieve the discomfort",
+          "fr": "Masser doucement le mollet pour soulager l'inconfort"
+        },
+        "rationale": {
+          "en": "Incorrect. Massage could dislodge a clot and cause a pulmonary embolism.",
+          "fr": "Incorrect. Le massage pourrait déloger un caillot et causer une embolie pulmonaire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Encourage her to walk the length of the hallway",
+          "fr": "L'encourager à marcher dans tout le corridor"
+        },
+        "rationale": {
+          "en": "Incorrect. A suspected new clot needs assessment before activity is increased.",
+          "fr": "Incorrect. Un nouveau caillot soupçonné doit être évalué avant d'augmenter l'activité."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Apply a heating pad and reassess the leg tomorrow",
+          "fr": "Appliquer un coussin chauffant et réévaluer la jambe demain"
+        },
+        "rationale": {
+          "en": "Incorrect. Heat is not a treatment for a suspected clot and delaying reassessment is unsafe.",
+          "fr": "Incorrect. La chaleur ne traite pas un caillot soupçonné, et retarder la réévaluation n'est pas sécuritaire."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Avoid rubbing the leg and promptly report the findings to the RN or physician",
+          "fr": "Éviter de frotter la jambe et signaler rapidement les constatations à l'IA ou au médecin"
+        },
+        "rationale": {
+          "en": "Correct. One-sided calf pain, warmth, redness and swelling suggest deep vein thrombosis and need prompt assessment.",
+          "fr": "Bonne réponse. Une douleur, une chaleur, une rougeur et une enflure d'un seul mollet évoquent une thrombose veineuse profonde et exigent une évaluation rapide."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Deep vein thrombosis causes unilateral leg pain or tenderness, swelling, warmth and redness. Do not massage the limb; report promptly because the clot can travel to the lungs.",
+      "fr": "La thrombose veineuse profonde cause une douleur ou une sensibilité unilatérale de la jambe, de l'enflure, de la chaleur et une rougeur. Il ne faut pas masser le membre; il faut signaler rapidement, car le caillot peut migrer vers les poumons."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-6-thrombotic-disorder",
+        "section": "16.6 Thrombotic Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-024",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Ahmed, 68, weighs 70 kg. On the evening after abdominal surgery, her urine output has been 20 mL/h for the last 2 hours. She has an IV running as ordered. What should the RPN do?",
+      "fr": "Mme Ahmed, 68 ans, pèse 70 kg. Le soir suivant une chirurgie abdominale, son débit urinaire est de 20 mL/h depuis 2 heures. Sa perfusion intraveineuse est en cours selon l'ordonnance. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Report the low output promptly, as it is below 0.5 mL/kg/h (35 mL/h for her)",
+          "fr": "Signaler rapidement ce faible débit, car il est inférieur à 0,5 mL/kg/h (35 mL/h dans son cas)"
+        },
+        "rationale": {
+          "en": "Correct. Falling urine output can be one of the first signs of acute kidney injury or low volume and needs prompt reporting.",
+          "fr": "Bonne réponse. Une baisse du débit urinaire peut être l'un des premiers signes d'une insuffisance rénale aiguë ou d'une hypovolémie et doit être signalée rapidement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Encourage her to drink 1 L of water over the next hour",
+          "fr": "L'encourager à boire 1 L d'eau au cours de la prochaine heure"
+        },
+        "rationale": {
+          "en": "Incorrect. Fluid changes need an order, and her oral intake may be restricted after abdominal surgery.",
+          "fr": "Incorrect. Les changements liquidiens exigent une ordonnance, et son apport oral peut être restreint après une chirurgie abdominale."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Consider this normal after surgery and recheck at the end of the shift",
+          "fr": "Considérer cela comme normal après une chirurgie et revérifier à la fin du quart"
+        },
+        "rationale": {
+          "en": "Incorrect. Sustained output this low is not expected and waiting risks kidney damage.",
+          "fr": "Incorrect. Un débit aussi faible et soutenu n'est pas attendu, et attendre expose à des lésions rénales."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Slow the IV to keep the vein open until her output improves",
+          "fr": "Ralentir la perfusion au débit minimal jusqu'à ce que son débit urinaire s'améliore"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the ordered IV rate is not within the RPN's authority without an order, and less fluid may worsen low perfusion.",
+          "fr": "Incorrect. Modifier le débit prescrit sans ordonnance ne relève pas de l'IAA, et réduire les liquides peut aggraver une mauvaise perfusion."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Strict intake and output and daily weights are key in preventing and detecting acute kidney injury. A urine output below about 0.5 mL/kg/h for several hours is a warning sign that must be reported promptly.",
+      "fr": "La mesure rigoureuse des ingesta et des excreta ainsi que la pesée quotidienne sont essentielles pour prévenir et détecter l'insuffisance rénale aiguë. Un débit urinaire inférieur à environ 0,5 mL/kg/h pendant plusieurs heures est un signe d'alerte qui doit être signalé rapidement."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-6-renal-concerns",
+        "section": "35.6 Renal Concerns",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: cited OpenStax section supports early reporting of decreased urine output; confirm the 0.5 mL/kg/h threshold (KDIGO) and add a reference."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-physiological-adaptation-025",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Wong, 71, has stage 4 chronic kidney disease. Which teaching points should the RPN reinforce? Select all that apply.",
+      "fr": "M. Wong, 71 ans, est atteint d'insuffisance rénale chronique de stade 4. Quels points d'enseignement l'IAA doit-elle renforcer? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Avoid salt substitutes, because many contain potassium",
+          "fr": "Éviter les substituts de sel, car beaucoup contiennent du potassium"
+        },
+        "rationale": {
+          "en": "Correct. Kidneys with reduced function cannot excrete potassium well, so salt substitutes can cause hyperkalemia.",
+          "fr": "Bonne réponse. Des reins dont la fonction est réduite éliminent mal le potassium; les substituts de sel peuvent donc causer une hyperkaliémie."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Weigh yourself daily and report a sudden gain",
+          "fr": "Vous peser chaque jour et signaler tout gain soudain"
+        },
+        "rationale": {
+          "en": "Correct. Rapid weight gain reflects fluid retention.",
+          "fr": "Bonne réponse. Un gain de poids rapide reflète une rétention liquidienne."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Check with your prescriber or pharmacist before taking NSAIDs such as ibuprofen",
+          "fr": "Consulter votre prescripteur ou votre pharmacien avant de prendre des AINS comme l'ibuprofène"
+        },
+        "rationale": {
+          "en": "Correct. NSAIDs reduce kidney blood flow and can worsen kidney function.",
+          "fr": "Bonne réponse. Les AINS réduisent le débit sanguin rénal et peuvent aggraver la fonction rénale."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Use magnesium-based antacids freely for heartburn",
+          "fr": "Utiliser librement des antiacides à base de magnésium contre les brûlures d'estomac"
+        },
+        "rationale": {
+          "en": "Incorrect. Kidney failure reduces magnesium excretion, so these antacids can cause hypermagnesemia.",
+          "fr": "Incorrect. L'insuffisance rénale réduit l'élimination du magnésium; ces antiacides peuvent donc causer une hypermagnésémie."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Eat as much high-protein food as you can",
+          "fr": "Manger autant d'aliments riches en protéines que possible"
+        },
+        "rationale": {
+          "en": "Incorrect. Protein intake in advanced CKD is individualized with a dietitian; unrestricted protein adds to the kidneys' workload.",
+          "fr": "Incorrect. L'apport en protéines dans l'insuffisance rénale avancée est individualisé avec une diététiste; un apport illimité augmente la charge de travail des reins."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "In CKD, the kidneys cannot excrete potassium, magnesium, phosphate and fluid well. Teaching focuses on daily weights, following individualized dietary limits, avoiding potassium-containing salt substitutes and magnesium antacids, and avoiding nephrotoxic drugs such as NSAIDs unless approved.",
+      "fr": "Dans l'insuffisance rénale chronique, les reins éliminent mal le potassium, le magnésium, le phosphate et les liquides. L'enseignement porte sur la pesée quotidienne, le respect des restrictions alimentaires individualisées, l'évitement des substituts de sel contenant du potassium et des antiacides au magnésium, et l'évitement des médicaments néphrotoxiques comme les AINS, sauf approbation."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/20-7-renal-function-and-chronic-kidney-disease",
+        "section": "20.7 Renal Function and Chronic Kidney Disease",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/b-major-fluid-and-electrolyte-imbalances",
+        "section": "Appendix B: Major Fluid and Electrolyte Imbalances",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: salt substitute potassium content and NSAID nephrotoxicity are not stated verbatim in the cited OpenStax pages; confirm with a Canadian kidney source (e.g., Kidney Foundation of Canada)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

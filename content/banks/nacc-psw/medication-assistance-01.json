@@ -1,0 +1,1770 @@
+[
+  {
+    "id": "nacc-psw-medication-assistance-001",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "In a client's home, the care plan says the PSW assists Mr. Moreau, who is alert and directs his own care, with his morning medications from a pharmacy-prepared blister pack. Which action fits this role?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Choose which pills he needs today based on how he feels"
+        },
+        "rationale": {
+          "en": "Incorrect. Deciding which medications to take is not the PSW's role. The PSW follows the care plan and pharmacy packaging."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Take pills from his old bottles to refill an empty pocket"
+        },
+        "rationale": {
+          "en": "Incorrect. Moving pills between containers is repackaging medication, which the PSW must not do."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Open the correct dated pocket and hand him the pills, as the care plan directs"
+        },
+        "rationale": {
+          "en": "Correct. Assisting a capable client who directs his own care, using pharmacy-prepared packaging and following the care plan, is within the PSW role."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Decide to skip his water pill because he has an outing today"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW never changes or omits doses. Concerns are reported to the supervisor or nurse."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "PSWs assist with medications by following the client's plan of care, employer policy and applicable legislation. They do not choose, change, repackage or omit medications."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 9",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Working With Unregulated Care Providers",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41014_workingucp.pdf",
+        "section": "Controlled acts and exceptions",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-002",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "In an Ontario long-term care home, a resident asks the PSW to give her the oral pills sitting in a medication cup on the nursing cart. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Explain that only registered staff may give her oral medications and tell the nurse"
+        },
+        "rationale": {
+          "en": "Correct. In Ontario long-term care homes, PSWs are not permitted to administer oral medications to residents; this is done by registered staff such as RNs and RPNs."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the pills, since the nurse has already prepared them in the cup"
+        },
+        "rationale": {
+          "en": "Incorrect. Even if prepared by a nurse, PSWs in long-term care may not administer oral medications to residents."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the pills if the resident can confirm her own name and room"
+        },
+        "rationale": {
+          "en": "Incorrect. Correct identification does not give the PSW legal authority to administer medication in long-term care."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give half the pills now and leave the rest for the nurse to give"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW may not give any of the medication and must never divide a dose."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "In Ontario long-term care homes, only prescribed health professionals (for example, physicians, RNs and RPNs) administer drugs to residents. A PSW may apply a topical only if registered nursing staff permit it and the regulation's conditions are met."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 9",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: the PSW Standard (2022) cites the former O. Reg. 79/10 s. 131 under the Long-Term Care Homes Act, 2007; confirm the current rule in O. Reg. 246/22 (s. 140, Administration of drugs) under the Fixing Long-Term Care Act, 2021."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-003",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "A registered nurse in an Ontario long-term care home wants a PSW to apply a prescribed topical cream to a resident's dry skin during care. Under Ontario's long-term care rules, when may the PSW do this?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Never; PSWs may not apply any prescribed product in long-term care"
+        },
+        "rationale": {
+          "en": "Incorrect. The long-term care rules include a specific exception that allows PSWs to apply topicals in certain conditions."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Whenever the resident's family asks the PSW to apply it"
+        },
+        "rationale": {
+          "en": "Incorrect. Family requests do not give a PSW authority to administer a prescribed topical in long-term care."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Only if the PSW buys the same cream over the counter instead"
+        },
+        "rationale": {
+          "en": "Incorrect. Substituting a different product is never acceptable and does not create any authority."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "When registered nursing staff permit it and the regulation's conditions are met"
+        },
+        "rationale": {
+          "en": "Correct. A member of the registered nursing staff may permit a PSW to administer a topical to a resident when the prescribed requirements in the regulation are met."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "In Ontario long-term care, PSWs do not administer medications, with one exception: a member of the registered nursing staff may permit a PSW to administer a topical when the requirements in the regulation are met."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 9",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: the PSW Standard (2022) cites the former O. Reg. 79/10 s. 131 under the Long-Term Care Homes Act, 2007; confirm the current rule in O. Reg. 246/22 (s. 140, Administration of drugs) under the Fixing Long-Term Care Act, 2021."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-004",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "Ms. Abara lives at home and uses a prescribed inhaler twice a day. Her need for it, her response and the outcome have been established over time and are predictable. Her care plan directs the PSW to assist with the inhaler. Which statement best explains why a PSW may do this?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Inhalers are not medications, so no authority is needed"
+        },
+        "rationale": {
+          "en": "Incorrect. Administering a substance by inhalation is a controlled act under Ontario law."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "An RHPA exception covers it as a routine activity of living"
+        },
+        "rationale": {
+          "en": "Correct. The Regulated Health Professions Act, 1991 lets an unregulated care provider administer a substance by inhalation when it is part of a routine activity of living, meaning its need, response and outcome are established and predictable."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Any PSW may give any inhaled medication after finishing a training program"
+        },
+        "rationale": {
+          "en": "Incorrect. Training alone does not give authority. The procedure must fall under an exception or be delegated, and the PSW must be competent."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The PSW may do it only if a family member is present to supervise"
+        },
+        "rationale": {
+          "en": "Incorrect. Family supervision is not what gives authority. The routine-activity-of-living exception or delegation does."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Administering a substance by injection or inhalation is a controlled act. Under the RHPA, a paid unregulated care provider may perform it only when it is a routine activity of living (need, response and outcome established and predictable) or when it is properly delegated."
+    },
+    "references": [
+      {
+        "title": "Practice Guideline: Working With Unregulated Care Providers",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41014_workingucp.pdf",
+        "section": "Controlled acts and exceptions",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 9",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-005",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Lee's insulin dose changes from day to day based on his blood glucose results, and his response is not yet predictable. His daughter asks the PSW to give his insulin injection today. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Explain that she cannot give it without proper authority, and report to the supervisor"
+        },
+        "rationale": {
+          "en": "Correct. Giving an injection is a controlled act. Because his need and response are not established and predictable, it is not a routine activity of living, so the PSW cannot perform it without delegation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the injection, since the daughter has agreed to it"
+        },
+        "rationale": {
+          "en": "Incorrect. A family member's agreement does not give the PSW authority to perform a controlled act."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the injection using the dose from yesterday's record"
+        },
+        "rationale": {
+          "en": "Incorrect. The dose changes daily; using yesterday's dose could cause serious harm, and the PSW has no authority to give it."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Draw up the dose and let the daughter decide whether to give it"
+        },
+        "rationale": {
+          "en": "Incorrect. Preparing a changing insulin dose is outside the PSW role and could result in a dangerous error."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "A PSW may perform a controlled act such as an injection only through an exception (a routine activity of living whose need, response and outcome are established and predictable) or through delegation by an authorized person. If neither applies, the PSW declines and reports."
+    },
+    "references": [
+      {
+        "title": "Practice Guideline: Working With Unregulated Care Providers",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41014_workingucp.pdf",
+        "section": "Controlled acts and exceptions",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 9",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-006",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "Before assisting a client with medications in a retirement home, how should the PSW confirm that she has the right client?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Check the room number on the door"
+        },
+        "rationale": {
+          "en": "Incorrect. A room number is not a unique identifier; clients can move or be in the wrong room."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Use at least two client identifiers, such as name and date of birth"
+        },
+        "rationale": {
+          "en": "Correct. At least two identifiers, such as full name and date of birth (or a photo, per policy), are checked each time."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask a roommate to point out the client"
+        },
+        "rationale": {
+          "en": "Incorrect. A roommate is not a reliable way to confirm identity."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Call out the client's name and see who answers"
+        },
+        "rationale": {
+          "en": "Incorrect. A confused or hard-of-hearing person may answer to the wrong name."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Right client is the first right of medication. Confirm identity with at least two identifiers (for example, name and date of birth, or a photo per agency policy) every time. A room number is never an identifier."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
+        "section": "11.1 Rights of Medication Administration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-007",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "At the lunch visit, a PSW notices that Mrs. Duarte's morning pocket in her blister pack is still full. The care plan says the PSW assists with the noon pocket. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the morning and noon pills together so she catches up"
+        },
+        "rationale": {
+          "en": "Incorrect. Taking two doses together could cause harm. The PSW never decides to double up doses."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Throw out the morning pills so the pack stays in order"
+        },
+        "rationale": {
+          "en": "Incorrect. Discarding medication hides the missed dose and is not the PSW's decision."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Report the missed morning dose to the supervisor or nurse and follow their direction"
+        },
+        "rationale": {
+          "en": "Correct. A missed dose is a medication incident. The PSW reports it so a regulated professional or pharmacist can decide what to do."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give the morning pills now and skip the noon pocket"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the timing of doses is not the PSW's decision and could cause errors."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Omitted doses are medication errors and must be reported. PSWs report missed doses and refusals to the supervisor or registered staff and follow their direction; they never double, shift or discard doses on their own."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/3-2-drug-errors-and-prevention",
+        "section": "3.2 Drug Errors and Prevention",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 9",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-008",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Petrov, who is capable, refuses his evening pills, saying they upset his stomach. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Crush the pills and mix them into his dessert without telling him"
+        },
+        "rationale": {
+          "en": "Incorrect. Hiding medication in food without consent is deceptive and disrespects his right to refuse."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell him he will get very sick and keep asking until he agrees"
+        },
+        "rationale": {
+          "en": "Incorrect. Pressure or coercion is not acceptable. Clients may refuse medication."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Leave the pills on his table so he can take them later"
+        },
+        "rationale": {
+          "en": "Incorrect. Unattended medication may be lost, taken at the wrong time or taken by someone else."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Respect his refusal, then report and document it per the care plan"
+        },
+        "rationale": {
+          "en": "Correct. A capable client has the right to refuse. The PSW reports the refusal and his reason, and documents it, so the team can follow up."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Clients have the right to refuse medication, without pressure or deceit. The refusal, and the reason given, are reported to the supervisor or nurse and documented according to policy."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/3-2-drug-errors-and-prevention",
+        "section": "3.2 Drug Errors and Prevention",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
+        "section": "11.1 Rights of Medication Administration",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 9",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-009",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Chen tells the PSW, \"My doctor said I can take two of these pain pills now instead of one.\" The pharmacy label and the care plan both say one tablet. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Assist with two tablets, since the client knows what her doctor said"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW follows the label and care plan. A verbal report of a change is not a new order."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Follow the label and care plan, and report her statement to the supervisor or nurse"
+        },
+        "rationale": {
+          "en": "Correct. The PSW never changes a dose. Reporting allows the team to check with the prescriber and update the label if needed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Assist with one tablet now and another one an hour later"
+        },
+        "rationale": {
+          "en": "Incorrect. This still gives two tablets, which is a change to the dose and timing."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Call the doctor's office and ask them to change the label"
+        },
+        "rationale": {
+          "en": "Incorrect. Clarifying medication orders is the role of the nurse, pharmacist or supervisor, according to employer policy."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "PSWs read and follow medication labels and the care plan exactly. They never alter doses; any reported change is passed to the supervisor or registered staff to clarify."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 9",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
+        "section": "11.1 Rights of Medication Administration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-010",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Dubois is having trouble swallowing his extended-release tablet. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Not crush it, and report the swallowing problem to the nurse or supervisor"
+        },
+        "rationale": {
+          "en": "Correct. Extended-release tablets must never be crushed. Swallowing problems must be reported so the prescriber or pharmacist can review the medication."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Crush the tablet and mix it with applesauce to make it easier"
+        },
+        "rationale": {
+          "en": "Incorrect. Crushing an extended-release tablet can release the whole dose at once and cause harm."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Break the tablet in half so it is easier to swallow"
+        },
+        "rationale": {
+          "en": "Incorrect. Splitting changes how an extended-release tablet works; only scored tablets may be split when ordered."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Skip the tablet today and try again tomorrow morning"
+        },
+        "rationale": {
+          "en": "Incorrect. Omitting a dose is a medication error; the PSW must report the problem instead."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Extended-release and enteric-coated tablets must never be crushed. If a client has trouble swallowing medications, do not give them; report the concern so it can be discussed with the prescriber."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/12-1-administering-oral-medications",
+        "section": "12.1 Administering Oral Medications",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-011",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "While opening a client's blister pack pocket, a PSW notices that one tablet is a different colour and shape from the tablets in the same pocket last week. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Assist with the tablet, since the pharmacy prepared the pack"
+        },
+        "rationale": {
+          "en": "Incorrect. Pharmacy errors can happen. A change in appearance must be checked before the client takes it."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Remove the unfamiliar tablet and give the rest of the pocket"
+        },
+        "rationale": {
+          "en": "Incorrect. Removing a tablet changes the client's dose, and the PSW does not alter medications."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hold that pocket and contact the supervisor or pharmacy before the client takes it"
+        },
+        "rationale": {
+          "en": "Correct. A tablet that looks different needs to be checked with the pharmacy or supervisor before the client takes it."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Replace it with a matching tablet from another day's pocket"
+        },
+        "rationale": {
+          "en": "Incorrect. Moving tablets between pockets causes further errors and is never acceptable."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Knowing what medications look like helps catch errors. If a medication looks different, check with the pharmacist or supervisor, according to employer policy, before the client takes it. Never move or remove pills from a blister pack."
+    },
+    "references": [
+      {
+        "title": "Managing changes in your medication blister pack",
+        "publisher": "ISMP Canada (SafeMedicationUse.ca)",
+        "url": "https://mederror.ca/newsletters/managing-changes-in-your-medication-blister-pack/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 9",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-012",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client tells the PSW that her doctor stopped one of her heart pills yesterday, but the pill is still in each pocket of her current blister pack. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Pop that pill out of every pocket and throw it in the garbage"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW must not alter the pack or dispose of medication. The change must first be confirmed."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Report it so the change is confirmed and the pharmacy updates the pack"
+        },
+        "rationale": {
+          "en": "Correct. Mid-cycle changes are a known source of errors. The change is confirmed, and the pharmacy updates the blister pack."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep assisting with the pack as is, because the label has not changed"
+        },
+        "rationale": {
+          "en": "Incorrect. Ignoring the client's report could mean she keeps taking a stopped medication. It must be reported."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell the client to stop taking all her pills until the doctor calls"
+        },
+        "rationale": {
+          "en": "Incorrect. Stopping all medications could cause serious harm and is not the PSW's decision."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "When medications change between blister pack refills, the pack is returned to the pharmacy to be updated. PSWs report the reported change to the supervisor or nurse and never remove pills themselves."
+    },
+    "references": [
+      {
+        "title": "Managing changes in your medication blister pack",
+        "publisher": "ISMP Canada (SafeMedicationUse.ca)",
+        "url": "https://mederror.ca/newsletters/managing-changes-in-your-medication-blister-pack/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 9",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-013",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "Two days after Mr. Joseph started a new blood pressure medication, the PSW notices that he becomes dizzy and unsteady when he stands up. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell him to stop taking the new medication until he feels better"
+        },
+        "rationale": {
+          "en": "Incorrect. Stopping a medication is the prescriber's decision. The PSW must not advise this."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Note it on the flow sheet at the end of the week"
+        },
+        "rationale": {
+          "en": "Incorrect. A possible side effect that raises the risk of falls should be reported promptly."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give him an extra glass of water and continue the routine"
+        },
+        "rationale": {
+          "en": "Incorrect. This does not deal with the possible side effect, and he remains at risk of falling."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Help him sit safely and report the dizziness to the nurse or supervisor"
+        },
+        "rationale": {
+          "en": "Correct. The PSW keeps him safe and reports the change, which may be a side effect of the new medication."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Medications can change a client's condition. PSWs watch for changes after medication assistance, such as dizziness, drowsiness or confusion, and report them to registered staff or the supervisor."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 9",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-014",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "A PSW realizes that she helped a client take the pills from Thursday's evening pocket instead of Thursday's morning pocket. The client says she feels fine. What should the PSW do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the morning pills too, so no dose is missed"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving more medication could cause harm. The error must be reported before any action."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Say nothing, since the client has no symptoms"
+        },
+        "rationale": {
+          "en": "Incorrect. Effects may appear later. Hiding an error puts the client at risk."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Report the error to the supervisor or nurse right away and follow direction"
+        },
+        "rationale": {
+          "en": "Correct. Errors must be reported promptly so the client can be monitored and the team can decide what to do."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Move the morning pills into the evening pocket to fix the pack"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the pack creates more errors and hides what happened."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Report medication errors immediately to the supervisor or registered staff, follow their direction, monitor the client and complete an incident report per policy. Prompt, honest reporting protects the client."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/3-2-drug-errors-and-prevention",
+        "section": "3.2 Drug Errors and Prevention",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 9",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-015",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW has been taught by the nurse to instill a client's prescribed eye drops, as directed in the care plan. Where should the drop be placed?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Into the pocket formed by gently pulling down the lower eyelid"
+        },
+        "rationale": {
+          "en": "Correct. Drops go into the conjunctival sac, the pocket formed by gently pulling down the lower lid."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Directly onto the centre of the eye (the cornea)"
+        },
+        "rationale": {
+          "en": "Incorrect. The cornea is very sensitive. Drops are not placed directly on it."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "On the inner corner of the closed eyelid"
+        },
+        "rationale": {
+          "en": "Incorrect. Medication placed on a closed lid does not reach the eye properly."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "On the upper eyelid so it runs down into the eye"
+        },
+        "rationale": {
+          "en": "Incorrect. This does not reliably deliver the dose and is not the correct technique."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "For eye drops: hand hygiene, check the label (ophthalmic, correct eye, expiry), have the client look up, pull the lower lid down to form a pocket and place the drop into the conjunctival sac without touching the eye."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/14-1-administering-eye-medications",
+        "section": "14.1 Administering Eye Medications",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 9",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-016",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client's care plan lists two different eye drops for the same eye at the same time. The PSW has been taught to instill them. How should the PSW give them?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Put both drops in at the same time to save time"
+        },
+        "rationale": {
+          "en": "Incorrect. The second drop would wash out the first, so the client would not get the full dose."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Mix the two drops in one bottle before instilling"
+        },
+        "rationale": {
+          "en": "Incorrect. Medications must never be mixed or transferred to another container."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give one drop today and the other drop tomorrow"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the schedule means missed doses. The PSW never changes timing."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wait about 5 to 10 minutes between the two different drops"
+        },
+        "rationale": {
+          "en": "Correct. Waiting at least 5 to 10 minutes between drops allows the first medication to be absorbed."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "When more than one eye drop is ordered for the same eye, wait at least 5 to 10 minutes between them so that the first is not washed out. Follow the care plan and the nurse's teaching."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/14-1-administering-eye-medications",
+        "section": "14.1 Administering Eye Medications",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-017",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "While instilling eye drops, which action helps prevent contamination of the medication?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wipe the bottle tip with a tissue after each use"
+        },
+        "rationale": {
+          "en": "Incorrect. Wiping the tip can contaminate it. The tip is not wiped or rinsed."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep the dropper tip from touching the eye, lashes or fingers"
+        },
+        "rationale": {
+          "en": "Correct. A dropper tip that touches the eye or fingers becomes contaminated and can spread infection."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Rinse the dropper tip under warm tap water after use"
+        },
+        "rationale": {
+          "en": "Incorrect. Tap water contaminates the tip and the medication."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Leave the cap off so the tip can air-dry"
+        },
+        "rationale": {
+          "en": "Incorrect. The bottle should be recapped right away to keep the tip clean."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Keep the dropper tip from touching the eye, lashes or fingers, recap immediately and do not wipe or rinse the tip. Eye drops are generally used within 30 days of opening unless the label says otherwise."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/14-1-administering-eye-medications",
+        "section": "14.1 Administering Eye Medications",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-018",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "The care plan directs the PSW to apply a prescribed cream to a rash on a client's left forearm. Which action is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Apply extra cream so that it works faster"
+        },
+        "rationale": {
+          "en": "Incorrect. Using more than directed changes the dose. Follow the label and care plan exactly."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Also use the cream on a new red area on the other arm"
+        },
+        "rationale": {
+          "en": "Incorrect. The cream is prescribed for a specific site. A new red area must be reported, not treated."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Perform hand hygiene, wear gloves and apply only to the site in the care plan"
+        },
+        "rationale": {
+          "en": "Correct. The PSW follows the care plan for the right medication, amount and site, and protects both the client and themselves."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Apply it with bare hands so the PSW can feel how much is used"
+        },
+        "rationale": {
+          "en": "Incorrect. Bare hands can absorb the medication and spread microorganisms."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Topical medications are applied as directed in the care plan: right client, right medication, right amount and right site. New skin problems are reported, not treated with an existing product."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 9",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
+        "section": "11.1 Rights of Medication Administration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm a cited source for wearing gloves when applying topical medications."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-019",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW is helping a client organize her medications at home. Which practice is safest?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Put all the pills into one unlabelled jar to save space"
+        },
+        "rationale": {
+          "en": "Incorrect. Without labels, medications can be confused, and the correct dose and expiry cannot be checked."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep them in the bathroom, where steam keeps them moist"
+        },
+        "rationale": {
+          "en": "Incorrect. Heat and moisture can damage many medications."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Leave them on the kitchen counter, where visiting grandchildren can see them"
+        },
+        "rationale": {
+          "en": "Incorrect. Medications within reach of children risk accidental poisoning."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep them in original labelled containers, stored as the label directs and out of children's reach"
+        },
+        "rationale": {
+          "en": "Correct. Original labelled containers, stored as directed and out of reach, prevent mix-ups and accidental misuse."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "PSWs help store medications safely, as directed by the label and the appropriate team member: in original labelled containers, at the right temperature and out of the reach of children. Unused medications left in cupboards can lead to accidental misuse."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 9",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Safe disposal of prescription drugs",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/safe-disposal-prescription-drugs.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: cited sources say to store medications safely as directed; confirm a source for the specific storage points (original container, avoid bathroom humidity, out of children's reach)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-020",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client's family asks the PSW how to get rid of expired pills. According to Health Canada, what is the best advice?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Return them to a pharmacy for safe disposal"
+        },
+        "rationale": {
+          "en": "Correct. Health Canada advises taking unused and expired medications to a pharmacy for proper disposal."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Flush them down the toilet"
+        },
+        "rationale": {
+          "en": "Incorrect. Health Canada advises against flushing; wastewater systems are not designed to remove drugs."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Put them in the household garbage"
+        },
+        "rationale": {
+          "en": "Incorrect. Throwing medications in the garbage risks misuse and environmental harm."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give them to a neighbour who takes the same drug"
+        },
+        "rationale": {
+          "en": "Incorrect. Sharing prescription medications is unsafe and illegal."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Health Canada recommends returning unused and expired medications to a pharmacy and not flushing them or putting them in the garbage. PSWs follow employer policy and inform the supervisor about medications to be disposed of."
+    },
+    "references": [
+      {
+        "title": "Safe disposal of prescription drugs",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/safe-disposal-prescription-drugs.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-021",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "During a visit, a PSW sees that a client has started taking an herbal product she bought at a health food store. It is not on her medication list. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell her that herbal products are natural and therefore always safe"
+        },
+        "rationale": {
+          "en": "Incorrect. Natural health products can have side effects and can interact with prescription drugs."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Report it to the supervisor or nurse, since it may interact with her medications"
+        },
+        "rationale": {
+          "en": "Correct. Health Canada warns that natural health products can interact with prescription drugs, so the care team needs to know."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Throw the product away so it cannot cause harm"
+        },
+        "rationale": {
+          "en": "Incorrect. The product belongs to the client. The PSW does not remove it."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Add it to her blister pack so she remembers to take it"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW never adds products to pharmacy packaging."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Natural health products (such as herbal remedies, vitamins and probiotics) and over-the-counter products can interact with prescription drugs. PSWs report any new products they observe so that the health care team can review them."
+    },
+    "references": [
+      {
+        "title": "About natural health products",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/natural-non-prescription/regulation/about-products.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 9",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-022",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with a headache asks the PSW to buy and give her an over-the-counter pain reliever. No pain medication is in her care plan. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Buy the medication and give her the dose printed on the box"
+        },
+        "rationale": {
+          "en": "Incorrect. Assisting with a medication that is not in the care plan is outside the PSW role, even if it is sold over the counter."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give her one of her spouse's prescription pain pills"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving someone else's prescription medication is unsafe and illegal."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Report the headache and her request to the supervisor or nurse"
+        },
+        "rationale": {
+          "en": "Correct. The PSW reports the symptom and the request so a regulated professional can assess and decide on any treatment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Suggest a natural remedy that worked for the PSW's family"
+        },
+        "rationale": {
+          "en": "Incorrect. Recommending treatments is outside the PSW role, and natural products can interact with other drugs."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "PSWs assist only with medications that are in the client's plan of care. Requests for over-the-counter or natural health products, and new symptoms such as pain, are reported to the supervisor or nurse."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 9",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "About natural health products",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/natural-non-prescription/regulation/about-products.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-023",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW is writing a note about a client's eye drops. Which wording follows ISMP Canada's \"Do Not Use\" list?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "1 drop OD"
+        },
+        "rationale": {
+          "en": "Incorrect. \"OD\" is on the Do Not Use list; it can mean \"right eye\" or \"every day\" and is easily confused."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "1 drop QD"
+        },
+        "rationale": {
+          "en": "Incorrect. \"QD\" is on the Do Not Use list; it can be mistaken for \"QOD\" or \"qid\"."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "1 drop OU"
+        },
+        "rationale": {
+          "en": "Incorrect. \"OU\" (both eyes) is on the Do Not Use list because it can be confused with OD and OS."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "1 drop in the right eye daily"
+        },
+        "rationale": {
+          "en": "Correct. Writing out \"right eye\" and \"daily\" follows ISMP Canada's recommended corrections."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "ISMP Canada's Do Not Use list includes OD, OS, OU, QD, QOD, U, IU, cc and trailing or missing leading zeros. Write out terms such as \"right eye\", \"daily\", \"unit\" and \"mL\"."
+    },
+    "references": [
+      {
+        "title": "Do Not Use: Dangerous Abbreviations, Symbols and Dose Designations",
+        "publisher": "ISMP Canada",
+        "url": "https://www.ismp-canada.org/download/ISMPC_List_of_Dangerous_Abbreviations.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 9",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-medication-assistance-024",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "medication-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW in a retirement home is assisting a client with medications as allowed by the care plan and employer policy. When should the PSW sign the medication record?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "After seeing the client swallow the medications"
+        },
+        "rationale": {
+          "en": "Correct. The PSW stays with the client until all medications are swallowed, then documents."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Before handing the client the pills, to save time later"
+        },
+        "rationale": {
+          "en": "Incorrect. Documenting before the client takes the medication may create a false record if the client refuses or drops a pill."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "At the end of the shift, for all medications together"
+        },
+        "rationale": {
+          "en": "Incorrect. Late documentation risks errors and could lead someone to give a second dose."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Only if the client has a reaction to the medication"
+        },
+        "rationale": {
+          "en": "Incorrect. All medication assistance is documented on the MAR, not only reactions."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Stay with the client until all medications are swallowed, then document promptly on the medication administration record (MAR) according to policy. Never document before the medication is taken."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/12-1-administering-oral-medications",
+        "section": "12.1 Administering Oral Medications",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 9",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

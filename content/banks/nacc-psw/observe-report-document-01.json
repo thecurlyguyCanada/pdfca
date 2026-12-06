@@ -1,0 +1,1861 @@
+[
+  {
+    "id": "nacc-psw-observe-report-document-001",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW is helping Mr. Okafor, 78, get dressed in a long-term care home. Which observation should the PSW record as objective information?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Mr. Okafor says his left knee feels stiff this morning"
+        },
+        "rationale": {
+          "en": "Incorrect. This is what the client reports feeling, so it is subjective information. It should be recorded in his own words, but it is not objective."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A reddened area about 3 cm wide is on Mr. Okafor's left heel"
+        },
+        "rationale": {
+          "en": "Correct. The PSW can see and measure the reddened area, so it is objective information."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Mr. Okafor seems to be in a bad mood today"
+        },
+        "rationale": {
+          "en": "Incorrect. \"Bad mood\" is the PSW's interpretation, not a fact. Describe what was seen or heard instead."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Mr. Okafor reports he slept poorly because of noise"
+        },
+        "rationale": {
+          "en": "Incorrect. This is the client's own report, so it is subjective information."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Objective information is what the worker observes (sees, hears, feels, smells) or measures, such as swelling or a temperature. Subjective information is what the client says they feel or experience, and is best recorded in the client's own words."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Documentation (in effect February 1, 2026)",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/globalassets/docs/prac/41001_documentation.pdf",
+        "section": "Glossary: Objective information",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/4-2-data-collection-and-documentation",
+        "section": "4.2 Data Collection and Documentation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-002",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Tremblay tells the PSW, \"My stomach has been burning since lunch.\" How should the PSW document this statement?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Client has heartburn after lunch."
+        },
+        "rationale": {
+          "en": "Incorrect. \"Heartburn\" is a conclusion about the cause. PSWs report and record what the client says; they do not label or diagnose."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Client complaining again about her stomach."
+        },
+        "rationale": {
+          "en": "Incorrect. \"Complaining again\" is judgmental and does not tell the team what she actually said."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Client appears to have indigestion from lunch."
+        },
+        "rationale": {
+          "en": "Incorrect. This guesses at a cause. The nurse needs the client's exact words to assess the problem."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Client states, \"My stomach has been burning since lunch.\""
+        },
+        "rationale": {
+          "en": "Correct. Quoting the client's exact words records subjective information accurately and without interpretation."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Record subjective information as the client's own words, in quotation marks, and report it. Avoid labels, guesses about the cause or judgmental words."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/4-2-data-collection-and-documentation",
+        "section": "4.2 Data Collection and Documentation",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Documentation in Nursing, 1st Canadian edition",
+        "publisher": "Toronto Metropolitan University (Pressbooks)",
+        "url": "https://pressbooks.library.torontomu.ca/documentation/chapter/principles-of-documentation/",
+        "section": "Principles of Documentation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-003",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 2,
+    "stem": {
+      "en": "During morning mouth care, a client pushes the PSW's hand away and shouts, \"Stop!\" The PSW stops the care and tells the nurse. Which progress note is written most appropriately?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "0830: pushed PSW's hand away and shouted \"Stop!\" during mouth care. Care stopped; nurse informed."
+        },
+        "rationale": {
+          "en": "Correct. The note states the time, exactly what was seen and heard, the action taken and who was told. It is factual and free of labels."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Client was aggressive and uncooperative throughout mouth care this morning; care not done."
+        },
+        "rationale": {
+          "en": "Incorrect. \"Aggressive\" and \"uncooperative\" are labels. They do not describe what actually happened, and the note omits the time and who was informed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Client was in a nasty mood again and refused mouth care, as usual on weekends."
+        },
+        "rationale": {
+          "en": "Incorrect. This note is judgmental and includes opinions (\"nasty mood\", \"as usual\") rather than facts."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Client resisted mouth care, probably because her dementia is getting much worse."
+        },
+        "rationale": {
+          "en": "Incorrect. This guesses at a cause, which is outside the PSW role. Record the facts and let the nurse assess."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Documentation should be factual, specific and objective: what was seen and heard, when, what was done and who was told. Avoid opinions, labels and guesses about the cause."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/14-5-guidelines-for-effective-documentation",
+        "section": "14.5 Guidelines for Effective Documentation",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Documentation in Nursing, 1st Canadian edition",
+        "publisher": "Toronto Metropolitan University (Pressbooks)",
+        "url": "https://pressbooks.library.torontomu.ca/documentation/chapter/principles-of-documentation/",
+        "section": "Principles of Documentation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-004",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 3,
+    "stem": {
+      "en": "While helping Mr. Singh, 70, with breakfast in a retirement home, the PSW notices that the right side of his mouth is drooping and his speech is suddenly slurred. He says he is fine and wants to finish eating. What should the PSW do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Let him finish breakfast, then tell the nurse after the meal"
+        },
+        "rationale": {
+          "en": "Incorrect. Sudden face drooping and slurred speech are FAST signs of stroke, a medical emergency. Waiting delays treatment, and eating may be unsafe if swallowing is affected."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Help him lie down in bed to rest and check on him in 30 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Public health guidance warns against lying down and waiting to see if stroke symptoms go away. Help must be called right away."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Stay with him and get the nurse immediately, or call 9-1-1 per policy"
+        },
+        "rationale": {
+          "en": "Correct. Face drooping and slurred speech are FAST signs of stroke. The PSW stays with the client and gets emergency help at once, following the employer's emergency policy."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give him a glass of juice in case his blood sugar is low"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW must not guess the cause, and giving fluids to someone whose swallowing may be affected by a stroke risks choking."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "FAST: Face drooping, Arms (can the person raise both?), Speech slurred or jumbled, Time to call 9-1-1 right away. Stroke is a medical emergency; the PSW stays with the client and gets emergency help immediately, following employer policy."
+    },
+    "references": [
+      {
+        "title": "Stroke: Signs and symptoms",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/diseases/heart-health/stroke/signs-symptoms-stroke.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Signs of stroke",
+        "publisher": "Heart & Stroke Foundation of Canada",
+        "url": "https://www.heartandstroke.ca/stroke/signs-of-stroke",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 6",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-005",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW visiting a client at home notices that the client suddenly cannot raise her left arm and her words are jumbled. The PSW calls 9-1-1 and the agency. Which information is most important for the PSW to note and pass on to the paramedics?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The time the symptoms started or when she was last seen well"
+        },
+        "rationale": {
+          "en": "Correct. Stroke care is very time-sensitive (\"T\" in FAST is for Time), so the time the symptoms began or the client was last seen well is key information for the emergency team."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The client's favourite foods and her usual meal times"
+        },
+        "rationale": {
+          "en": "Incorrect. This information is not useful in an emergency and does not affect stroke care."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "How often the client has visited her family doctor this year"
+        },
+        "rationale": {
+          "en": "Incorrect. This is not urgent information for the paramedics during a possible stroke."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The client's bathing schedule from the care plan"
+        },
+        "rationale": {
+          "en": "Incorrect. Routine care details are not what the emergency team needs at this moment."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Stroke is a medical emergency, and treatment depends on how much time has passed. When reporting a possible stroke, note the time the signs started or the client was last seen well, and report the signs observed."
+    },
+    "references": [
+      {
+        "title": "Stroke: Signs and symptoms",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/diseases/heart-health/stroke/signs-symptoms-stroke.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Signs of stroke",
+        "publisher": "Heart & Stroke Foundation of Canada",
+        "url": "https://www.heartandstroke.ca/stroke/signs-of-stroke",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm a cited source states that the time of symptom onset / last seen well should be noted and reported for suspected stroke."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-006",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Nguyen has diabetes and takes insulin. Before lunch, the PSW finds her sweaty, shaky and more confused than usual. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage her to nap quietly until lunch is served"
+        },
+        "rationale": {
+          "en": "Incorrect. These are signs of possible low blood sugar, which can get worse quickly. Leaving her to sleep delays help."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Report to the nurse right away and follow the care plan for low blood sugar"
+        },
+        "rationale": {
+          "en": "Correct. Sweating, trembling and confusion are signs of hypoglycemia. The PSW reports immediately and follows the care plan and the nurse's direction."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Record the findings on the flow sheet at the end of the shift"
+        },
+        "rationale": {
+          "en": "Incorrect. Recording is needed, but these signs need urgent reporting, not end-of-shift charting."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give her an extra dose of her insulin from the fridge"
+        },
+        "rationale": {
+          "en": "Incorrect. Insulin lowers blood sugar and could make her much worse. Giving insulin is also not within the PSW's role without proper authority."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Signs of hypoglycemia include trembling, sweating, palpitations, hunger, confusion, drowsiness and difficulty concentrating. A PSW reports these signs to the nurse immediately and follows the care plan."
+    },
+    "references": [
+      {
+        "title": "Diabetes Canada Clinical Practice Guidelines: Hypoglycemia in Adults (2023 update)",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-14-2023-update",
+        "section": "Chapter 14",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 6",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-007",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client has diabetes. Which group of observations could be signs of low blood sugar (hypoglycemia)?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Slow, deep breathing with a fruity breath odour"
+        },
+        "rationale": {
+          "en": "Incorrect. These findings are more often linked with very high blood sugar, not low blood sugar."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Warm, flushed skin and increased thirst"
+        },
+        "rationale": {
+          "en": "Incorrect. Thirst and warm, dry skin are more often linked with high blood sugar."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Trembling, sweating and a pounding heartbeat"
+        },
+        "rationale": {
+          "en": "Correct. Diabetes Canada lists trembling, sweating and palpitations among the common symptoms of hypoglycemia."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Frequent urination and a very dry mouth"
+        },
+        "rationale": {
+          "en": "Incorrect. Frequent urination and dry mouth are more typical of high blood sugar."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Hypoglycemia can cause trembling, palpitations, sweating, anxiety and hunger, as well as confusion, weakness, drowsiness, vision changes and difficulty speaking. Any of these in a client with diabetes must be reported right away."
+    },
+    "references": [
+      {
+        "title": "Diabetes Canada Clinical Practice Guidelines: Hypoglycemia in Adults (2023 update)",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-14-2023-update",
+        "section": "Chapter 14",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-008",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Haddad, 84, has moderate dementia. He usually recognizes staff and enjoys the morning news. Today, over a few hours, he has become unable to follow a conversation, is picking at the air and does not know where he is. What is the PSW's best action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Record that his dementia is getting worse and continue the usual routine"
+        },
+        "rationale": {
+          "en": "Incorrect. Dementia changes slowly. A change over hours suggests delirium, which is a medical emergency, and the PSW must not decide the cause."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Remind him firmly of the date and place until he is oriented"
+        },
+        "rationale": {
+          "en": "Incorrect. Repeated correction does not treat the cause and may distress him. The change must be reported first."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Wait until tomorrow to see whether his behaviour returns to normal"
+        },
+        "rationale": {
+          "en": "Incorrect. Delirium signs can come and go, and waiting delays finding and treating the cause, such as an infection."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Report the sudden change to the nurse immediately as a possible emergency"
+        },
+        "rationale": {
+          "en": "Correct. A sudden change in attention, thinking or awareness suggests delirium, which is a medical emergency, even in a person who has dementia."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Delirium is a sudden disturbance in thinking and attention, and it is a medical emergency. A person with dementia can also develop delirium; the key difference is that delirium comes on quickly. Report any sudden change from the client's usual state right away."
+    },
+    "references": [
+      {
+        "title": "Delirium Prevention and Care with Older Adults",
+        "publisher": "Canadian Coalition for Seniors' Mental Health",
+        "url": "https://ccsmh.ca/wp-content/uploads/2017/06/CCSMH-8.5-x-11-Delirium-R1-1.pdf",
+        "section": "What is delirium? What can cause delirium?",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 6",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-009",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 3,
+    "stem": {
+      "en": "Over the past day, Mrs. Laporte, 88, who is usually chatty and walks to every meal, has become very quiet, sleeps most of the day and is slow to answer. She is not complaining of anything. Which response by the PSW is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Report the change to the nurse, as sudden withdrawal can signal delirium"
+        },
+        "rationale": {
+          "en": "Correct. Delirium can show as being withdrawn, quieter or slower than usual and sleeping during the day. A sudden change from the client's usual behaviour must be reported."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Let her rest, because being quiet and sleepy is normal at her age"
+        },
+        "rationale": {
+          "en": "Incorrect. A sudden change from her usual self is not normal aging and may signal delirium or illness."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Document that she is calmer and easier to care for than usual"
+        },
+        "rationale": {
+          "en": "Incorrect. This treats a possible warning sign as an improvement. Quiet delirium is easy to miss and must be reported."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage her family to visit more often so she feels less lonely"
+        },
+        "rationale": {
+          "en": "Incorrect. Visits may help comfort her, but the sudden change must first be reported so its cause can be found."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Not all delirium is agitated. A person who suddenly becomes withdrawn, quieter or slower than usual, or sleeps during the day, may have delirium. Compare with the client's usual baseline and report sudden changes."
+    },
+    "references": [
+      {
+        "title": "Delirium Prevention and Care with Older Adults",
+        "publisher": "Canadian Coalition for Seniors' Mental Health",
+        "url": "https://ccsmh.ca/wp-content/uploads/2017/06/CCSMH-8.5-x-11-Delirium-R1-1.pdf",
+        "section": "What is delirium? What can cause delirium?",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-010",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW notices that a client's urine is cloudy with a strong odour. The client, who is usually well oriented, is newly confused and restless. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Increase the client's fluids and recheck the urine tomorrow"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting delays reporting a possible infection and a sudden change in thinking."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Report the observations to the nurse promptly and document them"
+        },
+        "rationale": {
+          "en": "Correct. A change in urine together with new confusion may point to an infection, a common cause of delirium. The PSW reports promptly and records the facts."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell the client that they have a bladder infection and need antibiotics"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW must not diagnose or suggest treatment. This is outside the PSW role."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Note only the change in urine, since confusion is common in older adults"
+        },
+        "rationale": {
+          "en": "Incorrect. New confusion is not a normal part of aging and must be reported along with the urine change."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Infections, such as in the bladder or lungs, are a common cause of delirium in older adults. The PSW reports changes in the client's condition to the nurse and documents what was observed, without diagnosing."
+    },
+    "references": [
+      {
+        "title": "Delirium Prevention and Care with Older Adults",
+        "publisher": "Canadian Coalition for Seniors' Mental Health",
+        "url": "https://ccsmh.ca/wp-content/uploads/2017/06/CCSMH-8.5-x-11-Delirium-R1-1.pdf",
+        "section": "What is delirium? What can cause delirium?",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 6",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: cited sources support infection as a cause of delirium; confirm wording on cloudy, strong-smelling urine as a reportable observation."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-011",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Ivanov has advanced dementia and cannot describe how he feels. During repositioning he grimaces, moans and clenches his fists, and he cannot be calmed by voice or touch. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Continue the care, since these behaviours are expected in advanced dementia"
+        },
+        "rationale": {
+          "en": "Incorrect. Grimacing, moaning and clenched fists are behaviours used to identify pain in people who cannot speak. They must not be dismissed."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give him acetaminophen from his bedside drawer for the pain"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW does not decide to give medication. Pain must be reported so the nurse can assess and treat it."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Stop, make him comfortable and report possible pain to the nurse"
+        },
+        "rationale": {
+          "en": "Correct. These behaviours suggest pain. The PSW stops the activity, provides comfort and reports what was observed so the nurse can assess."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Document that he was combative and leave him alone to settle"
+        },
+        "rationale": {
+          "en": "Incorrect. \"Combative\" is a label that hides possible pain, and leaving him without reporting delays relief."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "People who cannot describe pain show it through behaviour. The PAINAD scale looks at breathing, negative vocalization (moaning), facial expression (grimacing), body language (clenched fists, pulling away) and consolability. Report these observations to the nurse."
+    },
+    "references": [
+      {
+        "title": "Pain Assessment in Advanced Dementia (PAINAD) Scale",
+        "publisher": "Interior Health (British Columbia)",
+        "url": "https://www.interiorhealth.ca/sites/default/files/PDFS/pain-assessment-advance-dementia-scale.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 6",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-012",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client with advanced dementia cannot say whether she is in pain. Which observation may be a sign of pain?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A relaxed body and a smiling face"
+        },
+        "rationale": {
+          "en": "Incorrect. A relaxed body and smiling face score zero on the PAINAD scale."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Quiet, even breathing while resting"
+        },
+        "rationale": {
+          "en": "Incorrect. Normal, effortless breathing does not suggest pain."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Calm and easily reassured by music"
+        },
+        "rationale": {
+          "en": "Incorrect. Being easily reassured suggests comfort rather than pain."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Facial grimacing and pulling away when touched"
+        },
+        "rationale": {
+          "en": "Correct. Grimacing and pulling or pushing away are behaviours that PAINAD lists as possible signs of pain."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "For clients who cannot report pain, watch for behaviours such as grimacing, frowning, moaning, noisy breathing, tense or rigid body, clenched fists, pulling away and being unable to be consoled. Report them to the nurse."
+    },
+    "references": [
+      {
+        "title": "Pain Assessment in Advanced Dementia (PAINAD) Scale",
+        "publisher": "Interior Health (British Columbia)",
+        "url": "https://www.interiorhealth.ca/sites/default/files/PDFS/pain-assessment-advance-dementia-scale.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-013",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW is assigned to give Ms. Brown a shower at 1000. When should the PSW document the shower on the flow sheet?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "After the shower is finished, as soon as possible"
+        },
+        "rationale": {
+          "en": "Correct. Documentation is done at the time of care or as soon as possible afterward, never before."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "At 0900, before the shift gets busy"
+        },
+        "rationale": {
+          "en": "Incorrect. Care must never be documented before it is given; plans can change and the record would be false."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "At the end of the shift with all other care"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting until the end of the shift is not timely and increases the chance of errors and omissions."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Only if Ms. Brown's skin shows a problem"
+        },
+        "rationale": {
+          "en": "Incorrect. Care given must be documented as required by the flow sheet and employer policy, not only when there is a problem."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Document in a timely manner: at the time care is given or as soon as possible afterward. Never document care before it is provided."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Documentation (in effect February 1, 2026)",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/globalassets/docs/prac/41001_documentation.pdf",
+        "section": "Documentation requirements",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Documentation in Nursing, 1st Canadian edition",
+        "publisher": "Toronto Metropolitan University (Pressbooks)",
+        "url": "https://pressbooks.library.torontomu.ca/documentation/chapter/principles-of-documentation/",
+        "section": "Principles of Documentation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-014",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 2,
+    "stem": {
+      "en": "At 1500, a PSW realizes that he forgot to document that he helped Mr. Gill walk to the dining room at 1200. According to documentation principles, what should he do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Write the note in the 1200 space as if it had been charted on time"
+        },
+        "rationale": {
+          "en": "Incorrect. Making a late note look as if it were written on time is misleading and can be considered falsifying the record."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Leave it out, because missed entries cannot be added afterward"
+        },
+        "rationale": {
+          "en": "Incorrect. Missed care information can and should be added as a late entry; leaving it out makes the record incomplete."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Add it now, clearly labelled as a late entry with the time the care was given"
+        },
+        "rationale": {
+          "en": "Correct. A late entry is clearly identified as late, dated and timed when written, and refers to the time the care occurred."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the nurse to chart the walk under the nurse's name instead"
+        },
+        "rationale": {
+          "en": "Incorrect. Each person documents only the care they gave. The nurse should not chart care someone else provided."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "If documentation is delayed, write a late entry as soon as possible, clearly labelled \"late entry\", with the current date and time and the time the care was actually given, following employer policy."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Documentation (in effect February 1, 2026)",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/globalassets/docs/prac/41001_documentation.pdf",
+        "section": "Documentation requirements",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Documentation in Nursing, 1st Canadian edition",
+        "publisher": "Toronto Metropolitan University (Pressbooks)",
+        "url": "https://pressbooks.library.torontomu.ca/documentation/chapter/principles-of-documentation/",
+        "section": "Principles of Documentation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-015",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW writes the wrong time on a paper flow sheet. Unless the agency's policy says otherwise, how should the PSW correct the error?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Cover it with correction fluid and write the right time"
+        },
+        "rationale": {
+          "en": "Incorrect. Correction fluid hides the original entry. Errors must stay visible in a legal record."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Draw a single line through it, initial it and write the correct time"
+        },
+        "rationale": {
+          "en": "Correct. A single line keeps the original entry readable, and initialling shows who made the correction."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Scribble over the error so that no one can read it"
+        },
+        "rationale": {
+          "en": "Incorrect. Scribbling makes the original entry unreadable, which can look like tampering with the record."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tear out the page and copy everything onto a new flow sheet"
+        },
+        "rationale": {
+          "en": "Incorrect. Pages of a health record must never be removed or rewritten."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Health records are legal documents. When correcting an error, the original entry must remain legible. Unless policy says otherwise, draw a single line through the error, initial it and add the correct information."
+    },
+    "references": [
+      {
+        "title": "Documentation in Nursing, 1st Canadian edition",
+        "publisher": "Toronto Metropolitan University (Pressbooks)",
+        "url": "https://pressbooks.library.torontomu.ca/documentation/chapter/principles-of-documentation/",
+        "section": "Principles of Documentation",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Documentation (in effect February 1, 2026)",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/globalassets/docs/prac/41001_documentation.pdf",
+        "section": "Documentation requirements",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-016",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 2,
+    "stem": {
+      "en": "A co-worker who is running late asks a PSW to log in with the co-worker's password and chart her care. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Chart the care under the co-worker's login to help her catch up"
+        },
+        "rationale": {
+          "en": "Incorrect. Using another person's login makes the record show the wrong author and breaks privacy and security rules."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Chart the co-worker's care under the PSW's own login instead"
+        },
+        "rationale": {
+          "en": "Incorrect. Workers document only the care they gave themselves. Charting someone else's care is inaccurate."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Share the PSW's own password so the co-worker can chart later"
+        },
+        "rationale": {
+          "en": "Incorrect. Passwords must never be shared; each worker uses their own credentials."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Decline, because each worker documents only their own care under their own login"
+        },
+        "rationale": {
+          "en": "Correct. Each person uses their own unique login and documents only the care they personally provided."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Use only your own unique login credentials and document only the care you personally gave (unless you are a designated recorder under policy). Sharing logins compromises the accuracy and security of the record."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Documentation (in effect February 1, 2026)",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/globalassets/docs/prac/41001_documentation.pdf",
+        "section": "Information security",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Documentation in Nursing, 1st Canadian edition",
+        "publisher": "Toronto Metropolitan University (Pressbooks)",
+        "url": "https://pressbooks.library.torontomu.ca/documentation/chapter/principles-of-documentation/",
+        "section": "Principles of Documentation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-017",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 1,
+    "stem": {
+      "en": "Why is it important for a PSW to document care accurately in the client's record?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The record holds private notes that only the PSW will read"
+        },
+        "rationale": {
+          "en": "Incorrect. The record is shared with the health care team and can be used as legal evidence."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Documenting replaces the need to report changes verbally"
+        },
+        "rationale": {
+          "en": "Incorrect. Urgent changes must be reported verbally right away as well as documented."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The record is a legal document, and care not recorded may be considered not done"
+        },
+        "rationale": {
+          "en": "Correct. The record can be used as evidence in legal proceedings, and care that is not documented may be assumed not to have happened."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Accurate notes allow the PSW to diagnose the client's condition"
+        },
+        "rationale": {
+          "en": "Incorrect. Diagnosis is not within the PSW role. Documentation communicates observations and care to the team."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Documentation communicates care to the team, supports continuity of care and is a legal record. If care, events or interactions are not documented, it may be concluded that they did not occur."
+    },
+    "references": [
+      {
+        "title": "Documentation in Nursing, 1st Canadian edition",
+        "publisher": "Toronto Metropolitan University (Pressbooks)",
+        "url": "https://pressbooks.library.torontomu.ca/documentation/chapter/reasons-for-documentation/",
+        "section": "Reasons for Documentation",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Documentation (in effect February 1, 2026)",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/globalassets/docs/prac/41001_documentation.pdf",
+        "section": "Why document?",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-018",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Osei refuses her scheduled tub bath, saying she is too tired. The PSW offers a later time, but she still declines. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Respect her choice, document the refusal and tell the nurse or supervisor"
+        },
+        "rationale": {
+          "en": "Correct. A capable client can refuse care. The PSW records the refusal factually and reports it so the team can follow up."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tick \"bath given\" on the flow sheet, since a bath was offered"
+        },
+        "rationale": {
+          "en": "Incorrect. Recording care that was not given is falsifying the record."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Insist on the bath, because the flow sheet schedule must be followed"
+        },
+        "rationale": {
+          "en": "Incorrect. The schedule does not override the client's right to refuse care."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Leave the bath box blank and say nothing, to avoid upsetting anyone"
+        },
+        "rationale": {
+          "en": "Incorrect. A blank space gives no information, and the refusal must be reported so the plan of care can be reviewed."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Document exactly what happened, including refusals, and report them. Never record care that was not given; this is falsification of a record."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Documentation (in effect February 1, 2026)",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/globalassets/docs/prac/41001_documentation.pdf",
+        "section": "Documentation requirements",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 6",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-019",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW is recording oral fluid intake for a client. Which item from lunch should be counted as fluid intake?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A slice of toast with butter"
+        },
+        "rationale": {
+          "en": "Incorrect. Toast is a solid food and is not counted as fluid intake."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A bowl of vegetable soup"
+        },
+        "rationale": {
+          "en": "Correct. Soups and broths are liquid at room temperature and are counted as fluid intake."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A serving of mashed potatoes"
+        },
+        "rationale": {
+          "en": "Incorrect. Mashed potatoes are a solid food and are not counted as fluid intake."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A hard-boiled egg"
+        },
+        "rationale": {
+          "en": "Incorrect. A boiled egg is a solid food and is not counted as fluid intake."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Oral fluid intake includes drinks and foods that are liquid at room temperature or mostly fluid, such as soup, broth, ice cream, yogurt, pudding and gravy. Record amounts in millilitres."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
+        "section": "19.2 Nursing Assessment for Fluid and Electrolytes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-020",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client is on intake and output monitoring. At breakfast she drinks 1 cup of tea (250 mL), 120 mL of orange juice and a 180 mL carton of milk. What total oral intake should the PSW record for breakfast?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "430 mL"
+        },
+        "rationale": {
+          "en": "Incorrect. This total leaves out the 120 mL of juice (250 + 180 = 430)."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "500 mL"
+        },
+        "rationale": {
+          "en": "Incorrect. This is an estimate, not the sum of the measured amounts."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "370 mL"
+        },
+        "rationale": {
+          "en": "Incorrect. This total leaves out the 180 mL of milk (250 + 120 = 370)."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "550 mL"
+        },
+        "rationale": {
+          "en": "Correct. 250 mL + 120 mL + 180 mL = 550 mL."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Intake is recorded in millilitres by adding every measured fluid the client takes in. Know the volumes of the cups and cartons used in your workplace so that totals are accurate."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
+        "section": "19.2 Nursing Assessment for Fluid and Electrolytes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-021",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client on intake and output monitoring eats 200 mL of ice chips and drinks 150 mL of water. The facility counts ice chips at half their volume. What intake should the PSW record?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "350 mL"
+        },
+        "rationale": {
+          "en": "Incorrect. This counts the ice chips at their full volume. Ice chips melt to about half their volume as water."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "150 mL"
+        },
+        "rationale": {
+          "en": "Incorrect. This leaves the ice chips out. Frozen water-based items are part of fluid intake."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "250 mL"
+        },
+        "rationale": {
+          "en": "Correct. Ice chips count at half their volume: 200 mL ÷ 2 = 100 mL, plus 150 mL of water = 250 mL."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "200 mL"
+        },
+        "rationale": {
+          "en": "Incorrect. This records only the ice chips at full volume and leaves out the water."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Frozen water-based items such as ice chips and popsicles are commonly counted at half their volume. Always follow the facility's intake and output policy, and record totals in millilitres."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
+        "section": "19.2 Nursing Assessment for Fluid and Electrolytes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-022",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW is measuring urine output for a client on intake and output monitoring. Which method is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Measure the urine in a graduated container and record the amount in mL"
+        },
+        "rationale": {
+          "en": "Correct. Output is measured in a graduated container (such as a urinal or collection \"hat\") and recorded in millilitres."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Estimate the amount by looking at the urine in the toilet bowl"
+        },
+        "rationale": {
+          "en": "Incorrect. Estimating by sight is inaccurate. Output must be measured."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Record only the number of times the client voided during the shift"
+        },
+        "rationale": {
+          "en": "Incorrect. The number of voids does not give the volume, which is what intake and output records need."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Weigh the client before and after voiding to find the amount"
+        },
+        "rationale": {
+          "en": "Incorrect. Scales are not precise enough for this, and it is not how urine output is measured."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "For intake and output, urine is collected (urinal, bedpan or collection hat in the toilet or commode), measured in a graduated container and recorded in mL. Totals are usually calculated every 8 and 24 hours or per policy."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
+        "section": "19.2 Nursing Assessment for Fluid and Electrolytes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-023",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 2,
+    "stem": {
+      "en": "Which of the following should the PSW record on the output side of a client's intake and output record?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Sweat on the client's forehead after a short walk"
+        },
+        "rationale": {
+          "en": "Incorrect. Sweat is not measured as output, although heavy sweating should be reported."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Vomit (emesis) after lunch, measured at 150 mL"
+        },
+        "rationale": {
+          "en": "Correct. Emesis is a body fluid output and is measured and recorded in millilitres."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A formed bowel movement that cannot be measured"
+        },
+        "rationale": {
+          "en": "Incorrect. Liquid stool is measured as output, but a formed stool is not measured in mL; record it on the bowel record per policy."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The 200 mL of water used to give a bed bath"
+        },
+        "rationale": {
+          "en": "Incorrect. Bath water does not leave the client's body, so it is not output."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Output includes urine, emesis, liquid stool and drainage. Sweat is not recorded as output, but significant sweating should be reported. Record each measured output in millilitres."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
+        "section": "19.2 Nursing Assessment for Fluid and Electrolytes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-024",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 3,
+    "stem": {
+      "en": "At the end of the shift, a PSW gives a verbal report to the nurse about Mr. Ali, who ate very little today. Which report is most useful?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Mr. Ali didn't eat much today. He's probably just being picky.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This is vague and includes a guess about the cause. The nurse needs specific facts."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Mr. Ali seems off today. You might want to check on him sometime.\""
+        },
+        "rationale": {
+          "en": "Incorrect. \"Seems off\" gives no specific observations, and \"sometime\" does not convey any urgency."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Mr. Ali had a fine day. Nothing new to report, same as always.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This leaves out an important change in his eating."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Mr. Ali ate about 25% of breakfast and lunch and said, 'My mouth hurts.'\""
+        },
+        "rationale": {
+          "en": "Correct. The report gives measurable facts and the client's own words, so the nurse can assess and follow up."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Verbal reports should be clear, specific and factual: what was observed (with amounts and times) and what the client said, so the nurse can act. Structured tools such as SBAR support clear verbal communication."
+    },
+    "references": [
+      {
+        "title": "Documentation in Nursing, 1st Canadian edition",
+        "publisher": "Toronto Metropolitan University (Pressbooks)",
+        "url": "https://pressbooks.library.torontomu.ca/documentation/chapter/methods-of-documentation/",
+        "section": "Methods of Documentation",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 6",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/4-2-data-collection-and-documentation",
+        "section": "4.2 Data Collection and Documentation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-025",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 3,
+    "stem": {
+      "en": "A PSW finds Mrs. Bianchi sitting on the floor beside her bed. She says she slipped and denies pain. After the nurse checks her and she is helped back to bed, what is the PSW's documentation responsibility?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Document nothing, because she was not injured"
+        },
+        "rationale": {
+          "en": "Incorrect. A fall must be documented and reported even when there is no visible injury; injuries can show up later, and falls data guide prevention."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Complete an incident report per policy and chart only the facts observed"
+        },
+        "rationale": {
+          "en": "Correct. The PSW records what was found (time, place, position, what she said) and completes the incident report as the employer's policy requires."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Chart that Mrs. Bianchi fell because she was careless"
+        },
+        "rationale": {
+          "en": "Incorrect. This is a judgment and a guess about the cause. Only factual observations belong in the record."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask Mrs. Bianchi to sign a note saying the fall was not the staff's fault"
+        },
+        "rationale": {
+          "en": "Incorrect. This is inappropriate and does not meet documentation or incident reporting requirements."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Unexpected events such as falls are reported to the nurse and documented factually, and an incident report is completed according to employer policy. Incident reports help the organization spot patterns, such as high fall rates, and improve safety."
+    },
+    "references": [
+      {
+        "title": "Documentation in Nursing, 1st Canadian edition",
+        "publisher": "Toronto Metropolitan University (Pressbooks)",
+        "url": "https://pressbooks.library.torontomu.ca/documentation/chapter/reasons-for-documentation/",
+        "section": "Reasons for Documentation",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Documentation (in effect February 1, 2026)",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/globalassets/docs/prac/41001_documentation.pdf",
+        "section": "Documentation requirements",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 6",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm that the PSW (vs. the nurse) completes the incident report under typical Ontario employer policy."
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

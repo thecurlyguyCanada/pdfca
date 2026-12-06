@@ -1,0 +1,904 @@
+[
+  {
+    "id": "nclex-rn-basic-care-051",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Six hours after a plaster cast is applied to the forearm, a client reports severe, burning pain that has not eased after an opioid. The fingers are swollen and pale, and the pain increases when the nurse gently extends the fingers. Which action should the nurse take first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Elevate the arm on two pillows above the heart and reassess in 1 hour."
+        },
+        "rationale": {
+          "en": "Incorrect. Elevation above heart level can further reduce perfusion when compartment syndrome is suspected, and waiting an hour delays emergency treatment."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give a second dose of the opioid and apply ice to the cast."
+        },
+        "rationale": {
+          "en": "Incorrect. Pain unrelieved by opioids is a warning sign, not a dosing problem; masking it delays diagnosis and treatment."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Teach the client finger exercises to reduce the swelling."
+        },
+        "rationale": {
+          "en": "Incorrect. Exercises will not relieve increased compartment pressure and delay urgent intervention."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Notify the health care provider immediately and keep the arm at heart level."
+        },
+        "rationale": {
+          "en": "Correct. These are signs of compartment syndrome, a surgical emergency; urgent notification allows cast release (bivalving) or fasciotomy, and the limb is kept at heart level rather than elevated, to avoid further reducing arterial perfusion."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Compartment syndrome occurs when pressure within a closed muscle compartment impairs blood flow. Pain out of proportion and pain on passive stretch are early signs. Notify the provider immediately, keep the limb at heart level, loosen constrictive dressings per order and prepare for bivalving of the cast or fasciotomy."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/13-3-bone-fractures",
+        "section": "13.3 Bone Fractures",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-5-limited-movement-devices",
+        "section": "9.5 Limited Movement Devices",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-052",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with a hip fracture is in skin (Buck's) traction while awaiting surgery. The nurse finds the traction weights resting on the floor after the client slid down in bed. What should the nurse do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Remove the weights until the surgeon can reapply the traction."
+        },
+        "rationale": {
+          "en": "Incorrect. Weights should not be removed without an order; removing them interrupts alignment and can increase pain and muscle spasm."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Reposition the client up in bed so the weights hang freely, keeping the line of pull straight."
+        },
+        "rationale": {
+          "en": "Correct. Traction is effective only when the weights hang freely with the rope aligned; repositioning the client with help restores the prescribed pull without removing the weights."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Lift the weights and place them on the bed beside the client's foot."
+        },
+        "rationale": {
+          "en": "Incorrect. Resting weights on the bed removes the traction force entirely."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Add more weight so the pull reaches the leg despite the client's position."
+        },
+        "rationale": {
+          "en": "Incorrect. The amount of weight is prescribed; the nurse must not change it."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "For any traction: keep weights hanging freely and off the floor and bed, keep ropes in the pulley grooves without knots, maintain body alignment and counter-traction, and never remove or change weights without an order. Assess neurovascular status and skin under straps regularly."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-5-limited-movement-devices",
+        "section": "9.5 Limited Movement Devices",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: the cited section describes skeletal traction; consider adding a reference specific to skin (Buck's) traction."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-053",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client is in balanced skeletal traction for a femoral fracture. Which findings or actions require the nurse to intervene? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Thick yellow drainage and increasing redness around a pin site"
+        },
+        "rationale": {
+          "en": "Correct. These are signs of pin-site infection, which can progress to osteomyelitis; assess and report."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A trapeze is attached above the bed and the client uses it to shift position"
+        },
+        "rationale": {
+          "en": "Incorrect. A trapeze is appropriate; it helps the client move and reposition independently."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The client's foot on the affected side is pressed against the foot of the bed"
+        },
+        "rationale": {
+          "en": "Correct. When the foot touches the end of the bed, the counter-traction is lost and the traction is no longer effective; the client needs repositioning."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A small amount of clear serous drainage at the pin sites on day 2"
+        },
+        "rationale": {
+          "en": "Incorrect. A small amount of clear drainage early after pin insertion is expected."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A visitor has tied a knot in the rope above the pulley to shorten it"
+        },
+        "rationale": {
+          "en": "Correct. Knots must not touch or catch on the pulley, and rope length must not be altered, or the traction force changes."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Toes on the affected leg are cool with slow capillary refill"
+        },
+        "rationale": {
+          "en": "Correct. These neurovascular changes may indicate impaired circulation and need immediate assessment and reporting."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Skeletal traction care includes keeping weights free and ropes unobstructed, maintaining alignment and counter-traction, providing pin-site care according to policy, watching for infection, and performing regular neurovascular checks. A trapeze supports independent movement."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-5-limited-movement-devices",
+        "section": "9.5 Limited Movement Devices",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/13-3-bone-fractures",
+        "section": "13.3 Bone Fractures",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-054",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is reviewing discharge teaching with a client who has a new fibreglass cast on the lower leg. For each statement, indicate whether it is appropriate teaching or not appropriate teaching."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Keep the leg elevated on pillows for the first 24 to 48 hours."
+        },
+        "rationale": {
+          "en": "Appropriate. Elevation reduces swelling after cast application."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Slide a knitting needle under the cast to scratch an itch."
+        },
+        "rationale": {
+          "en": "Not appropriate. Objects inside the cast can break the skin and cause infection or pressure injury; cool air from a hair dryer on a cool setting may help itching."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Report numbness, tingling or toes that are pale, blue or cold."
+        },
+        "rationale": {
+          "en": "Appropriate. These neurovascular changes may signal compartment syndrome or impaired circulation."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Move and wiggle your toes several times an hour."
+        },
+        "rationale": {
+          "en": "Appropriate. Movement promotes circulation and lets the client monitor motor function."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Pull out the padding at the cast edge if it feels bulky."
+        },
+        "rationale": {
+          "en": "Not appropriate. Removing padding exposes rough edges and causes skin breakdown."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Report a foul smell or drainage coming through the cast."
+        },
+        "rationale": {
+          "en": "Appropriate. Odour or drainage may indicate infection or a pressure injury under the cast."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Appropriate teaching"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Not appropriate teaching"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c1",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "Cast teaching includes elevation for the first 1 to 2 days, frequent toe or finger movement, never inserting objects into the cast, protecting the cast edges, keeping the cast dry unless it is waterproof, and reporting pain, neurovascular changes, odour or drainage."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/13-3-bone-fractures",
+        "section": "13.3 Bone Fractures",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-5-limited-movement-devices",
+        "section": "9.5 Limited Movement Devices",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-055",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is performing passive range-of-motion exercises for a client with left-sided hemiplegia. Which action is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Push each joint past the point of resistance to increase flexibility."
+        },
+        "rationale": {
+          "en": "Incorrect. Forcing a joint beyond resistance can tear soft tissue or cause dislocation, especially in a flaccid limb."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Move several joints at once quickly to save time and energy."
+        },
+        "rationale": {
+          "en": "Incorrect. Quick, combined movements reduce control and increase the risk of injury."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Move each joint slowly and smoothly, stopping at the point of resistance or pain."
+        },
+        "rationale": {
+          "en": "Correct. Moving joints gently within the available range prevents injury to muscles and joints while maintaining mobility and preventing contractures."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Exercise only the unaffected side, because the affected side cannot move."
+        },
+        "rationale": {
+          "en": "Incorrect. The affected side most needs passive movement to prevent contractures."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Passive range-of-motion exercises maintain joint mobility and prevent contractures in clients who cannot move independently. Support the limb above and below the joint, move slowly and smoothly, and never force a joint beyond resistance or pain."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/22-1-importance-of-activity-movement-and-alignment",
+        "section": "22.1 Importance of Activity, Movement, and Alignment",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-2-assessing-mobility",
+        "section": "9.2 Assessing Mobility",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-056",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A nurse is removing an indwelling urinary catheter. Place the steps in the correct order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Attach a syringe to the balloon port and let the full volume of sterile water drain out."
+        },
+        "rationale": {
+          "en": "Third: the balloon must be completely deflated before removal to prevent urethral trauma; compare the volume withdrawn with the volume documented at insertion."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Document the removal and monitor the time and volume of the first void."
+        },
+        "rationale": {
+          "en": "Fifth: clients should void within about 6 to 8 hours; monitoring detects urinary retention early."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Confirm the order, explain the procedure and perform hand hygiene."
+        },
+        "rationale": {
+          "en": "First: confirm the order and the client's identity, explain what to expect and prevent infection."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Gently withdraw the catheter while the client exhales and inspect that it is intact."
+        },
+        "rationale": {
+          "en": "Fourth: slow withdrawal during exhalation helps relax the pelvic floor; inspecting the tip confirms the whole catheter was removed."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Put on clean gloves, position the client and place an absorbent pad beneath them."
+        },
+        "rationale": {
+          "en": "Second: positioning and protecting the bed prepare for the procedure and contain any leakage."
+        }
+      }
+    ],
+    "answer": [
+      "c",
+      "e",
+      "a",
+      "d",
+      "b"
+    ],
+    "rationale": {
+      "en": "Catheter removal: confirm the order and explain, prepare the client, deflate the balloon completely by passive drainage, withdraw gently, then document and monitor for the first void and signs of retention or infection."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-4-nursing-management-of-elimination",
+        "section": "19.4 Nursing Management of Elimination",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/26-4-the-nurses-role-in-urinary-elimination",
+        "section": "26.4 The Nurse's Role in Urinary Elimination",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm current guidance on passive deflation versus active aspiration of the balloon."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-057",
+    "exam": "nclex-rn",
+    "type": "calc",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Using the exhibit, calculate the client's net fluid balance (total intake minus total output) for the 0700 to 1900 shift. Record your answer in mL; use a minus sign if output exceeds intake."
+    },
+    "exhibit": {
+      "title": {
+        "en": "Enteral feeding and I&O record, 0700 to 1900"
+      },
+      "table": [
+        [
+          {
+            "en": "Item"
+          },
+          {
+            "en": "Details"
+          }
+        ],
+        [
+          {
+            "en": "Continuous tube feeding"
+          },
+          {
+            "en": "65 mL/h for the full 12-hour shift"
+          }
+        ],
+        [
+          {
+            "en": "Free water flushes"
+          },
+          {
+            "en": "30 mL at 0800, 1200 and 1600"
+          }
+        ],
+        [
+          {
+            "en": "Medication passes (0900 and 1700)"
+          },
+          {
+            "en": "Each pass: 15 mL water flush before, 10 mL to dilute the medication, 15 mL flush after"
+          }
+        ],
+        [
+          {
+            "en": "Urine (indwelling catheter)"
+          },
+          {
+            "en": "300 mL emptied at 1300; 320 mL emptied at 1900"
+          }
+        ],
+        [
+          {
+            "en": "Stool"
+          },
+          {
+            "en": "One liquid stool measured at 250 mL"
+          }
+        ]
+      ]
+    },
+    "answer": {
+      "value": 80,
+      "tolerance": 0,
+      "unit": "mL"
+    },
+    "rationale": {
+      "en": "Intake: continuous feeding 65 mL/h x 12 h = 780 mL; free water flushes 3 x 30 mL = 90 mL; medication passes 2 x (15 + 10 + 15) = 80 mL. Total intake = 780 + 90 + 80 = 950 mL. Output: urine 300 + 320 = 620 mL; liquid stool 250 mL. Total output = 870 mL. Net balance = 950 - 870 = +80 mL. All enteral formula, flushes and medication fluids count as intake."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
+        "section": "19.2 Nursing Assessment for Fluid and Electrolytes",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets",
+        "section": "17.3 Specialized Diets (Enteral Nutrition)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-058",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A nurse is caring for a client on prolonged bed rest after a spinal injury. Which interventions help prevent complications of immobility? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage deep breathing and coughing or incentive spirometry every hour while awake."
+        },
+        "rationale": {
+          "en": "Correct. Immobility reduces lung expansion and causes secretions to pool; deep breathing prevents atelectasis and pneumonia."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Apply prescribed intermittent pneumatic compression devices to the legs."
+        },
+        "rationale": {
+          "en": "Correct. Immobility slows venous return; compression devices reduce the risk of deep vein thrombosis."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Massage the calves firmly to improve circulation."
+        },
+        "rationale": {
+          "en": "Incorrect. Massaging the calves could dislodge an undetected thrombus and cause a pulmonary embolism."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Perform range-of-motion exercises within the limits of the activity orders."
+        },
+        "rationale": {
+          "en": "Correct. Range-of-motion exercises maintain joint mobility and help prevent contractures and muscle atrophy."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Limit fluid intake to reduce the number of bedpan uses."
+        },
+        "rationale": {
+          "en": "Incorrect. Fluid restriction promotes constipation, urinary stasis, renal calculi and thick secretions."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Monitor bowel patterns and implement a bowel regimen to prevent constipation."
+        },
+        "rationale": {
+          "en": "Correct. Immobility slows peristalsis; monitoring and a bowel routine prevent constipation and impaction."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Immobility affects every body system: respiratory (atelectasis, pneumonia), cardiovascular (DVT, orthostatic hypotension), musculoskeletal (contractures, atrophy, bone loss), skin (pressure injury), urinary (stasis, calculi) and bowel (constipation). Prevention includes respiratory exercises, VTE prophylaxis, range-of-motion exercises, repositioning, adequate fluids and a bowel routine."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/22-1-importance-of-activity-movement-and-alignment",
+        "section": "22.1 Importance of Activity, Movement, and Alignment",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/23-3-considerations-for-care-of-neuromuscular-impairment",
+        "section": "23.3 Considerations for Care of Neuromuscular Impairment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-059",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client recovering from surgery tells the nurse they would like to use complementary therapies alongside their prescribed treatment. Which nursing actions are appropriate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ask about all natural health products, such as herbal supplements, the client is taking."
+        },
+        "rationale": {
+          "en": "Correct. Some natural health products interact with prescribed drugs or affect bleeding; a full history supports safe care."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell the client that complementary therapies should be stopped while in hospital."
+        },
+        "rationale": {
+          "en": "Incorrect. Many complementary therapies, such as music or guided imagery, are safe and can be integrated into the plan of care; a blanket refusal ignores client preference."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Offer guided imagery or music as an adjunct to pain management."
+        },
+        "rationale": {
+          "en": "Correct. Mind-body strategies can reduce anxiety and pain perception when used with analgesics."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Check with the client's roommate before using aromatherapy in a shared room."
+        },
+        "rationale": {
+          "en": "Correct. Scents can trigger headaches, nausea or respiratory symptoms in others; consider individual use and agency policy."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Advise the client that complementary therapies are a substitute for analgesics."
+        },
+        "rationale": {
+          "en": "Incorrect. Complementary therapies are used with, not in place of, conventional treatment; using them instead would be alternative therapy."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Share information about products with the prescriber and pharmacist."
+        },
+        "rationale": {
+          "en": "Correct. Interprofessional communication helps identify interactions and keeps the plan safe."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Complementary therapies are used alongside conventional treatment; alternative therapies replace it. Nurses ask about natural health products (which Health Canada regulates), support safe evidence-informed options such as music, guided imagery, massage and aromatherapy, consider others in shared spaces, and share information with the team."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/7-4-nonpharmacological-pain-management",
+        "section": "7.4 Nonpharmacological Pain Management",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Natural and non-prescription health products",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/natural-non-prescription.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/5-3-cultural-practice-in-nursing",
+        "section": "5.3 Cultural Practice in Nursing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-060",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is helping a client with right-sided weakness move from the bed to a wheelchair using a gait belt and a stand-pivot transfer. Place the steps in the correct order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Place the wheelchair at the client's left side, angled toward the bed, and lock the brakes."
+        },
+        "rationale": {
+          "en": "First: positioning the chair on the stronger (left) side lets the client lead with the strong leg, and locked brakes prevent the chair from moving."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Help the client pivot on the left foot and lower into the chair."
+        },
+        "rationale": {
+          "en": "Fourth: pivoting on the strong leg toward the chair keeps the base of support stable."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Have the client sit at the edge of the bed with feet flat in nonslip footwear and apply the gait belt snugly."
+        },
+        "rationale": {
+          "en": "Second: dangling allows blood pressure to adjust, nonslip footwear prevents slipping, and the belt gives the nurse a secure hold."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "On a count of three, help the client stand while the nurse holds the gait belt and braces the client's weak knee."
+        },
+        "rationale": {
+          "en": "Third: a coordinated stand with the nurse supporting the weak side prevents buckling and falls."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "b"
+    ],
+    "rationale": {
+      "en": "For a stand-pivot transfer: place and lock the chair on the client's strong side, dangle with nonslip footwear, apply the gait belt snugly over clothing (two fingers should fit underneath), stand on a count while supporting the weak side, then pivot on the strong leg and sit."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+        "section": "9.3 Transferring Patients",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,1210 @@
+[
+  {
+    "id": "rex-pn-management-of-care-114",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "At the start of an evening shift in a long-term care home, an RPN reviews these findings. Which residents need the RPN's immediate attention? Select all that apply.",
+      "fr": "Au début d'un quart de soir dans un foyer de soins de longue durée, une IAA examine les constats suivants. Quels résidents ont besoin de son attention immédiate? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A resident without lung disease whose SpO2 is newly 86% on room air",
+          "fr": "Une résidente sans maladie pulmonaire dont la SpO2 est nouvellement de 86 % à l'air ambiant"
+        },
+        "rationale": {
+          "en": "Correct. New hypoxemia is an acute threat to breathing.",
+          "fr": "Bonne réponse. Une hypoxémie nouvelle est une menace aiguë pour la respiration."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A resident with diabetes who is sweaty and shaky with a capillary glucose of 3,1 mmol/L",
+          "fr": "Un résident diabétique en sueur et tremblant dont la glycémie capillaire est de 3,1 mmol/L"
+        },
+        "rationale": {
+          "en": "Correct. Hypoglycemia with symptoms needs treatment right away to prevent loss of consciousness.",
+          "fr": "Bonne réponse. Une hypoglycémie symptomatique doit être traitée sans délai pour éviter une perte de conscience."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A resident with a chronic stage 2 pressure injury whose dressing is due at 2000",
+          "fr": "Une résidente qui a une lésion de pression chronique de stade 2 dont le pansement est prévu à 20 h"
+        },
+        "rationale": {
+          "en": "Incorrect. A scheduled dressing for a stable, chronic wound can wait until its due time.",
+          "fr": "Incorrect. Un pansement prévu pour une plaie chronique stable peut attendre l'heure prévue."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A resident who asks for help calling his daughter",
+          "fr": "Un résident qui demande de l'aide pour appeler sa fille"
+        },
+        "rationale": {
+          "en": "Incorrect. This is an important psychosocial need that can be met shortly or assigned.",
+          "fr": "Incorrect. C'est un besoin psychosocial important qui peut être comblé un peu plus tard ou assigné."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A resident who reports new pressure in the chest spreading to the left arm",
+          "fr": "Une résidente qui signale une nouvelle pression thoracique irradiant vers le bras gauche"
+        },
+        "rationale": {
+          "en": "Correct. New chest pressure radiating to the arm may signal acute coronary syndrome, a threat to circulation.",
+          "fr": "Bonne réponse. Une nouvelle pression thoracique irradiant vers le bras peut signaler un syndrome coronarien aigu, une menace pour la circulation."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "A resident with long-standing mild dementia who is calm and asking what day it is",
+          "fr": "Un résident atteint d'une démence légère de longue date, calme, qui demande quel jour on est"
+        },
+        "rationale": {
+          "en": "Incorrect. Mild disorientation that matches the resident's baseline is expected.",
+          "fr": "Incorrect. Une légère désorientation correspondant à l'état de base du résident est attendue."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "e"
+    ],
+    "rationale": {
+      "en": "Address immediate threats to airway, breathing and circulation and acute metabolic emergencies first. Expected, chronic or scheduled needs follow once unstable residents have been assessed and the team has been called as needed.",
+      "fr": "On traite d'abord les menaces immédiates pour les voies respiratoires, la respiration et la circulation, ainsi que les urgences métaboliques aiguës. Les besoins attendus, chroniques ou prévus viennent ensuite, une fois les résidents instables évalués et l'équipe appelée au besoin."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts (Open RN), 2.3 Tools for Prioritizing",
+        "publisher": "Open RN (Ernstmeyer & Christman, Eds.), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Management_and_Professional_Concepts_1e_(OpenRN)/02%3A_Prioritization/2.03%3A_Tools_for_Prioritizing",
+        "section": "ABCs; Acute vs. chronic; Expected vs. unexpected",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Entry-to-Practice Competencies for Registered Practical Nurses",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Become-a-Nurse/41042_entrypracrpn-2020.pdf",
+        "section": "Competencies 46 and 60",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-115",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN receives a prescription for a medication dose that appears much higher than the usual range. When she calls the prescriber, he says, 'Just give it as written.' The RPN still believes the dose is unsafe. What should she do next?",
+      "fr": "Une IAA reçoit une ordonnance dont la dose semble beaucoup plus élevée que l'intervalle habituel. Quand elle appelle le prescripteur, il répond : « Donnez-le tel quel. » L'IAA croit toujours que la dose est dangereuse. Que doit-elle faire ensuite?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the dose because the prescriber confirmed it",
+          "fr": "Administrer la dose puisque le prescripteur l'a confirmée"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse is accountable for her own actions; a prescriber's confirmation does not remove that accountability.",
+          "fr": "Incorrect. L'infirmière est responsable de ses propres actions; la confirmation du prescripteur ne lui retire pas cette responsabilité."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give half the dose as a compromise",
+          "fr": "Administrer la moitié de la dose comme compromis"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing a dose without an order is outside the RPN's authority and unsafe.",
+          "fr": "Incorrect. Modifier une dose sans ordonnance dépasse l'autorité de l'IAA et n'est pas sécuritaire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask another nurse to give the dose instead",
+          "fr": "Demander à une autre infirmière d'administrer la dose à sa place"
+        },
+        "rationale": {
+          "en": "Incorrect. Passing on an unsafe dose does not protect the client.",
+          "fr": "Incorrect. Confier une dose dangereuse à une autre personne ne protège pas le client."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hold the dose, explain her concern and escalate through the organization's chain of command",
+          "fr": "Suspendre la dose, expliquer sa préoccupation et faire appel à la voie hiérarchique de l'organisation"
+        },
+        "rationale": {
+          "en": "Correct. A nurse does not give a medication she believes is unsafe. She escalates to the appropriate person, such as the charge nurse or manager, following policy.",
+          "fr": "Bonne réponse. L'infirmière n'administre pas un médicament qu'elle croit dangereux. Elle fait appel à la personne appropriée, comme l'infirmière responsable ou la gestionnaire, selon la politique."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Nurses collaborate and communicate with the team and escalate to an appropriate provider when care is unsafe. When a concern is not resolved, the nurse uses the chain of command instead of acting against her judgment.",
+      "fr": "L'infirmière collabore et communique avec l'équipe et fait appel à un fournisseur approprié lorsque les soins ne sont pas sécuritaires. Si la préoccupation n'est pas résolue, elle suit la voie hiérarchique plutôt que d'agir contre son jugement."
+    },
+    "references": [
+      {
+        "title": "Scope of Practice (practice standard)",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41062.pdf",
+        "section": "Context: nursing accountabilities (escalate to an appropriate health care provider)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Management and Professional Concepts (Open RN), 7.5 Interprofessional Communication",
+        "publisher": "Open RN (Ernstmeyer & Christman, Eds.), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Management_and_Professional_Concepts_1e_(OpenRN)/07%3A_Collaboration_Within_the_Interprofessional_Team/7.05%3A_Interprofessional_Communication",
+        "section": "Considerations before calling the provider",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-116",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN calls the RN about a client. Which statement is an appropriate 'Situation' opening in an SBAR report?",
+      "fr": "Une IAA appelle l'IA au sujet d'un client. Quel énoncé est une bonne entrée en matière pour la « Situation » d'un rapport SBAR?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“This is Priya, the RPN on 4 West. I'm calling about Mr. Morin in room 12, who has new chest pain rated 7/10.”",
+          "fr": "« Ici Priya, IAA au 4 Ouest. J'appelle au sujet de M. Morin, chambre 12, qui a une nouvelle douleur thoracique évaluée à 7/10. »"
+        },
+        "rationale": {
+          "en": "Correct. The Situation identifies the caller, the client and the immediate concern in a few words.",
+          "fr": "Bonne réponse. La Situation présente la personne qui appelle, le client et la préoccupation immédiate en quelques mots."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“Mr. Morin was admitted two days ago with pneumonia.”",
+          "fr": "« M. Morin a été admis il y a deux jours pour une pneumonie. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Admission details are Background.",
+          "fr": "Incorrect. Les détails de l'admission font partie du Contexte."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“I think his pain could be cardiac.”",
+          "fr": "« Je pense que sa douleur pourrait être d'origine cardiaque. »"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse's interpretation is the Assessment.",
+          "fr": "Incorrect. L'interprétation de l'infirmière correspond à l'Évaluation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“I'd like you to come and assess him now.”",
+          "fr": "« J'aimerais que vous veniez l'évaluer maintenant. »"
+        },
+        "rationale": {
+          "en": "Incorrect. A request is the Recommendation.",
+          "fr": "Incorrect. Une demande correspond à la Recommandation."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "SBAR starts with the Situation: who is calling, about whom and what the immediate concern is. A clear opening focuses the listener before background, assessment and recommendation follow.",
+      "fr": "La méthode SBAR commence par la Situation : qui appelle, au sujet de qui et quelle est la préoccupation immédiate. Une entrée en matière claire capte l'attention avant le contexte, l'évaluation et la recommandation."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts (Open RN), 7.5 Interprofessional Communication",
+        "publisher": "Open RN (Ernstmeyer & Christman, Eds.), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Management_and_Professional_Concepts_1e_(OpenRN)/07%3A_Collaboration_Within_the_Interprofessional_Team/7.05%3A_Interprofessional_Communication",
+        "section": "ISBARR",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-117",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mrs. Kowalski, 79, is admitted to a medical unit with pneumonia. She lives alone and uses a walker. When should discharge planning begin?",
+      "fr": "Mme Kowalski, 79 ans, est admise dans une unité de médecine pour une pneumonie. Elle vit seule et utilise une marchette. Quand la planification du congé doit-elle commencer?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Once her pneumonia has resolved",
+          "fr": "Une fois sa pneumonie guérie"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting until she is medically ready can delay discharge and leave needs unmet.",
+          "fr": "Incorrect. Attendre qu'elle soit prête sur le plan médical peut retarder le congé et laisser des besoins non comblés."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "On admission, with a comprehensive assessment of her health and social support needs",
+          "fr": "Dès l'admission, avec une évaluation complète de ses besoins de santé et de soutien social"
+        },
+        "rationale": {
+          "en": "Correct. Assessment for transition planning starts early on admission and is updated throughout the stay.",
+          "fr": "Bonne réponse. L'évaluation en vue de la transition commence tôt à l'admission et est mise à jour pendant tout le séjour."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "When the physician writes the discharge order",
+          "fr": "Lorsque le médecin rédige l'ordonnance de congé"
+        },
+        "rationale": {
+          "en": "Incorrect. At that point there is too little time to arrange services and teaching.",
+          "fr": "Incorrect. À ce moment, il reste trop peu de temps pour organiser les services et l'enseignement."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Only if her family asks for help at home",
+          "fr": "Seulement si sa famille demande de l'aide à domicile"
+        },
+        "rationale": {
+          "en": "Incorrect. Every client's needs are assessed; planning does not depend on a family request.",
+          "fr": "Incorrect. Les besoins de chaque client sont évalués; la planification ne dépend pas d'une demande de la famille."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Discharge (transition) planning begins at admission with a comprehensive assessment of health and social needs, updated regularly. Early planning lets the team arrange teaching, services and follow-up before the client leaves.",
+      "fr": "La planification du congé (transition) commence à l'admission par une évaluation complète des besoins de santé et des besoins sociaux, mise à jour régulièrement. Une planification précoce permet d'organiser l'enseignement, les services et le suivi avant le départ du client."
+    },
+    "references": [
+      {
+        "title": "Transitions Between Hospital and Home: Care for People of All Ages (quality standard)",
+        "publisher": "Ontario Health",
+        "url": "https://www.ontariohealth.ca/clinical/quality-standards/transitions-hospital-home",
+        "section": "Quality statement 2: Comprehensive assessment",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Entry-to-Practice Competencies for Registered Practical Nurses",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Become-a-Nurse/41042_entrypracrpn-2020.pdf",
+        "section": "Competency 79",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-118",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RPN sees a PSW transfer a resident from bed to wheelchair alone, although the care plan calls for two people. The resident is unhurt. Which actions are appropriate supervision by the RPN? Select all that apply.",
+      "fr": "Une IAA voit une PSSP transférer seule un résident du lit au fauteuil roulant, alors que le plan de soins exige deux personnes. Le résident n'est pas blessé. Quelles actions constituent une supervision appropriée par l'IAA? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Check the resident for injury and how he tolerated the transfer",
+          "fr": "Vérifier si le résident est blessé et comment il a toléré le transfert"
+        },
+        "rationale": {
+          "en": "Correct. Observing the client's response is part of supervision and the first priority.",
+          "fr": "Bonne réponse. Observer la réaction du client fait partie de la supervision et constitue la première priorité."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the PSW specific feedback in private about the two-person transfer",
+          "fr": "Donner en privé à la PSSP une rétroaction précise sur le transfert à deux"
+        },
+        "rationale": {
+          "en": "Correct. Constructive feedback is specific, supportive and private.",
+          "fr": "Bonne réponse. Une rétroaction constructive est précise, bienveillante et donnée en privé."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Explore why it happened, such as whether help was unavailable",
+          "fr": "Chercher à comprendre pourquoi c'est arrivé, par exemple si personne n'était disponible pour aider"
+        },
+        "rationale": {
+          "en": "Correct. Understanding barriers helps the RPN fix the cause, not just the behaviour.",
+          "fr": "Bonne réponse. Comprendre les obstacles aide l'IAA à corriger la cause et non seulement le comportement."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Correct the PSW loudly in front of the resident and co-workers",
+          "fr": "Reprendre la PSSP à voix haute devant le résident et les collègues"
+        },
+        "rationale": {
+          "en": "Incorrect. Public criticism damages trust and is not constructive.",
+          "fr": "Incorrect. La critique en public mine la confiance et n'est pas constructive."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Follow up on later transfers and report through the incident process as policy requires",
+          "fr": "Faire un suivi des transferts suivants et signaler la situation par le processus de déclaration des incidents, selon la politique"
+        },
+        "rationale": {
+          "en": "Correct. Follow-up and reporting per policy support learning and safety.",
+          "fr": "Bonne réponse. Le suivi et le signalement selon la politique favorisent l'apprentissage et la sécurité."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Take over all of this PSW's transfers for the rest of the shift without discussion",
+          "fr": "Prendre en charge tous les transferts de cette PSSP pour le reste du quart sans en discuter"
+        },
+        "rationale": {
+          "en": "Incorrect. Removing tasks without feedback or a plan does not build competence or address the cause.",
+          "fr": "Incorrect. Retirer des tâches sans rétroaction ni plan ne développe pas les compétences et ne règle pas la cause."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Supervision includes observing client responses, giving constructive feedback, following up on problems and planning further training. Feedback is specific and private, and safety concerns are reported according to policy.",
+      "fr": "La supervision comprend l'observation des réactions du client, la rétroaction constructive, le suivi des problèmes et la planification de formation supplémentaire. La rétroaction est précise et donnée en privé, et les préoccupations de sécurité sont signalées selon la politique."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts (Open RN), 3.5 Supervision",
+        "publisher": "Open RN (Ernstmeyer & Christman, Eds.), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Management_and_Professional_Concepts_1e_(OpenRN)/03%3A_Delegation_and_Supervision/3.05%3A_Supervision",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Entry-to-Practice Competencies for Registered Practical Nurses",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Become-a-Nurse/41042_entrypracrpn-2020.pdf",
+        "section": "Competency 71",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-119",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "During a planned electronic health record downtime, an RPN gives medications and completes assessments. What is the most appropriate way to handle documentation?",
+      "fr": "Pendant une interruption planifiée du dossier de santé électronique, une IAA administre des médicaments et fait des évaluations. Quelle est la façon la plus appropriée de gérer la documentation?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Write notes on scrap paper and throw them away after the shift",
+          "fr": "Prendre des notes sur des bouts de papier et les jeter après le quart"
+        },
+        "rationale": {
+          "en": "Incorrect. Temporary notes are not a record, and they must be destroyed confidentially, not discarded.",
+          "fr": "Incorrect. Des notes temporaires ne constituent pas un dossier, et elles doivent être détruites de façon confidentielle, pas jetées."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wait and document everything from memory when the system is back",
+          "fr": "Attendre et tout documenter de mémoire au retour du système"
+        },
+        "rationale": {
+          "en": "Incorrect. Relying on memory risks errors and omissions; documentation should be made at the time of care.",
+          "fr": "Incorrect. Se fier à sa mémoire favorise les erreurs et les oublis; la documentation doit se faire au moment des soins."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Use the approved downtime forms, then make sure the information becomes part of the permanent record when the system returns, following policy",
+          "fr": "Utiliser les formulaires approuvés pour les interruptions, puis veiller à ce que l'information soit intégrée au dossier permanent au retour du système, selon la politique"
+        },
+        "rationale": {
+          "en": "Correct. Nurses use employer-approved documentation methods and make sure all relevant information is captured in the permanent record.",
+          "fr": "Bonne réponse. L'infirmière utilise les méthodes de documentation approuvées par l'employeur et s'assure que toute l'information pertinente est intégrée au dossier permanent."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Text the information to herself so it can be copied later",
+          "fr": "Envoyer l'information par texto à elle-même pour la copier plus tard"
+        },
+        "rationale": {
+          "en": "Incorrect. Sending health information to a personal device is a security and privacy risk.",
+          "fr": "Incorrect. Envoyer des renseignements de santé à un appareil personnel compromet la sécurité et la confidentialité."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Documentation standards apply whatever the format. During downtime, nurses use approved methods, document at the time of care, keep information secure and make sure it is captured in the permanent record.",
+      "fr": "Les normes de documentation s'appliquent quel que soit le support. Pendant une interruption, l'infirmière utilise les méthodes approuvées, documente au moment des soins, protège l'information et s'assure qu'elle est intégrée au dossier permanent."
+    },
+    "references": [
+      {
+        "title": "Documentation (practice standard)",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41001_documentation.pdf",
+        "section": "Communication; Documentation requirements; Information security",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: downtime procedures are organization-specific; confirm the item stays generic."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-120",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RPN is working with a PSW on a medical unit. Which task should the RPN do herself rather than assign to the PSW?",
+      "fr": "Une IAA travaille avec un PSSP dans une unité de médecine. Quelle tâche doit-elle faire elle-même plutôt que de l'assigner au PSSP?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Helping a stable client with morning care",
+          "fr": "Aider un client stable à faire ses soins du matin"
+        },
+        "rationale": {
+          "en": "Incorrect. Morning care for a stable client is routine and can be assigned.",
+          "fr": "Incorrect. Les soins du matin d'un client stable sont courants et peuvent être assignés."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Walking a client who has been ambulating safely for two days",
+          "fr": "Faire marcher un client qui marche de façon sécuritaire depuis deux jours"
+        },
+        "rationale": {
+          "en": "Incorrect. Ambulating a stable client per the care plan can be assigned.",
+          "fr": "Incorrect. Faire marcher un client stable selon le plan de soins peut être assigné."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Recording a client's fluid intake at lunch",
+          "fr": "Noter l'apport liquidien d'un client au dîner"
+        },
+        "rationale": {
+          "en": "Incorrect. Recording intake is routine data collection that can be assigned.",
+          "fr": "Incorrect. Noter l'apport liquidien est une collecte de données courante qui peut être assignée."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Checking on a client who has just reported new chest discomfort",
+          "fr": "Aller voir un client qui vient de signaler un nouvel inconfort thoracique"
+        },
+        "rationale": {
+          "en": "Correct. A new symptom needs nursing assessment and judgment and may signal deterioration.",
+          "fr": "Bonne réponse. Un nouveau symptôme exige une évaluation et un jugement infirmiers et peut signaler une détérioration."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "The nurse keeps care that involves assessment of new or changing findings and clients whose outcomes are less predictable. Routine care for stable clients, within the care provider's role, can be assigned.",
+      "fr": "L'infirmière garde les soins qui exigent l'évaluation de constats nouveaux ou changeants et ceux des clients dont l'évolution est moins prévisible. Les soins courants des clients stables, qui relèvent du rôle du fournisseur de soins, peuvent être assignés."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts (Open RN), 3.4 Delegation",
+        "publisher": "Open RN (Ernstmeyer & Christman, Eds.), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Management_and_Professional_Concepts_1e_(OpenRN)/03%3A_Delegation_and_Supervision/3.04%3A_Delegation",
+        "section": "Right circumstance",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Management and Professional Concepts (Open RN), 3.3 Assignment",
+        "publisher": "Open RN (Ernstmeyer & Christman, Eds.), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Management_and_Professional_Concepts_1e_(OpenRN)/03%3A_Delegation_and_Supervision/3.03%3A_Assignment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-121",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN sees that a co-worker has posted a photo from the unit on social media. A client's face and name board are visible in the background. What should the RPN do?",
+      "fr": "Une IAA voit qu'une collègue a publié sur les médias sociaux une photo prise à l'unité. Le visage d'un client et son tableau nominatif sont visibles à l'arrière-plan. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ask the co-worker to remove it right away and report the breach according to employer policy",
+          "fr": "Demander à la collègue de la retirer immédiatement et signaler l'atteinte à la vie privée selon la politique de l'employeur"
+        },
+        "rationale": {
+          "en": "Correct. Nurses act when they become aware that client information has been shared inappropriately, following employer policy.",
+          "fr": "Bonne réponse. L'infirmière intervient lorsqu'elle apprend que des renseignements sur un client ont été communiqués de façon inappropriée, selon la politique de l'employeur."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ignore it, because the co-worker posted it, not the RPN",
+          "fr": "Ne rien faire, puisque c'est la collègue qui l'a publiée et non l'IAA"
+        },
+        "rationale": {
+          "en": "Incorrect. Nurses have a duty to act on privacy breaches they become aware of.",
+          "fr": "Incorrect. L'infirmière a le devoir d'intervenir lorsqu'elle apprend une atteinte à la vie privée."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Comment on the post to warn the co-worker publicly",
+          "fr": "Commenter la publication pour avertir publiquement la collègue"
+        },
+        "rationale": {
+          "en": "Incorrect. A public comment draws more attention to the client's information.",
+          "fr": "Incorrect. Un commentaire public attire davantage l'attention sur les renseignements du client."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell the client so he can decide whether to complain",
+          "fr": "Le dire au client pour qu'il décide s'il veut porter plainte"
+        },
+        "rationale": {
+          "en": "Incorrect. Notifying the client is handled through the organization's privacy process, not informally by the RPN first.",
+          "fr": "Incorrect. L'avis au client passe par le processus de l'organisation en matière de vie privée, et non d'abord par une démarche informelle de l'IAA."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Client information is never shared in public spaces or on social media. When nurses learn of an inappropriate disclosure, they act to limit harm and report it through employer processes.",
+      "fr": "Les renseignements sur les clients ne sont jamais communiqués dans les espaces publics ni sur les médias sociaux. Lorsqu'elle apprend une divulgation inappropriée, l'infirmière agit pour limiter les préjudices et la signale selon les processus de l'employeur."
+    },
+    "references": [
+      {
+        "title": "Nurses: Privacy and Confidentiality",
+        "publisher": "British Columbia College of Nurses and Midwives (BCCNM)",
+        "url": "https://www.bccnm.ca/LPN/PracticeStandards/Pages/privacyconfidentiality.aspx",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Entry-to-Practice Competencies for Registered Practical Nurses",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Become-a-Nurse/41042_entrypracrpn-2020.pdf",
+        "section": "Competency 57",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-122",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which information should an RPN include in end-of-shift handover for a client? Select all that apply.",
+      "fr": "Quels renseignements une IAA doit-elle inclure dans le rapport de relève de fin de quart pour un client? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Changes in the client's condition during the shift",
+          "fr": "Les changements de l'état du client pendant le quart"
+        },
+        "rationale": {
+          "en": "Correct. Changes in condition are critical for the next nurse.",
+          "fr": "Bonne réponse. Les changements d'état sont essentiels pour l'infirmière suivante."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tests or results that are still pending",
+          "fr": "Les examens ou les résultats encore en attente"
+        },
+        "rationale": {
+          "en": "Correct. Pending items must be handed over so they are followed up.",
+          "fr": "Bonne réponse. Les éléments en attente doivent être transmis pour assurer le suivi."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Medications or treatments due soon",
+          "fr": "Les médicaments ou traitements prévus prochainement"
+        },
+        "rationale": {
+          "en": "Correct. Upcoming tasks support continuity and prevent omissions.",
+          "fr": "Bonne réponse. Les tâches à venir favorisent la continuité et préviennent les oublis."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Her personal opinion of the family's lifestyle",
+          "fr": "Son opinion personnelle sur le mode de vie de la famille"
+        },
+        "rationale": {
+          "en": "Incorrect. Personal judgments are not relevant clinical information and may introduce bias.",
+          "fr": "Incorrect. Les jugements personnels ne sont pas des renseignements cliniques pertinents et peuvent introduire des préjugés."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Safety risks, such as allergies and fall risk",
+          "fr": "Les risques pour la sécurité, comme les allergies et le risque de chute"
+        },
+        "rationale": {
+          "en": "Correct. Safety risks must be communicated at every handover.",
+          "fr": "Bonne réponse. Les risques pour la sécurité doivent être communiqués à chaque rapport de relève."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Events from earlier admissions that have no bearing on current care",
+          "fr": "Des événements d'admissions antérieures sans lien avec les soins actuels"
+        },
+        "rationale": {
+          "en": "Incorrect. Irrelevant detail makes handover less concise and can hide key information.",
+          "fr": "Incorrect. Des détails non pertinents rendent le rapport moins concis et peuvent masquer l'information essentielle."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Handover transfers responsibility for care. It should be structured, concise and complete: current status and changes, pending items, upcoming care and safety risks, without irrelevant or judgmental content.",
+      "fr": "Le rapport de relève transfère la responsabilité des soins. Il doit être structuré, concis et complet : état actuel et changements, éléments en attente, soins à venir et risques pour la sécurité, sans contenu non pertinent ni jugement."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts (Open RN), 7.5 Interprofessional Communication",
+        "publisher": "Open RN (Ernstmeyer & Christman, Eds.), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Management_and_Professional_Concepts_1e_(OpenRN)/07%3A_Collaboration_Within_the_Interprofessional_Team/7.05%3A_Interprofessional_Communication",
+        "section": "Handoff reports",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Management and Professional Concepts (Open RN), 3.2 Communication",
+        "publisher": "Open RN (Ernstmeyer & Christman, Eds.), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Management_and_Professional_Concepts_1e_(OpenRN)/03%3A_Delegation_and_Supervision/3.02%3A_Communication",
+        "section": "The 4 Cs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-123",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN on a unit with a rising number of falls wants to contribute to quality improvement. Which action best demonstrates this?",
+      "fr": "Une IAA d'une unité où le nombre de chutes augmente veut contribuer à l'amélioration de la qualité. Quelle action le démontre le mieux?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Identify which staff member was on duty for each fall",
+          "fr": "Déterminer quel membre du personnel était de service lors de chaque chute"
+        },
+        "rationale": {
+          "en": "Incorrect. A blame-focused approach discourages reporting and misses system causes.",
+          "fr": "Incorrect. Une approche axée sur le blâme décourage les signalements et ne repère pas les causes systémiques."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Help collect fall and near-miss data and share front-line ideas at the unit's quality meeting",
+          "fr": "Aider à recueillir des données sur les chutes et les incidents évités de justesse et proposer des idées du terrain à la réunion sur la qualité"
+        },
+        "rationale": {
+          "en": "Correct. QI uses measurable data to test and evaluate changes; front-line nurses add data and practical ideas.",
+          "fr": "Bonne réponse. L'amélioration de la qualité utilise des données mesurables pour mettre à l'essai et évaluer des changements; le personnel de première ligne apporte des données et des idées concrètes."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Restrain residents who have fallen before",
+          "fr": "Utiliser des contentions pour les résidents déjà tombés"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraints are not a quality improvement strategy and can cause harm, including more serious injuries.",
+          "fr": "Incorrect. Les contentions ne sont pas une stratégie d'amélioration de la qualité et peuvent causer des préjudices, y compris des blessures plus graves."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wait for management to announce a new policy",
+          "fr": "Attendre que la direction annonce une nouvelle politique"
+        },
+        "rationale": {
+          "en": "Incorrect. RPNs are expected to engage actively in quality improvement and risk management.",
+          "fr": "Incorrect. L'IAA doit participer activement à l'amélioration de la qualité et à la gestion des risques."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Quality improvement is a systematic, data-driven process (such as PDSA) for improving care. RPNs contribute by reporting incidents and near misses, collecting data and helping to test changes, in a culture focused on systems rather than blame.",
+      "fr": "L'amélioration de la qualité est un processus systématique fondé sur des données (comme le cycle PFEA) pour améliorer les soins. L'IAA y contribue en signalant les incidents et les incidents évités de justesse, en recueillant des données et en aidant à mettre à l'essai des changements, dans une culture axée sur les systèmes plutôt que sur le blâme."
+    },
+    "references": [
+      {
+        "title": "Nursing Management and Professional Concepts (Open RN), 9.3 Measuring and Improving Quality",
+        "publisher": "Open RN (Ernstmeyer & Christman, Eds.), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Management_and_Professional_Concepts_1e_(OpenRN)/09%3A_Quality_and_Evidence-Based_Practice/9.03%3A_Measuring_and_Improving_Quality",
+        "section": "Quality improvement",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Entry-to-Practice Competencies for Registered Practical Nurses",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Become-a-Nurse/41042_entrypracrpn-2020.pdf",
+        "section": "Competency 52",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-124",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Kanatakta, 82, wants to go home after a stroke. The physiotherapist thinks he may need long-term care, and his two sons disagree with each other. Mr. Kanatakta is capable of making this decision. What is the RPN's best action?",
+      "fr": "M. Kanatakta, 82 ans, veut retourner à domicile après un AVC. La physiothérapeute pense qu'il pourrait avoir besoin de soins de longue durée, et ses deux fils ne s'entendent pas entre eux. M. Kanatakta est capable de prendre cette décision. Quelle est la meilleure action de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Support the physiotherapist's recommendation, because she knows his mobility best",
+          "fr": "Appuyer la recommandation de la physiothérapeute, puisqu'elle connaît le mieux sa mobilité"
+        },
+        "rationale": {
+          "en": "Incorrect. One professional's view does not decide for a capable client.",
+          "fr": "Incorrect. L'avis d'une seule professionnelle ne décide pas pour un client capable."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask the older son to make the decision",
+          "fr": "Demander au fils aîné de prendre la décision"
+        },
+        "rationale": {
+          "en": "Incorrect. A capable client makes his own decisions; family members do not decide for him.",
+          "fr": "Incorrect. Un client capable prend ses propres décisions; les membres de sa famille ne décident pas à sa place."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Avoid the topic until the family agrees",
+          "fr": "Éviter le sujet jusqu'à ce que la famille s'entende"
+        },
+        "rationale": {
+          "en": "Incorrect. Avoidance delays planning and does not support the client's choice.",
+          "fr": "Incorrect. L'évitement retarde la planification et ne soutient pas le choix du client."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Suggest a team meeting with Mr. Kanatakta, the family members he chooses and the relevant team members, so options can be discussed with him",
+          "fr": "Proposer une rencontre réunissant M. Kanatakta, les membres de la famille qu'il choisit et les membres pertinents de l'équipe, pour discuter des options avec lui"
+        },
+        "rationale": {
+          "en": "Correct. A shared meeting puts the capable client at the centre, brings the team's expertise together and helps resolve disagreement, including culturally relevant supports.",
+          "fr": "Bonne réponse. Une rencontre commune place le client capable au centre, réunit l'expertise de l'équipe et aide à résoudre le désaccord, y compris en tenant compte des soutiens culturellement pertinents."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Interprofessional collaboration and conflict resolution keep the capable client at the centre. Bringing the client, the family members he chooses and the team together supports informed choice, culturally safe care and a shared transition plan.",
+      "fr": "La collaboration interprofessionnelle et la résolution de conflits gardent le client capable au centre. Réunir le client, les membres de la famille qu'il choisit et l'équipe favorise un choix éclairé, des soins culturellement sécuritaires et un plan de transition commun."
+    },
+    "references": [
+      {
+        "title": "Transitions Between Hospital and Home: Care for People of All Ages (quality standard)",
+        "publisher": "Ontario Health",
+        "url": "https://www.ontariohealth.ca/clinical/quality-standards/transitions-hospital-home",
+        "section": "Quality statement 3",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Management and Professional Concepts (Open RN), 7.7 Conflict Resolution",
+        "publisher": "Open RN (Ernstmeyer & Christman, Eds.), via LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Management_and_Professional_Concepts_1e_(OpenRN)/07%3A_Collaboration_Within_the_Interprofessional_Team/7.07%3A_Conflict_Resolution",
+        "section": "Collaborating approach",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Entry-to-Practice Competencies for Registered Practical Nurses",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Become-a-Nurse/41042_entrypracrpn-2020.pdf",
+        "section": "Competencies 63 and 70",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-125",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A newly registered RPN is asked to perform a procedure that is within RPN scope and allowed by employer policy, but she has never been taught to do it. What should she do?",
+      "fr": "Une IAA nouvellement inscrite doit faire une intervention qui relève du champ d'exercice des IAA et que la politique de l'employeur permet, mais elle n'a jamais appris à la faire. Que doit-elle faire?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Perform it, because it is within RPN scope",
+          "fr": "La faire, puisqu'elle relève du champ d'exercice des IAA"
+        },
+        "rationale": {
+          "en": "Incorrect. Being within scope does not mean the individual nurse is competent to do it.",
+          "fr": "Incorrect. Le fait qu'une intervention relève du champ d'exercice ne signifie pas que l'infirmière est compétente pour la faire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Perform it after watching an online video",
+          "fr": "La faire après avoir regardé une vidéo en ligne"
+        },
+        "rationale": {
+          "en": "Incorrect. A video alone does not build the knowledge, skill and judgment to perform and manage outcomes safely.",
+          "fr": "Incorrect. Une vidéo seule ne procure pas les connaissances, les compétences et le jugement nécessaires pour agir et gérer les résultats en sécurité."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Not perform it until she has the needed competence, and seek help from an appropriate provider",
+          "fr": "Ne pas la faire avant d'avoir la compétence nécessaire et demander l'aide d'un fournisseur approprié"
+        },
+        "rationale": {
+          "en": "Correct. Authority and context are not enough; the nurse must also be competent. She refrains, escalates and seeks learning.",
+          "fr": "Bonne réponse. L'autorisation et le contexte ne suffisent pas; l'infirmière doit aussi être compétente. Elle s'abstient, fait appel à l'équipe et cherche à apprendre."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask a PSW who has seen it done to perform it",
+          "fr": "Demander à un PSSP qui l'a déjà vue faire de s'en charger"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse cannot hand off a procedure she cannot perform herself.",
+          "fr": "Incorrect. L'infirmière ne peut pas confier une intervention qu'elle ne peut pas faire elle-même."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "CNO's Scope of Practice standard asks three questions: Do I have the authority? Does the context support it? Am I competent? If the answer to competence is no, the nurse refrains, escalates and develops the needed knowledge, skill and judgment.",
+      "fr": "La norme Champ d'application de l'Ordre des infirmières et infirmiers de l'Ontario pose trois questions : Ai-je l'autorisation? Le contexte le permet-il? Suis-je compétente? Si elle n'est pas compétente, l'infirmière s'abstient, fait appel à l'équipe et acquiert les connaissances, les compétences et le jugement nécessaires."
+    },
+    "references": [
+      {
+        "title": "Scope of Practice (practice standard)",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41062.pdf",
+        "section": "Competence: nursing accountabilities",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-126",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A home care RPN visits Mrs. Ouellette, 77, a week after discharge. The RPN notes several needs. Which referrals correctly match the need with the professional, according to agency policy? Select all that apply.",
+      "fr": "Une IAA en soins à domicile visite Mme Ouellette, 77 ans, une semaine après son congé. Elle relève plusieurs besoins. Quelles demandes de consultation associent correctement le besoin au professionnel, selon la politique de l'organisme? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Difficulty getting in and out of the bathtub: occupational therapist",
+          "fr": "Difficulté à entrer et sortir de la baignoire : ergothérapeute"
+        },
+        "rationale": {
+          "en": "Correct. Occupational therapists assess home safety and recommend adaptive equipment for daily activities.",
+          "fr": "Bonne réponse. L'ergothérapeute évalue la sécurité à domicile et recommande des aides techniques pour les activités quotidiennes."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Unplanned weight loss and poor appetite: registered dietitian",
+          "fr": "Perte de poids involontaire et manque d'appétit : diététiste"
+        },
+        "rationale": {
+          "en": "Correct. A dietitian assesses nutrition and plans dietary interventions.",
+          "fr": "Bonne réponse. La diététiste évalue l'état nutritionnel et planifie les interventions alimentaires."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Her husband, the main caregiver, says he is exhausted: social worker",
+          "fr": "Son mari, principal aidant, se dit épuisé : travailleuse sociale"
+        },
+        "rationale": {
+          "en": "Correct. Social workers help with caregiver support, respite and community resources.",
+          "fr": "Bonne réponse. La travailleuse sociale aide en matière de soutien aux proches aidants, de répit et de ressources communautaires."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Confusion about her many medications: speech-language pathologist",
+          "fr": "Confusion au sujet de ses nombreux médicaments : orthophoniste"
+        },
+        "rationale": {
+          "en": "Incorrect. Medication questions call for a pharmacist review (and prescriber), not a speech-language pathologist.",
+          "fr": "Incorrect. Les questions sur les médicaments relèvent d'une révision par la pharmacienne (et du prescripteur), et non de l'orthophoniste."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Weakness and trouble with stairs: physiotherapist",
+          "fr": "Faiblesse et difficulté dans les escaliers : physiothérapeute"
+        },
+        "rationale": {
+          "en": "Correct. Physiotherapists assess mobility and provide strengthening and gait programs.",
+          "fr": "Bonne réponse. Le physiothérapeute évalue la mobilité et offre des programmes de renforcement et de marche."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Loose grab bar in the bathroom: dietitian",
+          "fr": "Barre d'appui mal fixée dans la salle de bain : diététiste"
+        },
+        "rationale": {
+          "en": "Incorrect. Home safety equipment is not within a dietitian's role; an occupational therapist or the family/landlord would address it.",
+          "fr": "Incorrect. L'équipement de sécurité à domicile ne relève pas de la diététiste; l'ergothérapeute ou la famille ou le propriétaire s'en occuperaient."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Coordinating care means knowing the roles of interprofessional team members and connecting each client need with the right professional through the agency's referral process. Supports at home help prevent readmission.",
+      "fr": "Coordonner les soins, c'est connaître le rôle des membres de l'équipe interprofessionnelle et associer chaque besoin du client au bon professionnel au moyen du processus de demande de consultation de l'organisme. Le soutien à domicile aide à prévenir les réadmissions."
+    },
+    "references": [
+      {
+        "title": "Entry-to-Practice Competencies for Registered Practical Nurses",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Become-a-Nurse/41042_entrypracrpn-2020.pdf",
+        "section": "Competency 69",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Transitions Between Hospital and Home: Care for People of All Ages (quality standard)",
+        "publisher": "Ontario Health",
+        "url": "https://www.ontariohealth.ca/clinical/quality-standards/transitions-hospital-home",
+        "section": "Quality statement 9",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

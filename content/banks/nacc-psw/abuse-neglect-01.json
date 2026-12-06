@@ -1,0 +1,1839 @@
+[
+  {
+    "id": "nacc-psw-abuse-neglect-001",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 1,
+    "stem": {
+      "en": "In a long-term care home, a PSW hears a coworker call Mrs. Okafor, 84, \"good girl\" while feeding her, scold her for spilling, and talk about her to others as if she were not in the room. Which type of abuse does this behaviour describe?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Financial abuse"
+        },
+        "rationale": {
+          "en": "Incorrect. Financial abuse is the misuse or misappropriation of a resident's money or property; nothing here involves money or belongings."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Emotional abuse"
+        },
+        "rationale": {
+          "en": "Correct. Ontario's long-term care regulation defines emotional abuse to include humiliating remarks, ignoring, lack of acknowledgement and infantilization (treating an adult like a child)."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Neglect"
+        },
+        "rationale": {
+          "en": "Incorrect. Neglect is a failure to provide needed care or assistance. Mrs. Okafor is being fed; the harm comes from the demeaning way she is treated."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Physical abuse"
+        },
+        "rationale": {
+          "en": "Incorrect. Physical abuse involves physical force causing injury or pain, or misuse of a drug. No force or injury is described."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Emotional abuse is not only shouting or threats. Under O. Reg. 246/22, humiliating remarks, shunning, ignoring, lack of acknowledgement and infantilization of a resident are emotional abuse, and must be reported like any other abuse."
+    },
+    "references": [
+      {
+        "title": "O. Reg. 246/22: General (Fixing Long-Term Care Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/220246",
+        "section": "s. 2 (1), definition of \"emotional abuse\"",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Information about elder abuse",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/information-about-elder-abuse",
+        "section": "Types of abuse",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-002",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 2,
+    "stem": {
+      "en": "Which situation in a long-term care home meets the Ontario regulation's definition of physical abuse?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A PSW gently guides a resident's arm into a sleeve while dressing her, as the care plan describes"
+        },
+        "rationale": {
+          "en": "Incorrect. Force that is appropriate to providing care or helping with daily activities is not physical abuse, unless it is excessive."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A resident refuses a bath, so the PSW leaves and offers the bath again later in the shift"
+        },
+        "rationale": {
+          "en": "Incorrect. Respecting a refusal and re-approaching later is good practice, not abuse."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A PSW helps a resident stand using the transfer belt that is listed in the resident's plan of care"
+        },
+        "rationale": {
+          "en": "Incorrect. Using the assistive device the care plan requires is safe, appropriate care, not abuse."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A staff member withholds a resident's pain medication to punish her for complaining about the care"
+        },
+        "rationale": {
+          "en": "Correct. The regulation defines physical abuse to include administering or withholding a drug for an inappropriate purpose, such as punishment."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Physical abuse under O. Reg. 246/22 includes physical force that causes injury or pain and administering or withholding a drug for an inappropriate purpose. Force that is appropriate to giving care is excluded unless it is excessive."
+    },
+    "references": [
+      {
+        "title": "O. Reg. 246/22: General (Fixing Long-Term Care Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/220246",
+        "section": "s. 2 (1) and (2), definition of \"physical abuse\"",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-003",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW visits Mr. Haddad, 79, at home. He used to pay his bills on time, but now his hydro bill is overdue, his fridge is nearly empty, and he says his nephew \"looks after the bank card now\" and moved in last month. Which type of abuse do these warning signs most suggest?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Financial abuse"
+        },
+        "rationale": {
+          "en": "Correct. Unpaid bills, lack of money for food, someone else controlling the bank card and a new person moving in are classic warning signs of financial abuse."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Sexual abuse"
+        },
+        "rationale": {
+          "en": "Incorrect. Nothing in the situation suggests sexual behaviour directed at Mr. Haddad."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Self-neglect"
+        },
+        "rationale": {
+          "en": "Incorrect. Self-neglect is a person failing to care for themselves. Here another person has taken control of his money."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Physical abuse"
+        },
+        "rationale": {
+          "en": "Incorrect. No injuries, pain or use of force are described in this visit."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Warning signs of financial abuse include failure to meet financial obligations, unusual bank withdrawals and changes in living arrangements such as people moving in. The PSW reports these observations to the supervisor; the PSW does not investigate the finances."
+    },
+    "references": [
+      {
+        "title": "Information about elder abuse",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/information-about-elder-abuse",
+        "section": "Warning signs of abuse",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 12, element A",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-004",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ms. Laurent, a capable resident of a long-term care home, tells a PSW she has feelings for him and asks him to start a romantic relationship. They did not know each other before she was admitted. If he agrees, how does Ontario's long-term care regulation classify this?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "It is acceptable as long as the resident is capable and gives clear consent"
+        },
+        "rationale": {
+          "en": "Incorrect. For staff, the regulation counts consensual and non-consensual sexual touching, behaviour or remarks directed toward a resident as sexual abuse."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "It is a private matter as long as it happens only when he is off duty"
+        },
+        "rationale": {
+          "en": "Incorrect. The definition applies to any staff member and resident, and off-duty timing does not remove the power imbalance."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "It is sexual abuse, because consent does not excuse sexual behaviour by staff"
+        },
+        "rationale": {
+          "en": "Correct. Sexual touching, behaviour or remarks by a staff member toward a resident is sexual abuse even if consensual. The only exception is a relationship that began before admission or employment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "It is only a breach of the home's dress code and conduct policy"
+        },
+        "rationale": {
+          "en": "Incorrect. This is far more serious than a policy breach; it meets the legal definition of sexual abuse and must be reported."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Under O. Reg. 246/22, any sexual touching, behaviour or remarks directed toward a resident by a licensee or staff member is sexual abuse, consensual or not, unless the relationship existed before admission or employment. PSWs keep professional boundaries at all times."
+    },
+    "references": [
+      {
+        "title": "O. Reg. 246/22: General (Fixing Long-Term Care Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/220246",
+        "section": "s. 2 (1) and (3), definition of \"sexual abuse\"",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "O. Reg. 215/24: Code of Ethics (Health and Supportive Care Providers Oversight Authority Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/240215",
+        "section": "s. 27 (d), Boundaries",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-005",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW notices that Mr. Singh, who depends on staff for toileting, is often found in a heavily soiled brief at the start of day shift. The night staff say they are \"too busy\" to check him. What does this pattern describe?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Self-neglect by the resident"
+        },
+        "rationale": {
+          "en": "Incorrect. Self-neglect is a person failing to meet their own needs. Mr. Singh depends on staff, so the failure is theirs."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Financial abuse by the staff"
+        },
+        "rationale": {
+          "en": "Incorrect. Financial abuse involves misuse of money or property, which is not described here."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Neglect by the staff of the home"
+        },
+        "rationale": {
+          "en": "Correct. Neglect includes failing to provide care a resident needs and a pattern of inaction that jeopardizes health, safety or well-being."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A normal result of short staffing"
+        },
+        "rationale": {
+          "en": "Incorrect. Staffing pressure does not change the definition. Repeated failure to give needed care is neglect and must be reported."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "O. Reg. 246/22 defines neglect as failing to provide a resident with the treatment, care, services or assistance required for health, safety or well-being, including inaction or a pattern of inaction. Neglect by staff that causes harm or risk of harm must be reported."
+    },
+    "references": [
+      {
+        "title": "O. Reg. 246/22: General (Fixing Long-Term Care Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/220246",
+        "section": "s. 7, definition of \"neglect\"",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 28 (1), para. 2",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-006",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW supports Mrs. Novak, 82, in her apartment. Which observation is a possible warning sign of elder abuse that the PSW should report to the supervisor?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "She has become withdrawn and anxious and goes quiet when her son is present"
+        },
+        "rationale": {
+          "en": "Correct. Changes in mood and behaviour, such as fear, anxiety and social withdrawal, especially around one person, are warning signs of abuse."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "She enjoys a weekly phone call with her grandchildren and talks about them"
+        },
+        "rationale": {
+          "en": "Incorrect. Regular, enjoyable contact with family is a protective factor, not a warning sign."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "She asks the PSW to use her favourite lavender soap at bath time"
+        },
+        "rationale": {
+          "en": "Incorrect. Stating a personal preference shows autonomy and is not a sign of abuse."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "She decides to keep her savings in her own account at her bank"
+        },
+        "rationale": {
+          "en": "Incorrect. Managing her own money is her right and does not suggest abuse."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Warning signs of elder abuse include changes in mood (depression, fear, anxiety), changes in behaviour (withdrawal), unexplained injuries, signs of neglect and unusual financial activity. A PSW observes, reports promptly to the supervisor and documents."
+    },
+    "references": [
+      {
+        "title": "Information about elder abuse",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/information-about-elder-abuse",
+        "section": "Warning signs of abuse",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 12, element A",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-007",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 2,
+    "stem": {
+      "en": "While helping Mr. Abenov, a long-term care resident, with his evening care, he whispers, \"The night worker is rough with me. Please don't tell anyone.\" What is the PSW's best response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"I promise I'll keep this just between the two of us, since you asked me to.\""
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW cannot promise secrecy. Suspected abuse of a resident must be reported immediately."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Are you sure? She's one of our kindest workers.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Doubting the resident is judgmental and may stop him from telling anyone again."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"I'll ask her about it myself at the start of her shift.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Confronting the alleged abuser is not the PSW's role and can put the resident at more risk."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Thank you for telling me. I need to report this so you are kept safe.\""
+        },
+        "rationale": {
+          "en": "Correct. This believes and supports the resident, is honest that it cannot be kept secret, and leads to the required immediate report."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "When someone discloses abuse: listen, believe them, do not judge, never promise to keep it secret, and do not confront the alleged abuser. In long-term care, the suspicion must be reported immediately."
+    },
+    "references": [
+      {
+        "title": "Information about elder abuse",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/information-about-elder-abuse",
+        "section": "What to do if someone is being abused",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 28 (1)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-008",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW walks into a resident's room in a long-term care home and sees a coworker slap the resident's hand hard and shout at her. What should the PSW do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Finish the care she came to do and then complete the shift report"
+        },
+        "rationale": {
+          "en": "Incorrect. Delaying leaves the resident at risk. Witnessed abuse needs immediate action and an immediate report."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Step in to stop it, make sure the resident is safe, and call for the nurse"
+        },
+        "rationale": {
+          "en": "Correct. The first priority is the resident's immediate safety. The PSW then reports right away as the law and home policy require."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the coworker and nearby residents what led up to the incident"
+        },
+        "rationale": {
+          "en": "Incorrect. Investigating is the home's and the ministry's job. The PSW protects the resident and reports what was seen."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wait until the coworker leaves, then talk privately with her about it"
+        },
+        "rationale": {
+          "en": "Incorrect. A private talk does not protect the resident and does not meet the legal duty to report immediately."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "When abuse is witnessed, protect the resident first (stop the harm, stay with or remove the resident from danger, get help), then report immediately and document facts. PSWs do not investigate."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "ss. 24, 27 and 28",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 12, elements B and D",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-009",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 1,
+    "stem": {
+      "en": "Under the Fixing Long-Term Care Act, 2021, who must report a suspicion that a long-term care resident has been abused and harmed?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Any person with reasonable grounds, such as staff, visitors and families"
+        },
+        "rationale": {
+          "en": "Correct. Section 28 applies to any person who has reasonable grounds to suspect. Residents may report but are not required to."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Only the regulated health professionals who work in the home"
+        },
+        "rationale": {
+          "en": "Incorrect. Regulated professionals must report even confidential information, but the duty is not limited to them."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Only the administrator or the Director of Care of the home"
+        },
+        "rationale": {
+          "en": "Incorrect. Managers have duties too, but the duty to report applies to every person, including PSWs."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Only the resident who was harmed, or the resident's SDM"
+        },
+        "rationale": {
+          "en": "Incorrect. Residents are not required to report, and the duty applies to anyone with reasonable grounds."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Mandatory reporting in long-term care applies to every person who has reasonable grounds to suspect abuse, neglect, improper care, unlawful conduct or misuse of a resident's money. Residents may report but are not required to. Staff who fail to report commit an offence."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 28 (1), (3) and (5)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Frequently Asked Questions",
+        "publisher": "Elder Abuse Prevention Ontario",
+        "url": "https://eapon.ca/faqs/",
+        "section": "What are the laws for reporting abuse in long-term care and retirement homes?",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-010",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW in a long-term care home hears a coworker in a resident's room say, \"If you ring that bell again, you'll get no supper.\" The PSW did not see the resident. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wait for more incidents so there is proof before saying anything"
+        },
+        "rationale": {
+          "en": "Incorrect. The law requires a report on reasonable grounds to suspect; proof is not needed, and waiting leaves the resident at risk."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Mention it to the coworker's friends so they can talk to her"
+        },
+        "rationale": {
+          "en": "Incorrect. Gossip breaches confidentiality and does not protect the resident or meet the legal duty."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Report the suspicion and what was heard immediately, as the law requires"
+        },
+        "rationale": {
+          "en": "Correct. A threat like this gives reasonable grounds to suspect abuse with a risk of harm, and the suspicion must be reported immediately."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Write it in a personal notebook and bring it up at next month's meeting"
+        },
+        "rationale": {
+          "en": "Incorrect. A delayed report does not meet the requirement to report immediately."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "The duty under s. 28 is triggered by reasonable grounds to suspect, not proof, and covers harm that has occurred or may occur. The report must be made immediately and include the information the suspicion is based on."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 28 (1)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "O. Reg. 246/22: General (Fixing Long-Term Care Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/220246",
+        "section": "s. 2 (1), definition of \"verbal abuse\"",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-011",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 3,
+    "stem": {
+      "en": "A resident's plan of care requires two staff and a mechanical lift for all transfers. A PSW sees a coworker transfer the resident alone by hand. The resident slips but is caught and is not injured. Which statement is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "No report is needed, because the resident was not injured"
+        },
+        "rationale": {
+          "en": "Incorrect. The law covers care that resulted in harm or a risk of harm. An actual injury is not required."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "It must be reported, because improper care created a risk of harm"
+        },
+        "rationale": {
+          "en": "Correct. Improper or incompetent care that resulted in a risk of harm is a reportable matter, even when no injury occurs."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "It should be handled by the PSW reminding the coworker about the lift"
+        },
+        "rationale": {
+          "en": "Incorrect. Peer reminders do not replace the legal duty to report improper care that put a resident at risk."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "It only needs reporting if the resident or the family complains"
+        },
+        "rationale": {
+          "en": "Incorrect. The duty belongs to the person who has reasonable grounds to suspect, whether or not anyone complains."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Reportable matters include improper or incompetent treatment or care that resulted in harm or a risk of harm. Ignoring a care plan's transfer requirements is a risk of harm even if the resident is unhurt."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 28 (1), para. 1",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Reporting harm or risk of harm",
+        "publisher": "Retirement Homes Regulatory Authority",
+        "url": "https://www.rhra.ca/en/information-tools-and-resources/reporting-harm-or-risk-of-harm/",
+        "section": "Examples of reportable risk of harm",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-012",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW sees a coworker take $20 from a long-term care resident's bedside drawer. The coworker says, \"I'm just borrowing it. I'll put it back on payday.\" What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Accept the explanation, since the money will be returned soon"
+        },
+        "rationale": {
+          "en": "Incorrect. Intending to repay does not change that this is misuse of a resident's money."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Put $20 of her own money in the drawer to protect the resident"
+        },
+        "rationale": {
+          "en": "Incorrect. This hides the incident and does not meet the duty to report."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell the resident to keep her drawer locked from now on"
+        },
+        "rationale": {
+          "en": "Incorrect. Shifting responsibility to the resident does not address what happened or meet the legal duty."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Report it immediately as misuse of a resident's money"
+        },
+        "rationale": {
+          "en": "Correct. Misuse or misappropriation of a resident's money is one of the matters that must be reported immediately."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Misuse or misappropriation of a resident's money is a mandatory reportable matter in long-term care. The regulation also defines financial abuse as any misappropriation or misuse of a resident's money or property."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 28 (1), para. 4",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "O. Reg. 246/22: General (Fixing Long-Term Care Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/220246",
+        "section": "s. 2 (1), definition of \"financial abuse\"",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-013",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW working in a retirement home has reasonable grounds to suspect that a resident is being abused. Under the Retirement Homes Act, 2010, to whom must the suspicion be reported?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The Director appointed under the Fixing Long-Term Care Act, 2021"
+        },
+        "rationale": {
+          "en": "Incorrect. That Act covers long-term care homes. Retirement homes fall under the Retirement Homes Act, 2010."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The local children's aid society"
+        },
+        "rationale": {
+          "en": "Incorrect. Children's aid societies receive reports about children in need of protection, not adult residents."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The Office of the Public Guardian and Trustee"
+        },
+        "rationale": {
+          "en": "Incorrect. The OPGT has other roles, but it is not where the Retirement Homes Act requires these reports to go."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The Registrar of the Retirement Homes Regulatory Authority"
+        },
+        "rationale": {
+          "en": "Correct. Section 75 requires an immediate report of the suspicion and the information it is based on to the Registrar (the RHRA)."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Ontario has parallel mandatory reporting duties: long-term care to the Director (Ministry of Long-Term Care) under the FLTCA, and retirement homes to the Registrar of the Retirement Homes Regulatory Authority under the RHA. Reports may be made anonymously."
+    },
+    "references": [
+      {
+        "title": "Retirement Homes Act, 2010, S.O. 2010, c. 11",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/10r11",
+        "section": "s. 75 (1)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Reporting harm or risk of harm",
+        "publisher": "Retirement Homes Regulatory Authority",
+        "url": "https://www.rhra.ca/en/information-tools-and-resources/reporting-harm-or-risk-of-harm/",
+        "section": "How to report to the RHRA",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-014",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 2,
+    "stem": {
+      "en": "In a retirement home, a PSW hears a staff member yell at a resident, call her \"useless\" and threaten to leave her in her room all day. The resident is crying and frightened but not injured. What is the best action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Do nothing, because only physical harm is reportable"
+        },
+        "rationale": {
+          "en": "Incorrect. Harm does not have to be physical. Verbal and emotional harm that causes fear or distress is reportable."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Comfort the resident and report it to the RHRA immediately"
+        },
+        "rationale": {
+          "en": "Correct. The PSW supports the resident and makes the required immediate report of abuse to the Registrar, following home policy as well."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell the staff member to apologize and consider it resolved"
+        },
+        "rationale": {
+          "en": "Incorrect. An apology does not meet the legal duty to report suspected abuse."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the resident whether she wants the incident reported"
+        },
+        "rationale": {
+          "en": "Incorrect. The duty to report belongs to the person who witnessed it; it does not depend on the resident's permission."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Under the Retirement Homes Act, abuse by anyone that causes harm or risk of harm must be reported immediately to the Registrar. The RHRA notes that harm is not always physical: yelling, threats and humiliation causing fear or distress are reportable."
+    },
+    "references": [
+      {
+        "title": "Retirement Homes Act, 2010, S.O. 2010, c. 11",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/10r11",
+        "section": "s. 75 (1)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Reporting harm or risk of harm",
+        "publisher": "Retirement Homes Regulatory Authority",
+        "url": "https://www.rhra.ca/en/information-tools-and-resources/reporting-harm-or-risk-of-harm/",
+        "section": "What must be reported to the RHRA",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-015",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Duarte, 76, is capable and lives in her own home. She tells her home care PSW that her son takes most of her pension each month, then says, \"Please don't tell anyone. He's my son.\" She is not in immediate danger. What is the most appropriate action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Promise to keep the secret, because she is capable and asked for privacy"
+        },
+        "rationale": {
+          "en": "Incorrect. A PSW cannot promise secrecy about suspected abuse; it must be shared with the supervisor under agency policy."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Call the police right away, even though there is no immediate danger"
+        },
+        "rationale": {
+          "en": "Incorrect. Police are called for immediate danger. Here the right step is to report to the supervisor, who involves the care team."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Listen without judgment, explain she must tell her supervisor, then report"
+        },
+        "rationale": {
+          "en": "Correct. The PSW supports the client, is honest about reporting, and reports promptly so the team can offer options while respecting her choices."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Phone the son to tell him what his mother said about her money"
+        },
+        "rationale": {
+          "en": "Incorrect. Confronting the alleged abuser can increase the risk to the client and breaches her confidentiality."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "No Ontario law requires reporting abuse of a capable older adult living in the community, but PSWs must report suspected abuse to their supervisor under agency policy. The client's autonomy is respected: she can accept or refuse help, and the team offers supports and options."
+    },
+    "references": [
+      {
+        "title": "Frequently Asked Questions",
+        "publisher": "Elder Abuse Prevention Ontario",
+        "url": "https://eapon.ca/faqs/",
+        "section": "What are the laws for reporting abuse in the community?",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 12, elements A, B and D",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Information about elder abuse",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/information-about-elder-abuse",
+        "section": "What to do if someone is being abused",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm wording against typical home care agency policy on reporting suspected abuse of capable adults in the community."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-016",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 2,
+    "stem": {
+      "en": "During a home care visit to an older client, a PSW sees that the client's grandson, age 7, has several bruises on his arms. The boy says his father \"hits me with a belt when I'm bad.\" What does the Child, Youth and Family Services Act, 2017 require the PSW to do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Report the suspicion directly to a children's aid society right away"
+        },
+        "rationale": {
+          "en": "Correct. A person with reasonable grounds to suspect must report immediately and directly to a children's aid society, and cannot rely on someone else to report."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell the supervisor and rely on the agency to decide whether to report"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW may also inform the supervisor, but the law says the person with the suspicion must report directly to the society."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Talk to the father at the next visit to find out what is happening"
+        },
+        "rationale": {
+          "en": "Incorrect. Investigating is the society's role, and confronting the parent could put the child at more risk."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Write it down and report only if there are new bruises next visit"
+        },
+        "rationale": {
+          "en": "Incorrect. The duty is to report immediately; waiting for more evidence is not permitted."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Under s. 125 of the CYFSA, anyone with reasonable grounds to suspect a child is or may be in need of protection must immediately report directly to a children's aid society and must not rely on another person to report. If a child is in immediate danger, call the police."
+    },
+    "references": [
+      {
+        "title": "Child, Youth and Family Services Act, 2017, S.O. 2017, c. 14, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/17c14",
+        "section": "s. 125 (1) and (3)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Report child abuse and neglect",
+        "publisher": "Government of Ontario, Ministry of Children, Community and Social Services",
+        "url": "https://www.ontario.ca/page/report-child-abuse-and-neglect",
+        "section": "You must report child abuse and neglect",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "O. Reg. 215/24: Code of Ethics (Health and Supportive Care Providers Oversight Authority Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/240215",
+        "section": "s. 29, Child in need of protection",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-017",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 3,
+    "stem": {
+      "en": "Last week a PSW reported to a children's aid society that a client's 9-year-old daughter seemed to be left alone and hungry for long periods. Today the PSW notices new burns on the girl's hands. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Nothing more, because a report about this child has already been made"
+        },
+        "rationale": {
+          "en": "Incorrect. The duty to report is ongoing; an earlier report does not cover new grounds for suspicion."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Make a further report to the children's aid society right away"
+        },
+        "rationale": {
+          "en": "Correct. A person who has additional reasonable grounds must make a further report, even if they already reported about the same child."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Call the society only if the society worker has not visited yet"
+        },
+        "rationale": {
+          "en": "Incorrect. The duty to report new information does not depend on what the society has already done."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the client to take her daughter to a walk-in clinic instead"
+        },
+        "rationale": {
+          "en": "Incorrect. Suggesting care does not replace the legal duty to report new reasonable grounds immediately."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "The CYFSA creates an ongoing duty: each time a person has additional reasonable grounds to suspect a child is in need of protection, they must make a further report, even if they reported before."
+    },
+    "references": [
+      {
+        "title": "Child, Youth and Family Services Act, 2017, S.O. 2017, c. 14, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/17c14",
+        "section": "s. 125 (2)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Report child abuse and neglect",
+        "publisher": "Government of Ontario, Ministry of Children, Community and Social Services",
+        "url": "https://www.ontario.ca/page/report-child-abuse-and-neglect",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-018",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW suspects a client's teenage son, age 13, is being abused but worries that reporting would break the client's confidentiality under privacy law. Which statement is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The duty to report overrides confidentiality and protects good-faith reporters"
+        },
+        "rationale": {
+          "en": "Correct. The CYFSA duty applies even to confidential information and prevails over PHIPA. No action can be taken against a reporter unless they act maliciously or without reasonable grounds."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Privacy law means the PSW must first get the client's written consent to report"
+        },
+        "rationale": {
+          "en": "Incorrect. Consent is not needed. The reporting duty overrides privacy legislation, including PHIPA."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The PSW should report only if the boy himself agrees to the report"
+        },
+        "rationale": {
+          "en": "Incorrect. The duty is the PSW's and does not depend on the child's agreement."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The PSW can be sued by the family for any report that is not proven"
+        },
+        "rationale": {
+          "en": "Incorrect. Reporters are protected unless they act maliciously or without reasonable grounds; a report does not have to be proven."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "The duty to report a child in need of protection applies even when information is confidential or privileged (except lawyer-client privilege) and prevails over PHIPA. People who report in good faith on reasonable grounds are protected from legal action."
+    },
+    "references": [
+      {
+        "title": "Child, Youth and Family Services Act, 2017, S.O. 2017, c. 14, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/17c14",
+        "section": "s. 125 (10) and (12)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Report child abuse and neglect",
+        "publisher": "Government of Ontario, Ministry of Children, Community and Social Services",
+        "url": "https://www.ontario.ca/page/report-child-abuse-and-neglect",
+        "section": "Your duty to report overrides professional confidentiality",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-019",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW in a long-term care home is afraid she will lose her job if she reports suspected abuse to the Ministry. What does the Fixing Long-Term Care Act, 2021 say?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "She can be disciplined if her report turns out to be unfounded"
+        },
+        "rationale": {
+          "en": "Incorrect. Retaliation for a report is prohibited, and she is protected from legal action unless she acted maliciously or in bad faith."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "She is only protected if she reports anonymously to the Ministry"
+        },
+        "rationale": {
+          "en": "Incorrect. The protection does not depend on anonymity; anyone who discloses to the Ministry is protected."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "She is protected only after the inspection confirms the abuse"
+        },
+        "rationale": {
+          "en": "Incorrect. The protection applies to the act of reporting, not to the outcome of the inspection."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "No one may dismiss, discipline or intimidate her for making a report"
+        },
+        "rationale": {
+          "en": "Correct. Section 30 prohibits retaliation, which includes dismissing, disciplining or suspending a staff member and intimidating or harassing any person."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Whistle-blowing protection in long-term care (FLTCA s. 30) and retirement homes (RHA s. 115) forbids retaliation against anyone who discloses information to the ministry, the Registrar or an inspector. Retaliation includes dismissal, discipline, penalties, intimidation and harassment."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 30, Whistle-blowing protection",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Retirement Homes Act, 2010, S.O. 2010, c. 11",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/10r11",
+        "section": "s. 115",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Long-term care home complaint process",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/long-term-care-home-complaint-process",
+        "section": "Contact the Ministry of Long-Term Care Family Support and Action Line",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-020",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which statement about a long-term care home's policy to promote zero tolerance of abuse and neglect is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "It applies only to abuse of residents by members of the staff"
+        },
+        "rationale": {
+          "en": "Incorrect. The home must protect residents from abuse by anyone, including visitors and other residents."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "It allows minor incidents to be handled informally without a report"
+        },
+        "rationale": {
+          "en": "Incorrect. The policy must state that abuse and neglect are not tolerated and must explain the duty to make mandatory reports."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "It must be communicated to all staff, residents and their SDMs"
+        },
+        "rationale": {
+          "en": "Correct. The Act requires the home to communicate the zero tolerance policy to all staff, residents and residents' substitute decision-makers."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "It is required only in homes that have had a past abuse incident"
+        },
+        "rationale": {
+          "en": "Incorrect. Every licensee must have a written zero tolerance policy and make sure it is followed."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Every long-term care home must have a written zero tolerance policy that defines abuse and neglect, states they will not be tolerated, explains mandatory reporting, sets out investigation procedures and consequences, and is communicated to staff, residents and SDMs. Retirement homes have a similar duty."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 25, Policy to promote zero tolerance",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Retirement Homes Act, 2010, S.O. 2010, c. 11",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/10r11",
+        "section": "s. 67 (4) and (5)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-021",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 3,
+    "stem": {
+      "en": "Amira, 34, uses a wheelchair and receives home care. While the PSW helps her dress, Amira says her partner controls all her money, checks her phone and has threatened to \"put her in a home\" if she tells anyone. The partner is at work and she says she feels safe today. What is the PSW's best response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Listen, believe her, share helpline information, and tell the supervisor"
+        },
+        "rationale": {
+          "en": "Correct. The PSW believes and supports her, respects her choices, offers information about help, and reports following agency policy."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Call 911 right away, even though Amira says she is safe and asks you not to"
+        },
+        "rationale": {
+          "en": "Incorrect. 911 is for immediate danger. Here she says she is safe, so the PSW supports her and reports to the supervisor."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell Amira she must leave her partner today for her own safety"
+        },
+        "rationale": {
+          "en": "Incorrect. Telling her what to do is not respectful. Leaving is her decision, and pressure can increase her risk."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Talk calmly with the partner when he gets home to calm things down"
+        },
+        "rationale": {
+          "en": "Incorrect. Confronting the abuser can put Amira and the PSW in danger and breaks her confidence."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Intimate partner violence includes psychological abuse, financial control and controlling behaviours. Listen, believe, do not judge or confront the abuser, share information on helplines and shelters, call 911 if there is immediate danger, and report to the supervisor per agency policy."
+    },
+    "references": [
+      {
+        "title": "Intimate partner violence",
+        "publisher": "Government of Ontario, Ministry of Children, Community and Social Services",
+        "url": "https://www.ontario.ca/page/intimate-partner-violence",
+        "section": "About intimate partner violence; Get help for yourself or someone else",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 12, element A",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm agency-policy framing for reporting intimate partner violence involving a capable adult client (no mandatory reporting law unless a child is at risk)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-022",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Wu, 81, lives alone and has been assessed as capable. His home is cluttered, he eats irregularly and he refuses the PSW's offer to tidy up, saying, \"It's my home and I like it this way.\" What is the most appropriate action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Clean up the home while he naps, because the clutter is a fire hazard"
+        },
+        "rationale": {
+          "en": "Incorrect. Acting against a capable person's wishes disrespects his autonomy and damages trust."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Call the police to report that he is neglecting himself"
+        },
+        "rationale": {
+          "en": "Incorrect. There is no immediate danger, and self-neglect by a capable adult is not a crime or a mandatory report."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell him he will have to move into long-term care if he refuses"
+        },
+        "rationale": {
+          "en": "Incorrect. This is a threat and is not the PSW's decision. It could be seen as emotional abuse."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Respect his choice, keep offering help, and report to the supervisor"
+        },
+        "rationale": {
+          "en": "Correct. A capable adult has the right to live at risk. The PSW respects that, keeps offering support and reports observations so the team can follow up."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Self-neglect is a person failing to meet their own basic needs. It is not abuse, but it can increase vulnerability. A capable adult has the right to make their own lifestyle choices; the PSW respects them, offers support and reports observations to the supervisor."
+    },
+    "references": [
+      {
+        "title": "Neglect of Older Adults: An Intervention Guide for Service Providers and Partners in Care (Neglect Module)",
+        "publisher": "Elder Abuse Ontario (now Elder Abuse Prevention Ontario)",
+        "url": "https://seniorsatrisk.cmha.ca/wp-content/uploads/2020/02/Neglect-of-Older-Adults-An-Intervention-Guide-for-Service-Providers-and-Partners-in-Care.pdf",
+        "section": "What is Neglect of an Older Adult?",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Frequently Asked Questions",
+        "publisher": "Elder Abuse Prevention Ontario",
+        "url": "https://eapon.ca/faqs/",
+        "section": "What are the laws for reporting abuse in the community?",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-023",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 2,
+    "stem": {
+      "en": "A resident tells a PSW, \"My daughter grabbed my arm and squeezed it until it hurt.\" The PSW reports it immediately. How should the PSW document the disclosure?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Resident was abused by her daughter today.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This states a conclusion the PSW cannot make. Documentation records what was said and seen, not a judgment."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Resident seems confused and may be making things up.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This adds an unsupported opinion and could discourage follow-up of a real disclosure."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Her exact words in quotes, the time, and what the PSW saw and did"
+        },
+        "rationale": {
+          "en": "Correct. Accurate, factual documentation uses the person's own words in quotation marks, observations such as bruising, the time and who was told."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Nothing yet, until the investigation confirms that abuse took place"
+        },
+        "rationale": {
+          "en": "Incorrect. Documentation must be timely. Waiting for an outcome means details may be lost or forgotten."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Document a disclosure promptly and objectively: the person's exact words in quotation marks, the date and time, what you observed (for example, bruises and their location), and who you reported to. Do not add opinions or conclusions."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 12, element B",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "O. Reg. 215/24: Code of Ethics (Health and Supportive Care Providers Oversight Authority Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/240215",
+        "section": "s. 16, Documentation",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-abuse-neglect-024",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "abuse-neglect",
+    "difficulty": 3,
+    "stem": {
+      "en": "A PSW in a long-term care home tells the charge nurse she saw a coworker push a resident, who then fell. The charge nurse says, \"Leave it with me. She's under a lot of stress, so there's no need to report it.\" What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Accept the decision, since the charge nurse is her supervisor"
+        },
+        "rationale": {
+          "en": "Incorrect. The legal duty to report is the PSW's own. A supervisor cannot cancel it, and discouraging a report is itself an offence."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Make sure the Director is told right away, reporting directly if needed"
+        },
+        "rationale": {
+          "en": "Correct. Anyone with reasonable grounds must report immediately to the Director. The PSW is protected from retaliation for doing so."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Speak to the coworker privately so she knows she was seen"
+        },
+        "rationale": {
+          "en": "Incorrect. Confronting the coworker does not protect the resident and does not meet the duty to report."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wait to see if the resident or the family decides to complain"
+        },
+        "rationale": {
+          "en": "Incorrect. The duty does not depend on a complaint. A delay leaves the resident and others at risk."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "In long-term care, the person with reasonable grounds to suspect abuse must make sure the Director is informed immediately. Staff who coerce, intimidate or discourage someone from reporting commit an offence, and whistle-blowers are protected from retaliation."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 28 (1) and (6); s. 30",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Long-term care home complaint process",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/long-term-care-home-complaint-process",
+        "section": "Contact the Ministry of Long-Term Care Family Support and Action Line",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm how the home's internal reporting policy and the Director report interact (the PSW's personal duty under s. 28)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,1201 @@
+[
+  {
+    "id": "nclex-rn-safety-ipc-076",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "Karim Haddad is colonized with vancomycin-resistant Enterococcus (VRE) and is on contact precautions in acute care. His care plan includes walking in the hallway twice a day. Which instruction should the RN give him?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wear a gown and gloves while walking so you do not contaminate the handrails"
+        },
+        "rationale": {
+          "en": "Incorrect. Clients should not wear isolation gowns or gloves outside their room; hand hygiene is the key measure."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Put on clean gloves before leaving the room to protect the handrails"
+        },
+        "rationale": {
+          "en": "Incorrect. Gloves worn outside the room become contaminated and give false security; hand hygiene is used instead."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Wear a fit-tested N95 respirator whenever you are outside your room"
+        },
+        "rationale": {
+          "en": "Incorrect. VRE spreads by contact, not the airborne route, and N95 respirators are never put on clients."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Clean your hands as you leave the room; you do not need to wear a gown or gloves in the hallway"
+        },
+        "rationale": {
+          "en": "Correct. Clients on contact precautions perform hand hygiene when leaving the room, and it is never appropriate for clients to wear gloves or isolation gowns outside their room."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Contact precautions are always added to Routine Practices. Clients clean their hands on leaving the room; they never wear gloves or isolation gowns outside it. Activity outside the room follows facility policy and IPAC advice."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Contact Precautions",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm local IPAC policy on ambulation outside the room for clients colonized with VRE."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-077",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is planning care for a client on contact precautions for VRE in an acute care hospital. Which measures should be included? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use dedicated or disposable equipment, such as a stethoscope and blood pressure cuff, for this client"
+        },
+        "rationale": {
+          "en": "Correct. Dedicated equipment prevents indirect transmission between clients."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Clean and disinfect any shared equipment before it is used for another client"
+        },
+        "rationale": {
+          "en": "Correct. If common equipment must be used, it is cleaned and disinfected between clients."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Put on gloves on entering and a gown for activities with skin or clothing contact"
+        },
+        "rationale": {
+          "en": "Correct. In acute care, gloves are worn on entry, and a gown when skin or clothing will contact the client or environment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Have the client wear a gown and gloves when walking in the hallway"
+        },
+        "rationale": {
+          "en": "Incorrect. Clients do not wear isolation gowns or gloves outside their room."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Use the same electronic thermometer for the next client after wiping it with a dry tissue"
+        },
+        "rationale": {
+          "en": "Incorrect. A dry tissue does not disinfect; shared equipment needs proper cleaning and disinfection."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Contact precautions in acute care: single room where possible, gloves on entry, gown for contact, dedicated or disposable equipment, and cleaning and disinfection of any shared equipment between clients. Contact transmission (direct and indirect) is the most common route in health care."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Contact Transmission and Contact Precautions",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/10-4-infection-control-and-patient-safety",
+        "section": "10.4 Infection Control and Patient Safety — Contact Precautions",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-078",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "Why is alcohol-based hand rub (ABHR) the preferred method of hand hygiene in clinical care when hands are not visibly soiled?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "It removes visible dirt and organic matter better than washing"
+        },
+        "rationale": {
+          "en": "Incorrect. Organic matter inhibits alcohol; visibly soiled hands need soap and water."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "It destroys all bacterial spores, including C. difficile"
+        },
+        "rationale": {
+          "en": "Incorrect. Alcohol does not reliably remove spores; soap and water are theoretically more effective for them."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "It rapidly kills most transient microorganisms, takes less time and is less drying than soap and water"
+        },
+        "rationale": {
+          "en": "Correct. ABHR is faster, more effective than washing when hands are not visibly soiled, and gentler on skin, which supports compliance."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "It can be used instead of gloves when contact with body fluids is expected"
+        },
+        "rationale": {
+          "en": "Incorrect. ABHR does not replace gloves when exposure to body fluids is anticipated."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "ABHR (70–90% alcohol) at the point of care is the gold standard when hands are not visibly soiled because it is fast, effective against most transient bacteria and less irritating; soap and water are used when hands are visibly soiled."
+    },
+    "references": [
+      {
+        "title": "Best Practices for Hand Hygiene in All Health Care Settings, 4th edition",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2014/bp-hand-hygiene.pdf",
+        "section": "ABHR vs. soap and water",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Alcohol-based Hand Rub (ABHR)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-079",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "While irrigating a wound without eye protection, an RN gets a splash of the client's blood in both eyes. Place the RN's actions in the correct order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Go to occupational health or the emergency department for a risk assessment, as directed"
+        },
+        "rationale": {
+          "en": "Third. A clinician assesses the exposure and the need for post-exposure management."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Flush the eyes with running water at an eyewash station"
+        },
+        "rationale": {
+          "en": "First. Immediate first aid reduces the amount of blood in contact with the mucous membranes."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Complete the recommended follow-up testing and treatment"
+        },
+        "rationale": {
+          "en": "Last. Follow-up continues over time according to the risk assessment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Report the exposure immediately to the supervisor or employer"
+        },
+        "rationale": {
+          "en": "Second. Prompt reporting starts the exposure process so that time-sensitive assessment and treatment are not missed."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "a",
+      "c"
+    ],
+    "rationale": {
+      "en": "After exposure to blood or body fluids: give immediate first aid (flush eyes, nose or mouth with running water; rinse and gently wash skin), report immediately, then follow medical direction for assessment, treatment and follow-up. Eye protection should be worn when splashes are anticipated."
+    },
+    "references": [
+      {
+        "title": "Needlestick and Sharps Injuries (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/diseases/needlestick_injuries.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-080",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "A long-term care home in Ontario has a laboratory-confirmed influenza outbreak on one unit. Which statement about reporting the outbreak is accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The outbreak needs to be reported only if a resident dies"
+        },
+        "rationale": {
+          "en": "Incorrect. Reporting is required for the outbreak itself, not only for deaths."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Public health is notified only after the outbreak is declared over"
+        },
+        "rationale": {
+          "en": "Incorrect. The public health unit is notified as soon as possible, ideally the same day, when an outbreak is suspected or confirmed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The home must immediately report the confirmed outbreak to the Ministry of Long-Term Care through the critical incident system and notify the local public health unit"
+        },
+        "rationale": {
+          "en": "Correct. LTC homes report confirmed acute respiratory infection outbreaks immediately to the Ministry under the Fixing Long-Term Care Act, 2021 regulation, and health care settings notify the public health unit of suspected or confirmed outbreaks promptly."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The home reports the outbreak once two weeks pass with no new cases"
+        },
+        "rationale": {
+          "en": "Incorrect. Reporting is immediate, so public health can support control measures from the start."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "In Ontario, health care settings notify their local public health unit of a suspected or confirmed outbreak promptly, and long-term care homes must immediately report confirmed ARI outbreaks to the Ministry of Long-Term Care using the critical incident system (s. 115 of O. Reg. 246/22)."
+    },
+    "references": [
+      {
+        "title": "Best Practices for the Prevention of Acute Respiratory Infection Transmission in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/A/24/acute-respiratory-infection-transmission.pdf",
+        "section": "3.5 Outbreak Investigation and Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-081",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "An acute respiratory infection outbreak is suspected on a hospital unit. Which immediate actions should the charge RN expect? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Close the unit to admissions, if possible and appropriate"
+        },
+        "rationale": {
+          "en": "Correct. Pausing admissions limits the number of people exposed."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Restrict staff to working on the unit as much as possible"
+        },
+        "rationale": {
+          "en": "Correct. Limiting staff movement reduces spread to other units."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Assess all clients on the unit for symptoms and test those who are symptomatic"
+        },
+        "rationale": {
+          "en": "Correct. Timely testing of symptomatic clients is the cornerstone of investigation and control."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Move exposed clients from different rooms into one room together"
+        },
+        "rationale": {
+          "en": "Incorrect. Exposed clients from different rooms should not be cohorted, because one may develop infection and expose the others."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Schedule an outbreak management team meeting within about 24 hours"
+        },
+        "rationale": {
+          "en": "Correct. The OMT meets within 24 hours or the next business day to confirm status and direct control measures."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Stop essential caregivers from visiting"
+        },
+        "rationale": {
+          "en": "Incorrect. Access for essential caregivers generally should not be restricted."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Immediate outbreak actions: close to admissions where appropriate, restrict staff movement, place cases on Additional Precautions in single rooms, assess and test symptomatic clients, trace contacts, restrict visitors per policy (not essential caregivers), and convene the outbreak management team."
+    },
+    "references": [
+      {
+        "title": "Best Practices for the Prevention of Acute Respiratory Infection Transmission in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/A/24/acute-respiratory-infection-transmission.pdf",
+        "section": "3.5.1 Overview of Immediate Actions; 3.5.2 Outbreak Management Team Meeting",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-082",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client admitted with presumed pneumonia is receiving an IV broad-spectrum antibiotic. The sputum culture now shows an organism that is susceptible to a narrower-spectrum oral antibiotic. What should the RN do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Continue the current antibiotic until the course is finished without contacting the prescriber"
+        },
+        "rationale": {
+          "en": "Incorrect. Unnecessary broad-spectrum use promotes resistance and adverse effects."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stop the IV antibiotic, because a narrower option is available"
+        },
+        "rationale": {
+          "en": "Incorrect. The RN does not discontinue therapy without an order; the prescriber decides on the change."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Wait for the next scheduled physician rounds in two days"
+        },
+        "rationale": {
+          "en": "Incorrect. Delaying communication of results delays appropriate therapy."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Notify the prescriber of the culture and susceptibility results so therapy can be reassessed"
+        },
+        "rationale": {
+          "en": "Correct. Reassessing therapy when results are available, including narrowing the drug and changing the route, is a core stewardship practice."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Antimicrobial stewardship improves selection, dose, duration and route. Nurses support it by communicating culture and susceptibility results promptly so therapy can be reassessed and narrowed."
+    },
+    "references": [
+      {
+        "title": "Antimicrobial Stewardship",
+        "publisher": "Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/en/health-topics/antimicrobial-stewardship",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Urinary Tract Infection Program (long-term care)",
+        "publisher": "Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/en/health-topics/antimicrobial-stewardship/uti-program",
+        "section": "Five key practice changes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-083",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client returns from surgery and is not yet awake enough to speak. The RN needs to give a scheduled IV antibiotic. How should the RN confirm the client's identity?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Compare two identifiers on the client's wristband, such as full name and medical record number, with the medication record"
+        },
+        "rationale": {
+          "en": "Correct. When the client cannot state their identifiers, two identifiers on the wristband (or other acceptable means per policy) are checked against the MAR."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask the nurse who handed the client over to confirm the client's name"
+        },
+        "rationale": {
+          "en": "Incorrect. A verbal report is not a verified identifier attached to the client."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Confirm the room number on the transfer form"
+        },
+        "rationale": {
+          "en": "Incorrect. Room numbers are never used as client identifiers."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wait until the client can state their name, even if the dose becomes late"
+        },
+        "rationale": {
+          "en": "Incorrect. Identity can be confirmed safely using the wristband, so the dose need not be delayed."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "At least two client-specific identifiers are confirmed before every medication. They may be confirmed verbally by the client, from the wristband, or by other means set by agency policy (such as a photo); room numbers are never identifiers."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
+        "section": "11.1 Rights of Medication Administration — Patient Identification; Safety Measures",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-084",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is planning transfers from bed to chair. For each client, select the most appropriate transfer method."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Full weight-bearing and steady on their feet"
+        },
+        "rationale": {
+          "en": "Stand by for safety. The client can transfer independently; the nurse supervises and encourages participation."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Partial weight-bearing on one leg after an ankle fracture"
+        },
+        "rationale": {
+          "en": "Stand-and-pivot with a gait belt. Clients who can partly bear weight can stand and pivot on the stronger leg with a gait belt."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Non-weight-bearing on both legs and unable to assist"
+        },
+        "rationale": {
+          "en": "Mechanical sling lift. A sling lift carries the client's full weight and protects client and staff."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Weight-bearing as tolerated but mildly unsteady after a knee replacement"
+        },
+        "rationale": {
+          "en": "Stand-and-pivot with a gait belt. The belt allows the nurse to steady the client during the transfer."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Cannot bear weight and cannot follow instructions because of advanced dementia"
+        },
+        "rationale": {
+          "en": "Mechanical sling lift. A dependent client who cannot cooperate needs a mechanical lift."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Stand by for safety"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Stand-and-pivot with a gait belt"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Mechanical sling lift"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c2",
+      "r5": "c3"
+    },
+    "rationale": {
+      "en": "The transfer method matches the client's weight-bearing status and ability to cooperate: stand by for full weight-bearing clients, a stand-and-pivot with a gait belt for partial weight-bearing, and a mechanical lift or slide board for non-weight-bearing or dependent clients."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+        "section": "9.3 Transferring Patients — Weight-Bearing Transfer; Non-Weight-Bearing Transfer",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-085",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "An Ontario hospital is updating its workplace violence program. Under the Occupational Health and Safety Act, which elements must the program include? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Measures and procedures to control the risks identified in the workplace violence risk assessment"
+        },
+        "rationale": {
+          "en": "Correct. The program must include controls for risks likely to expose a worker to physical injury."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Measures and procedures for summoning immediate assistance when violence occurs or is likely to occur"
+        },
+        "rationale": {
+          "en": "Correct. Ways to get immediate help, such as alarms or a response team, are required."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Measures and procedures for workers to report incidents of workplace violence to the employer or supervisor"
+        },
+        "rationale": {
+          "en": "Correct. A reporting process is a required element."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "How the employer will investigate and deal with incidents or complaints of workplace violence"
+        },
+        "rationale": {
+          "en": "Correct. The program must set out the investigation process."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A requirement that workers obtain the client's consent before reporting an assault"
+        },
+        "rationale": {
+          "en": "Incorrect. Reporting workplace violence does not depend on the aggressor's consent."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "A rule that only physical assaults, not threats, are to be reported"
+        },
+        "rationale": {
+          "en": "Incorrect. Under the Act, workplace violence includes attempts and threats of physical force, so these are reported too."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Ontario employers must have a written workplace violence policy (reviewed at least annually), assess violence risks, and maintain a program with risk controls, ways to summon immediate assistance, a reporting process and an investigation process."
+    },
+    "references": [
+      {
+        "title": "Occupational Health and Safety Act, R.S.O. 1990, c. O.1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/90o01",
+        "section": "s. 1 (definition of workplace violence); ss. 32.0.1 to 32.0.3",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-086",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "What is the stated purpose of Ontario's Patient Restraints Minimization Act, 2001?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "To allow hospitals to restrain clients whenever a family member requests it"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraint is permitted only within the Act's criteria, such as preventing serious bodily harm."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "To govern restraint of involuntary clients in psychiatric facilities"
+        },
+        "rationale": {
+          "en": "Incorrect. The Act does not apply where the Mental Health Act governs restraint in psychiatric facilities."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "To require restraints for all clients at high risk of falls"
+        },
+        "rationale": {
+          "en": "Incorrect. The Act aims to reduce restraint use; restraints are not a fall-prevention strategy."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "To minimize the use of restraints and encourage hospitals and facilities to use alternative methods whenever possible"
+        },
+        "rationale": {
+          "en": "Correct. The Act's purposes are to minimize restraint use and encourage alternatives when needed to prevent serious bodily harm."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "The Patient Restraints Minimization Act, 2001 applies to Ontario public and private hospitals and prescribed facilities. Its purposes are to minimize restraint use and to encourage alternative methods; facilities must have policies, train staff, monitor restrained clients and keep records."
+    },
+    "references": [
+      {
+        "title": "Patient Restraints Minimization Act, 2001, S.O. 2001, c. 16",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/01p16",
+        "section": "ss. 1, 2, 3, 7, 8",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-087",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RN is applying the START triage system at a mass casualty scene. Place the assessment steps in the order they are performed."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Check the radial pulse or capillary refill"
+        },
+        "rationale": {
+          "en": "Fourth. An absent radial pulse or capillary refill over 2 seconds is tagged red."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Direct everyone who can walk to a designated area"
+        },
+        "rationale": {
+          "en": "First. People who can walk are tagged green (minor) and moved away so responders can focus on others."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the person to follow a simple command"
+        },
+        "rationale": {
+          "en": "Last. Inability to follow commands is tagged red; otherwise the person is yellow (delayed)."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Count the respiratory rate"
+        },
+        "rationale": {
+          "en": "Third. A rate above 30 per minute is tagged red (immediate)."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Check whether the person is breathing, repositioning the airway if not"
+        },
+        "rationale": {
+          "en": "Second. Breathing is assessed first in those who cannot walk; no breathing after repositioning means black."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "e",
+      "d",
+      "a",
+      "c"
+    ],
+    "rationale": {
+      "en": "START triage moves from ability to walk, to respirations, to perfusion, to mental status, so many casualties can be sorted quickly into red, yellow, green and black categories."
+    },
+    "references": [
+      {
+        "title": "Population Health for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/population-health/pages/32-5-the-nurses-role-in-emergency-preparedness-and-disaster-response",
+        "section": "32.5 The Nurse's Role in Emergency Preparedness and Disaster Response",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: step sequence and thresholds follow the START algorithm figure in the source; confirm against the provincial mass-casualty triage protocol."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-088",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "During a winter home visit, an RN learns that everyone in the household has had headaches, nausea and drowsiness for several days, and that the symptoms improve when they are away from home. What is the priority action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Open a window and suggest acetaminophen for the headaches"
+        },
+        "rationale": {
+          "en": "Incorrect. This leaves the family exposed and treats only symptoms."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Arrange influenza testing, since all members are ill"
+        },
+        "rationale": {
+          "en": "Incorrect. Symptoms that improve away from home point to an environmental cause, not influenza."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Have everyone leave the home now and call emergency services from outside"
+        },
+        "rationale": {
+          "en": "Correct. The pattern suggests carbon monoxide exposure, which can be fatal; getting everyone into fresh air and calling for help come first."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Advise the family to buy a carbon monoxide alarm at their next opportunity"
+        },
+        "rationale": {
+          "en": "Incorrect. An alarm is important prevention, but immediate removal from the source comes first."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Carbon monoxide exposure in homes can be fatal. Suspect it when several household members have headache, nausea or drowsiness that improves away from home; remove everyone from the source first, then get emergency help. Teach prevention, including working CO alarms."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "9.1 Safety: Individual and Environmental — Risk for Poisoning",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: source names carbon monoxide as a fatal home poisoning risk; confirm emergency steps and CO alarm advice against current Canadian guidance."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-089",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is giving a hazardous medication, an oral chemotherapy tablet, to a client. Which practice reduces the RN's occupational exposure?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Follow the agency protocol, wearing the specified PPE and discarding waste in the designated hazardous-drug container"
+        },
+        "rationale": {
+          "en": "Correct. Following protocols for handling and disposal of hazardous drugs such as chemotherapy minimizes exposure."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Crush the tablet on the counter so the client can swallow it more easily"
+        },
+        "rationale": {
+          "en": "Incorrect. Crushing hazardous tablets creates dust that can be inhaled or contaminate surfaces."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Put any leftover medication in the regular garbage"
+        },
+        "rationale": {
+          "en": "Incorrect. Hazardous medication waste requires designated disposal."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Handle the tablet with bare hands because it is film-coated"
+        },
+        "rationale": {
+          "en": "Incorrect. A coating does not remove the need for the PPE set out in the protocol."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Nurses reduce exposure to toxic medications such as chemotherapy by following agency handling protocols, using the specified PPE, and disposing of hazardous waste correctly."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/10-4-infection-control-and-patient-safety",
+        "section": "10.4 Infection Control and Patient Safety — Reducing Risk Exposure",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: source states the principle generally; confirm PPE and disposal details against the agency's hazardous medication policy."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-090",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "Edith Morin, 86, has delirium after a urinary tract infection. She is restless and keeps trying to get up alone, and her family wants to avoid restraints. Which interventions should the RN include in her plan? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep a predictable daily routine with regular meals and scheduled toileting"
+        },
+        "rationale": {
+          "en": "Correct. Routine schedules and meeting basic needs are common alternatives to restraints."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Bring her to a supervised area such as a lounge near the nursing station"
+        },
+        "rationale": {
+          "en": "Correct. Supervised areas reduce her urge to wander while allowing observation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Offer diversion such as music, conversation or looking out a window"
+        },
+        "rationale": {
+          "en": "Correct. Diversion can calm restlessness without limiting movement."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Use a bed or chair exit alarm, or a sitter, if other measures are not enough"
+        },
+        "rationale": {
+          "en": "Correct. Exit alarms and sitters are considered alternatives to restraints."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Apply a vest restraint as the first measure at night"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraints are a last resort and can cause falls, entanglement and injury."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Give a sedative at bedtime to keep her in bed"
+        },
+        "rationale": {
+          "en": "Incorrect. A drug used to control behaviour is a chemical restraint and increases fall risk."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Alternatives to restraints individualize care: routines, toileting, pain relief, diversion, supervised areas, exit alarms and sitters. Restraints, physical or chemical, are a last resort under Ontario law."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-5-limited-movement-devices",
+        "section": "9.5 Limited Movement Devices — Alternatives to Restraints",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Patient Restraints Minimization Act, 2001, S.O. 2001, c. 16",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/01p16",
+        "section": "s. 3",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

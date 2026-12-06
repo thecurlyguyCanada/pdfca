@@ -1,0 +1,2080 @@
+[
+  {
+    "id": "nclex-rn-psychosocial-001",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN in an Ontario emergency department assesses a 4-year-old with bruises in several stages of healing on the back and upper arms. The parent says the child “just falls a lot.” The RN has reasonable grounds to suspect abuse. Which action best meets the RN's legal duty?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Report the suspicion directly to a children's aid society without delay"
+        },
+        "rationale": {
+          "en": "Correct. Ontario's Child, Youth and Family Services Act, 2017 requires a professional with reasonable grounds to suspect a child is in need of protection to report promptly and personally to a children's aid society."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask the charge nurse to make one report on behalf of the whole care team"
+        },
+        "rationale": {
+          "en": "Incorrect. The duty to report is personal. The RN may inform the team, but cannot rely on someone else to report on the RN's behalf."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Wait until the physician confirms that the injuries are non-accidental"
+        },
+        "rationale": {
+          "en": "Incorrect. The legal threshold is reasonable grounds to suspect, not proof. Delaying a report can leave the child at risk."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Question the parent about each bruise and document the answers before deciding"
+        },
+        "rationale": {
+          "en": "Incorrect. Investigation is the children's aid society's role. Confronting the parent may increase risk to the child and delay the report."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Under s. 125 of the Child, Youth and Family Services Act, 2017, a professional who has reasonable grounds to suspect that a child is or may be in need of protection must promptly report the suspicion and the information it is based on to a children's aid society. The duty cannot be delegated, and it continues if new grounds arise after a report."
+    },
+    "references": [
+      {
+        "title": "Child, Youth and Family Services Act, 2017, S.O. 2017, c. 14, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/17c14",
+        "section": "s. 125 Duty to report child in need of protection",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/9-3-anger-abuse-and-violence",
+        "section": "9.3 Anger, Abuse, and Violence: Mandatory Reporting",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-002",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "In an Ontario long-term care home, a resident tells the RN that a PSW on the night shift “slapped my hand hard and called me stupid” when she rang her call bell. The RN sees a red mark on the back of the resident's hand. Which actions should the RN take? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Make sure the resident is safe, then assess and document the injury and the resident's own words"
+        },
+        "rationale": {
+          "en": "Correct. Resident safety comes first, and an objective assessment with the resident's exact words supports the report and follow-up."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wait to report until the home's internal investigation confirms that abuse occurred"
+        },
+        "rationale": {
+          "en": "Incorrect. The Fixing Long-Term Care Act, 2021 requires an immediate report based on reasonable grounds to suspect; proof is not needed first."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Immediately report the suspicion and the information it is based on to the Director (Ministry of Long-Term Care)"
+        },
+        "rationale": {
+          "en": "Correct. Section 28 of the Fixing Long-Term Care Act, 2021 requires anyone with reasonable grounds to suspect abuse of a resident to report immediately to the Director."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the PSW to apologize to the resident before the end of the shift to restore trust"
+        },
+        "rationale": {
+          "en": "Incorrect. Arranging contact between the resident and the alleged abuser may frighten the resident and interfere with the investigation."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Notify the home's management, following the home's abuse policy, so the PSW's contact with residents can be addressed"
+        },
+        "rationale": {
+          "en": "Correct. The home must protect residents during an investigation; informing management under the zero-tolerance abuse policy supports that protection."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Reassure the resident that the PSW probably did not mean it"
+        },
+        "rationale": {
+          "en": "Incorrect. This minimizes the resident's disclosure and discourages future reporting."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Ontario's Fixing Long-Term Care Act, 2021 (s. 28) requires any person who has reasonable grounds to suspect abuse or neglect of a resident that caused or risked harm to report immediately to the Director. The RN keeps the resident safe, documents objectively, follows the home's abuse policy and reports without waiting for proof."
+    },
+    "references": [
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 28 Reporting certain matters to Director",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/9-3-anger-abuse-and-violence",
+        "section": "9.3 Anger, Abuse, and Violence: Mandatory Reporting",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-003",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 29-year-old client at a prenatal clinic has a healing wrist fracture and says she “tripped on the stairs.” Her partner answers most questions for her and stays close beside her. What is the RN's best next action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ask the client in front of her partner whether anyone at home is hurting her"
+        },
+        "rationale": {
+          "en": "Incorrect. Asking with the partner present is unsafe and may put the client at greater risk after the visit."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Arrange time to speak with the client alone and ask her directly, in private, about her safety at home"
+        },
+        "rationale": {
+          "en": "Correct. Cues suggest possible intimate partner violence. Screening must happen privately so the client can disclose safely."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Report suspected abuse to the police right away, without discussing it with the client"
+        },
+        "rationale": {
+          "en": "Incorrect. A capable adult generally decides whether to involve police. The RN first assesses safety privately; a child protection duty applies only if a child is at risk."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Accept the explanation and document the injury as a fall on the stairs"
+        },
+        "rationale": {
+          "en": "Incorrect. This misses important cues (an injury that may not fit the story and a controlling partner) and the chance to offer help."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Pregnancy is a time of increased risk for intimate partner violence. The nurse screens privately, asks directly and without judgment, documents objectively, and offers safety planning and community resources. Trauma-informed care means asking the client privately who she wants present, not expecting her to ask others to leave."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/9-3-anger-abuse-and-violence",
+        "section": "9.3 Anger, Abuse, and Violence",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/6-5-trauma-informed-care",
+        "section": "6.5 Trauma-Informed Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm that Ontario has no general mandatory report for intimate partner violence against a capable adult (child protection duty still applies if a child is at risk)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-004",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client admitted with major depressive disorder says, “I don't think I'll ever feel normal again.” Which response by the RN is most therapeutic?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“Everyone feels that way at first. You'll be fine soon.”"
+        },
+        "rationale": {
+          "en": "Incorrect. This is false reassurance; it discounts the client's feelings and closes the conversation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“Why do you think you won't ever feel normal?”"
+        },
+        "rationale": {
+          "en": "Incorrect. “Why” questions can sound accusatory and make the client defensive."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“You feel that things won't get better. Tell me more about that.”"
+        },
+        "rationale": {
+          "en": "Correct. Reflecting the feeling and using an open-ended invitation encourages the client to explore their thoughts."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“You should focus on the good things in your life.”"
+        },
+        "rationale": {
+          "en": "Incorrect. This gives advice and implies judgment (“should”), which minimizes the client's experience."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Therapeutic techniques such as reflecting feelings, restating and open-ended questions keep the focus on the client. Barriers include false reassurance, “why” questions, giving advice, minimizing and changing the subject."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/3-1-therapeutic-communication-and-relationships",
+        "section": "3.1 Therapeutic Communication and Relationships",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-005",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 45-year-old client being treated for depression on a medical unit tells the RN, “My family would be better off without me.” Which response should the RN make first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“Your family loves you and would be devastated if something happened.”"
+        },
+        "rationale": {
+          "en": "Incorrect. This dismisses the client's feelings and may induce guilt; it does not assess suicide risk."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“Let's talk about something more cheerful for a while.”"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the subject blocks communication and ignores a possible suicide warning sign."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“I'll ask the psychiatrist to see you when the team rounds tomorrow.”"
+        },
+        "rationale": {
+          "en": "Incorrect. A referral may be needed, but the RN must assess the risk now; waiting until tomorrow could be unsafe."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“Are you thinking about killing yourself?”"
+        },
+        "rationale": {
+          "en": "Correct. The statement is a warning sign. Asking directly and clearly about suicide is the first step in assessing risk and does not plant the idea."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Statements about being a burden or others being better off are warning signs of suicide. The nurse asks directly about suicidal thoughts, then about plan, means, timeline and reasons for living, and starts protective measures as indicated. Asking about suicide does not increase risk."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3 Self-Harm and Suicide",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-006",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is helping a client who was admitted after a suicide attempt write a safety plan before discharge. Which elements belong in the plan? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The client's own warning signs and triggers that a crisis may be developing"
+        },
+        "rationale": {
+          "en": "Correct. Recognizing personal warning signs is the first step of a safety plan."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Coping strategies the client can use on their own, such as going for a walk or listening to music"
+        },
+        "rationale": {
+          "en": "Correct. Internal coping strategies help the client manage distress before it escalates."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A signed no-suicide contract as the main safeguard"
+        },
+        "rationale": {
+          "en": "Incorrect. No-suicide contracts are not an evidence-based safeguard and do not replace a collaborative safety plan."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "People and crisis contacts to reach, including the 9-8-8 Suicide Crisis Helpline (call or text) and 9-1-1"
+        },
+        "rationale": {
+          "en": "Correct. A plan lists supportive people, professionals and crisis lines available 24 hours a day."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Steps to make the home safer, such as removing or locking up medications and other lethal means"
+        },
+        "rationale": {
+          "en": "Correct. Restricting access to lethal means is a core part of safety planning."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "An agreement that the RN will keep the client's suicidal thoughts confidential from the team"
+        },
+        "rationale": {
+          "en": "Incorrect. Risk to life cannot be kept secret from the care team; the RN must share it to keep the client safe."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "A safety plan is personalized and written with the client. It lists warning signs, coping strategies, supportive people, professional and crisis contacts (in Canada, 9-8-8 by call or text, 24/7) and steps to restrict lethal means. Admission and the period after discharge are times of elevated risk."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3 Self-Harm and Suicide",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Mental health support: Get help",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html",
+        "section": "9-8-8 Suicide Crisis Helpline",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-007",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN on a withdrawal management unit reviews findings for several clients. For each finding, indicate whether it is more consistent with alcohol withdrawal or opioid withdrawal."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Frequent yawning, runny nose and goosebumps (piloerection)"
+        },
+        "rationale": {
+          "en": "Opioid withdrawal. Yawning, rhinorrhea, tearing and piloerection are typical opioid withdrawal signs and are scored on the COWS."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Fever, tachycardia, diaphoresis and visual hallucinations 72 hours after the last drink"
+        },
+        "rationale": {
+          "en": "Alcohol withdrawal. These signs suggest delirium tremens, which usually begins 48 to 96 hours after the last drink."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Dilated pupils with abdominal cramps and diarrhea"
+        },
+        "rationale": {
+          "en": "Opioid withdrawal. Opioids constrict pupils and slow the gut, so withdrawal causes the opposite: dilated pupils and GI hyperactivity."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Reports feeling bugs crawling under the skin, scored as a tactile disturbance on the CIWA-Ar"
+        },
+        "rationale": {
+          "en": "Alcohol withdrawal. Tactile disturbance is one of the 10 CIWA-Ar items used to rate alcohol withdrawal."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Hand tremor, anxiety and headache scored on a 10-item scale that guides benzodiazepine doses"
+        },
+        "rationale": {
+          "en": "Alcohol withdrawal. The CIWA-Ar (tremor, anxiety, headache and other items) guides symptom-triggered benzodiazepine treatment."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Alcohol withdrawal"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Opioid withdrawal"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c2",
+      "r2": "c1",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c1"
+    },
+    "rationale": {
+      "en": "Alcohol withdrawal is rated with the CIWA-Ar and can progress to seizures and delirium tremens; it is treated with benzodiazepines. Opioid withdrawal is rated with the COWS; it causes dilated pupils, yawning, rhinorrhea, piloerection, GI upset and aching, and is rarely life-threatening on its own."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-2-alcohol-use-disorder",
+        "section": "19.2 Alcohol Use Disorder",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-4-opioid-use-disorder",
+        "section": "19.4 Opioid Use Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: opioid withdrawal sign list (yawning, rhinorrhea, piloerection, mydriasis, diarrhea) is not detailed in the cited OpenStax section; verify against a COWS source."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-008",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client admitted for a hip fracture reports drinking heavily every day; the last drink was 30 hours ago. The CIWA-Ar score has risen from 6 to 18. Heart rate is 118 beats/min, BP 162/98 mm Hg, and the client has a hand tremor and is anxious and sweating. A symptom-triggered lorazepam protocol is ordered. What should the RN do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the lorazepam dose the protocol specifies for this score, then reassess"
+        },
+        "rationale": {
+          "en": "Correct. A rising CIWA-Ar score with autonomic signs shows worsening withdrawal; symptom-triggered benzodiazepine treatment helps prevent seizures and delirium."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Recheck the CIWA-Ar in 4 hours to confirm the trend before giving medication"
+        },
+        "rationale": {
+          "en": "Incorrect. The score already meets the threshold for treatment; delaying increases the risk of seizures and delirium tremens."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give acetaminophen for the headache and encourage oral fluids"
+        },
+        "rationale": {
+          "en": "Incorrect. Comfort measures help but do not treat moderate to severe alcohol withdrawal."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Apply wrist restraints to prevent a fall while the client is tremulous"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraints are a last resort and do not treat the cause; they can increase agitation and injury."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "The CIWA-Ar is the most widely used tool to decide whether medically supervised alcohol withdrawal management is needed; scores below about 10 usually need no medication. Rising scores are treated promptly with benzodiazepines per protocol, with seizure precautions, close monitoring and notification of the prescriber if scores keep climbing."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-2-alcohol-use-disorder",
+        "section": "19.2 Alcohol Use Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-009",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with long-standing alcohol use disorder becomes confused on the second hospital day. The RN notes new nystagmus and an unsteady, wide-based gait. Which intervention should the RN anticipate as the priority?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Holding all food and fluids until the confusion clears"
+        },
+        "rationale": {
+          "en": "Incorrect. Withholding nutrition worsens deficiencies; the client needs thiamine and nutritional support."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Intravenous thiamine as ordered"
+        },
+        "rationale": {
+          "en": "Correct. Confusion, nystagmus and ataxia suggest Wernicke's encephalopathy from thiamine deficiency; prompt thiamine can prevent progression to Korsakoff syndrome."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A one-to-one sitter only, with reassessment the next morning"
+        },
+        "rationale": {
+          "en": "Incorrect. Supervision may help safety, but the underlying cause needs urgent treatment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Oral naltrexone to reduce alcohol cravings"
+        },
+        "rationale": {
+          "en": "Incorrect. Naltrexone supports long-term abstinence but does not treat this acute neurological emergency."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Chronic alcohol use depletes thiamine and magnesium. Wernicke's encephalopathy (confusion, nystagmus, ataxia) is an acute, life-threatening condition treated with IV thiamine; untreated, it can progress to irreversible Korsakoff syndrome."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-2-alcohol-use-disorder",
+        "section": "19.2 Alcohol Use Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-010",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN finds a client unresponsive in a hospital washroom with pinpoint pupils and a respiratory rate of 6 breaths/min. After calling for help, the RN gives one dose of intranasal naloxone and supports breathing with a bag-valve mask. After 3 minutes there is no response. What should the RN do next?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wait 10 more minutes for the first dose to take full effect"
+        },
+        "rationale": {
+          "en": "Incorrect. Naloxone usually works within about 2 minutes; waiting prolongs hypoxia."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stop ventilation and place the client in the recovery position"
+        },
+        "rationale": {
+          "en": "Incorrect. The client is still not breathing adequately; ventilation must continue."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give a second dose of naloxone and continue ventilation"
+        },
+        "rationale": {
+          "en": "Correct. If there is no response after 2 to 3 minutes, another dose can safely be given while breathing support continues."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Rub the sternum firmly to see whether pain will rouse the client"
+        },
+        "rationale": {
+          "en": "Incorrect. A painful stimulus does not reverse opioid toxicity and delays treatment."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "The opioid overdose triad is pinpoint pupils, respiratory depression and decreased level of consciousness. Naloxone displaces opioids from receptors and begins working within about 2 minutes; repeat doses are given every 2 to 3 minutes if needed while breathing is supported."
+    },
+    "references": [
+      {
+        "title": "Naloxone",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/opioids/naloxone.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-4-opioid-use-disorder",
+        "section": "19.4 Opioid Use Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-011",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is teaching a family member how to use a take-home naloxone kit. Complete the teaching statement."
+    },
+    "template": {
+      "en": "Naloxone usually starts to work within about [[b1]] minutes. Its effect lasts about 30 to 120 minutes, and many opioids last longer, so the person may [[b2]]. For this reason, after giving naloxone you should call 9-1-1 and [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "15"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "45"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Health Canada states naloxone can begin working within about 2 minutes, and another dose can be given after 2 to 3 minutes if there is no response."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "slip back into an overdose as the naloxone wears off"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "become dependent on naloxone"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "have an allergic reaction hours later"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Because naloxone is short-acting, opioid effects can return once it wears off, so repeat doses may be needed."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "stay with the person until help arrives"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "let the person sleep it off alone"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "give the person coffee to keep them awake"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Staying with the person allows repeat doses and rescue breathing if symptoms return; emergency care is still needed."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Naloxone temporarily reverses opioid overdose. Teach the steps: know the signs, call 9-1-1, give naloxone, support breathing and stay with the person. Kits are available at most pharmacies without a prescription, and the Good Samaritan Drug Overdose Act protects people who call for help from simple possession charges."
+    },
+    "references": [
+      {
+        "title": "Naloxone",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/opioids/naloxone.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-012",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client who has just been told by the surgeon that his discharge is delayed shouts at the RN that his lunch tray is cold. Which defence mechanism is the client most likely using?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Projection"
+        },
+        "rationale": {
+          "en": "Incorrect. Projection attributes one's own unacceptable thoughts or feelings to someone else."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Reaction formation"
+        },
+        "rationale": {
+          "en": "Incorrect. Reaction formation is acting in a way opposite to one's true feelings, such as being overly friendly when angry."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Regression"
+        },
+        "rationale": {
+          "en": "Incorrect. Regression is returning to behaviour from an earlier developmental stage."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Displacement"
+        },
+        "rationale": {
+          "en": "Correct. Displacement transfers feelings about one person or situation (the surgeon's news) onto a safer target (the RN)."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Defence mechanisms reduce anxiety in the short term. In displacement, feelings toward one person are redirected to another, for example anger at the physician expressed toward the nurse. The nurse responds with active listening and does not take the anger personally or confront the defence directly."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/2-1-psychoanalytic-theories-and-therapies",
+        "section": "2.1 Psychoanalytic Theories and Therapies (defence mechanisms)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-013",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "Read the nurse's note for a client on an inpatient mental health unit. Highlight the findings that require the RN to reassess suicide risk immediately."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Client is a 52-year-old man admitted 3 days ago with major depressive disorder. "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Today he gave his watch and guitar to his roommate. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Giving away valued possessions is a recognized warning sign of suicide."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "He ate 75% of breakfast. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Adequate intake is reassuring and is not a suicide warning sign."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "He told staff, “It won't matter much longer.” "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Indirect statements about not being around are warning signs that must be followed by direct questions."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "His wife visited for an hour this afternoon. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A family visit is a protective social contact, not a warning sign by itself."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "After weeks of withdrawal, he has been unusually calm and energetic since yesterday. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A sudden lift in energy or calm can mean the client has made a decision and now has the energy to act."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "He attended the morning group. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Taking part in treatment activities is expected and not concerning on its own."
+        }
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "He asked a staff member what time the night checks happen."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Asking about the timing of observation may indicate planning to avoid detection."
+        }
+      }
+    ],
+    "answer": [
+      "s2",
+      "s4",
+      "s6",
+      "s8"
+    ],
+    "rationale": {
+      "en": "Warning signs include giving away possessions, talking about not being around, a sudden change in mood or energy, and behaviour that suggests planning. Any new warning sign calls for an immediate, direct suicide risk assessment and a review of the observation level."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3 Self-Harm and Suicide",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-014",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 34-year-old client who has disclosed a history of sexual assault needs a pelvic examination. Which actions by the RN reflect trauma-informed care? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Introduce yourself and explain your role at the start of the visit"
+        },
+        "rationale": {
+          "en": "Correct. Knowing who is present and why builds safety and trust."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask the client for details of the assault to identify specific triggers"
+        },
+        "rationale": {
+          "en": "Incorrect. Pressing for disclosure can retraumatize; clients choose when and how much to share."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Explain each step before doing it and tell the client they can ask to pause or stop"
+        },
+        "rationale": {
+          "en": "Correct. Anticipatory guidance and control over the pace support choice and empowerment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask permission before touching and watch for nonverbal signs of distress"
+        },
+        "rationale": {
+          "en": "Correct. Consent before touch and attention to nonverbal cues reduce the risk of retraumatization."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Stand between the client and the door so the client feels protected"
+        },
+        "rationale": {
+          "en": "Incorrect. Both the client and the nurse should have clear access to the exit; blocking the door can feel threatening."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Ask the client privately whom they would like present during the examination"
+        },
+        "rationale": {
+          "en": "Correct. Asking privately respects the client's choice without forcing them to ask others to leave."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Trauma-informed care assumes any client may have a trauma history and applies the principles of safety, trustworthiness and transparency, collaboration, choice and empowerment, and attention to cultural, historical and gender issues to avoid retraumatization."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/6-5-trauma-informed-care",
+        "section": "6.5 Trauma-Informed Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-015",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A First Nations client admitted with pneumonia asks whether her family can bring an Elder to the hospital to hold a smudging ceremony. Which action by the RN best supports culturally safe care?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Arrange the ceremony with the Indigenous patient navigator and spiritual care team, following hospital policy"
+        },
+        "rationale": {
+          "en": "Correct. Facilitating ceremonies and involving Elders and Indigenous navigators, as requested, is part of culturally safe care."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain that smoke is not permitted anywhere in the hospital and suggest that she pray quietly instead"
+        },
+        "rationale": {
+          "en": "Incorrect. This dismisses the request without exploring options; many facilities have policies to accommodate smudging safely."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell her the family can plan the ceremony at home once she has been discharged"
+        },
+        "rationale": {
+          "en": "Incorrect. Delaying an important spiritual practice disregards the client's needs during illness."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the physician whether the smudging ceremony is medically necessary before deciding"
+        },
+        "rationale": {
+          "en": "Incorrect. Cultural and spiritual practices do not require medical justification; the client's needs and rights guide care."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Culturally safe care incorporates Indigenous cultural rights, values and practices, including ceremonies, into the plan of care, and involves family, Elders, Indigenous cultural navigators and interpreters as the client requests. Oxygen safety and hospital policy are addressed through planning, not refusal."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Indigenous Cultural Safety, Cultural Humility, and Anti-racism",
+        "publisher": "BC College of Nurses and Midwives",
+        "url": "https://www.bccnm.ca/Documents/cultural_safety_humility/All_PS_cultural_safety_humility.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-016",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "During orientation, a new graduate RN asks how to know whether care for Indigenous clients is culturally safe. Which statement by the preceptor is most accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“It's achieved once you've learned the customs of each cultural group you care for.”"
+        },
+        "rationale": {
+          "en": "Incorrect. Knowledge of customs helps but can lead to stereotyping; cultural safety is about the client's experience, not a checklist."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“It's determined by whether the client experiences the care as respectful and safe.”"
+        },
+        "rationale": {
+          "en": "Correct. Cultural safety is an outcome defined by the person receiving care, supported by the nurse's cultural humility and self-reflection."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“It means treating every client exactly the same regardless of background.”"
+        },
+        "rationale": {
+          "en": "Incorrect. Identical treatment ignores the effects of colonialism, racism and trauma on clients' health care experiences."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“It's met when the hospital has a diversity policy in place.”"
+        },
+        "rationale": {
+          "en": "Incorrect. Policies support, but cannot ensure, safe experiences; individual practice and anti-racist action are required."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Cultural safety is judged by the client. It requires cultural humility (self-reflection on one's own biases, privilege and power), ongoing learning about colonialism and Indigenous-specific racism, anti-racist action, and person-led, trauma-informed care."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Indigenous Cultural Safety, Cultural Humility, and Anti-racism",
+        "publisher": "BC College of Nurses and Midwives",
+        "url": "https://www.bccnm.ca/Documents/cultural_safety_humility/All_PS_cultural_safety_humility.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm wording that cultural safety is defined by the client (e.g., First Nations Health Authority definition); BCCNM standard emphasizes humility and client-led care."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-017",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN assesses several clients in an outpatient clinic. For each description, indicate the level of anxiety it best represents."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Alert and attentive; notices details and solves problems well before an exam"
+        },
+        "rationale": {
+          "en": "Mild anxiety sharpens alertness and motivation and does not disrupt functioning."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Sweating with a fast heart rate; narrowed focus but can concentrate when the nurse redirects"
+        },
+        "rationale": {
+          "en": "Moderate anxiety narrows the perceptual field, but the person can still attend with direction."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Cannot focus even with direction; chest tightness and catastrophic thinking"
+        },
+        "rationale": {
+          "en": "Severe anxiety greatly reduces focus and causes marked physical symptoms and impaired functioning."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Terrified, feels about to die, cannot follow simple instructions and has disorganized thinking"
+        },
+        "rationale": {
+          "en": "Panic is sudden, intense fear with loss of ability to process information; it needs immediate calm, directive support."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Mild"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Moderate"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Severe"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Panic"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4"
+    },
+    "rationale": {
+      "en": "Anxiety ranges from mild (adaptive, heightened alertness) to moderate (narrowed focus), severe (marked impairment) and panic (disorganization, intense fear). Nursing interventions match the level: problem-solving and teaching work at mild to moderate levels, while severe and panic levels need a calm presence, simple directions and a safe, quiet environment."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/17-1-stress-and-anxiety",
+        "section": "17.1 Stress and Anxiety",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-018",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client in the emergency department is hyperventilating, trembling and says, “I'm dying, I can't breathe.” Cardiac causes have been ruled out and the provider has diagnosed a panic attack. Which action should the RN take first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Teach the client how cognitive behavioural therapy can prevent future attacks"
+        },
+        "rationale": {
+          "en": "Incorrect. A person in panic cannot process new information; teaching is for later, when anxiety is lower."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Leave the client alone in a quiet room to calm down"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving a client in panic alone increases fear and is unsafe."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Stay with the client, speak in short, calm sentences and guide slow breathing"
+        },
+        "rationale": {
+          "en": "Correct. A calm presence, simple directions and slow breathing help reduce the physical symptoms of panic."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the client to explain what triggered the attack"
+        },
+        "rationale": {
+          "en": "Incorrect. Exploring triggers requires reasoning the client cannot do during panic; it is done once the client is calm."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "During panic, the nurse stays with the client, uses short, simple statements in a calm voice, reduces stimulation and guides slow breathing or grounding. Exploring causes and teaching coping skills such as CBT happen after the anxiety level falls."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/17-1-stress-and-anxiety",
+        "section": "17.1 Stress and Anxiety",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-019",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with schizophrenia is seen whispering and looking toward an empty corner of the room. When approached, the client says, “The voices are talking about me again.” Which actions should the RN take? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ask what the voices are saying"
+        },
+        "rationale": {
+          "en": "Correct. Knowing the content of hallucinations is essential to assess risk."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell the client the voices are not real and will go away if ignored"
+        },
+        "rationale": {
+          "en": "Incorrect. Arguing about the experience damages trust; the voices feel real to the client."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask whether the voices are telling the client to harm self or others"
+        },
+        "rationale": {
+          "en": "Correct. Command hallucinations can direct self-harm or violence and require immediate safety measures."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Say that you do not hear the voices but understand they are real and upsetting to the client"
+        },
+        "rationale": {
+          "en": "Correct. This presents reality while acknowledging the client's experience."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Leave the client alone so as not to interrupt the experience"
+        },
+        "rationale": {
+          "en": "Incorrect. Withdrawal can increase preoccupation with hallucinations; engagement in reality-based activity is helpful."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Engage the client in a simple, reality-based activity or conversation"
+        },
+        "rationale": {
+          "en": "Correct. Reality-based activities can redirect attention away from hallucinations."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "When a client is hallucinating, the nurse assesses the content (especially command hallucinations), keeps the client and others safe, does not argue or agree, presents reality calmly and uses reality-based activities to redirect attention."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/15-1-schizophrenia",
+        "section": "15.1 Schizophrenia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-020",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client started on haloperidol 10 days ago has a temperature of 39.8 °C, severe muscle rigidity, heavy sweating, BP 168/100 mm Hg and new confusion. What is the RN's priority action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the PRN benztropine ordered for dystonia and reassess in 1 hour"
+        },
+        "rationale": {
+          "en": "Incorrect. Anticholinergics treat dystonia and pseudoparkinsonism, not neuroleptic malignant syndrome."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Encourage oral fluids and recheck the temperature in 4 hours"
+        },
+        "rationale": {
+          "en": "Incorrect. This delays urgent treatment of a life-threatening reaction."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the next scheduled haloperidol dose to treat the confusion"
+        },
+        "rationale": {
+          "en": "Incorrect. Continuing the antipsychotic worsens neuroleptic malignant syndrome."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hold the antipsychotic and notify the prescriber immediately"
+        },
+        "rationale": {
+          "en": "Correct. Fever, rigidity, autonomic instability and altered mental status suggest neuroleptic malignant syndrome, a medical emergency."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Neuroleptic malignant syndrome usually appears within about 2 weeks of starting or changing an antipsychotic. It presents with high fever, rigidity, autonomic instability and confusion. Management is to stop the drug, give supportive care and cooling, and treat as ordered (for example, benzodiazepines or dantrolene)."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/15-1-schizophrenia",
+        "section": "15.1 Schizophrenia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-021",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is planning care for a client in an acute manic episode who paces constantly, has not finished a meal in 2 days and says she is “the smartest person in the hospital.” Complete the care plan."
+    },
+    "template": {
+      "en": "To meet nutrition needs, the RN offers [[b1]]. To reduce escalation, the RN provides [[b2]]. When the client makes grandiose statements, the RN responds by [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "high-calorie finger foods and drinks she can carry"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "three large sit-down meals in the dining room"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "meals only when she asks for them"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "A client in mania may be too distracted to sit for meals; portable, high-calorie foods and fluids support intake while she is active."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a quiet area with low stimulation"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "competitive group games to use up energy"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a lively dayroom with television"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Reducing environmental stimulation helps prevent escalation in mania."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "giving brief, clear, calm direction without arguing"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "pointing out evidence that the statements are false"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "joking along to build rapport"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Challenging grandiose thoughts can escalate the client; calm, concise direction maintains safety and trust."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "In acute mania, safety is the priority. The nurse reduces stimulation, gives calm, concise directions, avoids arguing with grandiose ideas, sets consistent limits and supports nutrition, fluids and rest."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-4-bipolar-disorders",
+        "section": "16.4 Bipolar Disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-022",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client who takes lithium for bipolar I disorder has had vomiting and diarrhea for 2 days. The client now has a coarse hand tremor, slurred speech and confusion. What should the RN do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Hold the next lithium dose and notify the prescriber about a lithium level"
+        },
+        "rationale": {
+          "en": "Correct. Fluid and sodium loss raises lithium levels; coarse tremor and confusion suggest moderate toxicity."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the next dose with food to reduce stomach upset"
+        },
+        "rationale": {
+          "en": "Incorrect. More lithium may worsen toxicity."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Teach the client to reduce salt intake until the diarrhea settles"
+        },
+        "rationale": {
+          "en": "Incorrect. Low sodium intake increases lithium retention and the risk of toxicity."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Reassure the client that tremor is a common, harmless side effect"
+        },
+        "rationale": {
+          "en": "Incorrect. A fine tremor can be expected, but a coarse tremor with confusion is a sign of toxicity."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Lithium has a narrow therapeutic range and an inverse relationship with sodium. Dehydration from vomiting, diarrhea, sweating or low sodium intake raises lithium levels. Early toxicity causes GI upset and fine tremor; coarse tremor, confusion and unsteady gait indicate moderate toxicity. Hold lithium, notify the prescriber and monitor levels and vital signs."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-4-bipolar-disorders",
+        "section": "16.4 Bipolar Disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-023",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 17-year-old client with anorexia nervosa (BMI 14) is on day 3 of nutritional rehabilitation on a medical unit. Which findings should the RN report to the provider immediately? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Fine, downy hair (lanugo) on the arms and back"
+        },
+        "rationale": {
+          "en": "Incorrect. Lanugo is an expected finding of starvation and is not an acute change."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Heart rate 38 beats/min with an irregular rhythm"
+        },
+        "rationale": {
+          "en": "Correct. Severe bradycardia and arrhythmias are life-threatening complications of starvation and refeeding."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Serum potassium 2.8 mmol/L"
+        },
+        "rationale": {
+          "en": "Correct. Hypokalemia can cause dangerous arrhythmias and needs prompt replacement."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Says she is afraid of gaining weight"
+        },
+        "rationale": {
+          "en": "Incorrect. Fear of weight gain is expected and is addressed therapeutically, not as an emergency."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "New confusion and ankle swelling"
+        },
+        "rationale": {
+          "en": "Correct. New delirium and edema during early refeeding can signal refeeding syndrome from rapid fluid and electrolyte shifts."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Cold hands and feet"
+        },
+        "rationale": {
+          "en": "Incorrect. Cool peripheries are an expected finding in starvation."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Early refeeding is gradual and closely monitored because rapid fluid and electrolyte shifts (refeeding syndrome) can cause arrhythmias, delirium and death. Report bradycardia, arrhythmia, low potassium, edema and mental status changes promptly; lanugo, cold extremities and fear of weight gain are expected findings."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/20-2-anorexia-nervosa",
+        "section": "20.2 Anorexia Nervosa",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-024",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client with borderline personality disorder tells the day RN, “You're the only nurse who really understands me. The night nurses are cruel, so I want you to change my plan so I don't have to deal with them.” Which response by the RN is best?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“I'll speak with the night nurses and ask them to be kinder to you from now on.”"
+        },
+        "rationale": {
+          "en": "Incorrect. This accepts the client's split of staff into all-good and all-bad and undermines team consistency."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“All of the nurses follow the same care plan. I'll share your concerns with the team.”"
+        },
+        "rationale": {
+          "en": "Correct. The response takes the concern seriously while keeping boundaries and the same limits across all staff, which reduces splitting."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“You're being manipulative, and that kind of behaviour isn't going to work with me.”"
+        },
+        "rationale": {
+          "en": "Incorrect. This is judgmental and confrontational and is likely to escalate distress."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“Since we get along so well, I'll make an exception to your care plan just this once.”"
+        },
+        "rationale": {
+          "en": "Incorrect. Making exceptions rewards splitting and makes limits inconsistent."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Clients with borderline personality disorder may idealize some staff and devalue others (splitting). The team sets clear limits early and applies them consistently, communicates often, and stays empathic and nonjudgmental. Dialectical behaviour therapy is the gold-standard treatment."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/18-3-nursing-care-and-treatment-approaches",
+        "section": "18.3 Nursing Care and Treatment Approaches (personality disorders)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-psychosocial-025",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A newly admitted client with obsessive-compulsive disorder spends 45 minutes washing their hands each morning and is late for breakfast. What is the RN's best initial approach?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Lock the bathroom after 10 minutes to stop the ritual"
+        },
+        "rationale": {
+          "en": "Incorrect. Abruptly preventing a ritual sharply increases anxiety, which the ritual is relieving."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell the client that the handwashing is irrational and unnecessary"
+        },
+        "rationale": {
+          "en": "Incorrect. Clients usually know rituals are excessive; pointing this out increases shame without reducing anxiety."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Allow time for the ritual and adjust the schedule around it"
+        },
+        "rationale": {
+          "en": "Correct. Early in treatment, the nurse allows the ritual and plans around it, then works with the team on gradual limits and exposure and response prevention."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hold breakfast until the client arrives in the dining room on time"
+        },
+        "rationale": {
+          "en": "Incorrect. This is punitive, risks poor nutrition and does not address the anxiety behind the compulsion."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Compulsions reduce the anxiety caused by obsessions. Early nursing care allows time for rituals while building trust, then gradually limits them as the client learns other coping. Exposure and response prevention (a form of CBT) and SSRIs are first-line treatments."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/17-3-obsessive-compulsive-and-related-disorders",
+        "section": "17.3 Obsessive-Compulsive and Related Disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

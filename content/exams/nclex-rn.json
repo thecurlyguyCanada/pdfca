@@ -1,0 +1,23 @@
+{
+  "id": "nclex-rn",
+  "name": { "en": "NCLEX-RN", "fr": "NCLEX-RN" },
+  "longName": { "en": "NCLEX-RN® exam (Canada)", "fr": "Examen NCLEX-RN® (Canada)" },
+  "slug": { "en": "nclex-rn", "fr": "nclex-rn" },
+  "blueprint": "nclex-rn",
+  "product": "exam:nclex-rn",
+  "itemTypes": ["mcq", "sata", "ordered", "matrix", "cloze", "highlight", "bowtie", "calc"],
+  "requiredLocales": ["en"],
+  "frStatus": "planned",
+  "scoring": { "sata": "plus-minus", "matrix": "zero-one", "cloze": "zero-one", "highlight": "plus-minus", "bowtie": "zero-one", "ordered": "all-or-nothing" },
+  "mock": {
+    "items": 85,
+    "minutes": 300,
+    "adaptive": true,
+    "note": {
+      "en": "The real NCLEX-RN is a computer adaptive test of 85 to 150 items in up to 5 hours, including 3 case studies. Our mock uses an adaptive-style difficulty ramp over 85 items with case studies; it is not NCSBN's algorithm.",
+      "fr": "Le vrai NCLEX-RN est un test adaptatif informatisé de 85 à 150 questions en 5 heures au maximum, avec 3 études de cas. Notre examen simulé applique une progression de difficulté de type adaptatif sur 85 questions avec études de cas; ce n'est pas l'algorithme du NCSBN."
+    }
+  },
+  "diagnostic": { "items": 25 },
+  "launch": { "targetItems": 800, "minApprovedItems": 800 }
+}

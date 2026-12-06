@@ -1,0 +1,2256 @@
+[
+  {
+    "id": "rex-pn-psychosocial-026",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client tells the practical nurse, “I used to love gardening and seeing my grandchildren, but now nothing feels enjoyable.” How should the nurse document this symptom?",
+      "fr": "Un client dit à l’IAA : « J’adorais jardiner et voir mes petits-enfants, mais maintenant plus rien ne me fait plaisir. » Comment l’IAA doit-elle consigner ce symptôme?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Flight of ideas",
+          "fr": "Fuite des idées"
+        },
+        "rationale": {
+          "en": "Incorrect. Flight of ideas is rapid jumping between topics, typical of mania.",
+          "fr": "Incorrect. La fuite des idées est un passage rapide d’un sujet à l’autre, typique de la manie."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Psychomotor agitation",
+          "fr": "Agitation psychomotrice"
+        },
+        "rationale": {
+          "en": "Incorrect. Psychomotor agitation is restless, purposeless movement, not loss of pleasure.",
+          "fr": "Incorrect. L’agitation psychomotrice est un mouvement agité et sans but, et non une perte de plaisir."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Grandiosity",
+          "fr": "Mégalomanie"
+        },
+        "rationale": {
+          "en": "Incorrect. Grandiosity is an inflated sense of self-importance, seen in mania.",
+          "fr": "Incorrect. La mégalomanie est un sentiment exagéré de sa propre importance, observé dans la manie."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Anhedonia",
+          "fr": "Anhédonie"
+        },
+        "rationale": {
+          "en": "Correct. Anhedonia is the loss of interest or pleasure in activities once enjoyed, a core symptom of depression.",
+          "fr": "Bonne réponse. L’anhédonie est la perte d’intérêt ou de plaisir pour des activités autrefois appréciées; c’est un symptôme central de la dépression."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Depressed mood and anhedonia are core symptoms of major depression. Documenting the client’s own words alongside the clinical term supports accurate assessment.",
+      "fr": "L’humeur dépressive et l’anhédonie sont des symptômes centraux de la dépression majeure. Consigner les propos du client avec le terme clinique favorise une évaluation précise."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-1-depressive-disorders",
+        "section": "16.1 Depressive Disorders",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3 Self-Harm and Suicide",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-027",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A practical nurse is planning care for a client with severe depression who has psychomotor slowing and is eating very little. Which interventions are appropriate? Select all that apply.",
+      "fr": "Une IAA planifie les soins d’un client atteint d’une dépression grave, qui présente un ralentissement psychomoteur et mange très peu. Quelles interventions sont appropriées? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage the client to make major life decisions now to regain control",
+          "fr": "Encourager le client à prendre dès maintenant des décisions de vie importantes pour reprendre le contrôle"
+        },
+        "rationale": {
+          "en": "Incorrect. Major decisions should be postponed while judgment and concentration are affected by depression.",
+          "fr": "Incorrect. Les décisions importantes devraient être reportées tant que le jugement et la concentration sont touchés par la dépression."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Offer simple choices, such as which of two shirts to wear",
+          "fr": "Offrir des choix simples, par exemple entre deux chandails"
+        },
+        "rationale": {
+          "en": "Correct. Limiting choices reduces the burden of decision-making when concentration is impaired.",
+          "fr": "Bonne réponse. Limiter les choix allège le fardeau décisionnel lorsque la concentration est altérée."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Offer short, frequent contacts even when the client says little",
+          "fr": "Offrir des contacts brefs et fréquents, même si le client parle peu"
+        },
+        "rationale": {
+          "en": "Correct. Brief, regular contact shows the client is valued without demanding more energy than they have.",
+          "fr": "Bonne réponse. Des contacts brefs et réguliers montrent au client qu’on se soucie de lui sans exiger plus d’énergie qu’il n’en a."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Monitor food and fluid intake and weight",
+          "fr": "Surveiller l’apport alimentaire et hydrique et le poids"
+        },
+        "rationale": {
+          "en": "Correct. Poor intake can lead to dehydration and weight loss and must be tracked and reported.",
+          "fr": "Bonne réponse. Un faible apport peut entraîner déshydratation et perte de poids; il faut le surveiller et le signaler."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Schedule several group activities each morning to keep the client busy",
+          "fr": "Prévoir plusieurs activités de groupe chaque matin pour occuper le client"
+        },
+        "rationale": {
+          "en": "Incorrect. Overloading a client with low energy can increase feelings of failure; activities are added gradually.",
+          "fr": "Incorrect. Surcharger un client qui manque d’énergie peut accroître son sentiment d’échec; on augmente les activités graduellement."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Assess regularly for suicidal thoughts",
+          "fr": "Évaluer régulièrement les idées suicidaires"
+        },
+        "rationale": {
+          "en": "Correct. Suicide risk assessment is ongoing in severe depression.",
+          "fr": "Bonne réponse. L’évaluation du risque suicidaire est continue en cas de dépression grave."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Care for severe depression focuses on safety, basic needs (nutrition, hydration, sleep, hygiene), short supportive contacts and simple choices, with activity increased gradually as energy returns.",
+      "fr": "Les soins en cas de dépression grave visent la sécurité, les besoins de base (alimentation, hydratation, sommeil, hygiène), des contacts brefs et soutenants et des choix simples, en augmentant graduellement les activités à mesure que l’énergie revient."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-1-depressive-disorders",
+        "section": "16.1 Depressive Disorders",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/24-2-depression",
+        "section": "24.2 Depression",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: interventions reflect standard depression care; reviewer to confirm against the cited OpenStax sections."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-028",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client in an outpatient clinic is hyperventilating, trembling and says, “I think I’m dying!” Cardiac causes have been ruled out and the team has identified a panic attack. What should the practical nurse do first?",
+      "fr": "Une cliente d’une clinique externe hyperventile, tremble et dit : « Je pense que je vais mourir! » Les causes cardiaques ont été écartées et l’équipe a reconnu une crise de panique. Que doit faire l’IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Teach the client how to identify the thoughts that triggered the attack",
+          "fr": "Enseigner à la cliente à reconnaître les pensées qui ont déclenché la crise"
+        },
+        "rationale": {
+          "en": "Incorrect. Cognitive work is not possible during panic; it is done once anxiety decreases.",
+          "fr": "Incorrect. Le travail cognitif est impossible pendant la panique; on le fait une fois l’anxiété diminuée."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Leave the client alone in a quiet room to calm down",
+          "fr": "Laisser la cliente seule dans une pièce calme pour qu’elle se ressaisisse"
+        },
+        "rationale": {
+          "en": "Incorrect. A client in panic should not be left alone; the nurse’s presence provides safety.",
+          "fr": "Incorrect. Une personne en état de panique ne doit pas être laissée seule; la présence de l’IAA est sécurisante."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell the client there is nothing physically wrong, so there is no need to worry",
+          "fr": "Dire à la cliente qu’elle n’a rien sur le plan physique et qu’elle n’a donc pas à s’inquiéter"
+        },
+        "rationale": {
+          "en": "Incorrect. This dismisses very real distress and does not reduce symptoms.",
+          "fr": "Incorrect. Cela nie une détresse bien réelle et ne réduit pas les symptômes."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Stay with the client and use short, calm statements to guide slow breathing",
+          "fr": "Rester avec la cliente et utiliser des phrases courtes et calmes pour guider une respiration lente"
+        },
+        "rationale": {
+          "en": "Correct. At the panic level, perception is severely narrowed. The nurse stays, speaks simply and calmly and guides slow breathing to reduce symptoms.",
+          "fr": "Bonne réponse. Au stade de la panique, la perception est très restreinte. L’IAA reste présente, parle simplement et calmement et guide une respiration lente pour réduire les symptômes."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "As anxiety rises from mild to panic, attention narrows and problem-solving fails. During panic, the nurse stays with the client, uses short simple directions, lowers stimulation and guides breathing or grounding. Teaching waits until anxiety decreases.",
+      "fr": "À mesure que l’anxiété passe de légère à la panique, l’attention se rétrécit et la résolution de problèmes devient impossible. Pendant la panique, l’infirmière reste auprès de la personne, donne des consignes courtes et simples, réduit les stimuli et guide la respiration ou l’ancrage. L’enseignement attend que l’anxiété diminue."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/17-1-stress-and-anxiety",
+        "section": "17.1 Stress and Anxiety",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-029",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "After a panic attack resolves, a client asks the practical nurse what to do if another one starts. Which strategies should the nurse teach? Select all that apply.",
+      "fr": "Une fois sa crise de panique terminée, un client demande à l’IAA quoi faire si une autre crise commence. Quelles stratégies l’IAA doit-elle enseigner? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Grounding by naming things you can see, hear and touch",
+          "fr": "L’ancrage en nommant ce que l’on voit, entend et touche"
+        },
+        "rationale": {
+          "en": "Correct. Using the five senses brings attention back to the present and helps interrupt panic.",
+          "fr": "Bonne réponse. Faire appel aux cinq sens ramène l’attention au moment présent et aide à interrompre la panique."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Drinking coffee or an energy drink to stay alert",
+          "fr": "Boire du café ou une boisson énergisante pour rester alerte"
+        },
+        "rationale": {
+          "en": "Incorrect. Caffeine and stimulants can worsen anxiety symptoms.",
+          "fr": "Incorrect. La caféine et les stimulants peuvent aggraver les symptômes d’anxiété."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Slow, deep breathing",
+          "fr": "La respiration lente et profonde"
+        },
+        "rationale": {
+          "en": "Correct. Slowing the breath reduces physical symptoms of panic.",
+          "fr": "Bonne réponse. Ralentir la respiration réduit les symptômes physiques de la panique."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Avoiding all places where an attack has happened before",
+          "fr": "Éviter tous les endroits où une crise s’est déjà produite"
+        },
+        "rationale": {
+          "en": "Incorrect. Widespread avoidance reinforces fear and can restrict daily life.",
+          "fr": "Incorrect. L’évitement généralisé renforce la peur et peut restreindre la vie quotidienne."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Reminding yourself that the feelings are intense but will pass",
+          "fr": "Se rappeler que les sensations sont intenses, mais qu’elles vont passer"
+        },
+        "rationale": {
+          "en": "Correct. Accurate self-talk counters catastrophic thinking during an attack.",
+          "fr": "Bonne réponse. Un discours intérieur réaliste contrebalance les pensées catastrophiques pendant une crise."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Coping skills for panic include slow breathing, grounding with the five senses and realistic self-talk. Avoiding stimulants and limiting avoidance behaviour helps prevent the cycle of fear from growing.",
+      "fr": "Les stratégies d’adaptation à la panique comprennent la respiration lente, l’ancrage par les cinq sens et un discours intérieur réaliste. Éviter les stimulants et limiter les comportements d’évitement aide à freiner le cycle de la peur."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/17-1-stress-and-anxiety",
+        "section": "17.1 Stress and Anxiety",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-030",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client in an acute manic episode is talking rapidly, interrupting other clients and announcing plans to buy a hotel. Which approach by the practical nurse is most appropriate?",
+      "fr": "Un client en épisode maniaque aigu parle très vite, interrompt les autres clients et annonce son projet d’acheter un hôtel. Quelle approche de l’IAA est la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use brief, clear directions and guide the client to a quieter area",
+          "fr": "Donner des consignes brèves et claires et accompagner le client vers un endroit plus calme"
+        },
+        "rationale": {
+          "en": "Correct. During mania, a calm demeanour, concise directions and reduced stimulation help prevent escalation.",
+          "fr": "Bonne réponse. Pendant la manie, une attitude calme, des consignes concises et une réduction des stimuli aident à prévenir l’escalade."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Point out that the client cannot afford a hotel",
+          "fr": "Faire remarquer au client qu’il n’a pas les moyens d’acheter un hôtel"
+        },
+        "rationale": {
+          "en": "Incorrect. Challenging grandiose ideas tends to increase agitation.",
+          "fr": "Incorrect. Contester les idées de grandeur tend à accroître l’agitation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Encourage the client to lead the afternoon group discussion",
+          "fr": "Encourager le client à animer la discussion de groupe de l’après-midi"
+        },
+        "rationale": {
+          "en": "Incorrect. Group settings are overstimulating during acute mania.",
+          "fr": "Incorrect. Les activités de groupe sont trop stimulantes pendant une manie aiguë."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Engage the client in a long conversation about future plans",
+          "fr": "Engager une longue conversation avec le client sur ses projets d’avenir"
+        },
+        "rationale": {
+          "en": "Incorrect. Lengthy discussion feeds racing thoughts; interactions should be brief and focused.",
+          "fr": "Incorrect. Une longue discussion alimente l’accélération de la pensée; les échanges doivent être brefs et ciblés."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "For acute mania, nursing care focuses on safety, a low-stimulation environment, brief and clear communication, consistent limits and meeting physical needs. Avoid arguing with grandiose thinking.",
+      "fr": "En cas de manie aiguë, les soins visent la sécurité, un environnement peu stimulant, une communication brève et claire, des limites constantes et la satisfaction des besoins physiques. On évite de contester les idées de grandeur."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-4-bipolar-disorders",
+        "section": "16.4 Bipolar Disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-031",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client taking lithium for bipolar disorder has had vomiting and diarrhea for two days and now has a coarse hand tremor and slurred speech. The serum lithium level is 1.8 mmol/L (laboratory therapeutic range 0.8–1.2 mmol/L). What should the practical nurse do?",
+      "fr": "Un client qui prend du lithium pour un trouble bipolaire a des vomissements et de la diarrhée depuis deux jours et présente maintenant un tremblement grossier des mains et une élocution pâteuse. Sa lithiémie est de 1,8 mmol/L (intervalle thérapeutique du laboratoire : 0,8 à 1,2 mmol/L). Que doit faire l’IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the scheduled dose with food to reduce stomach upset",
+          "fr": "Administrer la dose prévue avec de la nourriture pour réduire les troubles gastriques"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving more lithium would worsen toxicity.",
+          "fr": "Incorrect. Administrer plus de lithium aggraverait la toxicité."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Restrict the client’s fluid and salt intake",
+          "fr": "Restreindre l’apport en liquides et en sel du client"
+        },
+        "rationale": {
+          "en": "Incorrect. Dehydration and low sodium raise lithium levels; restriction would make toxicity worse.",
+          "fr": "Incorrect. La déshydratation et un faible apport en sodium font augmenter la lithiémie; une restriction aggraverait la toxicité."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hold the next dose and notify the prescriber and RN immediately",
+          "fr": "Suspendre la prochaine dose et aviser immédiatement le prescripteur et l’IA"
+        },
+        "rationale": {
+          "en": "Correct. The level is above range with signs of toxicity. Lithium is held and the provider is notified urgently for further management.",
+          "fr": "Bonne réponse. La lithiémie dépasse l’intervalle thérapeutique et s’accompagne de signes de toxicité. On suspend le lithium et on avise d’urgence le prescripteur pour la suite de la prise en charge."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Recheck the lithium level at the next routine blood draw",
+          "fr": "Revérifier la lithiémie au prochain prélèvement de routine"
+        },
+        "rationale": {
+          "en": "Incorrect. Symptomatic toxicity needs action now, not routine follow-up.",
+          "fr": "Incorrect. Une toxicité symptomatique exige une intervention immédiate, et non un suivi de routine."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Lithium has a narrow therapeutic range. Vomiting, diarrhea and dehydration can raise levels. Coarse tremor, confusion, slurred speech and GI upset signal toxicity: hold the dose, report urgently and monitor closely.",
+      "fr": "Le lithium a un intervalle thérapeutique étroit. Les vomissements, la diarrhée et la déshydratation peuvent faire augmenter la lithiémie. Un tremblement grossier, de la confusion, une élocution pâteuse et des troubles digestifs signalent une toxicité : suspendre la dose, signaler d’urgence et surveiller étroitement."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-4-bipolar-disorders",
+        "section": "16.4 Bipolar Disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm local laboratory lithium ranges (mmol/L) and toxicity thresholds used in Canadian references."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-032",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A practical nurse is reinforcing discharge teaching for a client starting lithium. Which instructions are appropriate? Select all that apply.",
+      "fr": "Une IAA renforce l’enseignement au congé d’un client qui commence un traitement au lithium. Quelles consignes sont appropriées? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Report vomiting, diarrhea or heavy sweating",
+          "fr": "Signalez les vomissements, la diarrhée ou une transpiration abondante"
+        },
+        "rationale": {
+          "en": "Correct. Fluid loss can quickly lead to toxicity.",
+          "fr": "Bonne réponse. Une perte de liquides peut rapidement entraîner une toxicité."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Follow a low-salt diet to protect your heart",
+          "fr": "Suivez un régime pauvre en sel pour protéger votre cœur"
+        },
+        "rationale": {
+          "en": "Incorrect. A sudden drop in sodium intake can raise lithium levels toward toxicity.",
+          "fr": "Incorrect. Une baisse soudaine de l’apport en sodium peut faire monter la lithiémie jusqu’à un niveau toxique."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep appointments for regular blood tests, including kidney and thyroid function",
+          "fr": "Respectez les rendez-vous pour les analyses sanguines régulières, y compris les fonctions rénale et thyroïdienne"
+        },
+        "rationale": {
+          "en": "Correct. Lithium levels, kidney and thyroid function are monitored regularly.",
+          "fr": "Bonne réponse. La lithiémie et les fonctions rénale et thyroïdienne sont surveillées régulièrement."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Check with the prescriber or pharmacist before taking ibuprofen or other NSAIDs",
+          "fr": "Consultez le prescripteur ou le pharmacien avant de prendre de l’ibuprofène ou d’autres AINS"
+        },
+        "rationale": {
+          "en": "Correct. NSAIDs and diuretics can raise lithium levels.",
+          "fr": "Bonne réponse. Les AINS et les diurétiques peuvent faire augmenter la lithiémie."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Stop the medication once your mood has been stable for a week",
+          "fr": "Cessez le médicament une fois votre humeur stable depuis une semaine"
+        },
+        "rationale": {
+          "en": "Incorrect. Lithium is a maintenance medication; stopping it without the prescriber risks relapse.",
+          "fr": "Incorrect. Le lithium est un traitement d’entretien; l’arrêter sans l’avis du prescripteur expose à une rechute."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Keep your fluid and salt intake consistent from day to day",
+          "fr": "Gardez un apport en liquides et en sel constant d’un jour à l’autre"
+        },
+        "rationale": {
+          "en": "Correct. Changes in sodium and fluid balance alter lithium levels.",
+          "fr": "Bonne réponse. Les variations de l’apport en sodium et de l’équilibre hydrique modifient la lithiémie."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Lithium safety teaching covers consistent sodium and fluid intake, avoiding interacting drugs such as NSAIDs and diuretics, reporting fluid loss and early toxicity signs, and regular blood monitoring.",
+      "fr": "L’enseignement sur la sécurité du lithium porte sur un apport constant en sodium et en liquides, l’évitement des médicaments interagissant (AINS, diurétiques), le signalement des pertes liquidiennes et des premiers signes de toxicité, et la surveillance sanguine régulière."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-4-bipolar-disorders",
+        "section": "16.4 Bipolar Disorders",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-033",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with schizophrenia is sitting in the corner, looking frightened and whispering, “Stop it, leave me alone.” Which response by the practical nurse is most appropriate?",
+      "fr": "Un client atteint de schizophrénie est assis dans un coin, l’air effrayé, et murmure : « Arrêtez, laissez-moi tranquille. » Quelle réponse de l’IAA est la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“You look frightened. Are you hearing voices? What are they saying to you?”",
+          "fr": "« Vous avez l’air effrayé. Entendez-vous des voix? Que vous disent-elles? »"
+        },
+        "rationale": {
+          "en": "Correct. Acknowledging the client’s feelings and asking about the content of the voices assesses for command hallucinations and risk.",
+          "fr": "Bonne réponse. Reconnaître l’émotion du client et l’interroger sur le contenu des voix permet de dépister des hallucinations impératives et un risque."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“There is nobody here talking to you, so you can ignore it.”",
+          "fr": "« Personne ne vous parle ici; vous pouvez donc ignorer cela. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Dismissing the experience does not assess safety and may damage trust.",
+          "fr": "Incorrect. Nier l’expérience du client n’évalue pas la sécurité et peut nuire à la confiance."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“I hear the voices too. What are they telling you?”",
+          "fr": "« J’entends les voix moi aussi. Que vous disent-elles? »"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse should never pretend to share the hallucination; this reinforces the false perception.",
+          "fr": "Incorrect. L’infirmière ne doit jamais faire semblant de percevoir l’hallucination, ce qui renforcerait la perception erronée."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“Let’s go to the group room so you can be with other people.”",
+          "fr": "« Allons dans la salle de groupe pour que vous soyez avec d’autres personnes. »"
+        },
+        "rationale": {
+          "en": "Incorrect. A busy, stimulating setting may worsen distress before the hallucinations are assessed.",
+          "fr": "Incorrect. Un milieu animé et stimulant peut aggraver la détresse avant même que les hallucinations soient évaluées."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "When a client appears to be hallucinating, the nurse acknowledges the client’s feelings, does not argue or pretend to share the experience, and asks what the voices are saying to assess for commands to harm self or others.",
+      "fr": "Lorsqu’un client semble halluciner, l’infirmière reconnaît son émotion, ne conteste pas l’expérience et ne prétend pas la partager, puis lui demande ce que disent les voix pour dépister des ordres de se faire du mal ou d’en faire à autrui."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/15-1-schizophrenia",
+        "section": "15.1 Schizophrenia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-034",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client with schizophrenia tells the practical nurse that voices have been telling him to “punish” his roommate. The client is pacing and clenching his fists. What is the nurse’s priority action?",
+      "fr": "Un client atteint de schizophrénie dit à l’IAA que des voix lui ordonnent de « punir » son compagnon de chambre. Il fait les cent pas et serre les poings. Quelle est l’action prioritaire de l’IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ensure everyone’s safety and notify the RN and prescriber immediately",
+          "fr": "Assurer la sécurité de tous et aviser immédiatement l’IA et le prescripteur"
+        },
+        "rationale": {
+          "en": "Correct. Command hallucinations to harm others, combined with escalating behaviour, signal imminent risk. Safety and urgent reporting come first.",
+          "fr": "Bonne réponse. Des hallucinations impératives ordonnant de nuire à autrui, combinées à un comportement qui s’intensifie, signalent un risque imminent. La sécurité et le signalement urgent passent en premier."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain to the client that the voices are a symptom of his illness",
+          "fr": "Expliquer au client que les voix sont un symptôme de sa maladie"
+        },
+        "rationale": {
+          "en": "Incorrect. Teaching does not address the immediate danger.",
+          "fr": "Incorrect. L’enseignement ne règle pas le danger immédiat."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the client to promise he will not act on the voices",
+          "fr": "Demander au client de promettre qu’il n’obéira pas aux voix"
+        },
+        "rationale": {
+          "en": "Incorrect. A promise does not ensure safety when the client is agitated and responding to commands.",
+          "fr": "Incorrect. Une promesse ne garantit pas la sécurité lorsque le client est agité et répond à des ordres."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Document the hallucinations and reassess at the end of the shift",
+          "fr": "Consigner les hallucinations et réévaluer à la fin du quart de travail"
+        },
+        "rationale": {
+          "en": "Incorrect. Delay could result in harm; the situation needs immediate action.",
+          "fr": "Incorrect. Tout délai pourrait entraîner un préjudice; la situation exige une intervention immédiate."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Command hallucinations that direct harm to self or others are a safety emergency. The nurse protects others, keeps the client safe, increases observation and reports urgently so the team can intervene.",
+      "fr": "Les hallucinations impératives qui ordonnent de nuire à soi-même ou à autrui constituent une urgence de sécurité. L’infirmière protège les autres, assure la sécurité du client, accroît la surveillance et signale d’urgence pour que l’équipe intervienne."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/15-1-schizophrenia",
+        "section": "15.1 Schizophrenia",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/11-2-violence-and-safety",
+        "section": "11.2 Violence and Safety",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-035",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client insists to the practical nurse that the hospital food is being poisoned by the government and refuses to eat. Which response is most therapeutic?",
+      "fr": "Une cliente affirme à l’IAA que le gouvernement empoisonne la nourriture de l’hôpital et refuse de manger. Quelle réponse est la plus thérapeutique?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“The government is not poisoning anyone. That isn’t possible.”",
+          "fr": "« Le gouvernement n’empoisonne personne. C’est impossible. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Arguing with a fixed false belief usually strengthens it and damages trust.",
+          "fr": "Incorrect. Contester une fausse croyance fixe a tendance à la renforcer et nuit à la confiance."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“Which government agency do you think is doing this?”",
+          "fr": "« Quel organisme gouvernemental, selon vous, fait cela? »"
+        },
+        "rationale": {
+          "en": "Incorrect. Probing for details of the delusion can reinforce it.",
+          "fr": "Incorrect. Chercher des détails sur le délire peut le renforcer."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“That sounds frightening. Would a sealed, packaged meal feel safer to you?”",
+          "fr": "« Ce doit être effrayant. Un repas scellé et emballé vous semblerait-il plus sûr? »"
+        },
+        "rationale": {
+          "en": "Correct. The nurse responds to the feeling behind the delusion without arguing and offers a reality-based option that meets nutritional needs.",
+          "fr": "Bonne réponse. L’IAA répond à l’émotion derrière le délire sans le contester et propose une option concrète qui répond aux besoins nutritionnels."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“If you don’t eat, we’ll have to insert a feeding tube.”",
+          "fr": "« Si vous ne mangez pas, nous devrons installer une sonde d’alimentation. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Threats are coercive and increase fear and mistrust.",
+          "fr": "Incorrect. Les menaces sont coercitives et accentuent la peur et la méfiance."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "With delusions, the nurse does not argue or reinforce the belief. Respond to the underlying feeling, focus on reality-based needs (such as nutrition) and assess any risk linked to the belief.",
+      "fr": "Devant un délire, l’infirmière ne conteste pas la croyance et ne la renforce pas. Elle répond à l’émotion sous-jacente, se concentre sur des besoins concrets (comme l’alimentation) et évalue tout risque lié à la croyance."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/15-1-schizophrenia",
+        "section": "15.1 Schizophrenia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-036",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A practical nurse is reviewing a client’s assessment for symptoms of schizophrenia. Which findings are negative symptoms? Select all that apply.",
+      "fr": "Une IAA passe en revue l’évaluation d’un client pour relever les symptômes de schizophrénie. Quelles observations sont des symptômes négatifs? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Persecutory delusions",
+          "fr": "Délire de persécution"
+        },
+        "rationale": {
+          "en": "Incorrect. Delusions are positive symptoms.",
+          "fr": "Incorrect. Les délires sont des symptômes positifs."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Avolition (lack of motivation to start tasks)",
+          "fr": "Avolition (manque de motivation pour entreprendre des tâches)"
+        },
+        "rationale": {
+          "en": "Correct. Reduced motivation and initiative are negative symptoms.",
+          "fr": "Bonne réponse. Une baisse de motivation et d’initiative est un symptôme négatif."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Auditory hallucinations",
+          "fr": "Hallucinations auditives"
+        },
+        "rationale": {
+          "en": "Incorrect. Hallucinations are positive symptoms because they are “added” experiences.",
+          "fr": "Incorrect. Les hallucinations sont des symptômes positifs, car elles « s’ajoutent » à l’expérience."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Alogia (very little speech)",
+          "fr": "Alogie (discours très pauvre)"
+        },
+        "rationale": {
+          "en": "Correct. Poverty of speech is a negative symptom.",
+          "fr": "Bonne réponse. La pauvreté du discours est un symptôme négatif."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Anhedonia",
+          "fr": "Anhédonie"
+        },
+        "rationale": {
+          "en": "Correct. Loss of pleasure is a common negative symptom.",
+          "fr": "Bonne réponse. La perte de plaisir est un symptôme négatif fréquent."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Flat affect",
+          "fr": "Affect émoussé"
+        },
+        "rationale": {
+          "en": "Correct. Diminished emotional expression is a negative symptom.",
+          "fr": "Bonne réponse. La diminution de l’expression émotionnelle est un symptôme négatif."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Positive symptoms of schizophrenia are added experiences (hallucinations, delusions, disorganized speech). Negative symptoms are losses (flat affect, avolition, alogia, anhedonia) and often affect daily functioning most.",
+      "fr": "Les symptômes positifs de la schizophrénie sont des expériences ajoutées (hallucinations, délires, discours désorganisé). Les symptômes négatifs sont des pertes (affect émoussé, avolition, alogie, anhédonie) et nuisent souvent le plus au fonctionnement quotidien."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/15-1-schizophrenia",
+        "section": "15.1 Schizophrenia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-037",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 17-year-old client with anorexia nervosa and a BMI of 14 has started a nutritional rehabilitation plan. Which finding in the first days of refeeding is most important for the practical nurse to report?",
+      "fr": "Une cliente de 17 ans atteinte d’anorexie mentale, dont l’IMC est de 14, a commencé un plan de réadaptation nutritionnelle. Quelle observation, dans les premiers jours de la renutrition, est la plus importante à signaler pour l’IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Complaints of feeling full and bloated after meals",
+          "fr": "Des plaintes de satiété et de ballonnement après les repas"
+        },
+        "rationale": {
+          "en": "Incorrect. Fullness and discomfort are common and expected during nutritional rehabilitation.",
+          "fr": "Incorrect. La sensation de satiété et l’inconfort sont fréquents et attendus pendant la réadaptation nutritionnelle."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Anxiety about gaining weight",
+          "fr": "De l’anxiété liée à la prise de poids"
+        },
+        "rationale": {
+          "en": "Incorrect. Fear of weight gain is expected with anorexia and is addressed with emotional support.",
+          "fr": "Incorrect. La peur de prendre du poids est attendue en cas d’anorexie et se prend en charge par le soutien émotionnel."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A weight gain of 0.5 kg over the week",
+          "fr": "Une prise de poids de 0,5 kg au cours de la semaine"
+        },
+        "rationale": {
+          "en": "Incorrect. Gradual weight gain is the expected goal of refeeding.",
+          "fr": "Incorrect. Une prise de poids graduelle est l’objectif attendu de la renutrition."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A new irregular heart rhythm with a low serum phosphate",
+          "fr": "Un nouveau rythme cardiaque irrégulier avec une phosphatémie basse"
+        },
+        "rationale": {
+          "en": "Correct. Refeeding syndrome causes rapid fluid and electrolyte shifts (especially low phosphate) that can lead to arrhythmias and death.",
+          "fr": "Bonne réponse. Le syndrome de renutrition inappropriée entraîne des déplacements rapides de liquides et d’électrolytes (surtout une hypophosphatémie) pouvant causer des arythmies et la mort."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Refeeding in severe malnutrition is slow and closely monitored because refeeding syndrome (fluid and electrolyte shifts such as low phosphate, potassium and magnesium) can cause arrhythmias, delirium and death.",
+      "fr": "La renutrition en cas de dénutrition grave se fait lentement et sous surveillance étroite, car le syndrome de renutrition inappropriée (déplacements de liquides et d’électrolytes : baisse du phosphate, du potassium et du magnésium) peut causer des arythmies, un délirium et la mort."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/20-2-anorexia-nervosa",
+        "section": "20.2 Anorexia Nervosa",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: phosphate as the hallmark electrolyte is standard teaching; cited section names fluid/electrolyte shifts generally."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-038",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 22-year-old woman with bulimia nervosa reports self-induced vomiting several times a day. Which laboratory result should the practical nurse report first?",
+      "fr": "Une cliente de 22 ans atteinte de boulimie déclare se faire vomir plusieurs fois par jour. Quel résultat de laboratoire l’IAA doit-elle signaler en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Sodium 137 mmol/L",
+          "fr": "Sodium à 137 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This sodium level is within the normal range.",
+          "fr": "Incorrect. Cette natrémie se situe dans les valeurs normales."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Potassium 2.8 mmol/L",
+          "fr": "Potassium à 2,8 mmol/L"
+        },
+        "rationale": {
+          "en": "Correct. Hypokalemia from purging can prolong the QT interval and cause life-threatening arrhythmias.",
+          "fr": "Bonne réponse. L’hypokaliémie causée par les purges peut allonger l’intervalle QT et provoquer des arythmies mortelles."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Fasting glucose 5.2 mmol/L",
+          "fr": "Glycémie à jeun à 5,2 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This glucose value is within the normal range.",
+          "fr": "Incorrect. Cette glycémie se situe dans les valeurs normales."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hemoglobin 128 g/L",
+          "fr": "Hémoglobine à 128 g/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This hemoglobin is within the normal adult female range.",
+          "fr": "Incorrect. Ce taux d’hémoglobine est dans les valeurs normales chez une femme adulte."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Most serious complications of bulimia come from electrolyte and metabolic disturbances. Hypokalemia from vomiting or laxative misuse can cause fatal arrhythmias and must be reported promptly.",
+      "fr": "Les complications les plus graves de la boulimie découlent des troubles électrolytiques et métaboliques. L’hypokaliémie liée aux vomissements ou à l’abus de laxatifs peut causer des arythmies mortelles et doit être signalée rapidement."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/20-4-bulimia-nervosa",
+        "section": "20.4 Bulimia Nervosa",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-039",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A practical nurse is assessing a client suspected of having bulimia nervosa with frequent self-induced vomiting. Which findings support this suspicion? Select all that apply.",
+      "fr": "Une IAA évalue une cliente chez qui on soupçonne une boulimie avec vomissements provoqués fréquents. Quelles observations appuient ce soupçon? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Calluses on the back of the fingers (Russell sign)",
+          "fr": "Callosités sur le dos des doigts (signe de Russell)"
+        },
+        "rationale": {
+          "en": "Correct. Repeated contact of the hand with the teeth during induced vomiting causes calluses.",
+          "fr": "Bonne réponse. Le contact répété de la main avec les dents lors des vomissements provoqués entraîne des callosités."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Swollen parotid glands",
+          "fr": "Glandes parotides enflées"
+        },
+        "rationale": {
+          "en": "Correct. Parotid enlargement is common with repeated vomiting.",
+          "fr": "Bonne réponse. L’hypertrophie des parotides est fréquente en cas de vomissements répétés."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Fine, downy hair (lanugo) over the body",
+          "fr": "Fin duvet (lanugo) sur le corps"
+        },
+        "rationale": {
+          "en": "Incorrect. Lanugo is associated with the severe weight loss of anorexia nervosa.",
+          "fr": "Incorrect. Le lanugo est associé à la perte de poids importante de l’anorexie mentale."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Erosion of tooth enamel",
+          "fr": "Érosion de l’émail dentaire"
+        },
+        "rationale": {
+          "en": "Correct. Stomach acid from repeated vomiting erodes dental enamel.",
+          "fr": "Bonne réponse. L’acide gastrique des vomissements répétés érode l’émail des dents."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Body weight in the normal range",
+          "fr": "Poids corporel dans les valeurs normales"
+        },
+        "rationale": {
+          "en": "Correct. Most people with bulimia are of normal weight or overweight, which makes it harder to detect.",
+          "fr": "Bonne réponse. La plupart des personnes boulimiques ont un poids normal ou un surpoids, ce qui rend le trouble plus difficile à dépister."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Body mass index below 15",
+          "fr": "Indice de masse corporelle inférieur à 15"
+        },
+        "rationale": {
+          "en": "Incorrect. A very low BMI suggests anorexia rather than bulimia.",
+          "fr": "Incorrect. Un IMC très bas évoque l’anorexie plutôt que la boulimie."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Bulimia often presents at normal weight. Physical clues of purging include Russell sign, parotid swelling, dental erosion and electrolyte imbalances such as hypokalemia.",
+      "fr": "La boulimie se présente souvent chez une personne de poids normal. Les indices physiques de purge comprennent le signe de Russell, l’enflure des parotides, l’érosion dentaire et des déséquilibres électrolytiques comme l’hypokaliémie."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/20-4-bulimia-nervosa",
+        "section": "20.4 Bulimia Nervosa",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/20-2-anorexia-nervosa",
+        "section": "20.2 Anorexia Nervosa",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-040",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client admitted for a hip fracture had his last drink of alcohol about 60 hours ago. He is now disoriented, diaphoretic and picking at “bugs” on the sheets. His temperature is 38.6 °C, pulse 128 beats/min and blood pressure 172/98 mm Hg. What should the practical nurse do first?",
+      "fr": "Un client hospitalisé pour une fracture de la hanche a pris son dernier verre d’alcool il y a environ 60 heures. Il est maintenant désorienté, diaphorétique et tente d’enlever des « insectes » sur ses draps. Sa température est de 38,6 °C, son pouls de 128 battements/min et sa pression artérielle de 172/98 mm Hg. Que doit faire l’IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Explain to the client that the bugs are not real",
+          "fr": "Expliquer au client que les insectes ne sont pas réels"
+        },
+        "rationale": {
+          "en": "Incorrect. Reorientation alone will not address a life-threatening withdrawal syndrome.",
+          "fr": "Incorrect. La réorientation seule ne règle pas un syndrome de sevrage potentiellement mortel."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stay with the client and urgently report possible delirium tremens",
+          "fr": "Rester auprès du client et signaler d’urgence un possible delirium tremens"
+        },
+        "rationale": {
+          "en": "Correct. Hallucinations, fever, tachycardia, hypertension and confusion 48–96 hours after the last drink suggest delirium tremens, a medical emergency.",
+          "fr": "Bonne réponse. Des hallucinations, de la fièvre, une tachycardie, de l’hypertension et de la confusion de 48 à 96 heures après le dernier verre évoquent un delirium tremens, une urgence médicale."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Recheck the vital signs in four hours",
+          "fr": "Revérifier les signes vitaux dans quatre heures"
+        },
+        "rationale": {
+          "en": "Incorrect. These findings need immediate reporting, not delayed reassessment.",
+          "fr": "Incorrect. Ces constats doivent être signalés immédiatement, et non réévalués plus tard."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give acetaminophen for the fever and document the findings",
+          "fr": "Administrer de l’acétaminophène pour la fièvre et consigner les constats"
+        },
+        "rationale": {
+          "en": "Incorrect. Treating one symptom delays recognition and treatment of the underlying emergency.",
+          "fr": "Incorrect. Traiter un seul symptôme retarde la reconnaissance et le traitement de l’urgence sous-jacente."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Delirium tremens typically begins 48 to 96 hours after the last drink, with fluctuating confusion, hallucinations and autonomic hyperactivity (fever, tachycardia, hypertension, diaphoresis). It is a medical emergency that requires urgent reporting and close monitoring.",
+      "fr": "Le delirium tremens commence habituellement de 48 à 96 heures après le dernier verre et se caractérise par une confusion fluctuante, des hallucinations et une hyperactivité autonome (fièvre, tachycardie, hypertension, diaphorèse). C’est une urgence médicale qui exige un signalement urgent et une surveillance étroite."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-2-alcohol-use-disorder",
+        "section": "19.2 Alcohol Use Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-041",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client with alcohol use disorder is admitted for withdrawal management. Orders include IV dextrose and thiamine. The practical nurse understands that thiamine is given mainly to prevent which condition?",
+      "fr": "Un client ayant un trouble lié à l’usage de l’alcool est admis pour la gestion du sevrage. Les ordonnances comprennent du dextrose IV et de la thiamine. L’IAA sait que la thiamine est donnée principalement pour prévenir quelle affection?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Withdrawal seizures",
+          "fr": "Les convulsions de sevrage"
+        },
+        "rationale": {
+          "en": "Incorrect. Benzodiazepines and anticonvulsants, not thiamine, reduce seizure risk.",
+          "fr": "Incorrect. Ce sont les benzodiazépines et les anticonvulsivants, et non la thiamine, qui réduisent le risque de convulsions."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hypoglycemia",
+          "fr": "L’hypoglycémie"
+        },
+        "rationale": {
+          "en": "Incorrect. Dextrose treats low glucose; thiamine prevents a neurologic complication.",
+          "fr": "Incorrect. Le dextrose traite l’hypoglycémie; la thiamine prévient une complication neurologique."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Alcohol cravings",
+          "fr": "Les envies irrépressibles d’alcool"
+        },
+        "rationale": {
+          "en": "Incorrect. Thiamine does not reduce cravings.",
+          "fr": "Incorrect. La thiamine ne réduit pas les envies d’alcool."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wernicke encephalopathy",
+          "fr": "L’encéphalopathie de Wernicke"
+        },
+        "rationale": {
+          "en": "Correct. Chronic alcohol use depletes thiamine; giving it, especially with dextrose, helps prevent Wernicke encephalopathy (confusion, ataxia, nystagmus).",
+          "fr": "Bonne réponse. La consommation chronique d’alcool épuise les réserves de thiamine; son administration, surtout avec du dextrose, aide à prévenir l’encéphalopathie de Wernicke (confusion, ataxie, nystagmus)."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "People with chronic alcohol use are often thiamine-deficient. Thiamine is given to prevent Wernicke encephalopathy, which can progress to irreversible Korsakoff syndrome if untreated.",
+      "fr": "Les personnes qui consomment de l’alcool de façon chronique présentent souvent une carence en thiamine. On l’administre pour prévenir l’encéphalopathie de Wernicke, qui peut évoluer vers un syndrome de Korsakoff irréversible si elle n’est pas traitée."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-2-alcohol-use-disorder",
+        "section": "19.2 Alcohol Use Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-042",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A practical nurse is completing a CIWA-Ar assessment for a client in alcohol withdrawal. Which items are scored on this scale? Select all that apply.",
+      "fr": "Une IAA effectue l’évaluation CIWA-Ar d’un client en sevrage alcoolique. Quels éléments sont cotés sur cette échelle? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Paroxysmal sweats",
+          "fr": "Sueurs paroxystiques"
+        },
+        "rationale": {
+          "en": "Correct. Sweating is scored on the CIWA-Ar.",
+          "fr": "Bonne réponse. La transpiration est cotée dans la CIWA-Ar."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tremor",
+          "fr": "Tremblements"
+        },
+        "rationale": {
+          "en": "Correct. Tremor is one of the ten CIWA-Ar items.",
+          "fr": "Bonne réponse. Les tremblements font partie des dix éléments de la CIWA-Ar."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Pupil size",
+          "fr": "Taille des pupilles"
+        },
+        "rationale": {
+          "en": "Incorrect. Pupil size is part of opioid withdrawal tools such as the COWS, not the CIWA-Ar.",
+          "fr": "Incorrect. La taille des pupilles fait partie d’outils de sevrage des opioïdes comme la COWS, et non de la CIWA-Ar."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Capillary blood glucose",
+          "fr": "Glycémie capillaire"
+        },
+        "rationale": {
+          "en": "Incorrect. Glucose is not a CIWA-Ar item, although it may be checked separately.",
+          "fr": "Incorrect. La glycémie ne fait pas partie de la CIWA-Ar, même si on peut la vérifier séparément."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Orientation and clouding of sensorium",
+          "fr": "Orientation et obnubilation"
+        },
+        "rationale": {
+          "en": "Correct. Orientation is one of the scored items.",
+          "fr": "Bonne réponse. L’orientation fait partie des éléments cotés."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Tactile disturbances, such as itching or crawling sensations",
+          "fr": "Troubles tactiles, comme des démangeaisons ou des sensations de fourmillement"
+        },
+        "rationale": {
+          "en": "Correct. Tactile, auditory and visual disturbances are each scored.",
+          "fr": "Bonne réponse. Les troubles tactiles, auditifs et visuels sont chacun cotés."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "The CIWA-Ar scores ten items: nausea/vomiting, tremor, paroxysmal sweats, anxiety, agitation, tactile, auditory and visual disturbances, headache and orientation. Scores guide symptom-triggered treatment under a protocol.",
+      "fr": "La CIWA-Ar cote dix éléments : nausées et vomissements, tremblements, sueurs paroxystiques, anxiété, agitation, troubles tactiles, auditifs et visuels, céphalée et orientation. Les scores orientent le traitement selon les symptômes, conformément à un protocole."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-2-alcohol-use-disorder",
+        "section": "19.2 Alcohol Use Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-043",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "Outside a community health centre, a practical nurse finds a man who is unresponsive, with pinpoint pupils and very slow, shallow breathing. A used syringe is beside him. The nurse has shouted for help. What should the nurse do next?",
+      "fr": "À l’extérieur d’un centre de santé communautaire, une IAA trouve un homme inconscient, aux pupilles en tête d’épingle, dont la respiration est très lente et superficielle. Une seringue usagée se trouve près de lui. L’IAA a appelé à l’aide. Que doit-elle faire ensuite?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wait to see whether his breathing improves on its own",
+          "fr": "Attendre de voir si sa respiration s’améliore d’elle-même"
+        },
+        "rationale": {
+          "en": "Incorrect. Respiratory depression from opioids can quickly become fatal.",
+          "fr": "Incorrect. La dépression respiratoire causée par les opioïdes peut rapidement devenir mortelle."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Call 9-1-1 (or have someone call) and give naloxone",
+          "fr": "Composer le 9-1-1 (ou demander à quelqu’un de le faire) et administrer la naloxone"
+        },
+        "rationale": {
+          "en": "Correct. Pinpoint pupils, respiratory depression and decreased consciousness suggest opioid overdose; calling for emergency help and giving naloxone are the key steps.",
+          "fr": "Bonne réponse. Des pupilles en tête d’épingle, une dépression respiratoire et une baisse de l’état de conscience évoquent une surdose d’opioïdes; appeler les secours et administrer la naloxone sont les étapes clés."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Search his pockets to identify which drug he used",
+          "fr": "Fouiller ses poches pour savoir quelle drogue il a prise"
+        },
+        "rationale": {
+          "en": "Incorrect. Identifying the drug is not a priority and delays lifesaving care.",
+          "fr": "Incorrect. Identifier la drogue n’est pas une priorité et retarde les soins vitaux."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Put him in a cold shower to wake him up",
+          "fr": "Le mettre sous une douche froide pour le réveiller"
+        },
+        "rationale": {
+          "en": "Incorrect. This is unsafe and does not reverse opioid effects.",
+          "fr": "Incorrect. Cette mesure est dangereuse et ne renverse pas les effets des opioïdes."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "The opioid overdose triad is pinpoint pupils, respiratory depression and decreased level of consciousness. Call 9-1-1, give naloxone, support breathing and stay with the person; give another dose if there is no response in 2 to 3 minutes.",
+      "fr": "La triade de la surdose d’opioïdes comprend des pupilles en tête d’épingle, une dépression respiratoire et une baisse de l’état de conscience. Composer le 9-1-1, administrer la naloxone, soutenir la respiration et rester avec la personne; donner une autre dose en l’absence de réponse après 2 à 3 minutes."
+    },
+    "references": [
+      {
+        "title": "Naloxone",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/opioids/naloxone.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-4-opioid-use-disorder",
+        "section": "19.4 Opioid Use Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-044",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client who received naloxone for an opioid overdose is now alert and says he wants to leave the emergency department right away. Which information is most important for the practical nurse to share?",
+      "fr": "Un client qui a reçu de la naloxone à la suite d’une surdose d’opioïdes est maintenant alerte et dit vouloir quitter l’urgence immédiatement. Quelle information est la plus importante à transmettre pour l’IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The overdose can return when the naloxone wears off, so he needs monitoring",
+          "fr": "La surdose peut revenir lorsque l’effet de la naloxone s’estompe; il doit donc être surveillé"
+        },
+        "rationale": {
+          "en": "Correct. Because naloxone is shorter-acting than most opioids, breathing can slow again after it wears off; monitoring is needed.",
+          "fr": "Bonne réponse. Comme la naloxone agit moins longtemps que la plupart des opioïdes, la respiration peut ralentir de nouveau lorsque son effet s’estompe; une surveillance est nécessaire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Naloxone protects him from overdose for the next 24 hours",
+          "fr": "La naloxone le protège contre une surdose pendant les 24 prochaines heures"
+        },
+        "rationale": {
+          "en": "Incorrect. Naloxone’s effect is short; it does not provide prolonged protection.",
+          "fr": "Incorrect. L’effet de la naloxone est court; elle n’offre pas de protection prolongée."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "He will be charged with drug possession if he stays",
+          "fr": "Il sera accusé de possession de drogue s’il reste"
+        },
+        "rationale": {
+          "en": "Incorrect. This is inaccurate and discourages care; the Good Samaritan Drug Overdose Act protects people from simple possession charges when help is sought for an overdose.",
+          "fr": "Incorrect. C’est inexact et décourage les soins; la Loi sur les bons samaritains secourant les victimes de surdose protège contre les accusations de simple possession lorsqu’on demande de l’aide pour une surdose."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "He can safely use a smaller amount of the same drug tonight",
+          "fr": "Il peut consommer sans risque une plus petite quantité de la même drogue ce soir"
+        },
+        "rationale": {
+          "en": "Incorrect. Using again while opioids remain in the system increases overdose risk.",
+          "fr": "Incorrect. Consommer de nouveau alors que des opioïdes sont encore présents dans l’organisme accroît le risque de surdose."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Naloxone acts within minutes but lasts only 30 to 120 minutes, while most opioids last longer. People who receive naloxone need observation and should be taught that overdose symptoms can return.",
+      "fr": "La naloxone agit en quelques minutes, mais son effet ne dure que 30 à 120 minutes, alors que la plupart des opioïdes agissent plus longtemps. Les personnes qui reçoivent de la naloxone doivent être surveillées et informées que les symptômes de surdose peuvent revenir."
+    },
+    "references": [
+      {
+        "title": "Naloxone",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/opioids/naloxone.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-4-opioid-use-disorder",
+        "section": "19.4 Opioid Use Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-045",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A practical nurse at a community clinic is caring for a client with opioid use disorder who is not ready to stop using. Which actions reflect a harm-reduction approach? Select all that apply.",
+      "fr": "Une IAA d’une clinique communautaire s’occupe d’un client ayant un trouble lié à l’usage d’opioïdes qui n’est pas prêt à cesser de consommer. Quelles actions reflètent une approche de réduction des méfaits? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Advise the client not to use alone",
+          "fr": "Conseiller au client de ne pas consommer seul"
+        },
+        "rationale": {
+          "en": "Correct. Having someone present means help can be called and naloxone given.",
+          "fr": "Bonne réponse. La présence d’une autre personne permet d’appeler à l’aide et d’administrer la naloxone."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain that the Good Samaritan Drug Overdose Act protects people who call for help from simple possession charges",
+          "fr": "Expliquer que la Loi sur les bons samaritains secourant les victimes de surdose protège contre les accusations de simple possession les personnes qui appellent à l’aide"
+        },
+        "rationale": {
+          "en": "Correct. Knowing this reduces fear of calling 9-1-1 during an overdose.",
+          "fr": "Bonne réponse. Le savoir réduit la crainte d’appeler le 9-1-1 lors d’une surdose."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Require the client to stop using before receiving further services",
+          "fr": "Exiger que le client cesse de consommer avant de recevoir d’autres services"
+        },
+        "rationale": {
+          "en": "Incorrect. Harm reduction meets clients where they are and does not make abstinence a condition of care.",
+          "fr": "Incorrect. La réduction des méfaits rejoint les clients là où ils en sont et ne fait pas de l’abstinence une condition des soins."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Provide a naloxone kit and teach the client and family how to use it",
+          "fr": "Remettre une trousse de naloxone et enseigner au client et à ses proches comment l’utiliser"
+        },
+        "rationale": {
+          "en": "Correct. Naloxone distribution and teaching prevent overdose deaths.",
+          "fr": "Bonne réponse. La distribution de naloxone et l’enseignement préviennent les décès par surdose."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Offer information about sterile supplies and opioid agonist treatment",
+          "fr": "Offrir de l’information sur le matériel stérile et le traitement par agonistes opioïdes"
+        },
+        "rationale": {
+          "en": "Correct. Sterile supplies reduce infection, and treatment options such as methadone or buprenorphine are offered without pressure.",
+          "fr": "Bonne réponse. Le matériel stérile réduit les infections, et les options de traitement comme la méthadone ou la buprénorphine sont proposées sans pression."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Harm reduction meets people where they are. It aims to prevent overdose and infection and improve health without requiring abstinence, through naloxone, safer-use teaching, sterile supplies and connection to treatment.",
+      "fr": "La réduction des méfaits rejoint les personnes là où elles en sont. Elle vise à prévenir les surdoses et les infections et à améliorer la santé sans exiger l’abstinence, grâce à la naloxone, à l’enseignement sur une consommation plus sécuritaire, au matériel stérile et à l’orientation vers un traitement."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-4-opioid-use-disorder",
+        "section": "19.4 Opioid Use Disorder",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Naloxone",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/opioids/naloxone.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-046",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client with opioid use disorder is admitted for withdrawal management. Which tool should the practical nurse expect to use at set intervals to rate the severity of the client’s withdrawal symptoms?",
+      "fr": "Un client ayant un trouble lié à l’usage d’opioïdes est admis pour la gestion du sevrage. Quel outil l’IAA s’attend-elle à utiliser à intervalles réguliers pour coter la gravité des symptômes de sevrage?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "CIWA-Ar",
+          "fr": "CIWA-Ar"
+        },
+        "rationale": {
+          "en": "Incorrect. The CIWA-Ar is designed for alcohol withdrawal.",
+          "fr": "Incorrect. La CIWA-Ar est conçue pour le sevrage alcoolique."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Clinical Opiate Withdrawal Scale (COWS)",
+          "fr": "Échelle clinique de sevrage des opiacés (COWS)"
+        },
+        "rationale": {
+          "en": "Correct. The COWS (or a similar tool such as the CINA) rates opioid withdrawal symptoms and guides medication decisions.",
+          "fr": "Bonne réponse. La COWS (ou un outil semblable comme la CINA) cote les symptômes de sevrage des opioïdes et oriente les décisions relatives aux médicaments."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Glasgow Coma Scale",
+          "fr": "Échelle de coma de Glasgow"
+        },
+        "rationale": {
+          "en": "Incorrect. The GCS measures level of consciousness, not withdrawal severity.",
+          "fr": "Incorrect. L’échelle de Glasgow mesure l’état de conscience, et non la gravité d’un sevrage."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Confusion Assessment Method (CAM)",
+          "fr": "Méthode d’évaluation de la confusion (CAM)"
+        },
+        "rationale": {
+          "en": "Incorrect. The CAM screens for delirium.",
+          "fr": "Incorrect. La CAM sert au dépistage du délirium."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Standardized tools guide withdrawal management: the COWS (or CINA) for opioids and the CIWA-Ar for alcohol. Regular scoring allows symptom-triggered medication and early recognition of worsening withdrawal.",
+      "fr": "Des outils normalisés orientent la gestion du sevrage : la COWS (ou la CINA) pour les opioïdes et la CIWA-Ar pour l’alcool. Une cotation régulière permet d’administrer les médicaments selon les symptômes et de reconnaître tôt l’aggravation du sevrage."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-4-opioid-use-disorder",
+        "section": "19.4 Opioid Use Disorder",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-2-alcohol-use-disorder",
+        "section": "19.2 Alcohol Use Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-047",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "An 84-year-old resident in long-term care, who is usually oriented and chatty, has become suddenly confused and drowsy since yesterday, with periods of clear thinking in between. She is newly incontinent of urine. What is the practical nurse’s best action?",
+      "fr": "Une résidente de 84 ans d’un foyer de soins de longue durée, habituellement orientée et bavarde, est soudainement confuse et somnolente depuis hier, avec des moments de lucidité entre les épisodes. Elle présente une nouvelle incontinence urinaire. Quelle est la meilleure action de l’IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Report the acute change in mental status promptly so a cause can be found",
+          "fr": "Signaler rapidement le changement aigu de l’état mental pour qu’on en trouve la cause"
+        },
+        "rationale": {
+          "en": "Correct. Sudden, fluctuating confusion suggests delirium, often from a treatable cause such as a urinary tract infection. Prompt reporting and assessment are essential.",
+          "fr": "Bonne réponse. Une confusion soudaine et fluctuante évoque un délirium, souvent dû à une cause traitable comme une infection urinaire. Un signalement et une évaluation rapides sont essentiels."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Document that her dementia appears to be progressing as expected",
+          "fr": "Consigner que sa démence semble progresser comme prévu"
+        },
+        "rationale": {
+          "en": "Incorrect. Dementia progresses gradually; an abrupt change is not expected and may be delirium.",
+          "fr": "Incorrect. La démence évolue graduellement; un changement brusque n’est pas attendu et peut être un délirium."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Apply a continence brief and monitor for a few days",
+          "fr": "Mettre une culotte d’incontinence et surveiller pendant quelques jours"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting delays treatment of a possible underlying medical problem.",
+          "fr": "Incorrect. Attendre retarde le traitement d’un problème médical sous-jacent possible."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Move her to a quieter room and reassess next week",
+          "fr": "La déplacer dans une chambre plus calme et réévaluer la semaine prochaine"
+        },
+        "rationale": {
+          "en": "Incorrect. A quieter room may help, but delaying assessment of an acute change is unsafe.",
+          "fr": "Incorrect. Une chambre plus calme peut aider, mais retarder l’évaluation d’un changement aigu est dangereux."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Delirium is an acute, fluctuating disturbance of attention and cognition caused by an underlying medical condition (infection, dehydration, medications and others). It is often reversible, so any sudden change in mental status is reported promptly.",
+      "fr": "Le délirium est une perturbation aiguë et fluctuante de l’attention et de la cognition causée par un problème médical sous-jacent (infection, déshydratation, médicaments, etc.). Il est souvent réversible; tout changement soudain de l’état mental doit donc être signalé rapidement."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/14-2-delirium",
+        "section": "14.2 Delirium",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/24-4-delirium",
+        "section": "24.4 Delirium",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-048",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A practical nurse is caring for an older adult after hip surgery who is at high risk for delirium. Which interventions help prevent or reduce delirium? Select all that apply.",
+      "fr": "Une IAA prend soin d’une personne âgée opérée pour une fracture de la hanche, qui présente un risque élevé de délirium. Quelles interventions aident à prévenir ou à atténuer le délirium? Sélectionnez toutes les réponses qui s’appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Make sure the client is wearing their glasses and hearing aids",
+          "fr": "S’assurer que la personne porte ses lunettes et ses appareils auditifs"
+        },
+        "rationale": {
+          "en": "Correct. Correcting sensory deficits reduces misperception and disorientation.",
+          "fr": "Bonne réponse. Corriger les déficits sensoriels réduit les erreurs de perception et la désorientation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Promote normal sleep by limiting noise and light at night",
+          "fr": "Favoriser un sommeil normal en limitant le bruit et la lumière la nuit"
+        },
+        "rationale": {
+          "en": "Correct. Sleep deprivation is a known contributor to delirium.",
+          "fr": "Bonne réponse. Le manque de sommeil contribue au délirium."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Apply physical restraints to prevent the client from getting up",
+          "fr": "Utiliser des contentions physiques pour empêcher la personne de se lever"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraints increase agitation and injury risk and can worsen delirium.",
+          "fr": "Incorrect. Les contentions accroissent l’agitation et le risque de blessure et peuvent aggraver le délirium."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage fluids and early mobilization as ordered",
+          "fr": "Encourager l’hydratation et la mobilisation précoce selon l’ordonnance"
+        },
+        "rationale": {
+          "en": "Correct. Dehydration and immobility increase delirium risk.",
+          "fr": "Bonne réponse. La déshydratation et l’immobilité accroissent le risque de délirium."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Provide a visible clock and calendar and reorient during care",
+          "fr": "Placer une horloge et un calendrier bien visibles et réorienter la personne pendant les soins"
+        },
+        "rationale": {
+          "en": "Correct. Orientation cues support attention and memory.",
+          "fr": "Bonne réponse. Les repères d’orientation soutiennent l’attention et la mémoire."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Keep the room dim during the day so the client can rest",
+          "fr": "Garder la chambre sombre pendant le jour pour que la personne se repose"
+        },
+        "rationale": {
+          "en": "Incorrect. Daytime light and activity support a normal sleep-wake cycle.",
+          "fr": "Incorrect. La lumière et l’activité pendant le jour favorisent un cycle veille-sommeil normal."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Delirium prevention targets known risk factors: sensory aids, orientation, sleep, hydration, mobility, pain control and careful medication review. Restraints and sensory deprivation make delirium worse.",
+      "fr": "La prévention du délirium cible les facteurs de risque connus : aides sensorielles, orientation, sommeil, hydratation, mobilité, soulagement de la douleur et révision attentive des médicaments. Les contentions et la privation sensorielle aggravent le délirium."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/14-2-delirium",
+        "section": "14.2 Delirium",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/24-4-delirium",
+        "section": "24.4 Delirium",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/29-2-impaired-sensory-function",
+        "section": "29.2 Impaired Sensory Function",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: prevention bundle reflects standard delirium teaching; reviewer to confirm against RNAO delirium guidance."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-049",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A resident with Alzheimer disease becomes restless, paces and tries to leave the unit most days around 16:30. Which approach should the practical nurse include in the care plan?",
+      "fr": "Un résident atteint de la maladie d’Alzheimer devient agité, fait les cent pas et tente de quitter l’unité presque tous les jours vers 16 h 30. Quelle approche l’IAA doit-elle inclure dans le plan de soins?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage a long nap in the late afternoon",
+          "fr": "Encourager une longue sieste en fin d’après-midi"
+        },
+        "rationale": {
+          "en": "Incorrect. Long naps disrupt the sleep-wake cycle; naps should be discouraged or kept short.",
+          "fr": "Incorrect. Les longues siestes perturbent le cycle veille-sommeil; il faut les décourager ou les écourter."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Offer coffee and a sweet snack at supper to improve alertness",
+          "fr": "Offrir du café et une collation sucrée au souper pour améliorer la vigilance"
+        },
+        "rationale": {
+          "en": "Incorrect. Caffeine and sweets later in the day can worsen restlessness.",
+          "fr": "Incorrect. La caféine et les sucreries en fin de journée peuvent accentuer l’agitation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Turn on lights before dusk, reduce shadows and plan more activity earlier in the day",
+          "fr": "Allumer les lumières avant la tombée du jour, réduire les ombres et prévoir plus d’activités plus tôt dans la journée"
+        },
+        "rationale": {
+          "en": "Correct. Good lighting, fewer shadows and daytime activity help reduce late-day confusion.",
+          "fr": "Bonne réponse. Un bon éclairage, moins d’ombres et des activités pendant la journée aident à réduire la confusion de fin de journée."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the prescriber for a sedative to keep him sleeping through the afternoon",
+          "fr": "Demander au prescripteur un sédatif pour qu’il dorme tout l’après-midi"
+        },
+        "rationale": {
+          "en": "Incorrect. Sedation is not a first-line approach and can increase falls and confusion.",
+          "fr": "Incorrect. La sédation n’est pas une approche de première intention et peut accroître les chutes et la confusion."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Late-day confusion (sundowning) is linked to fatigue, low light and shadows, circadian disruption and less afternoon activity. Non-drug approaches such as lighting, daytime activity, short naps, limiting caffeine and reassurance come first.",
+      "fr": "La confusion de fin de journée (syndrome crépusculaire) est liée à la fatigue, à la faible luminosité et aux ombres, à la perturbation du rythme circadien et au manque d’activités l’après-midi. Les approches non pharmacologiques (éclairage, activités de jour, siestes courtes, limitation de la caféine, réconfort) passent en premier."
+    },
+    "references": [
+      {
+        "title": "Restlessness or confusion (late-day confusion)",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/help-support/im-caring-person-living-dementia/understanding-symptoms/restlessness-or-confusion",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/14-3-dementia",
+        "section": "14.3 Dementia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-psychosocial-050",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "A resident with moderate dementia repeatedly asks the practical nurse, “Where is my mother? She’s coming to pick me up.” The resident’s mother died many years ago. Which response is most appropriate?",
+      "fr": "Une résidente atteinte de démence modérée demande sans cesse à l’IAA : « Où est ma mère? Elle vient me chercher. » Sa mère est décédée il y a de nombreuses années. Quelle réponse est la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "“You’re thinking about your mother. Tell me about her.”",
+          "fr": "« Vous pensez à votre mère. Parlez-moi d’elle. »"
+        },
+        "rationale": {
+          "en": "Correct. Responding to the feeling behind the question and inviting reminiscence comforts the resident without causing new grief.",
+          "fr": "Bonne réponse. Répondre à l’émotion derrière la question et inviter la résidente à évoquer ses souvenirs la réconforte sans raviver le deuil."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "“Your mother died years ago. Don’t you remember?”",
+          "fr": "« Votre mère est décédée il y a des années. Vous ne vous en souvenez pas? »"
+        },
+        "rationale": {
+          "en": "Incorrect. Repeatedly telling the resident her mother has died can cause fresh grief each time and highlights memory loss.",
+          "fr": "Incorrect. Répéter à la résidente que sa mère est décédée peut lui faire revivre le deuil chaque fois et souligne sa perte de mémoire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "“Your mother will be here soon, so wait by the door.”",
+          "fr": "« Votre mère va bientôt arriver; attendez-la près de la porte. »"
+        },
+        "rationale": {
+          "en": "Incorrect. A false promise may increase distress when the mother does not arrive and can encourage exit-seeking.",
+          "fr": "Incorrect. Une fausse promesse peut accroître la détresse lorsque la mère n’arrive pas et encourager les tentatives de départ."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "“We’ve already talked about this several times today.”",
+          "fr": "« Nous en avons déjà parlé plusieurs fois aujourd’hui. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Pointing out repetition is frustrating and does not meet the emotional need.",
+          "fr": "Incorrect. Faire remarquer la répétition est frustrant et ne répond pas au besoin affectif."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "In dementia, behaviours are often a way to express an unmet need. Validate the feeling, use reminiscence and redirection, and avoid arguing, testing memory or repeatedly correcting distressing facts.",
+      "fr": "Dans la démence, les comportements traduisent souvent un besoin non comblé. On valide l’émotion, on utilise la réminiscence et la réorientation, et on évite de contredire, de tester la mémoire ou de corriger sans cesse des faits pénibles."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/14-3-dementia",
+        "section": "14.3 Dementia",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Restlessness or confusion (late-day confusion)",
+        "publisher": "Alzheimer Society of Canada",
+        "url": "https://alzheimer.ca/en/help-support/im-caring-person-living-dementia/understanding-symptoms/restlessness-or-confusion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: validation/reminiscence approach is standard dementia teaching; confirm the cited sections support it."
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,1651 @@
+[
+  {
+    "id": "nclex-rn-case-009-1",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "caseId": "nclex-rn-case-009",
+    "ncjmm": "recognize-cues",
+    "stem": {
+      "en": "The nurse reviews the 0600 assessment and results. Highlight the findings that require follow-up."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Legs feel \"heavy\" and weak."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Muscle weakness is a sign of hyperkalemia affecting nerve and muscle conduction."
+        }
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Bladder scan 40 mL with a patent catheter."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require follow-up. This rules out urinary retention and obstruction as the cause of low output."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "Palpitations and nausea."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Both are symptoms of hyperkalemia."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Urine output 90 mL in the past 8 hours."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. About 11 mL/h is well below 0.5 mL/kg/h (32 mL/h for 64 kg), indicating oliguria."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Temperature 37.1 °C."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require follow-up. The temperature is normal."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Sinus bradycardia 54/min with tall, peaked T waves."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. These ECG changes show hyperkalemia is affecting cardiac conduction."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Lungs clear."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require follow-up. There is no sign of fluid overload."
+        }
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "Potassium 6.8 mmol/L (5.2 yesterday)."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Potassium above 5.5 mmol/L with ECG changes is a medical emergency."
+        }
+      }
+    ],
+    "answer": [
+      "s1",
+      "s3",
+      "s4",
+      "s6",
+      "s8"
+    ],
+    "rationale": {
+      "en": "Hyperkalemia causes muscle weakness, palpitations, nausea and ECG changes (peaked T waves, flattened P waves, prolonged QRS, bradycardia) and can lead to cardiac arrest. Low urine output with a rising creatinine signals acute kidney injury. A small bladder scan volume with a patent catheter rules out retention as the cause."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/5-2-electrolytes",
+        "section": "5.2 Electrolytes",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-6-renal-concerns",
+        "section": "35.6 Renal Concerns",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-009-2",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "caseId": "nclex-rn-case-009",
+    "ncjmm": "analyze-cues",
+    "stem": {
+      "en": "Complete the sentences by choosing the most likely option for each blank."
+    },
+    "template": {
+      "en": "The rise in creatinine is most consistent with [[b1]] acute kidney injury caused by [[b2]]. The hyperkalemia has been made worse by [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "prerenal"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "postrenal"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "contrast-induced intrarenal"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "chronic"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Reduced perfusion from fluid loss causes prerenal injury. Postrenal causes are ruled out by the 40 mL bladder scan and patent catheter, no contrast was given, and the baseline creatinine three months ago was normal."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "urinary tract obstruction"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "fluid loss from vomiting and diarrhea"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a kidney stone"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "muscle breakdown"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Three days of vomiting and diarrhea, dry mucous membranes and low BP indicate hypovolemia that reduces kidney blood flow."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "ramipril and spironolactone"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "acetaminophen and levothyroxine"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "atorvastatin"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "0.9% sodium chloride"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Both reduce aldosterone effect and potassium excretion. Acetaminophen, levothyroxine, atorvastatin and normal saline do not raise potassium."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Prerenal acute kidney injury results from reduced kidney perfusion, such as volume loss from vomiting and diarrhea. ACE inhibitors and NSAIDs reduce the kidney's ability to maintain filtration when volume is low. ACE inhibitors and potassium-sparing diuretics such as spironolactone reduce potassium excretion, so hyperkalemia worsens as kidney function falls."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-6-renal-concerns",
+        "section": "35.6 Renal Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/5-2-electrolytes",
+        "section": "5.2 Electrolytes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-009-3",
+    "exam": "nclex-rn",
+    "type": "bowtie",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "caseId": "nclex-rn-case-009",
+    "ncjmm": "prioritize-hypotheses",
+    "stem": {
+      "en": "Complete the diagram: select the condition the client is most likely experiencing, 2 actions the nurse should anticipate taking first, and 2 parameters to monitor the client's response."
+    },
+    "bowtie": {
+      "conditions": [
+        {
+          "id": "c1",
+          "text": {
+            "en": "Hypocalcemia"
+          },
+          "rationale": {
+            "en": "Incorrect. Calcium was not reported low, and peaked T waves are typical of high potassium."
+          }
+        },
+        {
+          "id": "c2",
+          "text": {
+            "en": "Hyperkalemia with cardiac conduction changes"
+          },
+          "rationale": {
+            "en": "Correct. Potassium 6.8 mmol/L with bradycardia, peaked T waves and muscle weakness shows hyperkalemia affecting the heart."
+          }
+        },
+        {
+          "id": "c3",
+          "text": {
+            "en": "Digoxin toxicity"
+          },
+          "rationale": {
+            "en": "Incorrect. The client does not take digoxin."
+          }
+        },
+        {
+          "id": "c4",
+          "text": {
+            "en": "Hypermagnesemia"
+          },
+          "rationale": {
+            "en": "Incorrect. Magnesium was not reported, and the findings fit hyperkalemia."
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "a1",
+          "text": {
+            "en": "Give calcium gluconate IV"
+          },
+          "rationale": {
+            "en": "Correct. Calcium stabilizes the heart muscle cell membranes within minutes, protecting against dysrhythmias."
+          }
+        },
+        {
+          "id": "a2",
+          "text": {
+            "en": "Give the scheduled spironolactone"
+          },
+          "rationale": {
+            "en": "Incorrect. Spironolactone is potassium-sparing and would worsen hyperkalemia."
+          }
+        },
+        {
+          "id": "a3",
+          "text": {
+            "en": "Give regular insulin IV with dextrose"
+          },
+          "rationale": {
+            "en": "Correct. Insulin moves potassium into cells quickly; dextrose prevents hypoglycemia."
+          }
+        },
+        {
+          "id": "a4",
+          "text": {
+            "en": "Infuse 0.45% NaCl with 20 mmol KCl"
+          },
+          "rationale": {
+            "en": "Incorrect. Adding potassium would be dangerous."
+          }
+        },
+        {
+          "id": "a5",
+          "text": {
+            "en": "Restrict all IV fluids to 500 mL per day"
+          },
+          "rationale": {
+            "en": "Incorrect. The client is hypovolemic; fluids are needed to restore kidney perfusion."
+          }
+        }
+      ],
+      "parameters": [
+        {
+          "id": "p1",
+          "text": {
+            "en": "Serum albumin"
+          },
+          "rationale": {
+            "en": "Incorrect. Albumin does not reflect response to hyperkalemia treatment."
+          }
+        },
+        {
+          "id": "p2",
+          "text": {
+            "en": "Continuous ECG (rhythm, T waves, QRS)"
+          },
+          "rationale": {
+            "en": "Correct. ECG changes show the cardiac effect of potassium and the response to treatment."
+          }
+        },
+        {
+          "id": "p3",
+          "text": {
+            "en": "Hemoglobin"
+          },
+          "rationale": {
+            "en": "Incorrect. There is no bleeding concern here."
+          }
+        },
+        {
+          "id": "p4",
+          "text": {
+            "en": "Serum potassium"
+          },
+          "rationale": {
+            "en": "Correct. Repeat potassium levels show whether shifting and removal are working; insulin's effect is temporary."
+          }
+        },
+        {
+          "id": "p5",
+          "text": {
+            "en": "Peak expiratory flow"
+          },
+          "rationale": {
+            "en": "Incorrect. This measures airflow obstruction, not electrolyte balance."
+          }
+        }
+      ]
+    },
+    "answer": {
+      "condition": "c2",
+      "actions": [
+        "a1",
+        "a3"
+      ],
+      "parameters": [
+        "p2",
+        "p4"
+      ]
+    },
+    "rationale": {
+      "en": "Emergency treatment of hyperkalemia with ECG changes follows three steps: stabilize the heart muscle (IV calcium gluconate), shift potassium into cells (IV regular insulin with dextrose), then remove potassium from the body (binders, diuresis or dialysis). Monitor the ECG continuously and recheck serum potassium."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-6-renal-concerns",
+        "section": "35.6 Renal Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/5-2-electrolytes",
+        "section": "5.2 Electrolytes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-009-4",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "caseId": "nclex-rn-case-009",
+    "ncjmm": "generate-solutions",
+    "stem": {
+      "en": "Which of the client's home medications should the nurse expect to be held? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Ramipril"
+        },
+        "rationale": {
+          "en": "Correct. ACE inhibitors reduce filtration pressure in a volume-depleted kidney and raise potassium."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Spironolactone"
+        },
+        "rationale": {
+          "en": "Correct. This potassium-sparing diuretic blocks potassium excretion."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ibuprofen"
+        },
+        "rationale": {
+          "en": "Correct. NSAIDs reduce kidney blood flow and are nephrotoxic."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Levothyroxine"
+        },
+        "rationale": {
+          "en": "Incorrect. Thyroid replacement does not affect kidney function or potassium and is usually continued."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Atorvastatin"
+        },
+        "rationale": {
+          "en": "Incorrect. This statin does not cause hyperkalemia or reduce kidney perfusion and can usually continue."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Acetaminophen as needed"
+        },
+        "rationale": {
+          "en": "Incorrect. Acetaminophen is the preferred analgesic when NSAIDs must be avoided."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "In acute kidney injury, review every medication with the prescriber and pharmacist. Hold drugs that reduce kidney perfusion or are nephrotoxic (NSAIDs, ACE inhibitors) and drugs that raise potassium (ACE inhibitors, potassium-sparing diuretics). Medications that do not affect the kidneys or potassium can usually continue."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-6-renal-concerns",
+        "section": "35.6 Renal Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/5-2-electrolytes",
+        "section": "5.2 Electrolytes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-009-5",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-009",
+    "ncjmm": "take-action",
+    "stem": {
+      "en": "Place the nurse's actions for the hyperkalemia orders in the order they should be performed."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the sodium polystyrene sulfonate"
+        },
+        "rationale": {
+          "en": "Fourth. The binder removes potassium from the body, but it acts over hours, so it follows the fast-acting treatments."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give calcium gluconate IV"
+        },
+        "rationale": {
+          "en": "Second. Calcium protects the heart within minutes but does not lower potassium."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Recheck serum potassium 1 hour after the insulin"
+        },
+        "rationale": {
+          "en": "Fifth. A repeat level shows the effect of treatment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give regular insulin IV with dextrose 50%"
+        },
+        "rationale": {
+          "en": "Third. Insulin shifts potassium into cells within about 15–30 minutes."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Confirm continuous cardiac monitoring and a patent IV"
+        },
+        "rationale": {
+          "en": "First. Monitoring and IV access must be in place before giving IV electrolyte treatment."
+        }
+      }
+    ],
+    "answer": [
+      "e",
+      "b",
+      "d",
+      "a",
+      "c"
+    ],
+    "rationale": {
+      "en": "Before giving emergency electrolyte treatment, ensure continuous cardiac monitoring and a patent IV. Then stabilize the myocardium (calcium gluconate), shift potassium into cells (insulin with dextrose), remove potassium (binder), and recheck potassium to evaluate the effect."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-6-renal-concerns",
+        "section": "35.6 Renal Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/5-2-electrolytes",
+        "section": "5.2 Electrolytes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the local hyperkalemia protocol (calcium gluconate dose, and which potassium binder is used)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-009-6",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-009",
+    "ncjmm": "evaluate-outcomes",
+    "stem": {
+      "en": "The nurse reviews the client's progress (see exhibit). For each finding, indicate whether it shows effective treatment or requires follow-up."
+    },
+    "exhibit": {
+      "title": {
+        "en": "Results, Day 2 and Day 3"
+      },
+      "table": [
+        [
+          {
+            "en": "Finding"
+          },
+          {
+            "en": "Day 2, 0600"
+          },
+          {
+            "en": "Day 2, 0800"
+          },
+          {
+            "en": "Day 2, 1200"
+          },
+          {
+            "en": "Day 3, 0600"
+          }
+        ],
+        [
+          {
+            "en": "Potassium"
+          },
+          {
+            "en": "6.8 mmol/L"
+          },
+          {
+            "en": "5.6 mmol/L"
+          },
+          {
+            "en": "5.3 mmol/L"
+          },
+          {
+            "en": "4.9 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "ECG"
+          },
+          {
+            "en": "Sinus bradycardia 54/min, peaked T waves"
+          },
+          {
+            "en": "Sinus rhythm 70/min, T waves less peaked"
+          },
+          {
+            "en": "Sinus rhythm 76/min, normal T waves"
+          },
+          {
+            "en": "Sinus rhythm 74/min"
+          }
+        ],
+        [
+          {
+            "en": "Capillary glucose"
+          },
+          {
+            "en": "6.1 mmol/L"
+          },
+          {
+            "en": "3.4 mmol/L"
+          },
+          {
+            "en": "6.2 mmol/L"
+          },
+          {
+            "en": "—"
+          }
+        ],
+        [
+          {
+            "en": "Urine output"
+          },
+          {
+            "en": "11 mL/h"
+          },
+          {
+            "en": "25 mL/h"
+          },
+          {
+            "en": "40 mL/h"
+          },
+          {
+            "en": "45 mL/h"
+          }
+        ],
+        [
+          {
+            "en": "Creatinine"
+          },
+          {
+            "en": "312 µmol/L"
+          },
+          {
+            "en": "—"
+          },
+          {
+            "en": "—"
+          },
+          {
+            "en": "248 µmol/L"
+          }
+        ],
+        [
+          {
+            "en": "Lungs / SpO2"
+          },
+          {
+            "en": "Clear / 96%"
+          },
+          {
+            "en": "Clear / 96%"
+          },
+          {
+            "en": "Clear / 95%"
+          },
+          {
+            "en": "Fine crackles at both bases / 91%"
+          }
+        ]
+      ]
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Potassium falling to 4.9 mmol/L"
+        },
+        "rationale": {
+          "en": "Effective. Potassium is back within the normal range."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Sinus rhythm with normal T waves"
+        },
+        "rationale": {
+          "en": "Effective. ECG changes from hyperkalemia have resolved."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Capillary glucose 3.4 mmol/L at 0800"
+        },
+        "rationale": {
+          "en": "Requires follow-up. Hypoglycemia after IV insulin needs treatment and closer glucose checks."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Urine output 45 mL/h"
+        },
+        "rationale": {
+          "en": "Effective. Output above 0.5 mL/kg/h shows kidney perfusion is improving."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Creatinine 248 µmol/L"
+        },
+        "rationale": {
+          "en": "Effective. Creatinine is falling, showing kidney function is starting to recover."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Fine crackles at both bases with SpO2 91% on Day 3"
+        },
+        "rationale": {
+          "en": "Requires follow-up. These suggest fluid overload as IV fluids continue; the fluid rate needs review."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Treatment effective"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Requires follow-up"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c1",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Evaluate hyperkalemia treatment by potassium trend and ECG, and watch for complications: insulin can cause hypoglycemia for several hours, so glucose is checked hourly. Evaluate AKI by urine output and creatinine trend, and watch for fluid overload (crackles, falling SpO2) as IV fluids continue."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/35-6-renal-concerns",
+        "section": "35.6 Renal Concerns",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/5-2-electrolytes",
+        "section": "5.2 Electrolytes",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+        "section": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-010-1",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "caseId": "nclex-rn-case-010",
+    "ncjmm": "recognize-cues",
+    "stem": {
+      "en": "The nurse reviews the 0300 assessment. Highlight the findings that require immediate follow-up."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Loud snoring with pauses in breathing lasting about 15 seconds."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Snoring with apneic pauses shows upper airway obstruction made worse by sedating drugs."
+        }
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Pain 2/10 when roused."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require follow-up. Pain is controlled; this is not a reason for concern on its own."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "Opens eyes only to a loud voice and a shoulder shake, then falls asleep mid-sentence."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. This level of sedation is unsafe and usually comes before respiratory depression."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "RR 8/min, shallow."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Slow, shallow breathing indicates respiratory depression."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Dressing dry and intact."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require follow-up. There is no sign of bleeding."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "SpO2 86% on 2 L/min."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Hypoxemia despite oxygen shows inadequate ventilation."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Pupils pinpoint."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Pinpoint pupils are a sign of opioid effect."
+        }
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "Pedal pulses strong."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require follow-up. Circulation to the operative leg is normal."
+        }
+      }
+    ],
+    "answer": [
+      "s1",
+      "s3",
+      "s4",
+      "s6",
+      "s7"
+    ],
+    "rationale": {
+      "en": "Opioid toxicity shows as increasing sedation, slow and shallow breathing, falling oxygen saturation and pinpoint pupils. Snoring with pauses in breathing shows airway obstruction, which is worse in clients with obstructive sleep apnea. Low pain scores do not make sedation safe."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists",
+        "section": "14.3 Opioid Agonists and Antagonists",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/16-5-pain-management",
+        "section": "16.5 Pain Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-010-2",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-010",
+    "ncjmm": "analyze-cues",
+    "stem": {
+      "en": "Complete the sentences by choosing the most likely option for each blank."
+    },
+    "template": {
+      "en": "The client's risk for respiratory depression was increased by [[b1]] and by receiving [[b2]] with the opioid. The client's increasing sedation since 2350 is significant because sedation [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "obstructive sleep apnea without CPAP overnight"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a penicillin allergy"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "scheduled acetaminophen"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "prophylactic enoxaparin"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Untreated sleep apnea causes airway collapse during sleep, which sedating drugs make worse. The other options do not affect breathing."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "acetaminophen"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "lorazepam and pregabalin"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "enoxaparin"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "cefazolin"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "A benzodiazepine and a gabapentinoid both depress the central nervous system and add to opioid sedation and respiratory depression."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "usually comes before respiratory depression"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "occurs only after breathing has stopped"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "is expected and reassuring after surgery"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "shows that pain is well controlled"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Sedation is an early warning sign; catching it allows the nurse to act before breathing becomes dangerously slow."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Clients at greatest risk of opioid-induced respiratory depression include those who have not had opioids before, those whose dose is increased, and those taking benzodiazepines or other sedatives with opioids. Obstructive sleep apnea adds airway obstruction. Respiratory depression is usually preceded by sedation, so sedation level must be assessed along with RR."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/16-5-pain-management",
+        "section": "16.5 Pain Management",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists",
+        "section": "14.3 Opioid Agonists and Antagonists",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: obstructive sleep apnea as a risk factor is not stated in the cited OpenStax sections; confirm against a current Canadian source (for example ISMP Canada) before approval."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-010-3",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-010",
+    "ncjmm": "prioritize-hypotheses",
+    "stem": {
+      "en": "Which condition is the most likely explanation for the client's findings at 0300?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Hypovolemia from surgical blood loss"
+        },
+        "rationale": {
+          "en": "Incorrect. Hypovolemia causes tachycardia and restlessness; the dressing is dry and the HR is 64/min."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Opioid-induced respiratory depression"
+        },
+        "rationale": {
+          "en": "Correct. Sedation, RR 8/min, SpO2 86% and pinpoint pupils after hydromorphone, lorazepam and pregabalin indicate opioid toxicity."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Acute ischemic stroke after surgery"
+        },
+        "rationale": {
+          "en": "Incorrect. There are no one-sided deficits, and pinpoint pupils with slow breathing fit drug effect."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Fat embolism syndrome after joint surgery"
+        },
+        "rationale": {
+          "en": "Incorrect. Fat embolism usually causes tachypnea, confusion and petechiae, not slow breathing and pinpoint pupils."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Pinpoint pupils, deep sedation, slow shallow breathing and hypoxemia after repeated opioid doses with other sedatives point to opioid-induced respiratory depression. Consider other causes of post-operative deterioration, but match each to its typical findings."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists",
+        "section": "14.3 Opioid Agonists and Antagonists",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/16-5-pain-management",
+        "section": "16.5 Pain Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-010-4",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-010",
+    "ncjmm": "generate-solutions",
+    "stem": {
+      "en": "Which actions should the nurse take now? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Try to rouse the client and tell them to take deep breaths"
+        },
+        "rationale": {
+          "en": "Correct. Stimulation can increase respiratory effort while other measures are started."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Call for help and activate the rapid response team"
+        },
+        "rationale": {
+          "en": "Correct. The client is unstable and may need airway support."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give naloxone as ordered"
+        },
+        "rationale": {
+          "en": "Correct. Naloxone reverses opioid effects at the receptor."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hold further opioid and sedative doses and notify the prescriber"
+        },
+        "rationale": {
+          "en": "Correct. Additional sedating drugs would worsen respiratory depression; the pain plan needs review."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Give the next hydromorphone dose early so pain does not return"
+        },
+        "rationale": {
+          "en": "Incorrect. More opioid could cause respiratory arrest."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Increase oxygen to 6 L/min and let the client sleep"
+        },
+        "rationale": {
+          "en": "Incorrect. Oxygen does not treat hypoventilation, and leaving the client unattended is unsafe."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "For opioid-induced respiratory depression: stimulate the client and coach deep breaths, call for help, support the airway and ventilation, give naloxone as ordered in small titrated doses, and hold further opioids and sedatives while notifying the prescriber."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists",
+        "section": "14.3 Opioid Agonists and Antagonists",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/16-5-pain-management",
+        "section": "16.5 Pain Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-010-5",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "caseId": "nclex-rn-case-010",
+    "ncjmm": "take-action",
+    "stem": {
+      "en": "The nurse has called for help. Place the nurse's next actions in the order they should be performed."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give naloxone 0.1 mg IV as ordered and repeat every 2 minutes as needed"
+        },
+        "rationale": {
+          "en": "Third. Naloxone reverses the opioid; small doses lower the risk of sudden severe pain and withdrawal."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Open the airway and assist breathing with a bag-valve-mask"
+        },
+        "rationale": {
+          "en": "Second. Ventilation must be supported immediately if breathing is inadequate."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Reassess RR, SpO2 and sedation level every few minutes"
+        },
+        "rationale": {
+          "en": "Fourth. Ongoing reassessment guides further doses and detects re-sedation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Try to rouse the client by name and with firm touch"
+        },
+        "rationale": {
+          "en": "First. Stimulation checks responsiveness and may increase breathing effort."
+        }
+      }
+    ],
+    "answer": [
+      "d",
+      "b",
+      "a",
+      "c"
+    ],
+    "rationale": {
+      "en": "Follow the ABCs: try to rouse the client, then open the airway and support ventilation with a bag-valve-mask if breathing is inadequate, give naloxone as ordered (small doses titrated to RR and level of consciousness), and reassess often. Naloxone lasts about 20–30 minutes, so re-sedation can occur."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists",
+        "section": "14.3 Opioid Agonists and Antagonists",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/16-5-pain-management",
+        "section": "16.5 Pain Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the naloxone titration (0.1 mg IV every 2 minutes from a diluted 0.4 mg dose) against the local protocol; the cited source gives an adult IV dose of 0.4–2 mg."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-010-6",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-010",
+    "ncjmm": "evaluate-outcomes",
+    "stem": {
+      "en": "The client received naloxone 0.2 mg IV in total (see exhibit). For each finding, indicate whether it shows an effective response or requires follow-up."
+    },
+    "exhibit": {
+      "title": {
+        "en": "Findings after naloxone"
+      },
+      "table": [
+        [
+          {
+            "en": "Finding"
+          },
+          {
+            "en": "0300"
+          },
+          {
+            "en": "0310"
+          },
+          {
+            "en": "0330"
+          },
+          {
+            "en": "0430"
+          }
+        ],
+        [
+          {
+            "en": "Respiratory rate"
+          },
+          {
+            "en": "8/min"
+          },
+          {
+            "en": "14/min"
+          },
+          {
+            "en": "16/min"
+          },
+          {
+            "en": "9/min"
+          }
+        ],
+        [
+          {
+            "en": "SpO2"
+          },
+          {
+            "en": "86% on 2 L/min"
+          },
+          {
+            "en": "94%"
+          },
+          {
+            "en": "96%"
+          },
+          {
+            "en": "88%"
+          }
+        ],
+        [
+          {
+            "en": "Sedation"
+          },
+          {
+            "en": "Difficult to rouse"
+          },
+          {
+            "en": "Awake, answers questions"
+          },
+          {
+            "en": "Awake and alert"
+          },
+          {
+            "en": "Drowsy, falls asleep mid-sentence"
+          }
+        ],
+        [
+          {
+            "en": "Pain"
+          },
+          {
+            "en": "2/10"
+          },
+          {
+            "en": "7/10"
+          },
+          {
+            "en": "8/10"
+          },
+          {
+            "en": "—"
+          }
+        ],
+        [
+          {
+            "en": "HR / BP"
+          },
+          {
+            "en": "64/min, 104/62"
+          },
+          {
+            "en": "92/min, 142/86"
+          },
+          {
+            "en": "88/min, 138/80"
+          },
+          {
+            "en": "66/min, 110/64"
+          }
+        ]
+      ]
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "RR 14/min at 0310"
+        },
+        "rationale": {
+          "en": "Effective response. Breathing rate has returned to a safe range."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "SpO2 94% at 0310"
+        },
+        "rationale": {
+          "en": "Effective response. Oxygenation has improved with better ventilation."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Awake and answering questions at 0310"
+        },
+        "rationale": {
+          "en": "Effective response. Sedation has reversed."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Pain 8/10 at 0330"
+        },
+        "rationale": {
+          "en": "Requires follow-up. Reversal of analgesia needs a revised pain plan, such as non-opioid options, with the prescriber."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "RR 9/min and drowsy at 0430"
+        },
+        "rationale": {
+          "en": "Requires follow-up. Re-sedation is occurring as naloxone wears off; further doses and closer monitoring are needed."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Effective response"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Requires follow-up"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c2"
+    },
+    "rationale": {
+      "en": "Evaluate naloxone by RR, SpO2 and level of consciousness. Naloxone lasts only about 20–30 minutes, shorter than many opioids, so re-sedation can occur and the client needs continued monitoring. Reversal can also cause sudden severe pain, which needs a revised analgesic plan rather than more of the same opioid dose."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists",
+        "section": "14.3 Opioid Agonists and Antagonists",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/16-5-pain-management",
+        "section": "16.5 Pain Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

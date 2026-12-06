@@ -1,0 +1,2168 @@
+[
+  {
+    "id": "rex-pn-basic-care-001",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Ahmed, 58, has a weak, painful left leg after a knee injury and is learning to walk with a single-point cane. Which instruction should the practical nurse give about how to hold the cane?",
+      "fr": "Ahmed, 58 ans, a la jambe gauche faible et douloureuse à la suite d'une blessure au genou et apprend à marcher avec une canne simple. Quelle consigne l'infirmière auxiliaire autorisée (IAA) doit-elle lui donner sur la façon de tenir la canne?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Hold the cane in the left hand, on the same side as the weak leg",
+          "fr": "Tenir la canne de la main gauche, du même côté que la jambe faible"
+        },
+        "rationale": {
+          "en": "Incorrect. A cane on the same side as the weak leg does not take weight off that leg and makes the gait less natural.",
+          "fr": "Incorrect. Une canne tenue du même côté que la jambe faible ne soulage pas cette jambe et rend la démarche moins naturelle."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hold the cane in the right hand, on the side opposite the weak leg",
+          "fr": "Tenir la canne de la main droite, du côté opposé à la jambe faible"
+        },
+        "rationale": {
+          "en": "Correct. Holding the cane opposite the weak leg lets the client move the cane and the weak leg together, like a normal arm swing, and offloads the painful knee.",
+          "fr": "Bonne réponse. Tenir la canne du côté opposé à la jambe faible permet d'avancer la canne et la jambe faible ensemble, comme le balancement normal du bras, et soulage le genou douloureux."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hold the cane in whichever hand is dominant for better control",
+          "fr": "Tenir la canne de la main dominante pour mieux la contrôler"
+        },
+        "rationale": {
+          "en": "Incorrect. Hand dominance is not the deciding factor when one leg is weak; the cane goes on the side opposite the weak leg.",
+          "fr": "Incorrect. La main dominante n'est pas le critère lorsqu'une jambe est faible; la canne se tient du côté opposé à la jambe faible."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Switch the cane between hands every few steps to prevent fatigue",
+          "fr": "Changer la canne de main toutes les quelques enjambées pour éviter la fatigue"
+        },
+        "rationale": {
+          "en": "Incorrect. Switching hands disrupts the gait pattern and removes support from the weak leg at unpredictable moments, increasing the risk of a fall.",
+          "fr": "Incorrect. Changer de main perturbe la démarche et retire le soutien à la jambe faible de façon imprévisible, ce qui augmente le risque de chute."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "A cane is held on the side opposite the weak or painful leg and moves forward together with that leg, so body weight is shared between the cane and the weak leg. The handle should line up with the top of the thigh, with the elbow slightly bent.",
+      "fr": "La canne se tient du côté opposé à la jambe faible ou douloureuse et avance en même temps que cette jambe, ce qui répartit le poids entre la canne et la jambe faible. La poignée doit arriver à la hauteur du haut de la cuisse, le coude légèrement fléchi."
+    },
+    "references": [
+      {
+        "title": "Using a Cane",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/using-cane",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-002",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client who holds a cane in the right hand because of left-leg weakness asks how to climb the stairs at home, where there is no handrail. Which instruction is correct?",
+      "fr": "Une cliente qui tient sa canne de la main droite en raison d'une faiblesse à la jambe gauche demande comment monter l'escalier chez elle, où il n'y a pas de rampe. Quelle consigne est exacte?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Step up with the left leg first, then bring up the cane and the right leg",
+          "fr": "Monter d'abord la jambe gauche, puis la canne et la jambe droite"
+        },
+        "rationale": {
+          "en": "Incorrect. Leading with the weak leg asks it to lift the whole body weight, which it may not manage safely.",
+          "fr": "Incorrect. Monter d'abord avec la jambe faible l'oblige à soulever tout le poids du corps, ce qu'elle risque de ne pas faire de façon sécuritaire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Place the cane on the step first, then step up with the left leg",
+          "fr": "Placer d'abord la canne sur la marche, puis monter la jambe gauche"
+        },
+        "rationale": {
+          "en": "Incorrect. Moving the cane first and then the weak leg is the sequence for going down stairs, not up.",
+          "fr": "Incorrect. Placer d'abord la canne puis la jambe faible est la séquence pour descendre l'escalier, pas pour le monter."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Step up with the right leg first, then bring up the cane and the left leg",
+          "fr": "Monter d'abord la jambe droite, puis la canne et la jambe gauche"
+        },
+        "rationale": {
+          "en": "Correct. The stronger leg lifts the body onto the step; the cane and weaker leg then follow to the same step.",
+          "fr": "Bonne réponse. La jambe la plus forte soulève le corps sur la marche; la canne et la jambe faible suivent ensuite sur la même marche."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Bring both feet onto each step before moving the cane up",
+          "fr": "Placer les deux pieds sur chaque marche avant de monter la canne"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving the cane behind removes support at the moment the weak leg is moving, which is unsafe.",
+          "fr": "Incorrect. Laisser la canne derrière retire le soutien au moment où la jambe faible bouge, ce qui est dangereux."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "On stairs and curbs, the stronger leg leads going up and the weaker leg (with the cane) leads going down: \"up with the good, down with the bad.\" The client should regain balance at the top or bottom before walking on.",
+      "fr": "Dans l'escalier et sur les bordures de trottoir, la jambe la plus forte monte en premier et la jambe faible (avec la canne) descend en premier : « on monte avec la bonne, on descend avec la mauvaise ». La personne doit retrouver son équilibre en haut ou en bas avant de repartir."
+    },
+    "references": [
+      {
+        "title": "Using a Cane",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/using-cane",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-003",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "The practical nurse is observing Mrs. Kowalski, 79, walk with a standard walker after a hip fracture repair. Which action by the client requires the nurse to intervene?",
+      "fr": "L'IAA observe Mme Kowalski, 79 ans, qui marche avec un déambulateur standard après une réparation de fracture de la hanche. Quelle action de la cliente exige que l'IAA intervienne?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "She pulls on the walker handgrips to raise herself from the chair",
+          "fr": "Elle tire sur les poignées du déambulateur pour se lever de sa chaise"
+        },
+        "rationale": {
+          "en": "Correct. Pulling on a walker to stand can tip it toward the client and cause a fall; she should push up from the chair arms and then grasp the walker.",
+          "fr": "Bonne réponse. Tirer sur le déambulateur pour se lever peut le faire basculer vers la cliente et causer une chute; elle doit pousser sur les accoudoirs, puis saisir le déambulateur."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "She places the walker about an arm's length ahead with all four legs down",
+          "fr": "Elle place le déambulateur à environ une longueur de bras, les quatre pattes au sol"
+        },
+        "rationale": {
+          "en": "Incorrect. This is correct technique; all four legs on the floor give a stable base before she steps.",
+          "fr": "Incorrect. C'est la bonne technique; les quatre pattes au sol offrent une base stable avant le pas."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "She steps her operated leg into the middle of the walker frame",
+          "fr": "Elle avance la jambe opérée jusqu'au milieu du cadre du déambulateur"
+        },
+        "rationale": {
+          "en": "Incorrect. This is correct; stepping to the middle, not the front bar, keeps her weight within the base of support.",
+          "fr": "Incorrect. C'est exact; avancer jusqu'au milieu, et non jusqu'à la barre avant, garde son poids à l'intérieur de la base de soutien."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "She keeps her elbows slightly bent while holding the handgrips",
+          "fr": "Elle garde les coudes légèrement fléchis en tenant les poignées"
+        },
+        "rationale": {
+          "en": "Incorrect. A slight elbow bend shows the walker height is correct (grips level with the wrists when the arms hang).",
+          "fr": "Incorrect. Une légère flexion des coudes indique que la hauteur est adéquate (poignées à la hauteur des poignets, bras le long du corps)."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "A walker is not a lifting aid: clients should push up from the chair arms or seat to stand and reach back for them to sit, then use the walker once upright. When walking, the walker is placed about an arm's length ahead, the weak leg steps into the middle of the frame, and the handgrips sit at wrist level with elbows slightly bent.",
+      "fr": "Le déambulateur n'est pas une aide pour se relever : la personne doit pousser sur les accoudoirs ou le siège pour se lever et les chercher derrière elle pour s'asseoir, puis utiliser le déambulateur une fois debout. À la marche, on place le déambulateur à environ une longueur de bras, la jambe faible avance au milieu du cadre, et les poignées sont à la hauteur des poignets, les coudes légèrement fléchis."
+    },
+    "references": [
+      {
+        "title": "Using a Walker",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/using-walker",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-004",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A young adult using axillary crutches after an ankle fracture tells the practical nurse, \"My hands and fingers keep tingling, and my armpits are sore.\" Which response by the nurse is most appropriate?",
+      "fr": "Un jeune adulte qui utilise des béquilles axillaires après une fracture de la cheville dit à l'IAA : « J'ai souvent des picotements dans les mains et les doigts, et mes aisselles sont douloureuses. » Quelle réponse de l'IAA est la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Add extra padding to the crutch tops so you can rest on them more comfortably.\"",
+          "fr": "« Ajoutez du rembourrage sur le haut des béquilles pour pouvoir vous y appuyer plus confortablement. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Padding encourages the client to keep leaning on the axilla, which continues the nerve compression.",
+          "fr": "Incorrect. Le rembourrage incite à continuer de s'appuyer sur les aisselles, ce qui maintient la compression nerveuse."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Raise the crutches so the tops fit snugly into your armpits.\"",
+          "fr": "« Allongez les béquilles pour que le haut s'appuie bien dans vos aisselles. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Crutches that touch the axilla increase pressure on the nerves; a gap of two to three finger-widths is needed.",
+          "fr": "Incorrect. Des béquilles qui touchent l'aisselle augmentent la pression sur les nerfs; il faut un espace de deux ou trois doigts."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"This is expected for the first few weeks and will go away.\"",
+          "fr": "« C'est normal pendant les premières semaines et ça va disparaître. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Tingling and sore axillae are signs of incorrect use and possible nerve injury, not an expected effect.",
+          "fr": "Incorrect. Les picotements et les aisselles douloureuses signalent une mauvaise utilisation et une possible lésion nerveuse, pas un effet attendu."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Push down on the hand grips and keep your armpits off the crutch tops.\"",
+          "fr": "« Appuyez sur les poignées et gardez vos aisselles à distance du haut des béquilles. »"
+        },
+        "rationale": {
+          "en": "Correct. Supporting weight through the hands relieves pressure on the axillary nerves; the nurse should also check the crutch fit.",
+          "fr": "Bonne réponse. Appuyer le poids sur les mains soulage la pression sur les nerfs axillaires; l'IAA devrait aussi vérifier l'ajustement des béquilles."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Crutch users bear weight through the hands on the grips, with two to three finger-widths between the crutch top and the underarm. Leaning on the crutch tops compresses the nerves in the axilla and can cause tingling, numbness or weakness in the arm and hand.",
+      "fr": "La personne qui utilise des béquilles appuie son poids sur les mains, aux poignées, et laisse un espace de deux ou trois doigts entre le haut de la béquille et l'aisselle. S'appuyer sur le haut des béquilles comprime les nerfs de l'aisselle et peut causer des picotements, de l'engourdissement ou une faiblesse du bras et de la main."
+    },
+    "references": [
+      {
+        "title": "Using Crutches",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/using-crutches",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-005",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client who can bear partial weight on both legs needs to move from the bed to a chair. The care plan says \"stand-and-pivot transfer, assist of one.\" Which equipment should the practical nurse use?",
+      "fr": "Un client capable de mettre un appui partiel sur les deux jambes doit passer du lit au fauteuil. Le plan de soins indique « transfert pivot debout, aide d'une personne ». Quel équipement l'IAA doit-elle utiliser?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A full-body mechanical lift with a sling",
+          "fr": "Un lève-personne mécanique complet avec toile"
+        },
+        "rationale": {
+          "en": "Incorrect. A full-body lift is for clients who cannot bear weight; it is unnecessary here and does not match the care plan.",
+          "fr": "Incorrect. Le lève-personne complet est destiné aux personnes incapables de mettre du poids sur leurs jambes; il n'est pas nécessaire ici et ne correspond pas au plan de soins."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A gait belt secured around the client's waist",
+          "fr": "Une ceinture de marche bien fixée à la taille du client"
+        },
+        "rationale": {
+          "en": "Correct. The gait belt gives the nurse a secure handhold at the client's centre of gravity during the stand and pivot, reducing falls and staff strain.",
+          "fr": "Bonne réponse. La ceinture de marche offre une prise sûre au centre de gravité du client pendant le lever et le pivot, ce qui réduit les chutes et l'effort du personnel."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A draw sheet to slide the client toward the chair",
+          "fr": "Une alèse pour faire glisser le client vers le fauteuil"
+        },
+        "rationale": {
+          "en": "Incorrect. A draw sheet is used to reposition a client in bed, not to transfer a client to a chair.",
+          "fr": "Incorrect. L'alèse sert à repositionner une personne au lit, pas à la transférer au fauteuil."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "No equipment; the nurse lifts under both of the client's arms",
+          "fr": "Aucun équipement; l'IAA soulève le client sous les deux bras"
+        },
+        "rationale": {
+          "en": "Incorrect. Lifting under the arms can injure the client's shoulders and the nurse's back and gives poor control if the client's knees buckle.",
+          "fr": "Incorrect. Soulever sous les bras peut blesser les épaules du client et le dos de l'IAA, et donne peu de contrôle si les genoux du client fléchissent."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "For clients who can partially bear weight, a stand-and-pivot transfer is done with a gait (transfer) belt or a sit-to-stand lift so the nurse can steady the client at the waist without pulling on the arms. Clients who cannot bear weight need a mechanical lift or other device instead.",
+      "fr": "Pour la personne capable d'un appui partiel, le transfert pivot debout se fait avec une ceinture de marche (de transfert) ou un lève-personne d'aide à la verticalisation, afin que l'IAA puisse stabiliser la personne à la taille sans tirer sur ses bras. La personne incapable de mettre du poids sur ses jambes a plutôt besoin d'un lève-personne mécanique ou d'un autre dispositif."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+        "section": "9.3 Transferring Patients",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-006",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "The practical nurse is caring for Mr. Tremblay, who has an indwelling urinary catheter. Which actions are appropriate? Select all that apply.",
+      "fr": "L'IAA prend soin de M. Tremblay, qui porte une sonde urinaire à demeure. Quelles actions sont appropriées? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Check that the tubing is not twisted, kinked or under the client",
+          "fr": "Vérifier que la tubulure n'est ni tordue, ni pliée, ni coincée sous le client"
+        },
+        "rationale": {
+          "en": "Correct. A kink or compressed tubing stops urine from leaving the bladder.",
+          "fr": "Bonne réponse. Une tubulure pliée ou comprimée empêche l'urine de sortir de la vessie."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wash the area where the catheter enters the body daily with soap and water",
+          "fr": "Laver chaque jour à l'eau et au savon la région où la sonde pénètre dans le corps"
+        },
+        "rationale": {
+          "en": "Correct. Daily cleansing with soap and water, with hand hygiene and gloves, reduces the risk of infection.",
+          "fr": "Bonne réponse. Le nettoyage quotidien à l'eau et au savon, avec hygiène des mains et gants, réduit le risque d'infection."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Empty the bag when it is about half full, keeping the spout from touching the container",
+          "fr": "Vider le sac lorsqu'il est à moitié plein, sans que l'embout touche le contenant"
+        },
+        "rationale": {
+          "en": "Correct. Regular emptying prevents overfilling and pulling, and an untouched spout prevents contamination.",
+          "fr": "Bonne réponse. Vider régulièrement le sac évite qu'il soit trop plein et qu'il tire, et un embout qui ne touche à rien prévient la contamination."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep the drainage bag below the level of the bladder",
+          "fr": "Garder le sac collecteur sous le niveau de la vessie"
+        },
+        "rationale": {
+          "en": "Correct. Gravity drainage prevents urine from flowing back into the bladder.",
+          "fr": "Bonne réponse. Le drainage par gravité empêche l'urine de refluer dans la vessie."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Apply powder around the catheter insertion site after washing",
+          "fr": "Appliquer de la poudre autour du point d'insertion après la toilette"
+        },
+        "rationale": {
+          "en": "Incorrect. Powders and lotions should not be used at the catheter site; wash with soap and water and dry with a clean towel.",
+          "fr": "Incorrect. Il ne faut pas appliquer de poudre ni de lotion au site de la sonde; on lave à l'eau et au savon et on assèche avec une serviette propre."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Raise the bag onto the client's lap when he sits in a wheelchair",
+          "fr": "Placer le sac sur les genoux du client lorsqu'il est assis au fauteuil roulant"
+        },
+        "rationale": {
+          "en": "Incorrect. On the lap the bag is at or above bladder level, allowing backflow; it should hang below the bladder.",
+          "fr": "Incorrect. Sur les genoux, le sac est au niveau de la vessie ou plus haut, ce qui permet le reflux; il doit pendre sous la vessie."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Indwelling catheter care aims to keep urine draining freely and to prevent infection: keep the bag below the bladder, keep tubing free of kinks, clean the catheter site daily with soap and water (no powders or lotions), empty the bag when about half full without letting the spout touch anything, and never tug on the catheter.",
+      "fr": "Les soins de la sonde à demeure visent à garder l'urine bien drainée et à prévenir l'infection : garder le sac sous le niveau de la vessie, éviter que la tubulure soit pliée, nettoyer le site chaque jour à l'eau et au savon (sans poudre ni lotion), vider le sac lorsqu'il est à moitié plein sans que l'embout ne touche quoi que ce soit et ne jamais tirer sur la sonde."
+    },
+    "references": [
+      {
+        "title": "Care for an Indwelling Urinary Catheter",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/care-indwelling-urinary-catheter",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-007",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "At 1400 the practical nurse notes that the urinary drainage bag of Mrs. Osei, who has an indwelling catheter, contains no new urine since 1000. She reports lower abdominal fullness. What should the nurse do first?",
+      "fr": "À 14 h, l'IAA constate que le sac collecteur de Mme Osei, qui porte une sonde à demeure, ne contient aucune nouvelle urine depuis 10 h. La cliente dit ressentir une plénitude au bas-ventre. Que doit faire l'IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage her to drink two extra glasses of water",
+          "fr": "L'encourager à boire deux verres d'eau de plus"
+        },
+        "rationale": {
+          "en": "Incorrect. Fluids will not help if urine cannot leave a full bladder and may increase her discomfort.",
+          "fr": "Incorrect. Boire davantage n'aidera pas si l'urine ne peut pas sortir d'une vessie pleine et risque d'augmenter son inconfort."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Document the finding and recheck the bag at the end of the shift",
+          "fr": "Documenter le constat et revérifier le sac à la fin du quart"
+        },
+        "rationale": {
+          "en": "Incorrect. Four hours without output plus abdominal fullness needs action now, not a later recheck.",
+          "fr": "Incorrect. Quatre heures sans diurèse et une plénitude abdominale exigent une action immédiate, pas une vérification plus tard."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Check the tubing for kinks, twists or compression and the bag position",
+          "fr": "Vérifier si la tubulure est pliée, tordue ou comprimée et vérifier la position du sac"
+        },
+        "rationale": {
+          "en": "Correct. A blocked or kinked tube is a common, quickly fixable cause; checking it is the first step before reporting.",
+          "fr": "Bonne réponse. Une tubulure obstruée ou pliée est une cause fréquente et facile à corriger; c'est la première vérification avant de signaler."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Remove the catheter and assess whether she can void on her own",
+          "fr": "Retirer la sonde et vérifier si elle peut uriner seule"
+        },
+        "rationale": {
+          "en": "Incorrect. Removing an ordered catheter is not the first action and needs an order; the cause of the obstruction must be assessed.",
+          "fr": "Incorrect. Retirer une sonde prescrite n'est pas la première action et exige une ordonnance; il faut d'abord déterminer la cause de l'obstruction."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "No or very little urine for 4 hours or more needs prompt attention, but the nurse first rules out the simplest mechanical cause: a kinked, twisted or compressed tube or a bag above bladder level. If drainage does not resume once the tubing is straightened, the nurse reports the finding promptly.",
+      "fr": "Une absence ou une très faible quantité d'urine pendant 4 heures ou plus exige une attention rapide, mais l'IAA élimine d'abord la cause mécanique la plus simple : une tubulure pliée, tordue ou comprimée, ou un sac placé plus haut que la vessie. Si le drainage ne reprend pas une fois la tubulure dégagée, l'IAA signale la situation sans tarder."
+    },
+    "references": [
+      {
+        "title": "Care for an Indwelling Urinary Catheter",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/care-indwelling-urinary-catheter",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-008",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "The practical nurse is changing the pouch of a client who had a colostomy formed 3 days ago. Which stoma finding should the nurse report immediately?",
+      "fr": "L'IAA change la poche d'un client dont la colostomie a été créée il y a 3 jours. Quel constat concernant la stomie l'IAA doit-elle signaler immédiatement?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The stoma is dusky and bluish",
+          "fr": "La stomie est terne et bleutée"
+        },
+        "rationale": {
+          "en": "Correct. A dusky or blue stoma suggests reduced blood flow (ischemia) and needs urgent reporting.",
+          "fr": "Bonne réponse. Une stomie terne ou bleutée évoque une diminution de l'irrigation (ischémie) et doit être signalée d'urgence."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The stoma is moist and beefy red",
+          "fr": "La stomie est humide et d'un rouge vif"
+        },
+        "rationale": {
+          "en": "Incorrect. A moist, red stoma is the expected appearance and indicates good blood supply.",
+          "fr": "Incorrect. Une stomie humide et rouge correspond à l'aspect attendu et indique une bonne irrigation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A small amount of mucus is on the stoma surface",
+          "fr": "Un peu de mucus se trouve à la surface de la stomie"
+        },
+        "rationale": {
+          "en": "Incorrect. The bowel lining normally produces mucus; this is not an urgent finding.",
+          "fr": "Incorrect. La muqueuse intestinale produit normalement du mucus; ce n'est pas un constat urgent."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The stoma is mildly swollen compared with the last measurement",
+          "fr": "La stomie est légèrement enflée par rapport à la mesure précédente"
+        },
+        "rationale": {
+          "en": "Incorrect. Mild postoperative swelling is expected and usually decreases over the following weeks; the barrier opening is adjusted as it changes.",
+          "fr": "Incorrect. Un léger œdème postopératoire est attendu et diminue habituellement dans les semaines suivantes; on ajuste l'ouverture de la barrière au besoin."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "A healthy stoma is moist and pink to red. A pale, dusky, blue or black stoma suggests poor blood supply and must be reported at once; swelling and bleeding are also reportable. Some swelling in the first weeks after surgery is expected, which is why the stoma size is remeasured.",
+      "fr": "Une stomie saine est humide et rose à rouge. Une stomie pâle, terne, bleutée ou noire évoque une mauvaise irrigation sanguine et doit être signalée sur-le-champ; l'enflure et le saignement doivent aussi être signalés. Un certain œdème dans les premières semaines après la chirurgie est attendu, c'est pourquoi on mesure de nouveau la stomie."
+    },
+    "references": [
+      {
+        "title": "Bowel Disease: Caring for Your Ostomy",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/bowel-disease-caring-your-ostomy",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-009",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client with a new ileostomy asks the practical nurse when to empty the drainable pouch. Which response is correct?",
+      "fr": "Une cliente qui a une nouvelle iléostomie demande à l'IAA à quel moment vider sa poche vidangeable. Quelle réponse est exacte?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Empty it once a day at the same time, such as at bedtime.\"",
+          "fr": "« Videz-la une fois par jour, toujours au même moment, par exemple au coucher. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Ileostomy output is liquid and frequent; a fixed once-daily schedule lets the pouch overfill and leak.",
+          "fr": "Incorrect. Les selles d'iléostomie sont liquides et fréquentes; vider la poche une seule fois par jour la laisse se remplir à l'excès et fuir."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Empty it only when you change the whole pouching system.\"",
+          "fr": "« Videz-la seulement quand vous changez tout l'appareil. »"
+        },
+        "rationale": {
+          "en": "Incorrect. The full system is changed every few days; a drainable pouch must be emptied many times between changes.",
+          "fr": "Incorrect. L'appareil complet se change aux quelques jours; une poche vidangeable doit être vidée plusieurs fois entre deux changements."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Wait until it is completely full so you use fewer supplies.\"",
+          "fr": "« Attendez qu'elle soit pleine pour utiliser moins de matériel. »"
+        },
+        "rationale": {
+          "en": "Incorrect. A full pouch is heavy and can pull away from the skin, causing leaks and skin irritation.",
+          "fr": "Incorrect. Une poche pleine est lourde et peut se décoller de la peau, ce qui cause des fuites et de l'irritation cutanée."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Empty it when it is about one-third to one-half full.\"",
+          "fr": "« Videz-la lorsqu'elle est remplie environ au tiers ou à la moitié. »"
+        },
+        "rationale": {
+          "en": "Correct. Emptying at one-third to one-half full keeps the pouch light so the seal holds.",
+          "fr": "Bonne réponse. Vider la poche au tiers ou à la moitié la garde légère pour que l'adhérence tienne."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "A drainable pouch is emptied when it is one-third to one-half full so it does not become heavy and pull the barrier off the skin. Many people empty it whenever they urinate. An ileostomy produces liquid output, so it needs emptying several times a day.",
+      "fr": "On vide la poche vidangeable lorsqu'elle est remplie au tiers ou à la moitié, pour éviter qu'elle devienne lourde et décolle la barrière de la peau. Beaucoup de personnes la vident chaque fois qu'elles urinent. L'iléostomie produit des selles liquides; il faut donc vider la poche plusieurs fois par jour."
+    },
+    "references": [
+      {
+        "title": "Bowel Disease: Caring for Your Ostomy",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/bowel-disease-caring-your-ostomy",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Urostomy Care",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/urostomy-care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-010",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "The practical nurse is cutting a new skin barrier for a client's colostomy. How should the opening be sized?",
+      "fr": "L'IAA découpe une nouvelle barrière cutanée pour la colostomie d'un client. Comment doit-elle dimensionner l'ouverture?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "About 2 cm larger than the stoma to allow for swelling",
+          "fr": "Environ 2 cm de plus que la stomie pour tenir compte de l'enflure"
+        },
+        "rationale": {
+          "en": "Incorrect. A wide gap leaves peristomal skin exposed to effluent, which causes skin breakdown.",
+          "fr": "Incorrect. Un grand espace laisse la peau péristomiale exposée aux selles, ce qui cause des lésions cutanées."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Slightly larger than the stoma so it does not touch the stoma",
+          "fr": "Légèrement plus grande que la stomie, sans toucher la stomie"
+        },
+        "rationale": {
+          "en": "Correct. A snug opening that does not touch the stoma protects both the stoma and the surrounding skin.",
+          "fr": "Bonne réponse. Une ouverture ajustée qui ne touche pas la stomie protège à la fois la stomie et la peau environnante."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Exactly the same size so the barrier presses on the stoma edge",
+          "fr": "Exactement de la même taille, pour que la barrière appuie sur le bord de la stomie"
+        },
+        "rationale": {
+          "en": "Incorrect. A barrier that presses on the stoma can cut or injure the stoma tissue.",
+          "fr": "Incorrect. Une barrière qui appuie sur la stomie peut couper ou blesser le tissu de la stomie."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Slightly smaller than the stoma to prevent any leakage",
+          "fr": "Légèrement plus petite que la stomie pour éviter toute fuite"
+        },
+        "rationale": {
+          "en": "Incorrect. An opening smaller than the stoma constricts and damages it.",
+          "fr": "Incorrect. Une ouverture plus petite que la stomie l'étrangle et l'endommage."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "The barrier opening is cut just slightly larger than the stoma, using a measuring guide when the stoma size is changing after surgery. Too small an opening injures the stoma; too large exposes skin to stool and causes irritation and leaks.",
+      "fr": "On découpe l'ouverture de la barrière légèrement plus grande que la stomie, à l'aide d'un guide de mesure lorsque la taille de la stomie change après la chirurgie. Une ouverture trop petite blesse la stomie; une ouverture trop grande expose la peau aux selles et cause de l'irritation et des fuites."
+    },
+    "references": [
+      {
+        "title": "Bowel Disease: Caring for Your Ostomy",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/bowel-disease-caring-your-ostomy",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Urostomy Care",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/urostomy-care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-011",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "When removing a client's ostomy pouch, the practical nurse finds red, itchy skin under the barrier. Which actions are appropriate? Select all that apply.",
+      "fr": "En retirant la poche de stomie d'une cliente, l'IAA observe une peau rouge et qui démange sous la barrière. Quelles actions sont appropriées? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Cut the new opening much larger so the barrier stays off the red skin",
+          "fr": "Découper une ouverture beaucoup plus grande pour que la barrière ne touche pas la peau rouge"
+        },
+        "rationale": {
+          "en": "Incorrect. A larger opening exposes more skin to effluent and makes the irritation worse.",
+          "fr": "Incorrect. Une ouverture plus grande expose davantage la peau aux selles et aggrave l'irritation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Clean the skin with water and dry it well",
+          "fr": "Nettoyer la peau à l'eau et bien l'assécher"
+        },
+        "rationale": {
+          "en": "Correct. Gentle cleansing and drying prepare the skin for treatment and help the new barrier stick.",
+          "fr": "Bonne réponse. Un nettoyage doux et un bon séchage préparent la peau et aident la nouvelle barrière à adhérer."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Peel the old barrier away while pressing down on the skin below it",
+          "fr": "Décoller l'ancienne barrière en appuyant sur la peau sous celle-ci"
+        },
+        "rationale": {
+          "en": "Correct. Supporting the skin during removal reduces skin stripping.",
+          "fr": "Bonne réponse. Soutenir la peau pendant le retrait réduit l'arrachement de l'épiderme."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Sprinkle ostomy protective powder on the area and blot off the excess",
+          "fr": "Saupoudrer de la poudre protectrice pour stomie et tamponner l'excédent"
+        },
+        "rationale": {
+          "en": "Correct. Ostomy powder absorbs moisture on irritated skin; removing the excess keeps the barrier sealing well.",
+          "fr": "Bonne réponse. La poudre pour stomie absorbe l'humidité de la peau irritée; retirer l'excédent permet une bonne adhérence."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Report persistent irritation so the client can be seen by an ostomy nurse",
+          "fr": "Signaler une irritation persistante pour que la cliente soit vue par une infirmière en stomothérapie"
+        },
+        "rationale": {
+          "en": "Correct. Ongoing irritation needs assessment by an ostomy specialist (NSWOC), nurse or physician.",
+          "fr": "Bonne réponse. Une irritation persistante doit être évaluée par une infirmière spécialisée (ISPSC), une infirmière ou un médecin."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Apply a moisturizing body lotion before putting on the new barrier",
+          "fr": "Appliquer une lotion hydratante avant de poser la nouvelle barrière"
+        },
+        "rationale": {
+          "en": "Incorrect. Lotion leaves a film that stops the adhesive from sealing and leads to leaks that worsen irritation.",
+          "fr": "Incorrect. La lotion laisse un film qui empêche l'adhésif de coller, ce qui entraîne des fuites qui aggravent l'irritation."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Irritated peristomal skin is cleaned with water and dried, dusted with ostomy protective powder with the excess blotted off, and then the pouch is reapplied with a well-fitted opening. The barrier is peeled off gently while supporting the skin, and persistent irritation is referred to a nurse specialized in wound, ostomy and continence (NSWOC).",
+      "fr": "La peau péristomiale irritée est nettoyée à l'eau et asséchée, saupoudrée de poudre protectrice pour stomie dont on tamponne l'excédent, puis la poche est réappliquée avec une ouverture bien ajustée. On retire la barrière doucement en soutenant la peau, et une irritation persistante est adressée à une infirmière spécialisée en soins des plaies, des stomies et de la continence (ISPSC)."
+    },
+    "references": [
+      {
+        "title": "Bowel Disease: Caring for Your Ostomy",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/bowel-disease-caring-your-ostomy",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Urostomy Care",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/urostomy-care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-012",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client with a permanent ileostomy says a friend with a colostomy irrigates it each morning, and asks whether they should do the same. Which response by the practical nurse is accurate?",
+      "fr": "Une personne qui a une iléostomie permanente dit qu'un ami qui a une colostomie l'irrigue chaque matin et demande si elle devrait faire de même. Quelle réponse de l'IAA est exacte?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Yes, irrigating every morning will help regulate your output.\"",
+          "fr": "« Oui, irriguer chaque matin aidera à régulariser vos selles. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Irrigation is not used for an ileostomy; it can cause fluid loss and injury.",
+          "fr": "Incorrect. On n'irrigue pas une iléostomie; cela peut causer des pertes liquidiennes et des lésions."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Yes, but use cold water so you have less cramping.\"",
+          "fr": "« Oui, mais utilisez de l'eau froide pour avoir moins de crampes. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Irrigation does not apply to an ileostomy, and cold water actually causes cramping during colostomy irrigation.",
+          "fr": "Incorrect. L'irrigation ne s'applique pas à l'iléostomie, et l'eau froide cause justement des crampes lors de l'irrigation d'une colostomie."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"No, an ileostomy is not irrigated; only some colostomies can be.\"",
+          "fr": "« Non, une iléostomie ne s'irrigue pas; seules certaines colostomies le peuvent. »"
+        },
+        "rationale": {
+          "en": "Correct. Ileostomy output is liquid and continuous, so irrigation has no role; colostomy irrigation needs the physician's approval.",
+          "fr": "Bonne réponse. Les selles d'iléostomie sont liquides et continues, donc l'irrigation n'a aucun rôle; l'irrigation d'une colostomie exige l'approbation du médecin."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"No, irrigation is only done in hospital by a registered nurse.\"",
+          "fr": "« Non, l'irrigation se fait seulement à l'hôpital par une infirmière autorisée. »"
+        },
+        "rationale": {
+          "en": "Incorrect. The reason is the type of ostomy, not the setting; clients with suitable colostomies can learn to irrigate at home.",
+          "fr": "Incorrect. La raison est le type de stomie, et non le milieu de soins; les personnes ayant une colostomie qui s'y prête peuvent apprendre à l'irriguer à domicile."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Only a colostomy can be irrigated, and only with the physician's approval and teaching. An ileostomy drains liquid stool from the small intestine continuously and is never irrigated.",
+      "fr": "Seule une colostomie peut être irriguée, et seulement avec l'approbation et l'enseignement du médecin. L'iléostomie draine continuellement des selles liquides de l'intestin grêle et ne s'irrigue jamais."
+    },
+    "references": [
+      {
+        "title": "Bowel Disease: Caring for Your Ostomy",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/bowel-disease-caring-your-ostomy",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-013",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Nguyen, 81, lives in a retirement home and has had hard, infrequent stools for two weeks. He walks daily and has no fluid restriction. Which instruction is most appropriate for the practical nurse to reinforce?",
+      "fr": "M. Nguyen, 81 ans, vit dans une résidence pour personnes âgées et a des selles dures et peu fréquentes depuis deux semaines. Il marche chaque jour et n'a aucune restriction liquidienne. Quelle consigne l'IAA doit-elle renforcer en priorité?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Rest your feet on a small stool when you sit on the toilet.\"",
+          "fr": "« Appuyez vos pieds sur un petit tabouret lorsque vous êtes assis sur la toilette. »"
+        },
+        "rationale": {
+          "en": "Correct. Raising the feet flexes the hips into a more natural squatting position that makes passing stool easier.",
+          "fr": "Bonne réponse. Surélever les pieds fléchit les hanches dans une position accroupie plus naturelle qui facilite l'évacuation des selles."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Stay on the toilet until you pass a stool, however long it takes.\"",
+          "fr": "« Restez sur la toilette jusqu'à ce que vous alliez à la selle, peu importe le temps. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Sitting more than about 10 minutes and straining are discouraged; they can cause hemorrhoids and fissures.",
+          "fr": "Incorrect. Il faut éviter de rester assis plus d'une dizaine de minutes et de forcer; cela peut causer des hémorroïdes et des fissures."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Cut back on fruit and vegetables until your stools soften.\"",
+          "fr": "« Mangez moins de fruits et de légumes jusqu'à ce que vos selles ramollissent. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Fruit, vegetables and fibre help relieve constipation; reducing them would worsen it.",
+          "fr": "Incorrect. Les fruits, les légumes et les fibres aident à soulager la constipation; les réduire l'aggraverait."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Wait until you have several urges before going to the bathroom.\"",
+          "fr": "« Attendez d'avoir plusieurs envies avant d'aller aux toilettes. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Delaying the urge lets stool dry and harden; the client should go when he feels the urge.",
+          "fr": "Incorrect. Retarder l'envie laisse les selles s'assécher et durcir; il doit y aller dès qu'il ressent l'envie."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Non-drug measures for constipation include enough fluids, daily fruit, vegetables and fibre, daily walking, answering the urge promptly or using a regular daily toilet time, and supporting the feet on a small stool to put the pelvis in a squatting position. Sitting for long periods and straining are discouraged.",
+      "fr": "Les mesures non médicamenteuses contre la constipation comprennent un apport suffisant en liquides, des fruits, des légumes et des fibres chaque jour, la marche quotidienne, répondre rapidement à l'envie ou garder un moment fixe chaque jour pour aller à la selle, et appuyer les pieds sur un petit tabouret pour placer le bassin en position accroupie. Il faut éviter de rester assis longtemps et de forcer."
+    },
+    "references": [
+      {
+        "title": "Constipation, Age 12 and Older",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/constipation-age-12-and-older",
+        "section": "Home Treatment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-014",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Bélanger, 84, is receiving palliative care for advanced heart failure. She takes hydromorphone for pain and furosemide, uses a commode, eats little and has not had a bowel movement in 4 days, which is unusual for her. Which factors are likely contributing to her constipation? Select all that apply.",
+      "fr": "Mme Bélanger, 84 ans, reçoit des soins palliatifs pour une insuffisance cardiaque avancée. Elle prend de l'hydromorphone contre la douleur et du furosémide, utilise une chaise d'aisances, mange peu et n'est pas allée à la selle depuis 4 jours, ce qui est inhabituel pour elle. Quels facteurs contribuent probablement à sa constipation? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Small food intake with little fibre",
+          "fr": "Un faible apport alimentaire, pauvre en fibres"
+        },
+        "rationale": {
+          "en": "Correct. Low intake and low fibre reduce stool bulk and slow movement through the bowel.",
+          "fr": "Bonne réponse. Un faible apport et peu de fibres réduisent le volume des selles et ralentissent leur progression."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hydromorphone use",
+          "fr": "La prise d'hydromorphone"
+        },
+        "rationale": {
+          "en": "Correct. All opioids are constipating; a laxative is usually prescribed with them.",
+          "fr": "Bonne réponse. Tous les opioïdes sont constipants; on prescrit habituellement un laxatif en même temps."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Her age-related increase in bowel muscle activity",
+          "fr": "L'augmentation de l'activité musculaire intestinale liée à l'âge"
+        },
+        "rationale": {
+          "en": "Incorrect. Ageing is associated with less, not more, muscular activity of the intestine, which slows transit.",
+          "fr": "Incorrect. Le vieillissement s'accompagne d'une diminution, et non d'une augmentation, de l'activité musculaire intestinale, ce qui ralentit le transit."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Furosemide use",
+          "fr": "La prise de furosémide"
+        },
+        "rationale": {
+          "en": "Correct. Diuretics increase urine output and remove fluid, which can leave stools dry and hard.",
+          "fr": "Bonne réponse. Les diurétiques augmentent la diurèse et retirent du liquide, ce qui peut assécher et durcir les selles."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Having a bowel movement less often than once a day",
+          "fr": "Aller à la selle moins d'une fois par jour"
+        },
+        "rationale": {
+          "en": "Incorrect. Fewer than daily stools is not itself a cause; normal frequency ranges from three times a day to three times a week.",
+          "fr": "Incorrect. Aller à la selle moins d'une fois par jour n'est pas une cause en soi; la fréquence normale varie de trois fois par jour à trois fois par semaine."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Needing to use a commode",
+          "fr": "Le besoin d'utiliser une chaise d'aisances"
+        },
+        "rationale": {
+          "en": "Correct. Reduced privacy and an awkward position on a commode or bedpan can lead people to delay defecation.",
+          "fr": "Bonne réponse. Le manque d'intimité et une position inconfortable sur une chaise d'aisances ou un bassin peuvent amener la personne à retarder la défécation."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Constipation in older and palliative clients is usually multifactorial: opioids slow the bowel, diuretics remove fluid so stools dry, low food and fibre intake reduces stool bulk, limited mobility slows transit, and needing a commode or bedpan reduces privacy and comfort. Opioid-related constipation is anticipated and prevented with a laxative routine rather than by withholding pain control.",
+      "fr": "La constipation chez la personne âgée ou en soins palliatifs a habituellement plusieurs causes : les opioïdes ralentissent l'intestin, les diurétiques retirent du liquide et assèchent les selles, un faible apport en aliments et en fibres réduit le volume des selles, la mobilité réduite ralentit le transit et l'usage d'une chaise d'aisances ou d'un bassin réduit l'intimité et le confort. La constipation liée aux opioïdes est prévue et prévenue par un protocole de laxatifs plutôt qu'en renonçant au soulagement de la douleur."
+    },
+    "references": [
+      {
+        "title": "Constipation",
+        "publisher": "Canadian Virtual Hospice",
+        "url": "https://www.virtualhospice.ca/en_US/Main+Site+Navigation/Home/Topics/Topics/Symptoms+_+Health+Concerns/Constipation.aspx",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Constipation, Age 12 and Older",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/constipation-age-12-and-older",
+        "section": "Home Treatment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-015",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ms. Ramirez, 62, has urge urinary incontinence. Her care plan includes bladder training. Which instruction by the practical nurse is consistent with this plan?",
+      "fr": "Mme Ramirez, 62 ans, souffre d'incontinence urinaire par impériosité. Son plan de soins comprend une rééducation vésicale. Quelle consigne de l'IAA est conforme à ce plan?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Go to the bathroom as soon as you feel even a slight urge.\"",
+          "fr": "« Allez aux toilettes dès que vous ressentez la moindre envie. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Responding to every small urge keeps bladder capacity small; training works by gradually delaying voiding.",
+          "fr": "Incorrect. Répondre à chaque petite envie maintient une faible capacité vésicale; la rééducation fonctionne en retardant graduellement la miction."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Drink as little as possible during the day to avoid accidents.\"",
+          "fr": "« Buvez le moins possible pendant la journée pour éviter les fuites. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Restricting fluids concentrates urine, which irritates the bladder, and risks dehydration.",
+          "fr": "Incorrect. Restreindre les liquides concentre l'urine, ce qui irrite la vessie, et entraîne un risque de déshydratation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Switch to drinking coffee instead of tea in the morning.\"",
+          "fr": "« Buvez du café plutôt que du thé le matin. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Both coffee and tea contain caffeine, a bladder irritant that should be reduced.",
+          "fr": "Incorrect. Le café et le thé contiennent tous deux de la caféine, un irritant vésical qu'il faut réduire."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Urinate on a set schedule and slowly lengthen the time between trips.\"",
+          "fr": "« Urinez selon un horaire fixe et allongez peu à peu l'intervalle entre les visites aux toilettes. »"
+        },
+        "rationale": {
+          "en": "Correct. Scheduled voiding with gradually longer intervals increases how long the bladder can hold urine.",
+          "fr": "Bonne réponse. Des mictions à horaire fixe avec des intervalles de plus en plus longs augmentent la capacité de la vessie à retenir l'urine."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Bladder training treats urge incontinence by voiding on a set schedule and slowly lengthening the time between voids. It is paired with lifestyle measures such as cutting back on caffeine, alcohol and carbonated drinks, and with pelvic floor (Kegel) exercises; fluids are not restricted to the point of dehydration.",
+      "fr": "La rééducation vésicale traite l'incontinence par impériosité : la personne urine selon un horaire fixe et allonge peu à peu l'intervalle entre les mictions. On l'associe à des changements d'habitudes, comme réduire la caféine, l'alcool et les boissons gazeuses, et à des exercices du plancher pelvien (Kegel); on ne restreint pas les liquides au point de causer une déshydratation."
+    },
+    "references": [
+      {
+        "title": "Urinary Incontinence in Women",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/urinary-incontinence-women",
+        "section": "Treatment: bladder training and timed urination",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-016",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "The practical nurse has taught a client how to do Kegel exercises for stress incontinence. Which statement by the client shows a need for more teaching?",
+      "fr": "L'IAA a enseigné les exercices de Kegel à une cliente atteinte d'incontinence à l'effort. Quel énoncé de la cliente indique qu'un enseignement supplémentaire est nécessaire?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"I squeeze the muscles I would use to keep from passing gas.\"",
+          "fr": "« Je contracte les muscles que j'utiliserais pour retenir un gaz. »"
+        },
+        "rationale": {
+          "en": "Incorrect. This statement is accurate; it identifies the correct pelvic floor muscles.",
+          "fr": "Incorrect. Cet énoncé est exact; il désigne les bons muscles du plancher pelvien."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"I keep my belly and buttocks relaxed while I squeeze.\"",
+          "fr": "« Je garde le ventre et les fesses détendus pendant la contraction. »"
+        },
+        "rationale": {
+          "en": "Incorrect. This statement is accurate; only the pelvic floor should contract.",
+          "fr": "Incorrect. Cet énoncé est exact; seul le plancher pelvien doit se contracter."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"I will practise by stopping my urine stream every time I go.\"",
+          "fr": "« Je vais m'exercer en arrêtant le jet d'urine chaque fois que j'urine. »"
+        },
+        "rationale": {
+          "en": "Correct. This needs correction; doing Kegels while urinating as a routine practice can harm the bladder over time.",
+          "fr": "Bonne réponse. Il faut corriger cet énoncé; faire les exercices de Kegel régulièrement pendant la miction peut nuire à la vessie à la longue."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"I will do a few sets of 10 squeezes spread over the day.\"",
+          "fr": "« Je vais faire quelques séries de 10 contractions réparties dans la journée. »"
+        },
+        "rationale": {
+          "en": "Incorrect. This statement is accurate; regular sessions through the day give the best results.",
+          "fr": "Incorrect. Cet énoncé est exact; des séances régulières tout au long de la journée donnent les meilleurs résultats."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Kegel exercises strengthen the pelvic floor: squeeze as if holding back gas or urine, hold about 3 seconds and relax 5 to 10 seconds, building up to 10-second holds, 10 repetitions per session, several sessions a day, without moving the abdomen, legs or buttocks. They should not routinely be done while urinating.",
+      "fr": "Les exercices de Kegel renforcent le plancher pelvien : contracter comme pour retenir un gaz ou l'urine, tenir environ 3 secondes et relâcher de 5 à 10 secondes, en progressant jusqu'à des contractions de 10 secondes, 10 répétitions par séance, plusieurs séances par jour, sans bouger le ventre, les jambes ni les fesses. On ne doit pas les faire régulièrement pendant la miction."
+    },
+    "references": [
+      {
+        "title": "Kegel exercises",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/kegel-exercises",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-017",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Okafor, 67, is recovering from abdominal surgery and spends most of the day in bed. Which interventions should the practical nurse include to reduce his risk of deep vein thrombosis (DVT)? Select all that apply.",
+      "fr": "M. Okafor, 67 ans, se remet d'une chirurgie abdominale et passe la plus grande partie de la journée au lit. Quelles interventions l'IAA doit-elle inclure pour réduire son risque de thrombose veineuse profonde (TVP)? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Apply compression stockings as ordered",
+          "fr": "Mettre les bas de compression prescrits"
+        },
+        "rationale": {
+          "en": "Correct. Graduated compression supports venous return when ordered.",
+          "fr": "Bonne réponse. La compression graduée favorise le retour veineux lorsqu'elle est prescrite."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Remind him to point his toes up toward his head and relax, every hour while awake",
+          "fr": "Lui rappeler de pointer les orteils vers sa tête puis de relâcher, toutes les heures à l'éveil"
+        },
+        "rationale": {
+          "en": "Correct. Ankle pumping contracts the calf muscles and pushes venous blood back toward the heart.",
+          "fr": "Bonne réponse. Les flexions de la cheville contractent les muscles du mollet et repoussent le sang veineux vers le cœur."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Massage his calf firmly if he reports it is sore",
+          "fr": "Masser fermement son mollet s'il dit qu'il est douloureux"
+        },
+        "rationale": {
+          "en": "Incorrect. A sore calf may signal a DVT; it should be reported and not massaged, as massage could dislodge a clot.",
+          "fr": "Incorrect. Un mollet douloureux peut signaler une TVP; il faut le signaler et ne pas le masser, car le massage pourrait déloger un caillot."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Limit his fluids so he does not need to get up to void",
+          "fr": "Limiter ses liquides pour qu'il n'ait pas à se lever pour uriner"
+        },
+        "rationale": {
+          "en": "Incorrect. Dehydration thickens the blood and increases clot risk; getting up to void is also helpful activity.",
+          "fr": "Incorrect. La déshydratation épaissit le sang et augmente le risque de caillot; se lever pour uriner est aussi une activité utile."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Help him get out of bed and walk as soon as he is able",
+          "fr": "L'aider à se lever et à marcher dès qu'il en est capable"
+        },
+        "rationale": {
+          "en": "Correct. Early ambulation is one of the most effective ways to keep blood moving in the legs.",
+          "fr": "Bonne réponse. Le lever précoce est l'un des moyens les plus efficaces de maintenir la circulation dans les jambes."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "e"
+    ],
+    "rationale": {
+      "en": "Immobility after surgery slows venous return and raises DVT risk. Prevention includes getting up and walking as soon as possible, hourly ankle (calf-stretch) exercises while in bed, compression stockings and anticoagulants as ordered, and adequate hydration. New calf swelling, warmth, redness or pain must be reported, not massaged.",
+      "fr": "L'immobilité après une chirurgie ralentit le retour veineux et augmente le risque de TVP. La prévention comprend le lever et la marche dès que possible, des exercices des chevilles (étirement des mollets) toutes les heures au lit, les bas de compression et les anticoagulants prescrits, et une hydratation adéquate. Une enflure, une chaleur, une rougeur ou une douleur nouvelle au mollet doit être signalée, et non massée."
+    },
+    "references": [
+      {
+        "title": "Deep Vein Thrombosis",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/deep-vein-thrombosis",
+        "section": "Prevention",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: option d rationale (massage could dislodge a clot) is standard teaching but not stated on the cited HealthLink BC page."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-018",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Lindqvist, 76, is getting up for the first time after five days of bed rest for pneumonia. Which action by the practical nurse best reduces her risk of a fall from orthostatic hypotension?",
+      "fr": "Mme Lindqvist, 76 ans, se lève pour la première fois après cinq jours d'alitement pour une pneumonie. Quelle action de l'IAA réduit le mieux son risque de chute liée à l'hypotension orthostatique?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Help her stand quickly so she does not tire while sitting",
+          "fr": "L'aider à se lever rapidement pour qu'elle ne se fatigue pas en position assise"
+        },
+        "rationale": {
+          "en": "Incorrect. A rapid change of position is what triggers the sudden drop in blood pressure.",
+          "fr": "Incorrect. Un changement de position rapide est justement ce qui déclenche la chute soudaine de la pression artérielle."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Have her sit on the edge of the bed with her legs dangling for a few minutes before standing",
+          "fr": "La faire asseoir au bord du lit, les jambes pendantes, pendant quelques minutes avant de se lever"
+        },
+        "rationale": {
+          "en": "Correct. Dangling allows blood pressure to adjust gradually and lets the nurse check for dizziness before she stands.",
+          "fr": "Bonne réponse. Laisser pendre les jambes permet à la pression de s'adapter graduellement et à l'IAA de vérifier les étourdissements avant le lever."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask her to hold her breath and bear down as she stands",
+          "fr": "Lui demander de retenir son souffle et de pousser en se levant"
+        },
+        "rationale": {
+          "en": "Incorrect. Bearing down (Valsalva) can further reduce venous return and blood pressure.",
+          "fr": "Incorrect. Pousser en retenant son souffle (manœuvre de Valsalva) peut réduire davantage le retour veineux et la pression artérielle."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep her fluids restricted until she is walking well",
+          "fr": "Restreindre ses liquides jusqu'à ce qu'elle marche bien"
+        },
+        "rationale": {
+          "en": "Incorrect. Dehydration worsens orthostatic hypotension; adequate fluids are part of prevention.",
+          "fr": "Incorrect. La déshydratation aggrave l'hypotension orthostatique; un apport suffisant en liquides fait partie de la prévention."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Prolonged bed rest and dehydration impair the body's ability to adjust blood pressure on standing, causing light-headedness or fainting. Changing position in stages (head of bed up, sitting and dangling the legs, then standing with assistance) gives the circulation time to adjust, and the nurse watches for dizziness at each stage.",
+      "fr": "L'alitement prolongé et la déshydratation nuisent à la capacité du corps d'ajuster la pression artérielle en position debout, ce qui cause des étourdissements ou une syncope. Changer de position par étapes (relever la tête du lit, s'asseoir et laisser pendre les jambes, puis se lever avec aide) donne à la circulation le temps de s'adapter, et l'IAA surveille les étourdissements à chaque étape."
+    },
+    "references": [
+      {
+        "title": "Orthostatic hypotension",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/orthostatic-hypotension",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-019",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client who has been lying supine for most of the past week after a stroke is at risk of foot drop. Which intervention should the practical nurse use to help prevent it?",
+      "fr": "Une cliente alitée en décubitus dorsal la plupart du temps depuis une semaine à la suite d'un AVC présente un risque de pied tombant. Quelle intervention l'IAA doit-elle utiliser pour aider à le prévenir?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Apply a podus boot or foot support that keeps the ankle at a right angle",
+          "fr": "Mettre une botte podale ou un support plantaire qui maintient la cheville à angle droit"
+        },
+        "rationale": {
+          "en": "Correct. Keeping the foot in a neutral, dorsiflexed position prevents shortening of the calf muscles and foot drop.",
+          "fr": "Bonne réponse. Garder le pied en position neutre, en flexion dorsale, prévient le raccourcissement des muscles du mollet et le pied tombant."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tuck the top sheet tightly over her feet to keep them still",
+          "fr": "Border serré le drap du dessus sur ses pieds pour les garder immobiles"
+        },
+        "rationale": {
+          "en": "Incorrect. Tight bedding pushes the feet into plantar flexion, which promotes foot drop.",
+          "fr": "Incorrect. Une literie serrée pousse les pieds en flexion plantaire, ce qui favorise le pied tombant."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Place a pillow under her knees for several hours at a time",
+          "fr": "Placer un oreiller sous ses genoux pendant plusieurs heures d'affilée"
+        },
+        "rationale": {
+          "en": "Incorrect. Prolonged knee flexion does not protect the ankle and can contribute to knee flexion contractures.",
+          "fr": "Incorrect. Une flexion prolongée des genoux ne protège pas la cheville et peut contribuer à des contractures en flexion du genou."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep her feet pointed with a rolled towel under the ankles",
+          "fr": "Garder ses pieds en extension avec une serviette roulée sous les chevilles"
+        },
+        "rationale": {
+          "en": "Incorrect. Pointing the feet is plantar flexion, the very position that leads to foot drop.",
+          "fr": "Incorrect. Garder les pieds en extension correspond à la flexion plantaire, la position même qui mène au pied tombant."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "In the supine position gravity pulls the feet into plantar flexion; if this continues, the dorsiflexors weaken and foot drop develops. A foot support or podus boot keeps the ankle at about 90 degrees, and regular range-of-motion exercise and repositioning also protect the joint.",
+      "fr": "En décubitus dorsal, la gravité place les pieds en flexion plantaire; si cette position se prolonge, les muscles fléchisseurs dorsaux s'affaiblissent et le pied tombant s'installe. Un support plantaire ou une botte podale maintient la cheville à environ 90 degrés, et les exercices d'amplitude articulaire et les changements de position protègent aussi l'articulation."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-4-positioning-in-bed",
+        "section": "9.4 Positioning in Bed",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-020",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Fortin had a posterior-approach total hip replacement 2 days ago, and his care plan includes hip precautions. Which observation requires the practical nurse to intervene immediately?",
+      "fr": "M. Fortin a subi une arthroplastie totale de la hanche par voie postérieure il y a 2 jours, et son plan de soins comprend des précautions pour la hanche. Quelle observation exige une intervention immédiate de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "He is lying on his back with an abduction pillow between his legs",
+          "fr": "Il est couché sur le dos avec un coussin d'abduction entre les jambes"
+        },
+        "rationale": {
+          "en": "Incorrect. An abduction pillow keeps the legs apart and is an expected precaution.",
+          "fr": "Incorrect. Le coussin d'abduction garde les jambes écartées et fait partie des précautions attendues."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "He is sitting in a raised chair with his knees slightly lower than his hips",
+          "fr": "Il est assis dans un fauteuil surélevé, les genoux légèrement plus bas que les hanches"
+        },
+        "rationale": {
+          "en": "Incorrect. A raised seat keeps hip flexion under 90 degrees and is appropriate.",
+          "fr": "Incorrect. Un siège surélevé maintient la flexion de la hanche sous 90 degrés et est approprié."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "He uses a long-handled reacher to pick up the TV remote",
+          "fr": "Il utilise une longue pince de préhension pour ramasser la télécommande"
+        },
+        "rationale": {
+          "en": "Incorrect. A reacher lets him pick things up without excessive hip flexion.",
+          "fr": "Incorrect. La pince de préhension lui permet de ramasser des objets sans flexion excessive de la hanche."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "He leans forward from his chair to pull on his socks",
+          "fr": "Il se penche en avant de son fauteuil pour enfiler ses chaussettes"
+        },
+        "rationale": {
+          "en": "Correct. Leaning forward flexes the hip beyond 90 degrees, risking dislocation; the nurse should stop him and offer a sock aid.",
+          "fr": "Bonne réponse. Se pencher en avant fléchit la hanche au-delà de 90 degrés, ce qui risque de luxer la prothèse; l'IAA doit l'arrêter et lui proposer un enfile-bas."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "After hip surgery, positioning restrictions protect the new joint while it heals: avoid flexing the hip past 90 degrees, crossing the legs and rotating the operated leg. Bending forward from a chair to reach the floor flexes the hip beyond 90 degrees and can dislocate the prosthesis; reachers and raised seats are used instead.",
+      "fr": "Après une chirurgie de la hanche, des restrictions de position protègent la nouvelle articulation pendant la guérison : éviter de fléchir la hanche à plus de 90 degrés, de croiser les jambes et de faire pivoter la jambe opérée. Se pencher en avant d'un fauteuil pour atteindre le plancher fléchit la hanche au-delà de 90 degrés et peut luxer la prothèse; on utilise plutôt une pince de préhension et un siège surélevé."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-4-positioning-in-bed",
+        "section": "9.4 Positioning in Bed",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: hip precautions vary with surgical approach and surgeon preference; confirm wording for posterior approach."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-021",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A long-term care resident's Braden Scale score on admission is 12. How should the practical nurse interpret this score?",
+      "fr": "À l'admission, le score à l'échelle de Braden d'une personne résidant en soins de longue durée est de 12. Comment l'IAA doit-elle interpréter ce score?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "No identified risk for pressure injury",
+          "fr": "Aucun risque de lésion de pression décelé"
+        },
+        "rationale": {
+          "en": "Incorrect. A score of 12 is well below the at-risk threshold of 18.",
+          "fr": "Incorrect. Un score de 12 est bien inférieur au seuil de risque de 18."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Mild risk; reassess only if her condition changes",
+          "fr": "Risque faible; réévaluer seulement si son état change"
+        },
+        "rationale": {
+          "en": "Incorrect. 12 is not mild risk, and Braden reassessment is done regularly per policy, not only after a change.",
+          "fr": "Incorrect. Un score de 12 ne correspond pas à un risque faible, et la réévaluation se fait régulièrement selon la politique, pas seulement après un changement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "High risk for developing a pressure injury",
+          "fr": "Risque élevé d'apparition d'une lésion de pression"
+        },
+        "rationale": {
+          "en": "Correct. Scores of 10 to 12 indicate high risk and call for a full prevention plan.",
+          "fr": "Bonne réponse. Un score de 10 à 12 indique un risque élevé et exige un plan de prévention complet."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A pressure injury is already present",
+          "fr": "Une lésion de pression est déjà présente"
+        },
+        "rationale": {
+          "en": "Incorrect. The Braden Scale predicts risk; it does not diagnose or stage an existing injury.",
+          "fr": "Incorrect. L'échelle de Braden prédit le risque; elle ne permet pas de diagnostiquer ni de classer une lésion existante."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "On the Braden Scale, lower scores mean higher pressure injury risk. Common Canadian tiers are: 15 to 18 at risk, 13 to 14 moderate risk, 10 to 12 high risk, and 9 or less very high risk. Prevention is planned from the low-scoring subscales.",
+      "fr": "À l'échelle de Braden, plus le score est bas, plus le risque de lésion de pression est élevé. Les catégories couramment utilisées au Canada sont : 15 à 18, à risque; 13 à 14, risque modéré; 10 à 12, risque élevé; 9 ou moins, risque très élevé. La prévention est planifiée à partir des sous-échelles où le score est faible."
+    },
+    "references": [
+      {
+        "title": "Wound Care: Pressure Injuries (Braden Scale risk levels and staging)",
+        "publisher": "Nova Scotia Health Library Services",
+        "url": "https://library.nshealth.ca/WoundCare/PressureInjuries",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Braden risk tiers vary slightly between organizations; tiers used here are from Nova Scotia Health."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-022",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "The practical nurse completes a Braden Scale assessment for Mr. Haddad. Calculate his total Braden score.",
+      "fr": "L'IAA effectue une évaluation à l'échelle de Braden pour M. Haddad. Calculez son score total à l'échelle de Braden."
+    },
+    "exhibit": {
+      "title": {
+        "en": "Braden Scale subscale scores",
+        "fr": "Scores aux sous-échelles de Braden"
+      },
+      "table": [
+        [
+          {
+            "en": "Subscale",
+            "fr": "Sous-échelle"
+          },
+          {
+            "en": "Score",
+            "fr": "Score"
+          }
+        ],
+        [
+          {
+            "en": "Sensory perception",
+            "fr": "Perception sensorielle"
+          },
+          {
+            "en": "3",
+            "fr": "3"
+          }
+        ],
+        [
+          {
+            "en": "Moisture",
+            "fr": "Humidité"
+          },
+          {
+            "en": "2",
+            "fr": "2"
+          }
+        ],
+        [
+          {
+            "en": "Activity",
+            "fr": "Activité"
+          },
+          {
+            "en": "2",
+            "fr": "2"
+          }
+        ],
+        [
+          {
+            "en": "Mobility",
+            "fr": "Mobilité"
+          },
+          {
+            "en": "2",
+            "fr": "2"
+          }
+        ],
+        [
+          {
+            "en": "Nutrition",
+            "fr": "Nutrition"
+          },
+          {
+            "en": "3",
+            "fr": "3"
+          }
+        ],
+        [
+          {
+            "en": "Friction and shear",
+            "fr": "Friction et cisaillement"
+          },
+          {
+            "en": "2",
+            "fr": "2"
+          }
+        ]
+      ]
+    },
+    "answer": {
+      "value": 14,
+      "tolerance": 0,
+      "unit": "points"
+    },
+    "rationale": {
+      "en": "Add the six subscale scores: 3 + 2 + 2 + 2 + 3 + 2 = 14. A total of 14 falls in the moderate-risk range (13 to 14), and the subscales scored 2 (moisture, activity, mobility, friction and shear) guide which interventions to add.",
+      "fr": "On additionne les six sous-échelles : 3 + 2 + 2 + 2 + 3 + 2 = 14. Un total de 14 se situe dans la catégorie de risque modéré (13 à 14), et les sous-échelles cotées 2 (humidité, activité, mobilité, friction et cisaillement) orientent le choix des interventions à ajouter."
+    },
+    "references": [
+      {
+        "title": "Wound Care: Pressure Injuries (Braden Scale risk levels and staging)",
+        "publisher": "Nova Scotia Health Library Services",
+        "url": "https://library.nshealth.ca/WoundCare/PressureInjuries",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-4-positioning-in-bed",
+        "section": "9.4 Positioning in Bed",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the agency's Braden risk tiers (Nova Scotia Health tiers used in rationale)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-023",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Ali, 88, is bed-bound after a stroke, is incontinent of urine and has a Braden score of 13. Which interventions should the practical nurse include in her care? Select all that apply.",
+      "fr": "Mme Ali, 88 ans, est alitée à la suite d'un AVC, souffre d'incontinence urinaire et a un score de Braden de 13. Quelles interventions l'IAA doit-elle inclure dans ses soins? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep the head of the bed at 30 degrees or less when not eating",
+          "fr": "Garder la tête du lit à 30 degrés ou moins en dehors des repas"
+        },
+        "rationale": {
+          "en": "Correct. A higher angle makes her slide down, increasing shear over the sacrum.",
+          "fr": "Bonne réponse. Un angle plus élevé la fait glisser vers le bas, ce qui augmente le cisaillement au sacrum."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Clean her skin promptly after incontinence and apply a barrier cream",
+          "fr": "Nettoyer rapidement sa peau après une incontinence et appliquer une crème barrière"
+        },
+        "rationale": {
+          "en": "Correct. Moisture from urine softens skin and makes it break down more easily.",
+          "fr": "Bonne réponse. L'humidité causée par l'urine ramollit la peau et la rend plus vulnérable."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Place a doughnut-shaped cushion under her sacrum",
+          "fr": "Placer un coussin en forme de beignet sous son sacrum"
+        },
+        "rationale": {
+          "en": "Incorrect. Doughnut devices concentrate pressure on the surrounding tissue and can cause or worsen pressure injuries.",
+          "fr": "Incorrect. Les coussins en beignet concentrent la pression sur les tissus environnants et peuvent causer ou aggraver des lésions de pression."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wash her skin with hot water and scrub firmly to stimulate circulation",
+          "fr": "Laver sa peau à l'eau chaude et frotter vigoureusement pour stimuler la circulation"
+        },
+        "rationale": {
+          "en": "Incorrect. Hot water and scrubbing damage fragile skin; use warm water and gentle soap without hard scrubbing.",
+          "fr": "Incorrect. L'eau chaude et le frottage endommagent la peau fragile; il faut utiliser de l'eau tiède et un savon doux, sans frotter fort."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Reposition her at least every 2 hours",
+          "fr": "La changer de position au moins toutes les 2 heures"
+        },
+        "rationale": {
+          "en": "Correct. Regular repositioning relieves pressure on bony prominences.",
+          "fr": "Bonne réponse. Les changements de position réguliers soulagent la pression sur les saillies osseuses."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Float her heels off the mattress with a pillow under her calves",
+          "fr": "Surélever ses talons du matelas avec un oreiller sous les mollets"
+        },
+        "rationale": {
+          "en": "Correct. Heels are a high-risk site; offloading them removes direct pressure.",
+          "fr": "Bonne réponse. Les talons sont un site à risque élevé; les décharger élimine la pression directe."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Relieving and spreading pressure is the core of prevention: reposition at least every 2 hours in bed, keep the head of the bed at 30 degrees or less unless contraindicated to limit sliding and shear, float the heels, and use pressure-redistributing surfaces. Clean incontinence promptly and protect skin with a barrier product. Doughnut-type cushions concentrate pressure and can cause injury.",
+      "fr": "Soulager et répartir la pression est au cœur de la prévention : changer la position au moins toutes les 2 heures au lit, garder la tête du lit à 30 degrés ou moins, sauf contre-indication, pour limiter le glissement et le cisaillement, surélever les talons pour qu'ils ne touchent pas le matelas et utiliser des surfaces de redistribution de la pression. Nettoyer rapidement la peau après une incontinence et la protéger avec un produit barrière. Les coussins en forme de beignet concentrent la pression et peuvent causer des lésions."
+    },
+    "references": [
+      {
+        "title": "Pressure Injuries: Prevention and Treatment",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/pressure-injuries-prevention-and-treatment",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pressure Injuries",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/pressure-injuries",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-4-positioning-in-bed",
+        "section": "9.4 Positioning in Bed",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-024",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "While repositioning a client, the practical nurse finds a 3 cm area of intact red skin over the sacrum that stays red when pressed lightly with a finger. How should this finding be classified?",
+      "fr": "En repositionnant un client, l'IAA observe au sacrum une zone de peau intacte et rouge de 3 cm qui reste rouge lorsqu'on y appuie légèrement avec un doigt. Comment ce constat doit-il être classé?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Normal reactive redness that needs no action",
+          "fr": "Rougeur réactive normale ne nécessitant aucune intervention"
+        },
+        "rationale": {
+          "en": "Incorrect. Normal reactive redness blanches with pressure and fades; non-blanchable redness indicates tissue injury.",
+          "fr": "Incorrect. La rougeur réactive normale blanchit à la pression et disparaît; une rougeur qui ne blanchit pas indique une lésion tissulaire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A stage 1 pressure injury",
+          "fr": "Une lésion de pression de stade 1"
+        },
+        "rationale": {
+          "en": "Correct. Intact skin with localized non-blanchable erythema is the definition of stage 1.",
+          "fr": "Bonne réponse. Une peau intacte avec un érythème localisé qui ne blanchit pas correspond à la définition du stade 1."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A stage 2 pressure injury",
+          "fr": "Une lésion de pression de stade 2"
+        },
+        "rationale": {
+          "en": "Incorrect. Stage 2 involves partial-thickness skin loss or a blister; this skin is intact.",
+          "fr": "Incorrect. Le stade 2 comporte une perte partielle d'épaisseur cutanée ou une phlyctène; ici, la peau est intacte."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "An unstageable pressure injury",
+          "fr": "Une lésion de pression non classable"
+        },
+        "rationale": {
+          "en": "Incorrect. Unstageable injuries have full-thickness loss hidden by slough or eschar.",
+          "fr": "Incorrect. Une lésion non classable comporte une perte de pleine épaisseur masquée par de la fibrine ou une escarre."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "A stage 1 pressure injury is intact skin with localized non-blanchable erythema. Stage 2 involves partial-thickness loss with exposed dermis (or a serum-filled blister), and a deep tissue pressure injury is a persistent deep red, maroon or purple area. Pressure must be removed from the site and the finding reported and documented.",
+      "fr": "Une lésion de pression de stade 1 se présente comme une peau intacte avec un érythème localisé qui ne blanchit pas à la pression. Le stade 2 comporte une perte partielle d'épaisseur avec derme exposé (ou une phlyctène remplie de sérosité), et la lésion des tissus profonds est une zone persistante rouge foncé, bordeaux ou violacée. Il faut retirer la pression du site, signaler et documenter le constat."
+    },
+    "references": [
+      {
+        "title": "Wound Care: Pressure Injuries (Braden Scale risk levels and staging)",
+        "publisher": "Nova Scotia Health Library Services",
+        "url": "https://library.nshealth.ca/WoundCare/PressureInjuries",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-basic-care-025",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Sinclair, 91, spent several hours on a stretcher in the emergency department before admission. The practical nurse finds a firm, painful, intact maroon area on his right heel. What is the most appropriate action?",
+      "fr": "M. Sinclair, 91 ans, a passé plusieurs heures sur une civière à l'urgence avant son admission. L'IAA observe sur son talon droit une zone bordeaux, ferme, douloureuse et intacte. Quelle est l'action la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Massage the area gently to restore blood flow",
+          "fr": "Masser doucement la zone pour rétablir la circulation"
+        },
+        "rationale": {
+          "en": "Incorrect. Massaging damaged tissue can cause further injury.",
+          "fr": "Incorrect. Masser un tissu lésé peut aggraver la lésion."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Document it as a stage 1 injury and reassess in 24 hours",
+          "fr": "Le documenter comme une lésion de stade 1 et réévaluer dans 24 heures"
+        },
+        "rationale": {
+          "en": "Incorrect. Purple or maroon discolouration is not stage 1, and waiting delays offloading and assessment.",
+          "fr": "Incorrect. Une coloration violacée ou bordeaux ne correspond pas au stade 1, et attendre retarde la décharge et l'évaluation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Cover the heel with a hydrocolloid dressing and keep him on his back",
+          "fr": "Couvrir le talon d'un pansement hydrocolloïde et le garder sur le dos"
+        },
+        "rationale": {
+          "en": "Incorrect. A dressing does not relieve pressure, and lying supine keeps weight on the heel.",
+          "fr": "Incorrect. Un pansement ne soulage pas la pression, et le décubitus dorsal maintient le poids sur le talon."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Offload the heel completely and report a suspected deep tissue injury",
+          "fr": "Décharger complètement le talon et signaler une lésion des tissus profonds présumée"
+        },
+        "rationale": {
+          "en": "Correct. Immediate offloading limits further damage, and prompt reporting allows assessment and a treatment plan.",
+          "fr": "Bonne réponse. La décharge immédiate limite les dommages, et un signalement rapide permet une évaluation et un plan de traitement."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "A persistent maroon, purple or deep red area of intact skin (or a blood-filled blister), often preceded by pain or temperature change, suggests a deep tissue pressure injury, which can evolve into a deep wound. The heel must be offloaded at once and the finding reported to the RN or physician for assessment and a wound care plan.",
+      "fr": "Une zone persistante bordeaux, violacée ou rouge foncé sur une peau intacte (ou une phlyctène remplie de sang), souvent précédée de douleur ou d'un changement de température, évoque une lésion des tissus profonds, qui peut évoluer vers une plaie profonde. Il faut décharger le talon immédiatement et signaler le constat à l'infirmière autorisée (IA) ou au médecin pour une évaluation et un plan de soins de plaie."
+    },
+    "references": [
+      {
+        "title": "Wound Care: Pressure Injuries (Braden Scale risk levels and staging)",
+        "publisher": "Nova Scotia Health Library Services",
+        "url": "https://library.nshealth.ca/WoundCare/PressureInjuries",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pressure Injuries: Prevention and Treatment",
+        "publisher": "HealthLink BC",
+        "url": "https://www.healthlinkbc.ca/healthwise/pressure-injuries-prevention-and-treatment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

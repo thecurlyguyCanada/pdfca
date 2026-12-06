@@ -1,0 +1,54 @@
+{
+  "review": { "status": "draft", "reviewerId": null, "reviewedAt": null, "notes": "Typical adult SI reference ranges; reviewer to confirm each value. Ranges vary by laboratory." },
+  "note": {
+    "en": "Typical adult reference ranges in SI units. Ranges vary by laboratory, age and sex: always use your facility's lab ranges.",
+    "fr": "Valeurs de référence habituelles chez l'adulte, en unités SI. Elles varient selon le laboratoire, l'âge et le sexe : utilisez toujours celles de votre établissement."
+  },
+  "sources": [
+    { "title": "Normal lab values (Medical Council of Canada)", "url": "https://mcc.ca/examinations-assessments/resources-to-help-with-exam-prep/normal-lab-values/" },
+    { "title": "Do Not Use: Dangerous Abbreviations, Symbols and Dose Designations (ISMP Canada)", "url": "https://ismpcanada.ca/resource/do-not-use-list/" }
+  ],
+  "sections": [
+    {
+      "title": { "en": "Electrolytes and kidney function", "fr": "Électrolytes et fonction rénale" },
+      "rows": [
+        [{ "en": "Sodium", "fr": "Sodium" }, "135–145 mmol/L"],
+        [{ "en": "Potassium", "fr": "Potassium" }, "3.5–5.0 mmol/L"],
+        [{ "en": "Chloride", "fr": "Chlorure" }, "98–106 mmol/L"],
+        [{ "en": "Calcium (total)", "fr": "Calcium (total)" }, "2.10–2.60 mmol/L"],
+        [{ "en": "Magnesium", "fr": "Magnésium" }, "0.70–1.00 mmol/L"],
+        [{ "en": "Urea", "fr": "Urée" }, "2.5–8.0 mmol/L"],
+        [{ "en": "Creatinine", "fr": "Créatinine" }, { "en": "about 50–110 µmol/L (varies by lab, sex and muscle mass)", "fr": "environ 50–110 µmol/L (varie selon le labo, le sexe et la masse musculaire)" }]
+      ]
+    },
+    {
+      "title": { "en": "Blood count and clotting", "fr": "Formule sanguine et coagulation" },
+      "rows": [
+        [{ "en": "Hemoglobin", "fr": "Hémoglobine" }, { "en": "women about 120–160 g/L; men about 135–175 g/L", "fr": "femmes environ 120–160 g/L; hommes environ 135–175 g/L" }],
+        [{ "en": "White blood cells", "fr": "Globules blancs" }, "4.0–11.0 × 10⁹/L"],
+        [{ "en": "Platelets", "fr": "Plaquettes" }, "150–400 × 10⁹/L"],
+        [{ "en": "INR (no anticoagulant)", "fr": "RNI (sans anticoagulant)" }, "0.8–1.2"],
+        [{ "en": "INR target on warfarin (most indications)", "fr": "RNI visé sous warfarine (la plupart des indications)" }, "2.0–3.0"]
+      ]
+    },
+    {
+      "title": { "en": "Glucose and blood gases", "fr": "Glucose et gaz sanguins" },
+      "rows": [
+        [{ "en": "Fasting plasma glucose (normal)", "fr": "Glycémie à jeun (normale)" }, { "en": "below 6.1 mmol/L", "fr": "moins de 6,1 mmol/L" }],
+        [{ "en": "Hypoglycemia (treat)", "fr": "Hypoglycémie (traiter)" }, { "en": "below 4.0 mmol/L", "fr": "moins de 4,0 mmol/L" }],
+        [{ "en": "Arterial pH", "fr": "pH artériel" }, "7.35–7.45"],
+        [{ "en": "PaCO₂", "fr": "PaCO₂" }, "35–45 mm Hg"],
+        [{ "en": "HCO₃⁻", "fr": "HCO₃⁻" }, "22–26 mmol/L"],
+        [{ "en": "PaO₂ (room air)", "fr": "PaO₂ (air ambiant)" }, "80–100 mm Hg"]
+      ]
+    },
+    {
+      "title": { "en": "Medication safety reminders", "fr": "Rappels de sécurité des médicaments" },
+      "rows": [
+        [{ "en": "Before every dose", "fr": "Avant chaque dose" }, { "en": "Two client identifiers; right drug, dose, route, time, reason, documentation; check allergies.", "fr": "Deux identifiants; bon médicament, dose, voie, moment, raison, documentation; vérifier les allergies." }],
+        [{ "en": "Do not write", "fr": "Ne pas écrire" }, { "en": "U or IU (write \"unit\"); QD/QOD; trailing zeros (1.0 mg); naked decimals (.5 mg).", "fr": "U ou UI (écrire « unité »); DIE abrégé ambigu; zéros de fin (1,0 mg); décimales sans zéro (,5 mg)." }],
+        [{ "en": "High-alert examples", "fr": "Exemples de médicaments de niveau d'alerte élevé" }, { "en": "Insulin, anticoagulants, opioids, concentrated potassium chloride: use independent double checks where policy requires.", "fr": "Insuline, anticoagulants, opioïdes, chlorure de potassium concentré : double vérification indépendante lorsque la politique l'exige." }]
+      ]
+    }
+  ]
+}

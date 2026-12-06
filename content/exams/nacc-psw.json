@@ -1,0 +1,23 @@
+{
+  "id": "nacc-psw",
+  "name": { "en": "NACC PSW exam", "fr": "Examen PSSP de la NACC" },
+  "longName": { "en": "NACC Personal Support Worker final exam", "fr": "Examen final de préposé aux services de soutien à la personne (NACC)" },
+  "slug": { "en": "nacc-psw-exam", "fr": "examen-psw-nacc" },
+  "blueprint": "nacc-psw",
+  "product": "exam:nacc-psw",
+  "itemTypes": ["mcq"],
+  "requiredLocales": ["en"],
+  "frStatus": "planned",
+  "mock": {
+    "items": 150,
+    "minutes": 150,
+    "adaptive": false,
+    "note": {
+      "en": "NACC says the final theory exam is 2.5 hours long but does not publish the number of questions. Our mock uses 150 multiple-choice questions in 2 h 30 min.",
+      "fr": "La NACC indique que l'examen théorique final dure 2 h 30, mais ne publie pas le nombre de questions. Notre examen simulé comporte 150 questions à choix multiples en 2 h 30."
+    }
+  },
+  "diagnostic": { "items": 25 },
+  "launch": { "targetItems": 400, "minApprovedItems": 400 },
+  "skillsChecklists": true
+}

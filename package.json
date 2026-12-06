@@ -13,7 +13,9 @@
     "content:check": "node scripts/check-content.mjs",
     "postinstall": "node scripts/copy-vendor.mjs",
     "predev": "node scripts/copy-vendor.mjs",
-    "prebuild": "node scripts/copy-vendor.mjs && node scripts/check-content.mjs"
+    "prebuild": "node scripts/copy-vendor.mjs && node scripts/check-content.mjs && node scripts/packs/qa.mjs",
+    "test": "vitest run",
+    "packs:qa": "node scripts/packs/qa.mjs"
   },
   "dependencies": {
     "@cantoo/pdf-lib": "^2.11.1",
@@ -44,6 +46,8 @@
     "react-dom": "^19.0.0",
     "react-rnd": "^10.5.2",
     "rtf.js": "^3.0.9",
+    "server-only": "^0.0.1",
+    "stripe": "^20.4.1",
     "tesseract.js": "^7.0.0",
     "unrar-js": "^0.2.3",
     "xlsx": "^0.18.5"
@@ -59,6 +63,7 @@
     "postcss": "^8.5.6",
     "sharp": "^0.34.5",
     "tailwindcss": "^3.4.17",
-    "typescript": "5.9.3"
+    "typescript": "5.9.3",
+    "vitest": "^3.2.7"
   }
 }

@@ -1,0 +1,1855 @@
+[
+  {
+    "id": "nacc-psw-communication-001",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW student asks how a therapeutic relationship with a client differs from a friendship. Which statement best describes a therapeutic relationship?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "It is a two-way friendship in which both people share personal problems"
+        },
+        "rationale": {
+          "en": "Incorrect. Mutual sharing of feelings and problems describes a social relationship. In a therapeutic relationship the focus stays on the client."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "It continues on a social basis after the PSW's assignment has ended"
+        },
+        "rationale": {
+          "en": "Incorrect. A therapeutic relationship has a planned ending; continuing it socially after care ends blurs professional boundaries."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "It focuses on the client's needs and stays within professional limits"
+        },
+        "rationale": {
+          "en": "Correct. A therapeutic relationship is directed by the client's needs, built on trust and respect, and kept within professional boundaries; it does not expect the client to meet the worker's needs."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "It is guided mainly by the PSW's personal values about what is best"
+        },
+        "rationale": {
+          "en": "Incorrect. Care is guided by the client's needs, wishes and the plan of care, not by the worker's personal values or opinions."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "A therapeutic relationship is a purposeful, client-centred partnership based on trust, respect and empathy. Unlike a friendship, it is one-sided in focus (the client's needs), has professional boundaries and has a planned ending."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing, 3.1 Therapeutic Communication and Relationships",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/3-1-therapeutic-communication-and-relationships",
+        "section": "Characteristics of the therapeutic relationship",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 5, element A",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-002",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW arrives for a first home visit with Mr. Okafor, 78, who has just come home from hospital. What should the PSW do first to begin building a trusting relationship?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Introduce themself by name and explain their role and the plan for the visit"
+        },
+        "rationale": {
+          "en": "Correct. In the orientation phase the worker builds rapport by introducing themself, explaining their role and what will happen, which helps the client feel safe and informed."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Start the bath right away so the visit stays on schedule"
+        },
+        "rationale": {
+          "en": "Incorrect. Starting personal care without an introduction or explanation ignores the client's right to know who is caring for them and what will happen, and undermines trust."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Share details about their own family so he feels comfortable"
+        },
+        "rationale": {
+          "en": "Incorrect. Personal self-disclosure shifts the focus to the worker; the relationship should centre on the client from the start."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask him how he plans to pay for extra services after discharge"
+        },
+        "rationale": {
+          "en": "Incorrect. Questions about finances are not the PSW's role and are not an appropriate way to open a care relationship."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "The orientation phase of a therapeutic relationship begins with introductions, explaining the worker's role and the plan of care, and creating a safe environment. Clients have a right to know who is providing their care."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing, 3.1 Therapeutic Communication and Relationships",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/3-1-therapeutic-communication-and-relationships",
+        "section": "Phases of the therapeutic relationship: orientation",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 5, element A",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-003",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Lavoie, a widow, tells the PSW, \"Since my husband died, the evenings feel so long and empty.\" Which response by the PSW best shows active listening?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Don't worry, it will get easier soon. Time heals everything.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This is false reassurance and a cliché; it discourages her from talking further about her grief."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"My grandmother felt exactly the same way after my grandfather died.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This shifts the focus to the PSW's own family instead of exploring the client's feelings."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Evenings are hard for everyone. Have you tried watching more TV?\""
+        },
+        "rationale": {
+          "en": "Incorrect. This generalizes her experience and jumps to advice, which can make her feel unheard."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"It sounds like evenings have become a lonely time for you since he died.\""
+        },
+        "rationale": {
+          "en": "Correct. Restating the client's message in your own words checks understanding and shows that you have heard both the content and the feeling behind it."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Active listening means attending to verbal and non-verbal cues, withholding judgment, and checking understanding by restating or reflecting what the client said. It helps the client feel heard and valued."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills, 3.1 Therapeutic Communication",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/3-1-therapeutic-communication",
+        "section": "Active listening",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 5, element E",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-004",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Daniels is waiting for biopsy results. While the PSW helps him dress, he says quietly, \"I'm scared it's cancer.\" Which response is most therapeutic?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Don't worry, I'm sure your results will be just fine.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This is false reassurance. The PSW cannot know the result, and the response discourages him from sharing his fears."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"You sound frightened about the results. Would you like to talk about it?\""
+        },
+        "rationale": {
+          "en": "Correct. Acknowledging the feeling and inviting him to say more keeps communication open and shows empathy without making promises."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"You should try to stay positive, because worrying won't help.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Telling the client how he should feel is judgmental advice and dismisses his concern."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Let's think about something happier, like what you want for lunch.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the subject signals a lack of empathy and shuts down the conversation."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "False reassurance, changing the subject and giving advice are non-therapeutic responses that block communication. Acknowledging feelings and using open invitations to talk are therapeutic."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills, 3.1 Therapeutic Communication",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/3-1-therapeutic-communication",
+        "section": "Nontherapeutic communication: false reassurance; changing the subject",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-005",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Ito, a resident in a long-term care home, has not touched his lunch. Which statement by the PSW is most likely to encourage him to share his reasons?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"You need to eat your lunch or you're going to get sick.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This is disapproving and gives advice; it puts pressure on the client instead of exploring the reason."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Lots of people skip lunch here, so it's really not a big deal.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This generalizes and minimizes the change; a change in appetite is worth exploring and reporting."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Why didn't you eat any of your lunch today?\""
+        },
+        "rationale": {
+          "en": "Incorrect. \"Why\" questions can sound accusatory and may make the client defensive."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"I noticed you didn't eat your lunch today. Can you tell me about it?\""
+        },
+        "rationale": {
+          "en": "Correct. Making an observation followed by an open invitation lets the client explain in his own words without feeling judged."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Observations and open-ended invitations encourage clients to talk. \"Why\" questions, approval or disapproval, and generalizations are non-therapeutic because they can make clients defensive or dismiss their concerns."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills, 3.1 Therapeutic Communication",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/3-1-therapeutic-communication",
+        "section": "Making observations; nontherapeutic communication: \"why\" questions",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-006",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Haddad asks the PSW, \"Do you think I should move in with my daughter or stay in my own apartment?\" Which response is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"You should stay where you are, because families always end up arguing.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This is personal advice based on a generalization and imposes the PSW's views on the client."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"That's really a question for your daughter, not for me.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This dismisses the client's concern and closes the conversation instead of supporting her."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"That's a big decision. What are you thinking about each option?\""
+        },
+        "rationale": {
+          "en": "Correct. Helping the client explore her own thoughts respects her right to make her own decision."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"If I were you, I would move in with your daughter right away.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Giving a personal opinion takes the decision away from the client and is non-therapeutic."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Giving personal opinions or advice is non-therapeutic because it removes decision-making from the client. PSWs support clients to explore options and must not impose their own opinions or lifestyle."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills, 3.1 Therapeutic Communication",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/3-1-therapeutic-communication",
+        "section": "Nontherapeutic communication: personal opinions or advice",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 5, element B",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-007",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 2,
+    "stem": {
+      "en": "While the PSW is brushing her hair, Mrs. Santos begins talking about her son who died last year. She stops mid-sentence and her eyes fill with tears. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Leave the room quietly so she can cry in private"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving without saying anything can feel like abandonment. Staying present is more supportive unless she asks to be alone."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stay with her quietly, giving her time before she continues"
+        },
+        "rationale": {
+          "en": "Correct. Using silence and offering self give the client time to collect her thoughts and show that the PSW is present and caring."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Fill the pause right away with a story about a loss of their own"
+        },
+        "rationale": {
+          "en": "Incorrect. This shifts the focus to the PSW and interrupts the client's chance to express her grief."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Change the topic to something cheerful to lift her mood"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the subject signals that her feelings are not welcome and shuts down communication."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Silence is a therapeutic technique: it gives the client time to think and to raise what matters to them. Offering self by simply staying present shows care."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills, 3.1 Therapeutic Communication",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/3-1-therapeutic-communication",
+        "section": "Therapeutic communication techniques: using silence; offering self",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-008",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client wants to talk with the PSW about a worry. Which body position best shows the PSW is interested and listening?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Sitting facing the client with an open, relaxed posture, leaning slightly forward"
+        },
+        "rationale": {
+          "en": "Correct. Facing the client, an open posture, leaning in, appropriate eye contact and a relaxed posture (SOLER) show attention and interest."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Sitting beside the client while charting on a tablet"
+        },
+        "rationale": {
+          "en": "Incorrect. Splitting attention with a device signals that the client does not have the PSW's full attention."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Standing over the client while checking a watch"
+        },
+        "rationale": {
+          "en": "Incorrect. Standing over a seated person can feel intimidating, and checking the time signals hurry."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Standing in the doorway with arms crossed, ready to leave"
+        },
+        "rationale": {
+          "en": "Incorrect. Crossed arms and standing at the door suggest impatience or a closed attitude."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Non-verbal communication (facial expression, posture, tone and use of space) must match the verbal message. The SOLER approach (sit squarely, open posture, lean forward, eye contact, relaxed) shows attentive listening."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills, 3.1 Therapeutic Communication",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/3-1-therapeutic-communication",
+        "section": "SOLER and nonverbal communication",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-009",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 3,
+    "stem": {
+      "en": "When the PSW asks Mr. Novak how he is feeling, he says, \"I'm fine,\" but he grimaces and holds his side when he turns in bed. What is the PSW's best action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Accept his answer and carry on, since he knows best how he feels"
+        },
+        "rationale": {
+          "en": "Incorrect. When words and body language do not match, the non-verbal cues need attention; ignoring them could leave pain unreported."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Offer him acetaminophen from the bottle in his bedside drawer"
+        },
+        "rationale": {
+          "en": "Incorrect. Deciding to give a medication is outside the PSW role; the PSW reports and follows the plan of care."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Gently mention what they noticed, ask about it, and report it to the nurse"
+        },
+        "rationale": {
+          "en": "Correct. Responding to non-verbal cues by naming the observation invites the client to explain. Signs of possible pain must be reported to the nurse, who assesses."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell him he is obviously in pain and must stay in bed today"
+        },
+        "rationale": {
+          "en": "Incorrect. This labels his experience and makes a care decision the PSW is not authorized to make."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "When verbal and non-verbal messages do not match, the PSW should respond to the non-verbal cues (for example, \"You look uncomfortable when you move\") and report observations to the nurse. PSWs observe and report; they do not assess or treat."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills, 3.1 Therapeutic Communication",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/3-1-therapeutic-communication",
+        "section": "SOLER and nonverbal communication; making observations",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 5, element E",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-010",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mrs. Chen is hard of hearing and wears hearing aids. Which approach should the PSW use when talking with her?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep talking as you move around the room tidying up"
+        },
+        "rationale": {
+          "en": "Incorrect. Moving around takes your face out of view and adds noise, which makes it harder for her to follow."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Speak loudly into her ear from the side so the sound is close"
+        },
+        "rationale": {
+          "en": "Incorrect. Speaking from the side hides your face and lips. Shouting distorts speech and makes it harder to understand."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Talk very slowly and exaggerate every word with large lip movements"
+        },
+        "rationale": {
+          "en": "Incorrect. Exaggerated speech distorts normal lip patterns. An average pace and clear speech work better."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Get her attention first, then face her in good light and speak clearly at a normal pace"
+        },
+        "rationale": {
+          "en": "Correct. Getting attention first, facing the person in a well-lit spot and speaking clearly without shouting helps her use lip-reading and facial cues."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "To communicate with a person who has hearing loss: get their attention, face them, ensure good lighting, reduce background noise, speak clearly at a normal pace without shouting, and rephrase if not understood."
+    },
+    "references": [
+      {
+        "title": "Communicating with people who have trouble hearing",
+        "publisher": "MyHealth.Alberta.ca (Alberta Health Services)",
+        "url": "https://myhealth.alberta.ca/speech-language-hearing/hearing/for-adults/communicating-with-people-who-have-trouble-hearing",
+        "section": "Help the person get the message; choose a good place to communicate",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-011",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mr. Singh is blind. What should the PSW do when entering his room?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stand quietly until he notices someone is in the room"
+        },
+        "rationale": {
+          "en": "Incorrect. He may not know anyone is there; the PSW should start the greeting and identify themself."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Knock, say their name and role, and tell him before leaving the room"
+        },
+        "rationale": {
+          "en": "Correct. People with sight loss cannot see who has entered. Identifying yourself on arrival and saying when you leave keeps them oriented and respected."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Touch his shoulder without speaking so the sound does not startle him"
+        },
+        "rationale": {
+          "en": "Incorrect. Unexpected touch without a greeting is startling and does not tell him who is there."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Rearrange his belongings neatly while he is resting"
+        },
+        "rationale": {
+          "en": "Incorrect. Moving belongings without telling him makes it hard for him to find things and can cause falls."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "When approaching a person with sight loss, start the greeting and identify yourself, and let them know when you are leaving. Keep their belongings where they expect them."
+    },
+    "references": [
+      {
+        "title": "Guiding Someone",
+        "publisher": "CNIB",
+        "url": "https://www.cnib.ca/en/node/342",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing, 2.5 Barriers to Communication",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/2-5-barriers-to-communication",
+        "section": "Vision loss: ask about preferred accommodations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm source wording on announcing departure and keeping belongings in place; CNIB step-by-step guide PDF was too large to open."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-012",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ms. Bouchard has low vision and wants to walk with the PSW to the dining room. What is the best way to help her?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Walk behind her and steer her by the shoulders"
+        },
+        "rationale": {
+          "en": "Incorrect. Steering from behind gives her no warning of obstacles and removes her control over the walk."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Take her white cane and hold her hand as you walk"
+        },
+        "rationale": {
+          "en": "Incorrect. Taking a person's cane removes an important mobility aid and is unsafe and disrespectful."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask if she would like help, then offer your arm for her to hold"
+        },
+        "rationale": {
+          "en": "Correct. Offering (not assuming) and letting her take your arm is the sighted guide technique; she stays in control and can follow your movements."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Take her by the wrist and lead her along the hallway"
+        },
+        "rationale": {
+          "en": "Incorrect. Grabbing or pulling a person with sight loss is disrespectful, disorienting and unsafe."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Offer help, but do not assume it is wanted. Use the sighted guide technique: the person holds the guide's arm. Never grab, drag or pull the person, their white cane or a guide dog."
+    },
+    "references": [
+      {
+        "title": "Guiding Someone",
+        "publisher": "CNIB",
+        "url": "https://www.cnib.ca/en/node/342",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-013",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Ruiz has expressive aphasia after a stroke. She understands most of what is said but has trouble finding words. How should the PSW ask what she would like to drink?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"What would you like to drink this afternoon?\""
+        },
+        "rationale": {
+          "en": "Incorrect. An open question requires her to find and say the word, which is hard with expressive aphasia."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Choose a drink for her so she does not get frustrated"
+        },
+        "rationale": {
+          "en": "Incorrect. Deciding for her removes her choice and assumes she cannot communicate."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Would you like tea or juice?\" while holding up each one"
+        },
+        "rationale": {
+          "en": "Correct. Fixed choices and yes/no questions, supported by showing the items, reduce the demand for word-finding and let her point or nod."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Do you want a drink, and is it hot or cold, and with milk?\""
+        },
+        "rationale": {
+          "en": "Incorrect. Asking several questions at once is confusing; ask one question at a time."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "For people with aphasia, use short sentences, one idea at a time, yes/no or fixed-choice questions, gestures and pictures or written key words, and allow time to respond."
+    },
+    "references": [
+      {
+        "title": "Communication (stroke recovery and support)",
+        "publisher": "Heart & Stroke Foundation of Canada",
+        "url": "https://www.heartandstroke.ca/stroke/recovery-and-support/physical-changes/communication",
+        "section": "Tips for family and friends",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Communication Tools: Communicative Access & Supported Conversation for Adults with Aphasia (SCA)",
+        "publisher": "Aphasia Institute",
+        "url": "https://www.aphasia.ca/communication-tools-communicative-access-sca/",
+        "section": "Getting the message out",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-014",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Tremblay has aphasia. A co-worker talks to him in a sing-song voice and asks his wife questions about him while he sits beside her. What is the PSW's best approach?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Speak to Mr. Tremblay directly as a capable adult, using a natural tone and supports"
+        },
+        "rationale": {
+          "en": "Correct. Aphasia can hide a person's competence. Talking to him directly in a natural adult tone, with supports, acknowledges and reveals his competence."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Direct all questions to his wife to save him the effort"
+        },
+        "rationale": {
+          "en": "Incorrect. Talking about a client in front of him rather than to him excludes him and misuses the care provider's power."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep conversation to a minimum so he does not get frustrated"
+        },
+        "rationale": {
+          "en": "Incorrect. Avoiding conversation isolates him. Adapting communication supports his participation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Use the same approach, since he cannot understand complex speech"
+        },
+        "rationale": {
+          "en": "Incorrect. Most people with aphasia understand more than they can say; a childish tone is disrespectful."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Aphasia affects language, not intelligence. Supported conversation means acknowledging competence (adult topics, natural tone) and revealing competence (adapting how messages go in and out). Talking about a client as if they are not present misuses power."
+    },
+    "references": [
+      {
+        "title": "Communication Tools: Communicative Access & Supported Conversation for Adults with Aphasia (SCA)",
+        "publisher": "Aphasia Institute",
+        "url": "https://www.aphasia.ca/communication-tools-communicative-access-sca/",
+        "section": "Key principles: acknowledge and reveal competence",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 5, element E",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-015",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 2,
+    "stem": {
+      "en": "The care plan states that Mr. Lam uses a picture communication board after his stroke. What should the PSW do during morning care?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Put the board away so he is forced to practise speaking"
+        },
+        "rationale": {
+          "en": "Incorrect. Removing his communication aid goes against the care plan and leaves him without a way to express needs."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Write long instructions on paper instead of using the board"
+        },
+        "rationale": {
+          "en": "Incorrect. Long written messages can be hard to process with aphasia; use the tool in the care plan and key words only."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Finish his sentences quickly so care is not delayed"
+        },
+        "rationale": {
+          "en": "Incorrect. Guessing and rushing can lead to errors and frustration; allow enough time for him to respond."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep the board within his reach, point to choices and give him time to respond"
+        },
+        "rationale": {
+          "en": "Correct. Following the plan of care and using communication aids with enough response time supports his communication and independence."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "PSWs support verbal and non-verbal communication using assistive devices (sign, picture or communication boards and cards, technology) according to the plan of care, and allow time for the person to respond."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 5, element F",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Communication (stroke recovery and support)",
+        "publisher": "Heart & Stroke Foundation of Canada",
+        "url": "https://www.heartandstroke.ca/stroke/recovery-and-support/physical-changes/communication",
+        "section": "Communication tips",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-016",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Patel has slurred speech because the muscles of his face and tongue are weak after a stroke. The PSW did not understand what he just said. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Guess what he meant and finish the sentence for him"
+        },
+        "rationale": {
+          "en": "Incorrect. Guessing can be wrong and takes away his chance to express himself."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Nod and smile as if they understood, to avoid embarrassing him"
+        },
+        "rationale": {
+          "en": "Incorrect. Pretending to understand can lead to unmet needs or errors and is disrespectful."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Say honestly that they did not understand and ask him to repeat, point or write it"
+        },
+        "rationale": {
+          "en": "Correct. Owning the breakdown and offering other ways to get the message out (pointing, writing, gestures) respects him and avoids errors."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell him to stop talking and rest his voice for now"
+        },
+        "rationale": {
+          "en": "Incorrect. This shuts down communication and leaves his message unheard."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Dysarthria is slurred speech from muscle weakness. When a message is not understood, the listener should say so, take responsibility for the breakdown and use other methods (repeat, gesture, write, point) to verify the message."
+    },
+    "references": [
+      {
+        "title": "Communication (stroke recovery and support)",
+        "publisher": "Heart & Stroke Foundation of Canada",
+        "url": "https://www.heartandstroke.ca/stroke/recovery-and-support/physical-changes/communication",
+        "section": "Dysarthria",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Communication Tools: Communicative Access & Supported Conversation for Adults with Aphasia (SCA)",
+        "publisher": "Aphasia Institute",
+        "url": "https://www.aphasia.ca/communication-tools-communicative-access-sca/",
+        "section": "Verifying the message",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-017",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Tran speaks only Vietnamese. The nurse needs to explain a change in her care plan, and Mrs. Tran's adult granddaughter offers to interpret. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell the nurse so a professional interpreter can be arranged per agency policy"
+        },
+        "rationale": {
+          "en": "Correct. Health information should be shared through a trained interpreter, who is bound by accuracy, impartiality and confidentiality."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Accept the granddaughter's offer, since family know her best"
+        },
+        "rationale": {
+          "en": "Incorrect. Family and friends should not be used as interpreters; they may leave out or change information and confidentiality may be affected."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Explain the change using gestures and simple English words"
+        },
+        "rationale": {
+          "en": "Incorrect. Gestures and simple English are not enough to communicate a change in care accurately."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask a co-worker who knows a few Vietnamese words to explain"
+        },
+        "rationale": {
+          "en": "Incorrect. Untrained, ad hoc interpreting risks miscommunication on important health matters."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Professional interpreters have proven skill in both languages and follow a code of ethics (accuracy, confidentiality, impartiality). Family and friends should not interpret health information."
+    },
+    "references": [
+      {
+        "title": "Interpreting (Provincial Language Services)",
+        "publisher": "Provincial Health Services Authority (BC)",
+        "url": "https://www.phsa.ca/health-professionals/professional-resources/language-services/interpreting",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 5, element E",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-018",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 3,
+    "stem": {
+      "en": "A PSW and a client do not share a common language, and an interpreter is booked for the nurse's visit later today. For which of these is a translation app on the agency tablet most acceptable?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Asking about the client's chest pain so it can be reported"
+        },
+        "rationale": {
+          "en": "Incorrect. Symptoms must be understood accurately; this needs a professional interpreter, and possible chest pain must be reported to the nurse right away."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Getting the client's agreement to a change in the plan of care"
+        },
+        "rationale": {
+          "en": "Incorrect. Decisions about care need accurate, verified communication through a professional interpreter."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Asking which of two sweaters the client wants to wear today"
+        },
+        "rationale": {
+          "en": "Correct. Machine translation may be used for simple non-medical conversations that do not need verification and carry little risk."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Explaining the nurse's instructions about a new medication"
+        },
+        "rationale": {
+          "en": "Incorrect. Medication instructions need accurate, verified interpretation; errors could cause harm."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Machine translation and ad hoc methods are only for non-medical conversations that do not need verification and do not raise the risk of miscommunication or a privacy breach. Health information needs a professional interpreter."
+    },
+    "references": [
+      {
+        "title": "Interpreting (Provincial Language Services)",
+        "publisher": "Provincial Health Services Authority (BC)",
+        "url": "https://www.phsa.ca/health-professionals/professional-resources/language-services/interpreting",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Ontario agency policies on translation apps vary; confirm wording fits Ontario home and community care practice."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-019",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 3,
+    "stem": {
+      "en": "During conversation, a client looks down and rarely makes eye contact with the PSW. Which interpretation by the PSW is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The client is depressed, and this should be reported as a diagnosis"
+        },
+        "rationale": {
+          "en": "Incorrect. PSWs do not diagnose. One behaviour alone does not show a condition, though concerns can be reported as observations."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The client is being rude and should be reminded to look at people"
+        },
+        "rationale": {
+          "en": "Incorrect. Correcting a culturally influenced behaviour is disrespectful and harms the relationship."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Comfort with eye contact varies across cultures and people, so observe and ask rather than assume"
+        },
+        "rationale": {
+          "en": "Correct. Non-verbal behaviour is shaped by culture and personal style. The PSW should reflect on their own cultural assumptions and check meaning with the client."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The client is probably hiding something and being dishonest"
+        },
+        "rationale": {
+          "en": "Incorrect. This is a biased assumption based on the PSW's own cultural norms."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "PSWs must recognize how their own culture shapes how they read verbal and non-verbal communication, reflect on possible bias, and use cultural humility: stay open and ask rather than assume."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 5, element D",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills, 3.1 Therapeutic Communication",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/3-1-therapeutic-communication",
+        "section": "Cultural considerations: cultural humility",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-020",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Abebe's family brings traditional foods and prayer items to her room in a long-term care home. The PSW is unsure what the practices involve. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Remove the items because they are not listed in the care plan"
+        },
+        "rationale": {
+          "en": "Incorrect. Removing personal and religious items without discussion is disrespectful and ignores her right to pursue cultural and spiritual interests."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Respectfully ask Mrs. Abebe and her family about her practices and share them with the team"
+        },
+        "rationale": {
+          "en": "Correct. Asking open, non-judgmental questions shows cultural humility, and sharing her preferences helps the team include them safely in her plan of care."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell the family that traditional practices get in the way of care"
+        },
+        "rationale": {
+          "en": "Incorrect. This is judgmental and harms the relationship with the client and her family."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Plan care based on what the PSW has read about people from her country"
+        },
+        "rationale": {
+          "en": "Incorrect. Assuming practices from someone's background stereotypes her; each person's practices are individual."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Culturally sensitive care means asking each person about their beliefs and practices, respecting them, and safely including them in the plan of care. Avoid stereotyping."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills, 3.1 Therapeutic Communication",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/3-1-therapeutic-communication",
+        "section": "Cultural considerations: culturally sensitive care",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (ontario.ca/laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 3(1), Residents' Bill of Rights, para. 10",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-021",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Kowalczyk, a home care client, offers the PSW $50 \"for being so kind to me.\" What is the PSW's best response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Accept it, because refusing might hurt his feelings"
+        },
+        "rationale": {
+          "en": "Incorrect. Accepting cash blurs boundaries and may create an expectation of special treatment."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Thank him warmly, politely decline, and explain the employer's policy on gifts"
+        },
+        "rationale": {
+          "en": "Correct. Accepting money can compromise the therapeutic relationship and may be seen as a tip. Declining tactfully, with an explanation, protects both the client and the PSW."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Accept it and share it with the rest of the care team"
+        },
+        "rationale": {
+          "en": "Incorrect. Sharing the money does not change the fact that a cash gift was accepted against professional boundaries."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Suggest he give it as a tip at the end of his services instead"
+        },
+        "rationale": {
+          "en": "Incorrect. Suggesting a later payment is soliciting a gift, which breaches professional boundaries."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Workers generally do not accept gifts, especially money, from clients or families, because it can compromise the therapeutic relationship. If a gift could be seen as a tip, bribe or favour, tactfully decline, explain why, and follow employer policy."
+    },
+    "references": [
+      {
+        "title": "Boundaries in the Nurse-Client Relationship",
+        "publisher": "British Columbia College of Nurses and Midwives",
+        "url": "https://www.bccnm.ca/RN/learning/boundaries/Pages/Default.aspx",
+        "section": "Gifts",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 5, element B",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-022",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW is going through a hard time at home. A client notices and asks, \"You seem sad today. What's wrong?\" What is the most appropriate response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Thank the client briefly for asking and bring the focus back to the client's care"
+        },
+        "rationale": {
+          "en": "Correct. A short, polite reply keeps the PSW's personal problems out of the relationship and keeps the focus on the client."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask the client for advice on how to handle the problem"
+        },
+        "rationale": {
+          "en": "Incorrect. Expecting the client to meet the PSW's emotional needs crosses professional boundaries."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Explain the situation in detail to build a closer bond"
+        },
+        "rationale": {
+          "en": "Incorrect. Sharing personal problems burdens the client and reverses the roles in the relationship."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell the client that it is none of their business"
+        },
+        "rationale": {
+          "en": "Incorrect. This is rude and damages trust; a brief, kind answer is enough."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "PSWs must not share or impose their personal problems, lifestyle or opinions on clients, and must not let personal needs interfere with their work. Self-disclosure, if any, is brief and benefits the client."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 5, element B",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing, 3.1 Therapeutic Communication and Relationships",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/3-1-therapeutic-communication-and-relationships",
+        "section": "Professional boundaries: self-disclosure",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-023",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 1,
+    "stem": {
+      "en": "The daughter of a client sends the PSW a friend request on the PSW's personal social media account. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Accept it, as long as the PSW never posts anything about the client"
+        },
+        "rationale": {
+          "en": "Incorrect. The personal connection itself crosses the professional boundary, whatever is posted."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Accept it once the client's services with the agency have ended"
+        },
+        "rationale": {
+          "en": "Incorrect. Personal relationships with former clients or their families can still exploit the power imbalance and are discouraged."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Accept it, but set the account to private first"
+        },
+        "rationale": {
+          "en": "Incorrect. Privacy settings do not change the fact that it is a personal relationship with a client's family member."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Decline, and politely explain that personal online connections with clients and families are not appropriate"
+        },
+        "rationale": {
+          "en": "Correct. Personal social media connections move a professional relationship into a personal one and cross boundaries."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Professional boundaries apply online and offline, on and off shift. Workers do not have personal social media connections with clients or their families."
+    },
+    "references": [
+      {
+        "title": "Boundaries in the Nurse-Client Relationship",
+        "publisher": "British Columbia College of Nurses and Midwives",
+        "url": "https://www.bccnm.ca/RN/learning/boundaries/Pages/Default.aspx",
+        "section": "Dual and personal relationships",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Social media",
+        "publisher": "British Columbia College of Nurses and Midwives",
+        "url": "https://bccnm.ca/RN/learning/socialmedia/Pages/default.aspx",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 5, element B",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-024",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Gill tells the PSW that she fell in her kitchen last night. She begs, \"Please don't tell anyone, or they'll put me in a home.\" What is the PSW's best response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Promise to keep the fall a secret so she continues to trust the PSW"
+        },
+        "rationale": {
+          "en": "Incorrect. A fall must be reported; promising secrecy puts her at risk and is a promise the PSW cannot keep."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Not report it, because she does not appear to be injured"
+        },
+        "rationale": {
+          "en": "Incorrect. Injuries may appear later, and the team needs to know about falls to plan care."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Phone her son to tell him about the fall so he can decide what to do"
+        },
+        "rationale": {
+          "en": "Incorrect. Sharing her health information with family without her consent is a privacy breach; reports go to the supervisor or nurse."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Acknowledge her fear and explain that the PSW must report the fall to the nurse to keep her safe"
+        },
+        "rationale": {
+          "en": "Correct. The PSW cannot keep information that affects safety from the care team. Being honest about reporting, while acknowledging her fear, maintains trust."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Confidentiality does not mean secrecy from the care team. Personal health information may be shared within the team for the purpose of providing care, and PSWs must report observations such as falls. Never promise to keep safety information secret."
+    },
+    "references": [
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (ontario.ca/laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 20(2), implied consent for providing health care",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 5, element C",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-communication-025",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "communication",
+    "difficulty": 1,
+    "stem": {
+      "en": "As the PSW leaves Mr. Ahmed's apartment, his neighbour asks, \"How is he doing? I heard he has cancer.\" What should the PSW say?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"You can read his care plan on the kitchen table if you visit him.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Inviting someone to read the care plan is an unauthorized disclosure of health information."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"He's managing, but yes, it is cancer.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Confirming a diagnosis to a neighbour is a breach of confidentiality."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"I can't give details, but he isn't doing very well.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Even general comments about his condition disclose personal health information."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"I'm sorry, but I can't discuss anything about the people I support.\""
+        },
+        "rationale": {
+          "en": "Correct. The PSW must not confirm or share any personal health information, including whether the person is a client, without consent."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Under PHIPA, disclosing personal health information to someone who is not part of the health care team requires the person's express consent. PSWs do not discuss clients with neighbours, friends or others."
+    },
+    "references": [
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (ontario.ca/laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 18(3), express consent required for disclosure to a non-custodian",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Program Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 5, element C",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

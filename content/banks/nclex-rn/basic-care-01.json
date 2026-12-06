@@ -1,0 +1,1977 @@
+[
+  {
+    "id": "nclex-rn-basic-care-001",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is teaching a client who has right knee osteoarthritis how to walk with a single-point cane. Which statement by the client shows correct understanding?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"I will hold the cane in my right hand so it supports my sore knee directly.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Holding the cane on the affected side shifts weight toward the painful limb and produces an unnatural gait; the cane belongs on the strong side."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"I will hold the cane in my left hand and move it forward with my right leg.\""
+        },
+        "rationale": {
+          "en": "Correct. The cane is held on the stronger (unaffected) side and advanced together with, or just before, the affected leg, which widens the base of support and offloads the painful knee."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"I will move the cane forward after I step with my left leg.\""
+        },
+        "rationale": {
+          "en": "Incorrect. The cane should move with or just ahead of the affected (right) leg, not after the strong leg, so that it shares the load when the weak leg bears weight."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"I will set the cane so my elbow is completely straight when I hold it.\""
+        },
+        "rationale": {
+          "en": "Incorrect. A correctly fitted cane allows about 15 degrees of elbow flexion, with the handle level with the wrist crease; a straight elbow means the cane is too short or misfitted."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Teach clients to hold a cane in the hand opposite the weak or painful leg, advance it with the affected leg, and fit it so the handle meets the wrist crease with roughly 15 degrees of elbow flexion."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+        "section": "9.3 Transferring Patients",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-002",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is caring for a client who has an indwelling urinary catheter after hip surgery. Which actions help prevent a catheter-associated urinary tract infection (CAUTI)? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep the drainage bag below the level of the bladder, off the floor."
+        },
+        "rationale": {
+          "en": "Correct. Keeping the bag below the bladder maintains gravity drainage and prevents reflux of urine into the bladder; keeping it off the floor reduces contamination."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Disconnect the catheter from the tubing to collect a urine specimen."
+        },
+        "rationale": {
+          "en": "Incorrect. Breaking the closed drainage system introduces organisms; specimens are taken aseptically from the sampling port."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Assess daily whether the catheter is still indicated and advocate for prompt removal."
+        },
+        "rationale": {
+          "en": "Correct. Duration of catheterization is the main CAUTI risk factor; daily review of indications and early removal is a key prevention measure."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Secure the catheter to the thigh to prevent movement and urethral traction."
+        },
+        "rationale": {
+          "en": "Correct. Securement limits movement of the catheter in the urethra, reducing trauma and the entry of microorganisms."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Clean the urethral meatus with an antiseptic solution every 2 hours."
+        },
+        "rationale": {
+          "en": "Incorrect. Routine perineal hygiene with soap and water is recommended; frequent antiseptic meatal cleansing is not recommended and can irritate tissue."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Keep the tubing free of kinks and dependent loops so urine flows freely."
+        },
+        "rationale": {
+          "en": "Correct. Unobstructed flow prevents urine stasis in the bladder and tubing, which supports bacterial growth."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "CAUTI prevention bundles focus on avoiding unnecessary catheters, removing them early, keeping the system closed and unobstructed, maintaining gravity drainage, securing the catheter and providing routine perineal hygiene."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-4-nursing-management-of-elimination",
+        "section": "19.4 Nursing Management of Elimination",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/7-3-assisting-with-hygiene-and-health-promotion",
+        "section": "7.3 Assisting with Hygiene and Health Promotion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-003",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client using axillary crutches after an ankle fracture tells the nurse, \"My armpits feel numb and tingly after I walk to the bathroom.\" Which action should the nurse take?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Reassure the client that this is expected while the arm muscles strengthen."
+        },
+        "rationale": {
+          "en": "Incorrect. Axillary numbness is not an expected adaptation; it signals nerve compression that can cause crutch palsy if not corrected."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Add extra padding to the axillary pads so the client can lean on them comfortably."
+        },
+        "rationale": {
+          "en": "Incorrect. Padding encourages leaning on the axillae, which continues the nerve compression; the client should not bear weight on the axillary pads."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Check the crutch fit and reinforce bearing weight on the hand grips, not the axillae."
+        },
+        "rationale": {
+          "en": "Correct. Numbness and tingling suggest pressure on the axillary nerves; the axillary pad should sit about two to three finger-widths below the axilla and weight should be carried through the hands and arms."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Advise the client to stay in bed until the numbness resolves completely."
+        },
+        "rationale": {
+          "en": "Incorrect. Immobility is not the solution and adds risks of deconditioning; the problem is improper fit and technique, which can be corrected."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Axillary crutches are fitted with a gap of about two to three finger-widths between the axilla and the pad, with weight borne on the hand grips; axillary pressure can injure the brachial plexus nerves."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+        "section": "9.3 Transferring Patients",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-004",
+    "exam": "nclex-rn",
+    "type": "calc",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Using the exhibit, calculate the client's total fluid intake for the 0700 to 1500 shift. Record your answer in mL as a whole number."
+    },
+    "exhibit": {
+      "title": {
+        "en": "Intake record, 0700 to 1500"
+      },
+      "table": [
+        [
+          {
+            "en": "Time"
+          },
+          {
+            "en": "Item"
+          }
+        ],
+        [
+          {
+            "en": "0800"
+          },
+          {
+            "en": "Orange juice 180 mL"
+          }
+        ],
+        [
+          {
+            "en": "0815"
+          },
+          {
+            "en": "Tea 240 mL"
+          }
+        ],
+        [
+          {
+            "en": "1200"
+          },
+          {
+            "en": "Soup (broth) 200 mL"
+          }
+        ],
+        [
+          {
+            "en": "1330"
+          },
+          {
+            "en": "Water 150 mL"
+          }
+        ],
+        [
+          {
+            "en": "0700-1500"
+          },
+          {
+            "en": "IV normal saline infusing at 60 mL/h for the full shift"
+          }
+        ],
+        [
+          {
+            "en": "1030"
+          },
+          {
+            "en": "Voided 400 mL"
+          }
+        ]
+      ]
+    },
+    "answer": {
+      "value": 1250,
+      "tolerance": 0,
+      "unit": "mL"
+    },
+    "rationale": {
+      "en": "Intake includes all oral fluids and IV fluids. Oral: 180 + 240 + 200 + 150 = 770 mL. IV: 60 mL/h x 8 h = 480 mL. Total intake = 770 + 480 = 1250 mL. Ice chips or foods that are liquid at room temperature are also counted when present; urine and other losses are output, not intake."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
+        "section": "19.2 Nursing Assessment for Fluid and Electrolytes",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-4-nutritional-assessment",
+        "section": "17.4 Nutritional Assessment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-005",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is positioning a client in bed on the first day after a posterior-approach total hip arthroplasty. Which action is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep an abduction pillow between the legs while the client is supine."
+        },
+        "rationale": {
+          "en": "Correct. An abduction pillow keeps the operative hip in neutral alignment and prevents adduction and internal rotation that could cause dislocation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Turn the client onto the operative side to relieve sacral pressure."
+        },
+        "rationale": {
+          "en": "Incorrect. Lying on the operative side is usually avoided early after hip arthroplasty because it is painful and can stress the joint; turns follow the surgeon's protocol, usually toward the non-operative side with an abduction pillow."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Raise the head of the bed to 90 degrees for meals."
+        },
+        "rationale": {
+          "en": "Incorrect. Flexing the hip beyond 90 degrees is a posterior-hip precaution violation and increases the risk of dislocation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Place a pillow under the operative knee to increase comfort."
+        },
+        "rationale": {
+          "en": "Incorrect. A pillow under the knee promotes hip and knee flexion contractures and does not protect the hip from adduction."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "After hip arthroplasty, protect the joint by maintaining abduction with a wedge or pillow, avoiding hip flexion beyond 90 degrees and avoiding crossing the legs or rotating the hip, according to the surgeon's precautions."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-4-positioning-in-bed",
+        "section": "9.4 Positioning in Bed",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: hip precautions vary by surgical approach and surgeon protocol; confirm wording reflects current Canadian orthopaedic practice."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-006",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is documenting skin assessments on a medical unit. For each finding, select the pressure injury classification."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Intact skin over the sacrum with a localized area of redness that does not blanch when pressed"
+        },
+        "rationale": {
+          "en": "Stage 1: intact skin with non-blanchable erythema. In darker skin tones, look for colour change, warmth, firmness or pain compared with surrounding skin."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Shallow open area on the heel with a pink, moist wound bed and no slough"
+        },
+        "rationale": {
+          "en": "Stage 2: partial-thickness loss with exposed dermis; the bed is pink or red and moist, with no slough or eschar. An intact or ruptured serum-filled blister also fits stage 2."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Full-thickness wound over the hip with visible subcutaneous fat but no bone, tendon or muscle"
+        },
+        "rationale": {
+          "en": "Stage 3: full-thickness skin loss in which fat may be visible; fascia, muscle, tendon, ligament and bone are not exposed."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Deep wound over the ischium with exposed bone at the base"
+        },
+        "rationale": {
+          "en": "Stage 4: full-thickness skin and tissue loss with exposed or directly palpable bone, tendon, muscle, ligament or cartilage."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Full-thickness wound on the coccyx with the base completely covered by yellow slough"
+        },
+        "rationale": {
+          "en": "Unstageable: the depth cannot be confirmed because slough or eschar obscures the wound bed. Removing it would reveal a stage 3 or 4 injury."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Stage 1"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Stage 2"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Stage 3"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Stage 4"
+        }
+      },
+      {
+        "id": "c5",
+        "text": {
+          "en": "Unstageable"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4",
+      "r5": "c5"
+    },
+    "rationale": {
+      "en": "Pressure injuries are staged by the deepest tissue layer visible: stage 1 (intact, non-blanchable erythema), stage 2 (partial thickness), stage 3 (full thickness to fat), stage 4 (bone, tendon or muscle exposed), unstageable (base obscured by slough or eschar). Never reverse-stage a healing wound."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/8-1-wound-classification",
+        "section": "8.1 Wound Classification (Pressure Injuries)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/8-2-wound-assessment",
+        "section": "8.2 Wound Assessment (Braden Scale)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-007",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client has been on bed rest for 2 weeks after a stroke. Which intervention best helps prevent foot drop?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tuck the top sheet tightly over the feet to keep the bed tidy."
+        },
+        "rationale": {
+          "en": "Incorrect. Tight linens push the feet into plantar flexion and promote foot drop and heel pressure."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Place a pillow under the knees to keep them slightly flexed."
+        },
+        "rationale": {
+          "en": "Incorrect. A knee pillow encourages knee and hip flexion contractures and does not position the ankle."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep the client in high Fowler's position for most of the day."
+        },
+        "rationale": {
+          "en": "Incorrect. Prolonged high Fowler's position increases sacral shear and hip flexion; it does not prevent plantar flexion."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Apply prescribed foot-support boots or a splint that keeps the ankles at about 90 degrees."
+        },
+        "rationale": {
+          "en": "Correct. Foot drop develops when the ankle stays in plantar flexion; devices that hold the foot in neutral (dorsiflexed to about 90 degrees) prevent shortening of the calf muscles."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "When a supine client's feet fall into plantar flexion for long periods, foot drop can develop. Prevent it with foot supports or boots that keep the ankle neutral, loose linens over the feet and regular range-of-motion exercises."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-4-positioning-in-bed",
+        "section": "9.4 Positioning in Bed",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-008",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is teaching a client with a weak left leg how to walk with a cane held in the right hand. Place the steps in the correct order, starting from a standing position."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Step forward with the right (stronger) leg, past the cane."
+        },
+        "rationale": {
+          "en": "This is the final step: the strong leg advances past the cane while the cane and the weak leg share the client's weight."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stand upright with weight balanced and the cane about 15 cm to the side of the right foot."
+        },
+        "rationale": {
+          "en": "This is the first step: a stable starting stance with the cane on the strong side gives a wide base of support."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Step forward with the left (weaker) leg to the level of the cane."
+        },
+        "rationale": {
+          "en": "This is the third step: the weak leg moves forward while the cane supports part of the body weight."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Move the cane forward a short distance, about one small step."
+        },
+        "rationale": {
+          "en": "This is the second step: the cane is advanced first, a short distance, to create support for the weaker leg."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "c",
+      "a"
+    ],
+    "rationale": {
+      "en": "With a cane on the strong side, the sequence is: stable stance, advance the cane, bring the weak leg forward to the cane, then step through with the strong leg. Short steps keep the base of support stable."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+        "section": "9.3 Transferring Patients",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm cane placement distance (about 15 cm lateral) matches the reviewer's preferred teaching reference."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-009",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client who has been on bed rest for 5 days sits at the edge of the bed for the first time and says, \"The room is spinning.\" The client is pale. What should the nurse do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage the client to stand quickly so the dizziness passes faster."
+        },
+        "rationale": {
+          "en": "Incorrect. Standing while symptomatic further reduces cerebral perfusion and can cause syncope and a fall."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Help the client lie back down and check blood pressure and heart rate."
+        },
+        "rationale": {
+          "en": "Correct. Dizziness and pallor on sitting up suggest orthostatic hypotension after immobility; returning the client to a supine position restores cerebral perfusion and prevents a fall, and vital signs confirm the cause."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Offer the client a glass of cold water and continue the transfer."
+        },
+        "rationale": {
+          "en": "Incorrect. Fluids may help later, but continuing the transfer while symptomatic is unsafe; safety comes first."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Document the episode and try again at the next shift."
+        },
+        "rationale": {
+          "en": "Incorrect. Documentation alone ignores the immediate fall risk and need for assessment; the client needs intervention now."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Prolonged immobility reduces vasomotor tone, so clients often develop orthostatic hypotension (a drop of at least 20 mm Hg systolic or 10 mm Hg diastolic) when they first sit or stand. Progress slowly from lying to sitting to dangling to standing, and return a symptomatic client to bed."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
+        "section": "19.2 Nursing Assessment for Fluid and Electrolytes",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/22-1-importance-of-activity-movement-and-alignment",
+        "section": "22.1 Importance of Activity, Movement, and Alignment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-010",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is teaching a client with chronic insomnia about sleep hygiene. Which recommendations should the nurse include? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Go to bed and get up at the same times every day, including days off."
+        },
+        "rationale": {
+          "en": "Correct. A consistent schedule supports the circadian rhythm and makes it easier to fall asleep."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Have a cup of coffee in the evening to relax before bed."
+        },
+        "rationale": {
+          "en": "Incorrect. Caffeine is a stimulant that delays sleep onset and fragments sleep; avoid it in the hours before bed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Use a relaxing bedtime routine, such as a warm bath or reading."
+        },
+        "rationale": {
+          "en": "Correct. Repeated pre-sleep routines become cues that prepare the mind and body for sleep."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep the bedroom dark, quiet and comfortably cool."
+        },
+        "rationale": {
+          "en": "Correct. A dark, quiet, cool environment reduces arousals and supports melatonin release."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Take a long nap in the late afternoon to make up for lost sleep."
+        },
+        "rationale": {
+          "en": "Incorrect. Long or late naps reduce sleep drive at night and worsen insomnia; short early naps are less disruptive."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Drink a large amount of fluid just before getting into bed."
+        },
+        "rationale": {
+          "en": "Incorrect. Large fluid intake near bedtime causes nocturia and early awakenings."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Good sleep hygiene includes a consistent sleep schedule, a calming bedtime routine, a dark, quiet and cool bedroom, and avoiding caffeine, heavy meals, large fluid loads and long late naps before bed."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/28-4-nursing-care-to-promote-sleep-and-rest",
+        "section": "28.4 Nursing Care to Promote Sleep and Rest",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/28-1-concepts-of-sleep-and-rest",
+        "section": "28.1 Concepts of Sleep and Rest",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-011",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client's indwelling urinary catheter has drained no urine for the past 2 hours. The client had 50 mL/h output earlier. What should the nurse do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Inspect the tubing for kinks, clamps or compression and check the bag position."
+        },
+        "rationale": {
+          "en": "Correct. Mechanical obstruction is the most common and easily corrected cause of a sudden stop in drainage; check the system before assuming a physiological problem."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Notify the health care provider that the client has acute kidney injury."
+        },
+        "rationale": {
+          "en": "Incorrect. Concluding kidney injury is premature; the drainage system must be checked first, and then the bladder assessed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Irrigate the catheter with 60 mL of sterile saline."
+        },
+        "rationale": {
+          "en": "Incorrect. Irrigation requires an order and opens the closed system; it is not the first step before simple troubleshooting."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Replace the catheter with a new one using sterile technique."
+        },
+        "rationale": {
+          "en": "Incorrect. Replacing the catheter is invasive and unnecessary before checking for a kink, clamp or bag above the bladder."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "When catheter drainage stops, troubleshoot from the outside in: check for kinks, clamps, compression and the bag position, then palpate or scan the bladder. Report persistent low output (generally below 0.5 mL/kg/h or 30 mL/h) to the provider."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-4-nursing-management-of-elimination",
+        "section": "19.4 Nursing Management of Elimination",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-012",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Seven hours after an indwelling urinary catheter was removed, a client has not voided and reports lower abdominal fullness. What is the nurse's best action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Reinsert an indwelling catheter immediately to prevent overdistension."
+        },
+        "rationale": {
+          "en": "Incorrect. Reinserting an indwelling catheter without assessment exposes the client to CAUTI risk; intermittent catheterization is preferred when retention is confirmed."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Restrict the client's fluids until the client voids."
+        },
+        "rationale": {
+          "en": "Incorrect. Fluid restriction does not treat retention and risks dehydration; it delays appropriate assessment."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Perform a bladder scan to estimate the volume of urine in the bladder."
+        },
+        "rationale": {
+          "en": "Correct. A bladder scan is a quick, noninvasive way to confirm urinary retention and guides whether intermittent catheterization is needed according to the agency protocol or order."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell the client that the urge to void will return within 24 hours."
+        },
+        "rationale": {
+          "en": "Incorrect. Fullness and no voiding for 7 hours need assessment now; waiting risks bladder overdistension and injury."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Clients should void within about 6 to 8 hours after catheter removal. If they do not, or report fullness, assess with palpation and a bladder scan; intermittent catheterization is preferred over an indwelling catheter when retention is confirmed."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/26-4-the-nurses-role-in-urinary-elimination",
+        "section": "26.4 The Nurse's Role in Urinary Elimination",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-4-nursing-management-of-elimination",
+        "section": "19.4 Nursing Management of Elimination",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the expected time to first void after catheter removal (6 to 8 hours) against the reviewer's agency protocol."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-013",
+    "exam": "nclex-rn",
+    "type": "calc",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client weighs 82 kg and is 168 cm tall. Calculate the client's body mass index (BMI). Round your answer to one decimal place."
+    },
+    "answer": {
+      "value": 29.1,
+      "tolerance": 0.1,
+      "unit": "kg/m²"
+    },
+    "rationale": {
+      "en": "BMI = weight (kg) / height (m)². Height: 168 cm = 1.68 m; 1.68 x 1.68 = 2.8224 m². BMI = 82 / 2.8224 = 29.05, which rounds to 29.1 kg/m². Under Health Canada's classification (adults 18 and over, not pregnant), 25.0 to 29.9 is overweight."
+    },
+    "references": [
+      {
+        "title": "Canadian Guidelines for Body Weight Classification in Adults: Body Mass Index (BMI) Nomogram",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/healthy-weights/canadian-guidelines-body-weight-classification-adults/body-mass-index-nomogram.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/15-2-common-types-of-anthropometric-measurements",
+        "section": "15.2 Common Types of Anthropometric Measurements",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-014",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is applying an external (condom) catheter to a client who has functional urinary incontinence. Which action is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wrap adhesive tape tightly around the shaft to keep the sheath in place."
+        },
+        "rationale": {
+          "en": "Incorrect. Circular taping can act as a tourniquet and impair circulation; use the manufacturer's self-adhesive sheath or approved securement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Apply the sheath while the skin is still damp from washing."
+        },
+        "rationale": {
+          "en": "Incorrect. The adhesive needs clean, dry skin; moisture causes leaking and skin breakdown."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Leave the same sheath in place for 72 hours to protect the skin."
+        },
+        "rationale": {
+          "en": "Incorrect. External catheters are usually changed every 24 hours, with skin inspection, to prevent maceration and infection."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Leave about 2.5 cm of space between the tip of the penis and the end of the sheath."
+        },
+        "rationale": {
+          "en": "Correct. The gap prevents irritation of the glans and allows urine to flow freely into the drainage tubing."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "External catheters reduce CAUTI risk compared with indwelling catheters. Apply them to clean, dry skin, leave space at the tip, never secure with circular tape, and remove them daily to inspect and clean the skin."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-4-nursing-management-of-elimination",
+        "section": "19.4 Nursing Management of Elimination",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/26-4-the-nurses-role-in-urinary-elimination",
+        "section": "26.4 The Nurse's Role in Urinary Elimination",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the 2.5 cm gap and daily change interval match current product guidance."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-015",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Four hours after a fibreglass cast was applied for a tibial fracture, a nurse assesses the client's leg. Which findings should the nurse report immediately as possible compartment syndrome? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Pain that is not relieved by the prescribed opioid"
+        },
+        "rationale": {
+          "en": "Correct. Pain out of proportion to the injury and unrelieved by analgesia is an early warning sign of rising compartment pressure."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Increased pain when the toes are passively stretched"
+        },
+        "rationale": {
+          "en": "Correct. Pain on passive stretch of the muscles in the affected compartment is a classic early sign."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Numbness and tingling in the foot"
+        },
+        "rationale": {
+          "en": "Correct. Paresthesia indicates nerve compression from increased compartment pressure."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Capillary refill of 2 seconds in the toes"
+        },
+        "rationale": {
+          "en": "Incorrect. Capillary refill of 2 seconds or less is normal and indicates adequate peripheral perfusion."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Mild swelling of the toes that improves with elevation"
+        },
+        "rationale": {
+          "en": "Incorrect. Some swelling after a fracture is expected; swelling that decreases with elevation is a reassuring response."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Toes that feel tight and the cast that feels much tighter than before"
+        },
+        "rationale": {
+          "en": "Correct. Increasing tightness reflects rising pressure within a rigid cast and must be reported for possible bivalving or splitting."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "Compartment syndrome is a limb-threatening emergency. Early signs are pain out of proportion to the injury, pain on passive stretch, paresthesia and tightness; pallor and pulselessness are late signs. Report immediately, do not elevate above heart level, and prepare for cast release or fasciotomy."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-5-limited-movement-devices",
+        "section": "9.5 Limited Movement Devices",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/13-3-bone-fractures",
+        "section": "13.3 Bone Fractures",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-016",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A 52-year-old client reports leaking urine when coughing, laughing or lifting. Which nonpharmacological intervention should the nurse teach first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Limiting fluid intake to 500 mL per day"
+        },
+        "rationale": {
+          "en": "Incorrect. Severe fluid restriction concentrates urine, irritates the bladder and risks dehydration; it is not recommended."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Pelvic floor muscle (Kegel) exercises done several times a day"
+        },
+        "rationale": {
+          "en": "Correct. Stress incontinence is caused by weak pelvic floor muscles; regular pelvic floor muscle training strengthens them and reduces leakage."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Using an indwelling catheter at night"
+        },
+        "rationale": {
+          "en": "Incorrect. Indwelling catheters carry high infection risk and are not an appropriate management for stress incontinence."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Voiding only when the bladder feels completely full"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting until the bladder is very full increases pressure and leakage; timed voiding is more helpful."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Stress urinary incontinence results from weak pelvic floor muscles. First-line management is pelvic floor muscle training (Kegel exercises), combined with timed voiding, weight management and incontinence products as needed."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/26-4-the-nurses-role-in-urinary-elimination",
+        "section": "26.4 The Nurse's Role in Urinary Elimination",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-017",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "An 84-year-old resident in a long-term care home who takes an opioid for arthritis has had no formed bowel movement for 6 days. Today the PSW reports small amounts of liquid stool leaking onto the brief. What should the nurse suspect first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Fecal impaction with liquid stool seeping around the hard mass"
+        },
+        "rationale": {
+          "en": "Correct. Prolonged constipation with new leakage of liquid stool is a classic pattern of impaction; liquid stool passes around the obstructing mass."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Infectious diarrhea that requires an antidiarrheal medication"
+        },
+        "rationale": {
+          "en": "Incorrect. The history of no bowel movement for 6 days and opioid use point to impaction; an antidiarrheal would worsen the problem."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Normal bowel function returning after the constipation"
+        },
+        "rationale": {
+          "en": "Incorrect. Small amounts of leaking liquid stool are not normal bowel function; they indicate an obstruction to formed stool."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Lactose intolerance from the dairy in the resident's diet"
+        },
+        "rationale": {
+          "en": "Incorrect. Nothing in the history suggests a new dietary trigger; the timing fits impaction from constipation."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Opioids, immobility, low fluid and fibre intake and older age all raise the risk of constipation and fecal impaction. Liquid stool leaking around a hard mass is often mistaken for diarrhea; assess (including a rectal examination per policy) before giving antidiarrheals, and establish a bowel regimen."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/27-4-common-conditions-affecting-bowel-elimination",
+        "section": "27.4 Common Conditions Affecting Bowel Elimination",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/27-2-factors-affecting-bowel-elimination",
+        "section": "27.2 Factors Affecting Bowel Elimination",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-018",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is assessing clients with new fecal ostomies. For each finding, indicate whether it is expected or should be reported to the health care provider."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Stoma that is moist and red on postoperative day 2"
+        },
+        "rationale": {
+          "en": "Expected. A healthy stoma is moist and pink to dark red, which indicates good perfusion."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Stoma that has become dusky purple-black"
+        },
+        "rationale": {
+          "en": "Report. A dark, dusky or black stoma indicates ischemia or necrosis and needs urgent evaluation."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Mild stoma swelling during the first week after surgery"
+        },
+        "rationale": {
+          "en": "Expected. Postoperative edema is normal and the stoma shrinks over several weeks, so the barrier opening must be re-measured."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Liquid, continuous output from a new ileostomy"
+        },
+        "rationale": {
+          "en": "Expected. Ileostomy output is liquid because it bypasses the colon, where water is absorbed."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Red, weeping, denuded skin around the stoma"
+        },
+        "rationale": {
+          "en": "Report. Peristomal skin breakdown, often from leakage or an ill-fitting barrier, needs prompt treatment and usually a wound and ostomy nurse consultation."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "No stool from a new colostomy on the first postoperative day"
+        },
+        "rationale": {
+          "en": "Expected. A colostomy usually starts to produce stool about 2 to 3 days after surgery."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Expected finding"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Report to provider"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c1",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "A healthy stoma is moist and pink to red, and swollen at first. Report a dusky, purple, black, pale or dry stoma, peristomal skin breakdown, retraction or prolapse. Ileostomy output is liquid; colostomy output depends on the site and starts within a few days."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-7-ostomy-care",
+        "section": "19.7 Ostomy Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-019",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client with a new colostomy asks when to empty the drainable pouch. What is the nurse's best response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Empty it only when it is completely full, to save supplies.\""
+        },
+        "rationale": {
+          "en": "Incorrect. A full pouch is heavy, pulls on the barrier and is likely to leak or detach."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Remove and replace the whole appliance each time you have output.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Frequent removal of the skin barrier damages peristomal skin; drainable pouches are emptied, and barriers are changed about every 3 to 7 days or when leaking."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Empty it when it is about one-third to one-half full.\""
+        },
+        "rationale": {
+          "en": "Correct. Emptying at one-third to one-half full prevents the weight of the contents from breaking the seal, causing leakage and skin irritation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Empty it once a day at bedtime, whatever it contains.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Emptying should depend on the volume, not a fixed time; a once-daily schedule risks overfilling."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Empty a drainable ostomy pouch when it is one-third to one-half full. Change the skin barrier on a regular schedule (often every 3 to 7 days, depending on the system) or sooner if there is leakage, odour, itching or burning."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-7-ostomy-care",
+        "section": "19.7 Ostomy Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-020",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is changing a two-piece ostomy appliance for a client with a colostomy. Place the steps in the correct order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Measure the stoma with a guide and cut the new barrier opening to fit snugly."
+        },
+        "rationale": {
+          "en": "Fourth: the opening should match the stoma size (usually leaving about 2 to 3 mm) so that skin is protected without constricting the stoma."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Perform hand hygiene, put on gloves, and empty the old pouch."
+        },
+        "rationale": {
+          "en": "First: hand hygiene and PPE protect the client and nurse, and emptying the pouch prevents spills during removal."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Apply the barrier around the stoma, press gently for about 30 seconds, and attach the pouch."
+        },
+        "rationale": {
+          "en": "Fifth: pressing activates the adhesive with body warmth to create a secure seal; the pouch is then clicked onto the flange and closed."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Remove the old barrier by pushing the skin away from the adhesive."
+        },
+        "rationale": {
+          "en": "Second: the push-pull technique reduces skin stripping."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Clean the stoma and surrounding skin with warm water, pat dry, and assess the stoma and skin."
+        },
+        "rationale": {
+          "en": "Third: warm water avoids the irritation caused by soaps or alcohol, and the skin must be dry for the barrier to adhere."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "e",
+      "a",
+      "c"
+    ],
+    "rationale": {
+      "en": "Ostomy appliance change: hand hygiene and gloves, empty the pouch, remove the barrier gently, clean with warm water and dry, assess the stoma and skin, measure and size the opening, then apply the barrier and pouch with gentle pressure."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-7-ostomy-care",
+        "section": "19.7 Ostomy Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the sizing margin (about 2 to 3 mm) against the reviewer's preferred ostomy reference."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-021",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client who had an ileostomy created 5 days ago has emptied 1900 mL of watery output in 24 hours. The client is dizzy when standing, has dry mucous membranes and has a heart rate of 112 beats/min. Which action is the priority?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage the client to drink plain water only, at least 3 L per day."
+        },
+        "rationale": {
+          "en": "Incorrect. Large amounts of plain (hypotonic) water can increase ileostomy output and do not replace sodium; oral rehydration solutions and IV therapy are usually needed."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Teach the client to eat high-fibre raw vegetables to thicken the output."
+        },
+        "rationale": {
+          "en": "Incorrect. Fibrous raw vegetables can cause food blockage at the stoma and will not correct the dehydration."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Apply a larger pouch so the client does not need to empty it as often."
+        },
+        "rationale": {
+          "en": "Incorrect. A larger pouch addresses convenience, not the client's unstable fluid status."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Report the findings to the health care provider and anticipate fluid and electrolyte replacement."
+        },
+        "rationale": {
+          "en": "Correct. High ileostomy output with orthostatic symptoms and tachycardia indicates fluid volume deficit; it needs prompt treatment with fluids and electrolytes."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Ileostomies bypass the colon, so clients lose more water and sodium and are at risk of dehydration. Monitor output and signs of fluid volume deficit, teach adequate fluid and electrolyte intake, and report high output with orthostatic signs promptly."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/19-7-ostomy-care",
+        "section": "19.7 Ostomy Care",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/19-2-nursing-assessment-for-fluid-and-electrolytes",
+        "section": "19.2 Nursing Assessment for Fluid and Electrolytes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-022",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client who is immobile has a Braden Scale score of 13. Which interventions should the nurse include in the plan of care to prevent pressure injuries? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Reposition the client at regular intervals according to the client's risk and support surface."
+        },
+        "rationale": {
+          "en": "Correct. Regular repositioning relieves pressure over bony prominences; frequency is individualized (often at least every 2 hours in bed)."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Massage reddened areas over bony prominences vigorously."
+        },
+        "rationale": {
+          "en": "Incorrect. Massaging reddened skin can damage fragile tissue and capillaries; it is not recommended."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep the head of the bed at 30 degrees or lower unless contraindicated."
+        },
+        "rationale": {
+          "en": "Correct. Higher elevations increase sacral pressure and shear as the client slides down."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Use a lift sheet when moving the client up in bed."
+        },
+        "rationale": {
+          "en": "Correct. Lifting rather than dragging reduces friction and shear injury."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Float the heels off the bed with a pillow under the calves."
+        },
+        "rationale": {
+          "en": "Correct. The heels are a high-risk site; offloading them removes pressure entirely."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Use several layers of incontinence pads under the client."
+        },
+        "rationale": {
+          "en": "Incorrect. Multiple layers trap moisture and reduce the effectiveness of pressure-redistributing surfaces; use a single breathable pad if needed."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "A Braden score of 13 to 14 indicates moderate risk. Prevention includes individualized repositioning, keeping the head of the bed at or below 30 degrees, offloading heels, using lift devices to reduce friction and shear, managing moisture, optimizing nutrition and using an appropriate support surface."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/8-2-wound-assessment",
+        "section": "8.2 Wound Assessment (Braden Scale)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/8-1-wound-classification",
+        "section": "8.1 Wound Classification (Pressure Injuries)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm Braden risk-band cut-offs and positioning recommendations against the current RNAO pressure injury guideline."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-023",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nasogastric (NG) feeding tube has just been inserted for a client who will receive enteral nutrition. Before the first feeding, which method should the nurse rely on to confirm placement?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Auscultation of air injected into the tube over the epigastrium"
+        },
+        "rationale": {
+          "en": "Incorrect. The air-bolus (whoosh) test is unreliable; sounds can be heard even when the tube is in the lung or esophagus."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A radiograph (x-ray) confirming the tip is in the stomach"
+        },
+        "rationale": {
+          "en": "Correct. Radiographic confirmation is the most reliable method for verifying initial placement of a blind-inserted feeding tube before it is used."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The absence of coughing or distress during insertion"
+        },
+        "rationale": {
+          "en": "Incorrect. Clients with decreased level of consciousness or a weak cough reflex may show no distress even when the tube is in the airway."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Placing the end of the tube in water to look for bubbles"
+        },
+        "rationale": {
+          "en": "Incorrect. Bubbling is not a reliable sign of airway placement and is not an accepted verification method."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Initial placement of a blindly inserted feeding tube is confirmed by radiograph before use. Afterwards, check placement before each feeding or medication and at least every shift (for example, external mark at the nares, aspirate appearance and pH per policy)."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets",
+        "section": "17.3 Specialized Diets (Enteral Nutrition)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm current Canadian (ISMP Canada) recommendations for ongoing bedside verification, including pH thresholds."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-024",
+    "exam": "nclex-rn",
+    "type": "calc",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A dietitian recommends 1800 kcal per day for a client with a percutaneous endoscopic gastrostomy (PEG) tube. The formula provides 1.5 kcal/mL and will run continuously by pump over 24 hours. At what rate, in mL/h, should the nurse set the pump?"
+    },
+    "answer": {
+      "value": 50,
+      "tolerance": 0,
+      "unit": "mL/h"
+    },
+    "rationale": {
+      "en": "Volume needed = 1800 kcal / 1.5 kcal/mL = 1200 mL per day. Rate = 1200 mL / 24 h = 50 mL/h. Always confirm the final rate against the prescription and the dietitian's plan."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets",
+        "section": "17.3 Specialized Diets (Enteral Nutrition)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-4-nutritional-assessment",
+        "section": "17.4 Nutritional Assessment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-basic-care-025",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client receiving a continuous NG tube feeding at 60 mL/h suddenly begins coughing, has a respiratory rate of 30 breaths/min and oxygen saturation of 88% on room air. Which action should the nurse take first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Flush the tube with 30 mL of water to clear it."
+        },
+        "rationale": {
+          "en": "Incorrect. Adding fluid to a tube that may be misplaced or that is causing aspiration increases the volume available to aspirate."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Slow the feeding rate to 30 mL/h and reassess in an hour."
+        },
+        "rationale": {
+          "en": "Incorrect. Any infusion continues the risk; acute respiratory distress requires stopping the feeding."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Stop the feeding and keep the head of the bed elevated."
+        },
+        "rationale": {
+          "en": "Correct. The findings suggest aspiration of formula; stopping the feeding prevents more formula from entering the airway, and keeping the head elevated supports breathing before further assessment and notification."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Measure the gastric residual volume before deciding what to do."
+        },
+        "rationale": {
+          "en": "Incorrect. Assessment of residual volume delays the urgent action; stop the feeding first, then assess."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Signs of aspiration during tube feeding (coughing, dyspnea, tachypnea, falling oxygen saturation) require stopping the feeding immediately, keeping the head elevated, suctioning if needed, assessing respiratory status and notifying the provider. Prevention includes keeping the head of the bed at 30 to 45 degrees."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/17-3-specialized-diets",
+        "section": "17.3 Specialized Diets (Enteral Nutrition)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

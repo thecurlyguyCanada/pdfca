@@ -1,0 +1,520 @@
+[
+  {
+    "id": "nacc-psw-observe-report-document-026",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which statement best describes the main purpose of an incident report?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "It is used to decide which staff member should be disciplined"
+        },
+        "rationale": {
+          "en": "Incorrect. Incident reporting focuses on fixing systems, not blaming individuals. Fear of blame discourages reporting."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "It replaces the documentation in the client's health record"
+        },
+        "rationale": {
+          "en": "Incorrect. The facts of the event and the care given must still be documented in the client's record."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "It helps the organization find safety risks and prevent similar events"
+        },
+        "rationale": {
+          "en": "Correct. Incident reports support quality improvement by showing patterns and risks so that changes can be made."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "It is only needed when a client is seriously injured"
+        },
+        "rationale": {
+          "en": "Incorrect. Events without injury, and near misses, are reported too, so that risks can be found before harm happens."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Incident (occurrence) reports are quality and safety tools. A \"just culture\" approach focuses on system problems rather than blame, which encourages staff to report events and near misses."
+    },
+    "references": [
+      {
+        "title": "Documentation in Nursing, 1st Canadian edition",
+        "publisher": "Toronto Metropolitan University (Pressbooks)",
+        "url": "https://pressbooks.library.torontomu.ca/documentation/chapter/reasons-for-documentation/",
+        "section": "Reasons for Documentation",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/3-2-drug-errors-and-prevention",
+        "section": "3.2 Drug Errors and Prevention",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-027",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW learns that her neighbour has been admitted to the long-term care home where she works, on a unit she is not assigned to. She is curious about why. What should she do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Read the neighbour's chart quickly during her break"
+        },
+        "rationale": {
+          "en": "Incorrect. Looking at a chart without a care-related need is a privacy breach, even during a break."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask a co-worker assigned to the neighbour what happened"
+        },
+        "rationale": {
+          "en": "Incorrect. Asking others to share information without a care-related need is also a privacy breach."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Look up the neighbour's diagnosis in the electronic record"
+        },
+        "rationale": {
+          "en": "Incorrect. Accessing an electronic record out of curiosity (\"snooping\") is unauthorized access under privacy law."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Not access or ask about the neighbour's health information"
+        },
+        "rationale": {
+          "en": "Correct. Personal health information may only be used by team members involved in the client's care."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Under Ontario's Personal Health Information Protection Act, 2004 (PHIPA), personal health information is used only by members of the health care team involved in the client's care. Accessing records out of curiosity is a privacy breach."
+    },
+    "references": [
+      {
+        "title": "Documentation in Nursing, 1st Canadian edition",
+        "publisher": "Toronto Metropolitan University (Pressbooks)",
+        "url": "https://pressbooks.library.torontomu.ca/documentation/chapter/privacy-confidentiality-and-security/",
+        "section": "Privacy, Confidentiality, and Security",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Documentation (in effect February 1, 2026)",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/globalassets/docs/prac/41001_documentation.pdf",
+        "section": "Information security",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-028",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 2,
+    "stem": {
+      "en": "A caller tells the PSW that she is a client's niece and asks how her aunt's tests went. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Politely explain she cannot share health information and refer the caller to the nurse"
+        },
+        "rationale": {
+          "en": "Correct. Sharing health information outside the care team requires the client's consent, and test results are discussed by the appropriate regulated health professional."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Share only the general results, since the caller is a family member"
+        },
+        "rationale": {
+          "en": "Incorrect. Being family does not give the right to health information without the client's consent."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask a few questions to confirm she is the niece, then share the results"
+        },
+        "rationale": {
+          "en": "Incorrect. Confirming identity does not give consent, and discussing test results is not the PSW's role."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell the caller she can read the results in the chart at her next visit"
+        },
+        "rationale": {
+          "en": "Incorrect. Visitors cannot read a client's chart without proper authority and consent."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Express consent is generally required to share personal health information with people outside the health care team. PSWs protect confidentiality and refer requests for health information to the nurse or supervisor."
+    },
+    "references": [
+      {
+        "title": "Documentation in Nursing, 1st Canadian edition",
+        "publisher": "Toronto Metropolitan University (Pressbooks)",
+        "url": "https://pressbooks.library.torontomu.ca/documentation/chapter/privacy-confidentiality-and-security/",
+        "section": "Privacy, Confidentiality, and Security",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 6",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-029",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW working in the community uses an agency tablet to chart client visits. Which action best protects clients' privacy?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Leave the tablet open on the client's table to chart later"
+        },
+        "rationale": {
+          "en": "Incorrect. An open, unattended device lets others see personal health information."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep her password on a sticky note on the back of the tablet"
+        },
+        "rationale": {
+          "en": "Incorrect. A written password lets anyone who finds the tablet access client records."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Log out after charting and keep the tablet secure between visits"
+        },
+        "rationale": {
+          "en": "Correct. Logging out and keeping the device secure protects personal health information from unauthorized access."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Let the client's family read the screen if they ask about care"
+        },
+        "rationale": {
+          "en": "Incorrect. The screen may show other clients' information, and sharing information requires consent."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Documentation is personal health information. Keep records secure, use only your own credentials, log out of electronic systems and never leave records or devices unattended."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Documentation (in effect February 1, 2026)",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/globalassets/docs/prac/41001_documentation.pdf",
+        "section": "Information security",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Documentation in Nursing, 1st Canadian edition",
+        "publisher": "Toronto Metropolitan University (Pressbooks)",
+        "url": "https://pressbooks.library.torontomu.ca/documentation/chapter/privacy-confidentiality-and-security/",
+        "section": "Privacy, Confidentiality, and Security",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-030",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client's care plan calls for a weekly weight. Last week she weighed 62.0 kg; today, on the same scale, she weighs 59.5 kg. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Record the weight and wait to see next week's result"
+        },
+        "rationale": {
+          "en": "Incorrect. A 2.5 kg loss in one week is a change that must be reported, not just recorded."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Record the weight and report the change to the nurse"
+        },
+        "rationale": {
+          "en": "Correct. The PSW records the weight accurately and reports the variation from the client's usual weight."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Reweigh until the scale shows a number closer to 62.0 kg"
+        },
+        "rationale": {
+          "en": "Incorrect. Repeating until the number \"looks right\" gives an inaccurate result. Weigh correctly and report the true value."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage the client to eat extra snacks to regain the weight"
+        },
+        "rationale": {
+          "en": "Incorrect. Deciding on a treatment is not the PSW's role. The change must be reported so the team can assess the cause."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "The Ontario PSW standard expects PSWs to measure and record height and weight accurately and to record and report variations from the client's normal weight to the supervisor or appropriate team member."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 6",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-031",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client's usual resting pulse is about 72 beats per minute. Today the PSW counts 118 beats per minute while the client is resting in a chair. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Record the pulse and check it again at the next routine time"
+        },
+        "rationale": {
+          "en": "Incorrect. A large change from baseline should be reported promptly, not left until the next routine check."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Have the client walk around to see if the pulse settles"
+        },
+        "rationale": {
+          "en": "Incorrect. Activity raises the pulse and could be unsafe. It does not help clarify the finding."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Record 72 beats per minute, since that is the client's usual pulse"
+        },
+        "rationale": {
+          "en": "Incorrect. Recording a number that was not measured falsifies the record."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Report the variation from baseline to the nurse right away"
+        },
+        "rationale": {
+          "en": "Correct. A resting pulse well above the client's baseline is a variation that the PSW records and reports promptly to the nurse."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Compare vital signs with the client's baseline. The PSW standard expects PSWs to record and report variations from baseline to registered staff and to consider sources of measurement error (for example, by rechecking) without delaying the report."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 6",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-observe-report-document-032",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "observe-report-document",
+    "difficulty": 1,
+    "stem": {
+      "en": "When documenting care, which abbreviations should a PSW use?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Only those on the employer's approved abbreviation list"
+        },
+        "rationale": {
+          "en": "Correct. Use only abbreviations on the organization's approved list; if there is no list, avoid abbreviations."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Any abbreviation that co-workers commonly use on the unit"
+        },
+        "rationale": {
+          "en": "Incorrect. Common use does not make an abbreviation approved; unapproved short forms can be misread."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Abbreviations the PSW learned in a previous workplace"
+        },
+        "rationale": {
+          "en": "Incorrect. Approved abbreviations differ between employers. Use the current employer's list."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Text-message short forms, to save charting time"
+        },
+        "rationale": {
+          "en": "Incorrect. Informal short forms are unclear and unprofessional in a legal record."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Document clearly using correct terminology and only the abbreviations allowed by the employer's policies. Unapproved abbreviations can be misunderstood and lead to errors."
+    },
+    "references": [
+      {
+        "title": "Documentation in Nursing, 1st Canadian edition",
+        "publisher": "Toronto Metropolitan University (Pressbooks)",
+        "url": "https://pressbooks.library.torontomu.ca/documentation/chapter/principles-of-documentation/",
+        "section": "Principles of Documentation",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational learning outcome 6",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

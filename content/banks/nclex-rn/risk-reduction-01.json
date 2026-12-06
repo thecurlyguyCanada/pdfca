@@ -1,0 +1,2428 @@
+[
+  {
+    "id": "nclex-rn-risk-reduction-001",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client has a chest tube connected to a wet-suction chest drainage system to drain a large pleural effusion. There is no pneumothorax. The nurse notes continuous bubbling in the water-seal chamber. Which action should the nurse take first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Document the bubbling as an expected finding for this client"
+        },
+        "rationale": {
+          "en": "Incorrect. Bubbling in the water seal is expected while air is evacuated from a pneumothorax, but this client has fluid only, so the finding needs investigation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Check the system from the insertion site to the drainage unit for loose connections"
+        },
+        "rationale": {
+          "en": "Correct. Continuous bubbling in the water seal means air is entering the system. When a tube drains only fluid, an air leak is not expected, so the nurse looks for and corrects external causes such as loose connections or a leak at the dressing."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Increase the wall suction until the bubbling in the water seal stops"
+        },
+        "rationale": {
+          "en": "Incorrect. The suction level is set by the order and the suction-control setting; turning it up does not seal a leak and can harm tissue."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Clamp the chest tube close to the chest for one hour and reassess"
+        },
+        "rationale": {
+          "en": "Incorrect. Prolonged clamping can cause a tension pneumothorax. Brief clamping is used only as agency policy allows, for example to locate a leak."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Continuous bubbling in the water-seal chamber signals an air leak. It is expected when air is being removed from a pneumothorax but not when a tube drains only fluid. Check and correct external causes (connections, dressing) first, and report a leak that cannot be corrected."
+    },
+    "references": [
+      {
+        "title": "Nursing Advanced Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Advanced_Skills_(OpenRN)/06%3A_Manage_Chest_Tube_Drainage_Systems/6.03%3A_Nursing_Responsibilities_for_Clients_With_Chest_Tube_Drainage_Systems",
+        "section": "6.3 Nursing Responsibilities for Clients With Chest Tube Drainage Systems",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-6-disorders-of-the-lower-respiratory-system-pneumothorax",
+        "section": "11.6 Disorders of the Lower Respiratory System: Pneumothorax",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-002",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is caring for a client who has a chest tube to water-seal drainage after a spontaneous pneumothorax. Which actions are appropriate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Clamp the tube before the client is taken by stretcher to the imaging department"
+        },
+        "rationale": {
+          "en": "Incorrect. Do not clamp for transport. Disconnect the suction tubing from the wall source so the system drains by gravity with the water seal intact."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep the tubing free of kinks and dependent loops"
+        },
+        "rationale": {
+          "en": "Correct. Kinks and dependent loops impede drainage and air removal and can lead to fluid or air accumulating in the chest."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Strip or milk the tubing every hour to keep it patent"
+        },
+        "rationale": {
+          "en": "Incorrect. Stripping the tubing creates high negative pressure and is not recommended."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep rubber-tipped clamps, sterile water and occlusive dressing supplies at the bedside"
+        },
+        "rationale": {
+          "en": "Correct. These emergency supplies let the nurse respond at once to a disconnection or dislodged tube."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Mark the drainage level on the collection chamber with the date and time"
+        },
+        "rationale": {
+          "en": "Correct. Marking the level allows accurate measurement of drainage over time and early detection of a sudden increase."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Keep the drainage unit upright and below the level of the client's chest"
+        },
+        "rationale": {
+          "en": "Correct. Keeping the unit below the chest prevents drainage from flowing back into the pleural space."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Chest drainage care keeps the system closed, upright, below the chest and free of kinks, with emergency supplies at the bedside. Routine stripping and clamping (including for transport) are avoided because they can cause tissue injury or a tension pneumothorax."
+    },
+    "references": [
+      {
+        "title": "Nursing Advanced Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Advanced_Skills_(OpenRN)/06%3A_Manage_Chest_Tube_Drainage_Systems/6.03%3A_Nursing_Responsibilities_for_Clients_With_Chest_Tube_Drainage_Systems",
+        "section": "6.3 Nursing Responsibilities for Clients With Chest Tube Drainage Systems",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-003",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "While repositioning a client, the nurse sees that the chest tube has separated from the drainage-unit connector. The tube is still in the client's chest. What is the nurse's immediate action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Pull out the chest tube and cover the site with sterile gauze"
+        },
+        "rationale": {
+          "en": "Incorrect. Removing a chest tube is not a nursing response to a disconnection and could worsen the pneumothorax."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Leave the tube open to air while a new drainage unit is brought to the room"
+        },
+        "rationale": {
+          "en": "Incorrect. An open tube allows atmospheric air into the pleural space and can collapse the lung."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Clamp the tube for the rest of the shift until the surgeon can assess it"
+        },
+        "rationale": {
+          "en": "Incorrect. Prolonged clamping risks a tension pneumothorax; any clamping must follow agency policy and be brief."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Submerge the end of the chest tube a few centimetres into a container of sterile water"
+        },
+        "rationale": {
+          "en": "Correct. Placing the open end under sterile water or saline creates a temporary water seal that stops air from entering the pleural space while a new system is obtained."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "If a chest tube disconnects from the drainage unit, re-establish a seal at once: submerge the tube end in sterile water or saline (or follow agency policy), then replace or reconnect the system, assess the client and notify the provider."
+    },
+    "references": [
+      {
+        "title": "Nursing Advanced Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Advanced_Skills_(OpenRN)/06%3A_Manage_Chest_Tube_Drainage_Systems/6.03%3A_Nursing_Responsibilities_for_Clients_With_Chest_Tube_Drainage_Systems",
+        "section": "6.3 Nursing Responsibilities for Clients With Chest Tube Drainage Systems",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-004",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse assesses a client's chest drainage system 6 hours after a chest tube was inserted for a pneumothorax. The system is on wet suction. For each finding, indicate whether it is expected or requires follow-up."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Water level in the water-seal chamber rises and falls with breathing"
+        },
+        "rationale": {
+          "en": "Expected. Tidaling shows the system is patent and communicating with the pleural space; its absence may mean a blocked tube or a re-expanded lung."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Gentle, continuous bubbling in the suction-control chamber"
+        },
+        "rationale": {
+          "en": "Expected. With wet suction, gentle constant bubbling in the suction-control chamber shows suction is being applied."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Intermittent bubbling in the water-seal chamber when the client coughs"
+        },
+        "rationale": {
+          "en": "Expected. Air leaving the pleural space during coughing is expected while a pneumothorax resolves."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Cloudy drainage in the collection chamber"
+        },
+        "rationale": {
+          "en": "Requires follow-up. Cloudy drainage can indicate infection and should be reported."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Drainage unit hanging on the bed rail above the level of the chest"
+        },
+        "rationale": {
+          "en": "Requires follow-up. The unit must stay below the chest to prevent backflow into the pleural space; reposition it at once."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "New shortness of breath with an SpO2 of 88% on room air"
+        },
+        "rationale": {
+          "en": "Requires follow-up. Sudden dyspnea and oxygen saturation below 90% call for emergency help; they may signal a recurrent or tension pneumothorax."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Expected"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Requires follow-up"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c2",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Tidaling in the water seal and gentle bubbling in a wet suction-control chamber are normal. With a pneumothorax, intermittent water-seal bubbling (for example on coughing) is expected. Cloudy drainage, an incorrectly positioned unit and respiratory deterioration need prompt action."
+    },
+    "references": [
+      {
+        "title": "Nursing Advanced Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Advanced_Skills_(OpenRN)/06%3A_Manage_Chest_Tube_Drainage_Systems/6.03%3A_Nursing_Responsibilities_for_Clients_With_Chest_Tube_Drainage_Systems",
+        "section": "6.3 Nursing Responsibilities for Clients With Chest Tube Drainage Systems",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-6-disorders-of-the-lower-respiratory-system-pneumothorax",
+        "section": "11.6 Disorders of the Lower Respiratory System: Pneumothorax",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-005",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client's chest tube is accidentally pulled out of the chest while the client is getting out of bed. What should the nurse do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Cover the site with a sterile occlusive dressing taped on three sides"
+        },
+        "rationale": {
+          "en": "Correct. A dressing taped on three sides lets trapped air escape on exhalation while preventing air from being drawn in, reducing the risk of a tension pneumothorax."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Reinsert the chest tube gently and secure it with tape"
+        },
+        "rationale": {
+          "en": "Incorrect. Reinsertion is a sterile provider procedure; a dislodged tube is never pushed back in."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the client to cough forcefully to help re-expand the lung"
+        },
+        "rationale": {
+          "en": "Incorrect. Coughing does not seal the opening and wastes time while air may enter the chest."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Apply an occlusive dressing taped securely on all four sides"
+        },
+        "rationale": {
+          "en": "Incorrect. Sealing all four sides can trap air in the pleural space and lead to a tension pneumothorax."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "For a chest tube pulled out of the chest, cover the site with a sterile occlusive dressing taped on three sides (per agency policy), notify the provider immediately, and monitor closely for respiratory distress and signs of tension pneumothorax."
+    },
+    "references": [
+      {
+        "title": "Nursing Advanced Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Advanced_Skills_(OpenRN)/06%3A_Manage_Chest_Tube_Drainage_Systems/6.03%3A_Nursing_Responsibilities_for_Clients_With_Chest_Tube_Drainage_Systems",
+        "section": "6.3 Nursing Responsibilities for Clients With Chest Tube Drainage Systems",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-6-disorders-of-the-lower-respiratory-system-pneumothorax",
+        "section": "11.6 Disorders of the Lower Respiratory System: Pneumothorax",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-006",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is preparing to insert a nasogastric (NG) tube for an adult client. Complete the statements."
+    },
+    "template": {
+      "en": "To estimate the insertion length, the nurse measures from the tip of the nose to the [[b1]] and then down to the xiphoid process. Before the tube is used for the first time, placement is confirmed by [[b2]]. If agency policy also includes testing aspirate, a pH of [[b3]] supports gastric placement."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "earlobe"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "corner of the mouth"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "angle of the jaw"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "The nose-to-earlobe-to-xiphoid measurement estimates the length needed to reach the stomach (about 55 cm in many adults)."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "auscultating an injected air bolus"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "looking at the colour of the aspirate"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "an X-ray"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "An X-ray confirms initial placement. The air-bolus \"whoosh\" test and the appearance of aspirate are unreliable and should not be used to confirm placement."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "7.0 or higher"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5.5 or less"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "exactly 7.4"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Gastric aspirate is acidic; a pH of 5.5 or less on indicator paper supports gastric placement, although formula and some medications can alter the result."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Estimate NG length with the nose-earlobe-xiphoid measurement, confirm initial placement by X-ray before any fluids or medications, and use aspirate pH only as agency policy directs. Auscultation of injected air is not a reliable placement check."
+    },
+    "references": [
+      {
+        "title": "Nursing Advanced Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Advanced_Skills_(OpenRN)/05%3A_Insert_Nasogastric_and_Feeding_Tubes/5.02%3A_Basic_Concepts",
+        "section": "5.2 Basic Concepts (Insert Nasogastric and Feeding Tubes)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Advanced Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Advanced_Skills_(OpenRN)/05%3A_Insert_Nasogastric_and_Feeding_Tubes/5.03%3A_Applying_the_Nursing_Process",
+        "section": "5.3 Applying the Nursing Process (Insert Nasogastric and Feeding Tubes)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-007",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "An NG feeding tube was confirmed in the stomach by X-ray yesterday and its external length was documented. How should the nurse check the tube's position at the start of the shift and before giving medications?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Inject 30 mL of air and listen over the stomach for a whooshing sound"
+        },
+        "rationale": {
+          "en": "Incorrect. The air-bolus test is unreliable for confirming tube position and should no longer be used."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask the client whether the tube feels like it is in the right place"
+        },
+        "rationale": {
+          "en": "Incorrect. A client cannot reliably sense where the tube tip lies; the nurse needs an objective check."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Compare the external length at the nares with the documented length"
+        },
+        "rationale": {
+          "en": "Correct. After X-ray confirmation, the external marking or length is documented and rechecked each shift and before feedings or medications to detect migration."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Request a new chest X-ray before every feeding and medication"
+        },
+        "rationale": {
+          "en": "Incorrect. Repeated X-rays are not needed routinely; they are used for initial placement or when migration is suspected."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "After X-ray confirmation, mark and document the external tube length, then compare it each shift and before feedings or medications (about every 4 hours, per agency policy). A change in length or new respiratory symptoms requires further checking."
+    },
+    "references": [
+      {
+        "title": "Nursing Advanced Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Advanced_Skills_(OpenRN)/05%3A_Insert_Nasogastric_and_Feeding_Tubes/5.02%3A_Basic_Concepts",
+        "section": "5.2 Basic Concepts (Insert Nasogastric and Feeding Tubes)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/17%3A_Enteral_Tube_Management/17.03%3A_Assessments_Related_to_Enteral_Tubes",
+        "section": "17.3 Assessments Related to Enteral Tubes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-008",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "A nurse is inserting an NG tube for gastric decompression in a client with a small-bowel obstruction. Click to highlight the findings that suggest the tube may have entered the airway."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Nursing note, 14:10: "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Client gagged briefly as the tube passed the back of the throat. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Brief gagging is common as the tube passes the nasopharynx; asking the client to swallow helps the tube advance."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "Client then began coughing continuously and could not stop. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Persistent coughing during insertion suggests the tube is irritating the airway; withdraw the tube until breathing returns to normal."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "SpO2 fell from 97% to 88% on room air. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A drop in oxygen saturation is a sign of airway placement and requires immediate withdrawal of the tube."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Bluish colour noted around the lips. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Circumoral cyanosis indicates hypoxia and possible airway placement; this is an emergency."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Tube advanced to the premeasured 55 cm mark. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Reaching the premeasured length is expected and does not by itself indicate misplacement."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Eyes were watering during insertion."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Tearing is a common response to nasal irritation and is not a sign of airway entry."
+        }
+      }
+    ],
+    "answer": [
+      "s3",
+      "s4",
+      "s5"
+    ],
+    "rationale": {
+      "en": "Coughing, choking, dyspnea, falling oxygen saturation and cyanosis during or after NG insertion suggest the tube is in the airway. Withdraw the tube until breathing normalizes, obtain help if respiratory distress develops, and never use a tube before placement is confirmed."
+    },
+    "references": [
+      {
+        "title": "Nursing Advanced Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Advanced_Skills_(OpenRN)/05%3A_Insert_Nasogastric_and_Feeding_Tubes/5.02%3A_Basic_Concepts",
+        "section": "5.2 Basic Concepts (Insert Nasogastric and Feeding Tubes)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Advanced Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Advanced_Skills_(OpenRN)/05%3A_Insert_Nasogastric_and_Feeding_Tubes/5.03%3A_Applying_the_Nursing_Process",
+        "section": "5.3 Applying the Nursing Process (Insert Nasogastric and Feeding Tubes)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-009",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is supervising a new graduate who is caring for a client with a double-lumen (Salem sump) NG tube on low intermittent suction. Which action by the new graduate requires the nurse to intervene?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Turning the suction off before listening for bowel sounds"
+        },
+        "rationale": {
+          "en": "Incorrect. This is appropriate; suction noise interferes with auscultation of bowel sounds."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Recording the colour, amount and consistency of drainage"
+        },
+        "rationale": {
+          "en": "Incorrect. This is appropriate; NG output is documented and counted as fluid loss."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Clamping the blue air vent to stop gastric fluid leaking from it"
+        },
+        "rationale": {
+          "en": "Correct. The blue pigtail is an air vent that protects the gastric mucosa from suction injury; it must never be clamped, connected to suction or used for irrigation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Checking the nares for redness and pressure under the tape"
+        },
+        "rationale": {
+          "en": "Incorrect. This is appropriate; the insertion site is inspected for pressure injury and skin breakdown."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "A Salem sump tube has a large suction lumen and a smaller vent lumen (blue pigtail) that lets air in so the tube does not adhere to the stomach lining. The vent is never clamped, connected to suction or irrigated."
+    },
+    "references": [
+      {
+        "title": "Nursing Advanced Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Advanced_Skills_(OpenRN)/05%3A_Insert_Nasogastric_and_Feeding_Tubes/5.02%3A_Basic_Concepts",
+        "section": "5.2 Basic Concepts (Insert Nasogastric and Feeding Tubes)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/17%3A_Enteral_Tube_Management/17.06%3A_Checklist_for_NG_Suction",
+        "section": "17.6 Checklist for NG Suction",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-010",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with a paralytic ileus has an NG tube connected to suction. Which nursing actions are appropriate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Inspect the nares daily for skin breakdown"
+        },
+        "rationale": {
+          "en": "Correct. Pressure from the tube can injure the nasal skin and mucosa."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Monitor serum potassium and acid-base results"
+        },
+        "rationale": {
+          "en": "Correct. Removing gastric secretions can cause hypokalemia and metabolic alkalosis."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Confirm the ordered suction type and level, usually low intermittent"
+        },
+        "rationale": {
+          "en": "Correct. Settings must match the order; low intermittent suction is usual for gastric decompression."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Irrigate the tube through the blue air-vent lumen"
+        },
+        "rationale": {
+          "en": "Incorrect. The vent lumen is never used for irrigation."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Set the suction to high continuous to speed decompression"
+        },
+        "rationale": {
+          "en": "Incorrect. High or continuous suction can injure the gastric mucosa; low suction (generally not above 80 mmHg) is used unless ordered otherwise."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Document the amount, colour and consistency of drainage"
+        },
+        "rationale": {
+          "en": "Correct. NG output is part of the intake and output record and can reveal bleeding or obstruction changes."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "For NG decompression, verify suction settings against the order, keep suction low, measure and describe output, monitor electrolytes and acid-base balance, and protect the skin at the nares."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/17%3A_Enteral_Tube_Management/17.06%3A_Checklist_for_NG_Suction",
+        "section": "17.6 Checklist for NG Suction",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Advanced Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Advanced_Skills_(OpenRN)/05%3A_Insert_Nasogastric_and_Feeding_Tubes/5.03%3A_Applying_the_Nursing_Process",
+        "section": "5.3 Applying the Nursing Process (Insert Nasogastric and Feeding Tubes)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/17%3A_Enteral_Tube_Management/17.03%3A_Assessments_Related_to_Enteral_Tubes",
+        "section": "17.3 Assessments Related to Enteral Tubes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-011",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client has had continuous NG decompression for 4 days after bowel surgery. Which laboratory pattern should the nurse anticipate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Metabolic alkalosis with hypokalemia"
+        },
+        "rationale": {
+          "en": "Correct. Gastric fluid is rich in hydrogen ions and also contains potassium, so ongoing suction raises pH and lowers potassium."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Metabolic acidosis with hyperkalemia"
+        },
+        "rationale": {
+          "en": "Incorrect. Losing acid from the stomach moves the pH up, not down; potassium tends to fall."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Respiratory acidosis with hypernatremia"
+        },
+        "rationale": {
+          "en": "Incorrect. NG suction does not affect carbon dioxide elimination; the primary change is metabolic."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Respiratory alkalosis with hypercalcemia"
+        },
+        "rationale": {
+          "en": "Incorrect. Respiratory alkalosis results from hyperventilation, not loss of gastric secretions."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Loss of gastric secretions through vomiting or NG suction causes metabolic alkalosis and hypokalemia. Monitor electrolytes and ABGs and replace losses as ordered. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Nursing Fundamentals",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_(OpenRN)/15%3A_Fluids_and_Electrolytes/15.05%3A_Acid-Base_Balance",
+        "section": "15.5 Acid-Base Balance",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Advanced Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Advanced_Skills_(OpenRN)/05%3A_Insert_Nasogastric_and_Feeding_Tubes/5.03%3A_Applying_the_Nursing_Process",
+        "section": "5.3 Applying the Nursing Process (Insert Nasogastric and Feeding Tubes)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-012",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client has a Jackson-Pratt drain and a Hemovac drain after hip revision surgery. For each nursing action, indicate whether it is appropriate or not appropriate."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Compress the reservoir to expel air before reinserting the plug"
+        },
+        "rationale": {
+          "en": "Appropriate. Compressing the reservoir and closing the plug restores the vacuum that draws fluid from the wound."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Pin the reservoir to the gown, leaving slack in the tubing"
+        },
+        "rationale": {
+          "en": "Appropriate. Securing the drain with slack prevents tension and accidental dislodgement during movement."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Record the output from each drain separately"
+        },
+        "rationale": {
+          "en": "Appropriate. Separate records show which site is draining and whether one drain changes."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Report a sudden increase or change in the character of drainage"
+        },
+        "rationale": {
+          "en": "Appropriate. A change in amount or appearance can indicate bleeding, infection or other complications."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Hang the reservoir above the level of the wound"
+        },
+        "rationale": {
+          "en": "Not appropriate. The reservoir is kept below the wound so gravity assists drainage."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Leave the plug open after emptying so the drain can vent"
+        },
+        "rationale": {
+          "en": "Not appropriate. An open plug destroys the vacuum, so the drain stops working."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Appropriate"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Not appropriate"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Closed-suction drains work only when the reservoir is compressed and sealed. Keep the reservoir below the wound and secured with slack, measure and record each drain separately, and report changes in amount or character of drainage or signs of infection."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/20%3A_Wound_Care/20.13%3A_Checklist_for_Drain_Management",
+        "section": "20.13 Checklist for Drain Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-013",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "Eight hours after a mastectomy, the nurse finds a client's Jackson-Pratt bulb fully expanded with very little drainage in it. Which explanation is most likely?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The drain is working well, because the bulb should stay expanded"
+        },
+        "rationale": {
+          "en": "Incorrect. The bulb should be compressed to maintain suction; full expansion means the vacuum is gone."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The wound has stopped draining, so the drain can be removed today"
+        },
+        "rationale": {
+          "en": "Incorrect. Drain removal is a provider decision based on output trends, not on the bulb's shape."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The tubing needs to be clamped to restore negative pressure"
+        },
+        "rationale": {
+          "en": "Incorrect. Clamping blocks drainage; restoring suction requires compressing the bulb and closing the plug."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The vacuum has been lost, so the drain is not providing suction"
+        },
+        "rationale": {
+          "en": "Correct. A compressed bulb creates negative pressure; a fully re-expanded bulb means suction has been lost and it should be emptied, compressed and closed."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "A Jackson-Pratt drain depends on a compressed bulb. If the bulb re-expands, empty it, compress it, close the plug and check the tubing for kinks or clots; report persistent loss of suction."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/20%3A_Wound_Care/20.13%3A_Checklist_for_Drain_Management",
+        "section": "20.13 Checklist for Drain Management",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-014",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client who received IV hydromorphone after abdominal surgery is drowsy with a respiratory rate of 8/min. The arterial blood gas (ABG) results are shown. How should the nurse interpret these results?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "Arterial blood gas"
+      },
+      "table": [
+        [
+          {
+            "en": "Test"
+          },
+          {
+            "en": "Result"
+          },
+          {
+            "en": "Typical adult range"
+          }
+        ],
+        [
+          {
+            "en": "pH"
+          },
+          {
+            "en": "7.29"
+          },
+          {
+            "en": "7.35–7.45"
+          }
+        ],
+        [
+          {
+            "en": "PaCO2"
+          },
+          {
+            "en": "56 mmHg"
+          },
+          {
+            "en": "35–45 mmHg"
+          }
+        ],
+        [
+          {
+            "en": "HCO3"
+          },
+          {
+            "en": "25 mmol/L"
+          },
+          {
+            "en": "22–26 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "PaO2"
+          },
+          {
+            "en": "70 mmHg"
+          },
+          {
+            "en": "80–100 mmHg"
+          }
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Partially compensated metabolic acidosis"
+        },
+        "rationale": {
+          "en": "Incorrect. A metabolic acidosis would show a low HCO3; here HCO3 is normal and PaCO2 is high."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Uncompensated respiratory acidosis"
+        },
+        "rationale": {
+          "en": "Correct. The pH is low, the PaCO2 is high (moving opposite to pH, so respiratory), and the HCO3 is still normal, so there is no compensation yet."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Uncompensated respiratory alkalosis"
+        },
+        "rationale": {
+          "en": "Incorrect. Alkalosis requires a pH above 7.45 and a low PaCO2."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Fully compensated respiratory acidosis"
+        },
+        "rationale": {
+          "en": "Incorrect. Full compensation requires a pH back in the normal range with an elevated HCO3."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Interpret ABGs step by step: pH (acidosis below 7.35), then PaCO2 (respiratory if it moves opposite to pH), then HCO3 (metabolic if it moves with pH), then compensation. Opioid-induced hypoventilation retains CO2 and causes respiratory acidosis. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Nursing Fundamentals",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_(OpenRN)/15%3A_Fluids_and_Electrolytes/15.05%3A_Acid-Base_Balance",
+        "section": "15.5 Acid-Base Balance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-015",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client with type 1 diabetes is admitted with diabetic ketoacidosis. Respirations are deep and rapid at 30/min. The ABG results are shown. Which interpretation is correct?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "Arterial blood gas"
+      },
+      "table": [
+        [
+          {
+            "en": "Test"
+          },
+          {
+            "en": "Result"
+          }
+        ],
+        [
+          {
+            "en": "pH"
+          },
+          {
+            "en": "7.22"
+          }
+        ],
+        [
+          {
+            "en": "PaCO2"
+          },
+          {
+            "en": "28 mmHg"
+          }
+        ],
+        [
+          {
+            "en": "HCO3"
+          },
+          {
+            "en": "12 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "PaO2"
+          },
+          {
+            "en": "94 mmHg"
+          }
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Uncompensated metabolic acidosis"
+        },
+        "rationale": {
+          "en": "Incorrect. \"Uncompensated\" means only the primary value is abnormal; here the PaCO2 is also abnormal because the lungs are compensating."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Partially compensated respiratory alkalosis"
+        },
+        "rationale": {
+          "en": "Incorrect. The pH is acidotic, so the primary disorder cannot be an alkalosis; the low PaCO2 is compensatory."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Fully compensated metabolic acidosis"
+        },
+        "rationale": {
+          "en": "Incorrect. Full compensation would return the pH to 7.35–7.45; this pH remains low."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Partially compensated metabolic acidosis"
+        },
+        "rationale": {
+          "en": "Correct. The pH and HCO3 are both low (metabolic acidosis); the PaCO2 is low because the lungs are blowing off CO2, but the pH is not yet normal, so compensation is partial."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "In DKA, ketoacids lower the HCO3 and pH (metabolic acidosis). The lungs compensate quickly by increasing rate and depth of breathing to remove CO2. If pH is still abnormal while both PaCO2 and HCO3 are out of range, compensation is partial. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Nursing Fundamentals",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_(OpenRN)/15%3A_Fluids_and_Electrolytes/15.05%3A_Acid-Base_Balance",
+        "section": "15.5 Acid-Base Balance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-016",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client having a panic attack is breathing rapidly and reports tingling in the fingers. ABG results: pH 7.51, PaCO2 29 mmHg, HCO3 24 mmol/L. Complete the statement."
+    },
+    "template": {
+      "en": "The pH indicates [[b1]]. Because the PaCO2 is low and the HCO3 is within the normal range, the primary problem is [[b2]] and it is [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "acidosis"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "alkalosis"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a normal acid-base state"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "A pH above 7.45 indicates alkalosis."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "respiratory"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "metabolic"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "mixed respiratory and metabolic"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "The PaCO2 moves opposite to the pH (low CO2, high pH), which points to a respiratory cause such as hyperventilation."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "fully compensated"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "partially compensated"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "uncompensated"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Only the primary value (PaCO2) is abnormal and HCO3 is normal, so the kidneys have not yet compensated."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Anxiety, pain and other causes of hyperventilation blow off CO2 and cause respiratory alkalosis. Renal compensation (lowering HCO3) is slow, so an acute episode is usually uncompensated. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Nursing Fundamentals",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_(OpenRN)/15%3A_Fluids_and_Electrolytes/15.05%3A_Acid-Base_Balance",
+        "section": "15.5 Acid-Base Balance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-017",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client with chronic kidney disease has a serum potassium of 6.9 mmol/L. Which ECG changes should the nurse anticipate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Prolonged PR interval"
+        },
+        "rationale": {
+          "en": "Correct. Hyperkalemia slows atrial and AV conduction, lengthening the PR interval."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Prominent U waves"
+        },
+        "rationale": {
+          "en": "Incorrect. U waves are associated with hypokalemia, not hyperkalemia."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Depressed or flattened T waves"
+        },
+        "rationale": {
+          "en": "Incorrect. Depressed T waves suggest hypokalemia; hyperkalemia produces tall, peaked T waves."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tall, peaked T waves"
+        },
+        "rationale": {
+          "en": "Correct. Peaked T waves are an early ECG sign of hyperkalemia."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Widened QRS complex"
+        },
+        "rationale": {
+          "en": "Correct. As potassium rises, ventricular conduction slows and the QRS widens, which can progress to lethal dysrhythmias."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Hyperkalemia (potassium above about 5.0 mmol/L; urgent above about 6.0 mmol/L) produces peaked T waves, a prolonged PR interval and a widening QRS, and can progress to ventricular dysrhythmias and cardiac arrest. Place the client on a cardiac monitor and report promptly. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-3-electrolyte-imbalance",
+        "section": "10.3 Electrolyte Imbalance",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Fundamentals",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_(OpenRN)/15%3A_Fluids_and_Electrolytes/15.04%3A_Electrolytes",
+        "section": "15.4 Electrolytes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-018",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client on telemetry has a serum potassium of 6.8 mmol/L. The monitor shows peaked T waves and a heart rate of 54/min. The prescriber gives several orders. Which order should the nurse implement first?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "Laboratory result and monitor"
+      },
+      "table": [
+        [
+          {
+            "en": "Item"
+          },
+          {
+            "en": "Finding"
+          }
+        ],
+        [
+          {
+            "en": "Potassium"
+          },
+          {
+            "en": "6.8 mmol/L (typical range about 3.5–5.0 mmol/L)"
+          }
+        ],
+        [
+          {
+            "en": "Rhythm"
+          },
+          {
+            "en": "Sinus bradycardia, 54/min, with tall peaked T waves"
+          }
+        ],
+        [
+          {
+            "en": "Blood pressure"
+          },
+          {
+            "en": "118/70 mmHg"
+          }
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Oral potassium-binding resin with lunch"
+        },
+        "rationale": {
+          "en": "Incorrect. Binding resins remove potassium slowly over hours and do not address the immediate dysrhythmia risk."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "IV calcium gluconate to protect the heart"
+        },
+        "rationale": {
+          "en": "Correct. Calcium gluconate stabilizes the cardiac cell membrane within minutes. It does not lower potassium but buys time while other treatments act."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Repeat the potassium level with tomorrow's morning blood work"
+        },
+        "rationale": {
+          "en": "Incorrect. With ECG changes, waiting until morning is unsafe; treatment and close monitoring are needed now."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "IV regular insulin given on its own without dextrose"
+        },
+        "rationale": {
+          "en": "Incorrect. Insulin shifts potassium into cells but must be given with dextrose and hourly glucose checks to prevent hypoglycemia."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Hyperkalemia with ECG changes is an emergency. Calcium gluconate protects the myocardium first; insulin with dextrose shifts potassium into cells (with close glucose monitoring); other measures remove potassium from the body. Keep the client on continuous cardiac monitoring. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Nursing Fundamentals",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_(OpenRN)/15%3A_Fluids_and_Electrolytes/15.04%3A_Electrolytes",
+        "section": "15.4 Electrolytes",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-3-electrolyte-imbalance",
+        "section": "10.3 Electrolyte Imbalance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-019",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client's routine potassium is reported as 6.2 mmol/L, flagged as hemolyzed. The client has no symptoms and the telemetry rhythm is normal sinus rhythm. The blood draw took several attempts with a long tourniquet time. What is the nurse's best action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the as-needed IV calcium gluconate dose immediately"
+        },
+        "rationale": {
+          "en": "Incorrect. Emergency treatment is not indicated for a likely false result in a client with a normal rhythm and no symptoms."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Document hyperkalemia and start a low-potassium diet"
+        },
+        "rationale": {
+          "en": "Incorrect. A hemolyzed result is unreliable and should not be acted on as true hyperkalemia without confirmation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Arrange a prompt redraw using correct technique and report the results"
+        },
+        "rationale": {
+          "en": "Correct. Hemolysis releases potassium from red cells and can falsely raise the value; a properly collected sample is needed before treatment decisions."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wait for the next scheduled morning blood work to recheck"
+        },
+        "rationale": {
+          "en": "Incorrect. A potentially high potassium must be clarified promptly, not left until the next routine draw."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Prolonged tourniquet time, excessive probing and other poor technique can hemolyze a specimen and falsely raise potassium (pseudohyperkalemia). Correlate results with the client and ECG, and obtain a properly collected sample promptly. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/10-4-blood-sampling",
+        "section": "10.4 Blood Sampling",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Nursing Fundamentals",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_(OpenRN)/15%3A_Fluids_and_Electrolytes/15.04%3A_Electrolytes",
+        "section": "15.4 Electrolytes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-020",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "For each assessment finding, select the electrolyte imbalance it most likely reflects."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Hand spasm after a BP cuff is inflated above systolic pressure for 3 minutes"
+        },
+        "rationale": {
+          "en": "Hypocalcemia. This is Trousseau's sign, caused by increased neuromuscular excitability."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Twitching of facial muscles when the facial nerve is tapped"
+        },
+        "rationale": {
+          "en": "Hypocalcemia. This is Chvostek's sign."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Depressed T waves and U waves on the ECG"
+        },
+        "rationale": {
+          "en": "Hypokalemia. Low potassium flattens or depresses T waves and can produce U waves."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Muscle weakness and a thready pulse after several days of diuretic therapy"
+        },
+        "rationale": {
+          "en": "Hypokalemia. Potassium-wasting diuretics commonly cause weakness, lethargy and dysrhythmias."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "New headache and confusion progressing to a seizure"
+        },
+        "rationale": {
+          "en": "Hyponatremia. Low sodium causes cerebral edema, with headache, confusion, seizures and coma."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Numbness and tingling around the lips"
+        },
+        "rationale": {
+          "en": "Hypocalcemia. Circumoral and fingertip paresthesia are early signs."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Hypokalemia"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Hypocalcemia"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Hyponatremia"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c2",
+      "r2": "c2",
+      "r3": "c1",
+      "r4": "c1",
+      "r5": "c3",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Link findings to electrolytes: hypocalcemia increases neuromuscular excitability (Chvostek and Trousseau signs, paresthesia, tetany); hypokalemia causes weakness and T-wave/U-wave changes; hyponatremia causes neurological changes from cerebral edema. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Nursing Fundamentals",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_(OpenRN)/15%3A_Fluids_and_Electrolytes/15.04%3A_Electrolytes",
+        "section": "15.4 Electrolytes",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-3-electrolyte-imbalance",
+        "section": "10.3 Electrolyte Imbalance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-021",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client's serum sodium is 118 mmol/L (typical range about 135–145 mmol/L). Which nursing actions are appropriate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Report new confusion or headache promptly"
+        },
+        "rationale": {
+          "en": "Correct. New neurological symptoms indicate progression and need prompt escalation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Expect the sodium to be returned to normal within a few hours"
+        },
+        "rationale": {
+          "en": "Incorrect. Correcting sodium too quickly (faster than about 0.5 mmol/L per hour, per the source) risks osmotic demyelination syndrome."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Perform frequent neurological assessments"
+        },
+        "rationale": {
+          "en": "Correct. Headache, confusion and decreasing level of consciousness signal worsening hyponatremia."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage the client to drink as much water as possible"
+        },
+        "rationale": {
+          "en": "Incorrect. Free water further dilutes serum sodium; fluid restriction is often ordered instead."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Initiate seizure precautions"
+        },
+        "rationale": {
+          "en": "Correct. Severe hyponatremia can cause seizures because of cerebral edema."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Monitor sodium closely, as ordered, while it is corrected"
+        },
+        "rationale": {
+          "en": "Correct. Frequent sodium checks guide a gradual correction rate."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Severe hyponatremia threatens the brain: use seizure precautions, monitor neurological status and sodium closely, and expect slow, controlled correction because rapid correction can cause osmotic demyelination. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Nursing Fundamentals",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_(OpenRN)/15%3A_Fluids_and_Electrolytes/15.04%3A_Electrolytes",
+        "section": "15.4 Electrolytes",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/10-3-electrolyte-imbalance",
+        "section": "10.3 Electrolyte Imbalance",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Confirm the maximum sodium correction rate the reviewer wants cited (source states about 0.5 mmol/L per hour; many protocols use a 24-hour limit)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-022",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client taking furosemide 40 mg twice daily reports leg cramps and weakness. Click to highlight the laboratory results that require follow-up."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Results today: "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Sodium 137 mmol/L. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Within the typical range of about 135–145 mmol/L."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "Potassium 2.9 mmol/L. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Below the typical range of about 3.5–5.0 mmol/L. Loop diuretics waste potassium, and hypokalemia explains the cramps and weakness and raises dysrhythmia risk."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Chloride 100 mmol/L. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Within the typical range of about 95–105 mmol/L."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Magnesium 0.52 mmol/L. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Below the typical range of about 0.70–1.00 mmol/L. Loop diuretics also waste magnesium, which contributes to cramps and dysrhythmias and makes hypokalemia harder to correct."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Urea 6.1 mmol/L. "
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Within the typical range of about 2.5–8.0 mmol/L."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Creatinine 82 µmol/L."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Within a typical adult range (roughly 50–110 µmol/L, varying with sex and muscle mass)."
+        }
+      }
+    ],
+    "answer": [
+      "s3",
+      "s5"
+    ],
+    "rationale": {
+      "en": "Loop diuretics such as furosemide cause potassium and magnesium loss. Low potassium and magnesium cause weakness, cramps and dysrhythmias and should be reported for replacement and ECG monitoring. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Nursing Fundamentals",
+        "publisher": "Open RN (Chippewa Valley Technical College), LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Fundamentals_(OpenRN)/15%3A_Fluids_and_Electrolytes/15.04%3A_Electrolytes",
+        "section": "15.4 Electrolytes",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax, Rice University, LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Clinical_Nursing_Skills_(OpenStax)/29%3A_Appendix_A-_Adult_Lab_Values",
+        "section": "Appendix A: Adult Lab Values",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-023",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with leukemia has a platelet count of 18 × 10⁹/L. Which interventions should the nurse include in the plan of care? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Massage bruised areas to help the blood reabsorb"
+        },
+        "rationale": {
+          "en": "Incorrect. Massage can increase tissue bleeding."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Encourage vigorous flossing to prevent gum disease"
+        },
+        "rationale": {
+          "en": "Incorrect. Vigorous flossing can cause gum bleeding when platelets are very low."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Use an electric razor for shaving"
+        },
+        "rationale": {
+          "en": "Correct. Electric razors reduce the risk of cuts and bleeding."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Assess for petechiae, bruising and bleeding gums each shift"
+        },
+        "rationale": {
+          "en": "Correct. These are early signs of bleeding from thrombocytopenia."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Use a soft-bristled toothbrush for mouth care"
+        },
+        "rationale": {
+          "en": "Correct. Soft bristles reduce gum trauma and bleeding."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Implement fall-prevention measures"
+        },
+        "rationale": {
+          "en": "Correct. A fall can cause serious bleeding, including intracranial hemorrhage."
+        }
+      }
+    ],
+    "answer": [
+      "c",
+      "d",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Platelet counts below the typical 150–400 × 10⁹/L range increase bleeding risk, and very low counts can cause spontaneous bleeding. Bleeding precautions include soft toothbrushes, electric razors, fall prevention, avoiding sharp objects and trauma, and monitoring for petechiae and other bleeding. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-4-thrombocytopenia",
+        "section": "16.4 Thrombocytopenia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-024",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client receiving chemotherapy has an absolute neutrophil count of 0.4 × 10⁹/L. A visitor arrives with a bouquet of fresh flowers. What should the nurse do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Explain that fresh flowers cannot stay in the room and offer to send them home"
+        },
+        "rationale": {
+          "en": "Correct. Fresh flowers and plant water can harbour Aspergillus and other organisms that threaten a client with severe neutropenia."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Place the flowers on the windowsill away from the client's bed"
+        },
+        "rationale": {
+          "en": "Incorrect. Distance within the room does not remove the infection risk."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Allow the flowers if the vase water is changed every day"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the water does not eliminate fungi and bacteria on the plants."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Allow the flowers if the visitor wears a mask while in the room"
+        },
+        "rationale": {
+          "en": "Incorrect. A mask protects against respiratory droplets, not organisms carried on plants."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "An absolute neutrophil count below 0.5 × 10⁹/L is severe neutropenia. Precautions include meticulous hand hygiene, a private room, masks as per policy, and avoiding fresh flowers, plants, and uncooked foods that can carry organisms. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax, Rice University",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/16-5-neutropenia",
+        "section": "16.5 Neutropenia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-risk-reduction-025",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "risk-reduction",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse reviews a client's complete blood count (CBC). Complete the statement with typical adult reference values in SI units."
+    },
+    "template": {
+      "en": "A typical adult platelet count is [[b1]], a typical white blood cell count is [[b2]], and a typical hemoglobin for an adult female is [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "15–40 × 10⁹/L"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "150–400 × 10⁹/L"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1500–4000 × 10⁹/L"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Platelets are typically about 150–400 × 10⁹/L (150,000–400,000/mm³)."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "4.0–11.0 × 10⁹/L"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "40–110 × 10⁹/L"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0.4–1.1 × 10⁹/L"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "White blood cells are typically about 4.0–11.0 × 10⁹/L (4,000–11,000/mm³)."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "12–16 g/L"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "60–80 g/L"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "120–160 g/L"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Hemoglobin in adult females is typically about 120–160 g/L (12–16 g/dL); Canadian labs report hemoglobin in g/L."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Canadian laboratories report the CBC in SI units: platelets and white cells as × 10⁹/L and hemoglobin in g/L. Reference ranges vary by laboratory, so interpret results against the reporting lab's range and the client's baseline."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax, Rice University, LibreTexts edition",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Clinical_Nursing_Skills_(OpenStax)/29%3A_Appendix_A-_Adult_Lab_Values",
+        "section": "Appendix A: Adult Lab Values",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

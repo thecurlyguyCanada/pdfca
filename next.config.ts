@@ -132,6 +132,11 @@ const nextConfig: NextConfig = {
     ],
   },
 
+  // Packs API routes read exam configs, blueprints and question banks from ./content at runtime.
+  outputFileTracingIncludes: {
+    '/api/**/*': ['./content/exams/**/*.json', './content/blueprints/**/*.json', './content/banks/**/*.json', './content/packs/**/*.json'],
+  },
+
   // TypeScript
   typescript: {
     ignoreBuildErrors: false,

@@ -1,0 +1,3158 @@
+[
+  {
+    "id": "nclex-rn-case-001-1",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "caseId": "nclex-rn-case-001",
+    "ncjmm": "recognize-cues",
+    "stem": {
+      "en": "The nurse reviews the 0800 assessment of the 79-year-old client. Highlight the findings that require immediate follow-up."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Temperature 38.9 °C (37.0 °C on admission)."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. A new fever with other systemic signs suggests an infection and a systemic inflammatory response."
+        }
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Heart rate 118/min."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Tachycardia up from 82/min reflects fever and the body's compensation for falling blood pressure."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "Lungs clear bilaterally."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require follow-up. Clear lungs make a respiratory source less likely and are a reassuring baseline before fluid resuscitation."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Respiratory rate 26/min."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Tachypnea is an early sign of sepsis and can reflect compensation for metabolic acidosis."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Blood pressure 92/54 mm Hg (MAP 67)."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Systolic BP has fallen from 138 to 92 mm Hg and the MAP is close to 65 mm Hg, which signals hypoperfusion."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Hip bruise unchanged; pain 3/10."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require follow-up now. The bruise is unchanged and the pain is mild, so it does not explain the new findings."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Oriented to person only (oriented to person, place and time on admission)."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Acute confusion is a sign of reduced brain perfusion and is one of the earliest signs of sepsis in older adults."
+        }
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "SpO2 93% on room air."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require immediate follow-up. It is lower than yesterday but still within the ordered target of 92% or higher; keep monitoring."
+        }
+      },
+      {
+        "id": "s9",
+        "text": {
+          "en": "Voided 120 mL of dark, cloudy urine since 0000."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. About 15 mL/h is below 30 mL/h, indicating poor kidney perfusion, and cloudy, foul-smelling urine points to the likely source."
+        }
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s4",
+      "s5",
+      "s7",
+      "s9"
+    ],
+    "rationale": {
+      "en": "Early sepsis often shows as a cluster: fever, tachycardia, tachypnea, falling blood pressure, new confusion and low urine output. In an older adult, a new change in mental status is often the first sign of infection and must not be dismissed as 'age-related'. Compare each finding with the client's own baseline."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-3-septic-shock",
+        "section": "23.3 Septic Shock",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+        "publisher": "Society of Critical Care Medicine",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-001-2",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-001",
+    "ncjmm": "analyze-cues",
+    "stem": {
+      "en": "For each finding, indicate what it most likely represents in this client."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Urinalysis positive for nitrites and leukocyte esterase"
+        },
+        "rationale": {
+          "en": "Source of infection. Nitrites and leukocyte esterase indicate bacteria and white cells in the urine, which identifies the urinary tract as the likely source."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Temperature 38.9 °C"
+        },
+        "rationale": {
+          "en": "Systemic inflammatory response. Fever reflects the body-wide inflammatory response to infection, not organ failure itself."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "WBC 18.4 × 10⁹/L (8.9 yesterday)"
+        },
+        "rationale": {
+          "en": "Systemic inflammatory response. Leukocytosis shows the immune response to infection."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Serum lactate 3.6 mmol/L"
+        },
+        "rationale": {
+          "en": "Organ hypoperfusion. Lactate above 2 mmol/L reflects anaerobic metabolism from poor tissue perfusion."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Creatinine 148 µmol/L (82 yesterday)"
+        },
+        "rationale": {
+          "en": "Organ dysfunction. A rapid rise in creatinine indicates acute kidney injury from reduced renal perfusion."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "New confusion"
+        },
+        "rationale": {
+          "en": "Organ dysfunction. Acute change in mental status reflects reduced cerebral perfusion."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Source of infection"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Systemic inflammatory response"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Organ hypoperfusion or dysfunction"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c2",
+      "r4": "c3",
+      "r5": "c3",
+      "r6": "c3"
+    },
+    "rationale": {
+      "en": "Sepsis is a dysregulated response to infection that leads to organ dysfunction. Sorting cues into the source, the systemic response and organ dysfunction helps the nurse see how far the illness has progressed. A lactate above 2 mmol/L, rising creatinine and new confusion all point to organ hypoperfusion."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-3-septic-shock",
+        "section": "23.3 Septic Shock",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+        "publisher": "Society of Critical Care Medicine",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-001-3",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "caseId": "nclex-rn-case-001",
+    "ncjmm": "prioritize-hypotheses",
+    "stem": {
+      "en": "Complete the sentences by choosing the most likely option for each blank."
+    },
+    "template": {
+      "en": "The client's findings are most consistent with [[b1]]. The finding that best shows tissue hypoperfusion is [[b2]], so the client is at greatest immediate risk for [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "sepsis from a urinary source"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "dehydration from poor oral intake"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "delirium from an undetected hip fracture"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "hypoglycemia caused by metformin"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "A urinary source (positive urinalysis, cloudy urine) plus fever, tachycardia, hypotension, high lactate and new organ dysfunction indicates sepsis. Dehydration alone does not explain the fever and leukocytosis, the X-rays showed no fracture, and the glucose is high, not low."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "the temperature of 38.9 °C"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "the lactate of 3.6 mmol/L"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "the capillary glucose of 13.8 mmol/L"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "the sodium of 134 mmol/L"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Lactate rises when cells switch to anaerobic metabolism because of poor perfusion. Fever reflects inflammation, the glucose reflects stress and diabetes, and a sodium of 134 mmol/L is only mildly low."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "septic shock with organ failure"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "fluid volume overload"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a fall-related injury"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "diabetic ketoacidosis"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Hypotension with a lactate above 2 mmol/L is on the path to septic shock and multiple organ dysfunction, the most life-threatening risk. Fall risk is real but less immediate, and DKA is unlikely in type 2 diabetes with no ketones reported."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Lactate is a key marker of tissue hypoperfusion in sepsis. A client with a known infection, hypotension and a lactate above 2 mmol/L is at high risk of progressing to septic shock, in which low blood pressure persists despite fluids and organs fail. Early recognition and treatment within the first hour improve survival."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-3-septic-shock",
+        "section": "23.3 Septic Shock",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+        "publisher": "Society of Critical Care Medicine",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-001-4",
+    "exam": "nclex-rn",
+    "type": "bowtie",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "caseId": "nclex-rn-case-001",
+    "ncjmm": "generate-solutions",
+    "stem": {
+      "en": "Complete the diagram: select the condition the client is most likely experiencing, 2 actions the nurse should take to address it, and 2 parameters the nurse should monitor to assess the client's progress."
+    },
+    "bowtie": {
+      "conditions": [
+        {
+          "id": "c1",
+          "text": {
+            "en": "Acute heart failure"
+          },
+          "rationale": {
+            "en": "Incorrect. Lungs are clear and there is no edema; the findings are explained by infection and hypoperfusion."
+          }
+        },
+        {
+          "id": "c2",
+          "text": {
+            "en": "Sepsis with hypoperfusion"
+          },
+          "rationale": {
+            "en": "Correct. Urinary infection with fever, tachycardia, hypotension, lactate 3.6 mmol/L and new organ dysfunction indicates sepsis with hypoperfusion."
+          }
+        },
+        {
+          "id": "c3",
+          "text": {
+            "en": "Pulmonary embolism"
+          },
+          "rationale": {
+            "en": "Incorrect. There is no chest pain or sudden hypoxemia, and fever with a urinary source fits infection better."
+          }
+        },
+        {
+          "id": "c4",
+          "text": {
+            "en": "Dehydration from poor intake alone"
+          },
+          "rationale": {
+            "en": "Incorrect. Poor intake contributes, but it does not explain the fever, leukocytosis and positive urinalysis."
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "a1",
+          "text": {
+            "en": "Give furosemide IV to protect the kidneys"
+          },
+          "rationale": {
+            "en": "Incorrect. A diuretic would worsen hypovolemia and hypoperfusion; the kidneys need perfusion, not diuresis."
+          }
+        },
+        {
+          "id": "a2",
+          "text": {
+            "en": "Give the 30 mL/kg crystalloid bolus as ordered"
+          },
+          "rationale": {
+            "en": "Correct. Fluid resuscitation restores circulating volume and perfusion in sepsis-induced hypoperfusion."
+          }
+        },
+        {
+          "id": "a3",
+          "text": {
+            "en": "Restrict fluids to 1 L per day"
+          },
+          "rationale": {
+            "en": "Incorrect. Fluid restriction would worsen hypotension and kidney injury."
+          }
+        },
+        {
+          "id": "a4",
+          "text": {
+            "en": "Give ceftriaxone within 1 hour, after blood cultures are drawn"
+          },
+          "rationale": {
+            "en": "Correct. Early antimicrobial therapy is a strong recommendation; drawing cultures first helps target therapy without delaying treatment."
+          }
+        },
+        {
+          "id": "a5",
+          "text": {
+            "en": "Start a therapeutic heparin infusion"
+          },
+          "rationale": {
+            "en": "Incorrect. There is no indication for anticoagulation, and it adds bleeding risk."
+          }
+        }
+      ],
+      "parameters": [
+        {
+          "id": "p1",
+          "text": {
+            "en": "Mean arterial pressure"
+          },
+          "rationale": {
+            "en": "Correct. MAP reflects organ perfusion pressure; the initial target is 65 mm Hg or higher."
+          }
+        },
+        {
+          "id": "p2",
+          "text": {
+            "en": "Daily weight"
+          },
+          "rationale": {
+            "en": "Incorrect. Weight is useful later but does not show the immediate response to resuscitation."
+          }
+        },
+        {
+          "id": "p3",
+          "text": {
+            "en": "INR"
+          },
+          "rationale": {
+            "en": "Incorrect. Coagulation may be checked, but INR does not measure response to fluids and antibiotics."
+          }
+        },
+        {
+          "id": "p4",
+          "text": {
+            "en": "Serum lactate trend"
+          },
+          "rationale": {
+            "en": "Correct. A falling lactate shows improved tissue perfusion; it is rechecked within 2 hours."
+          }
+        },
+        {
+          "id": "p5",
+          "text": {
+            "en": "Serum albumin"
+          },
+          "rationale": {
+            "en": "Incorrect. Albumin does not change quickly and does not guide early sepsis resuscitation."
+          }
+        }
+      ]
+    },
+    "answer": {
+      "condition": "c2",
+      "actions": [
+        "a2",
+        "a4"
+      ],
+      "parameters": [
+        "p1",
+        "p4"
+      ]
+    },
+    "rationale": {
+      "en": "Initial sepsis care focuses on early antimicrobials (ideally within 1 hour, after cultures if this causes no delay) and crystalloid resuscitation (at least 30 mL/kg within 3 hours for hypoperfusion). Response is judged by perfusion markers such as MAP (target 65 mm Hg or higher) and a falling lactate."
+    },
+    "references": [
+      {
+        "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+        "publisher": "Society of Critical Care Medicine",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-3-septic-shock",
+        "section": "23.3 Septic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-001-5",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "caseId": "nclex-rn-case-001",
+    "ncjmm": "take-action",
+    "stem": {
+      "en": "The nurse receives the sepsis orders at 0845. The client has one patent 20-gauge IV. Place the nurse's actions in the order they should be performed."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Draw two sets of blood cultures from separate sites"
+        },
+        "rationale": {
+          "en": "Second. Cultures must be drawn before the antibiotic so the organism can be identified, and drawing them takes only minutes."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Reassess blood pressure, heart rate and lung sounds after the first litre"
+        },
+        "rationale": {
+          "en": "Fourth. Reassessment during the bolus shows whether perfusion is improving and detects early fluid overload."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Start the Ringer's lactate bolus through the existing IV"
+        },
+        "rationale": {
+          "en": "First. Hypoperfusion is already present, and the bolus can begin immediately through the working IV without delaying anything else."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Redraw the serum lactate 2 hours after the first result"
+        },
+        "rationale": {
+          "en": "Fifth. A repeat lactate about 2 hours after the first shows whether resuscitation is clearing the lactate."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Give ceftriaxone 2 g IV"
+        },
+        "rationale": {
+          "en": "Third. The antibiotic follows the cultures and should be given within 1 hour of recognizing sepsis."
+        }
+      }
+    ],
+    "answer": [
+      "c",
+      "a",
+      "e",
+      "b",
+      "d"
+    ],
+    "rationale": {
+      "en": "Time matters in sepsis: start resuscitation without delay, obtain blood cultures before the first antibiotic dose when this does not delay therapy, and give the antibiotic within 1 hour. Then reassess perfusion and for fluid overload during and after the bolus, and repeat the lactate to confirm the trend."
+    },
+    "references": [
+      {
+        "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+        "publisher": "Society of Critical Care Medicine",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-3-septic-shock",
+        "section": "23.3 Septic Shock",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the unit's sepsis protocol sequence (fluids started through the existing IV while cultures are drawn)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-001-6",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "risk-reduction",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-001",
+    "ncjmm": "evaluate-outcomes",
+    "stem": {
+      "en": "The nurse reviews the client's progress (see exhibit). For each finding at 1300, indicate whether it shows improvement or requires follow-up."
+    },
+    "exhibit": {
+      "title": {
+        "en": "Vital signs and results, Day 2"
+      },
+      "table": [
+        [
+          {
+            "en": "Finding"
+          },
+          {
+            "en": "0800"
+          },
+          {
+            "en": "1030"
+          },
+          {
+            "en": "1300"
+          }
+        ],
+        [
+          {
+            "en": "MAP"
+          },
+          {
+            "en": "67 mm Hg"
+          },
+          {
+            "en": "74 mm Hg"
+          },
+          {
+            "en": "80 mm Hg"
+          }
+        ],
+        [
+          {
+            "en": "Heart rate"
+          },
+          {
+            "en": "118/min"
+          },
+          {
+            "en": "104/min"
+          },
+          {
+            "en": "92/min"
+          }
+        ],
+        [
+          {
+            "en": "Temperature"
+          },
+          {
+            "en": "38.9 °C"
+          },
+          {
+            "en": "38.3 °C"
+          },
+          {
+            "en": "37.8 °C"
+          }
+        ],
+        [
+          {
+            "en": "Urine output"
+          },
+          {
+            "en": "15 mL/h"
+          },
+          {
+            "en": "30 mL/h"
+          },
+          {
+            "en": "40 mL/h"
+          }
+        ],
+        [
+          {
+            "en": "Serum lactate"
+          },
+          {
+            "en": "3.6 mmol/L"
+          },
+          {
+            "en": "1.9 mmol/L"
+          },
+          {
+            "en": "—"
+          }
+        ],
+        [
+          {
+            "en": "Orientation"
+          },
+          {
+            "en": "Person only"
+          },
+          {
+            "en": "Person, place"
+          },
+          {
+            "en": "Person, place, time"
+          }
+        ],
+        [
+          {
+            "en": "Lung sounds"
+          },
+          {
+            "en": "Clear"
+          },
+          {
+            "en": "Clear"
+          },
+          {
+            "en": "Fine crackles at both bases"
+          }
+        ],
+        [
+          {
+            "en": "SpO2"
+          },
+          {
+            "en": "93% room air"
+          },
+          {
+            "en": "95% on 2 L/min"
+          },
+          {
+            "en": "91% on 2 L/min"
+          }
+        ]
+      ]
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "MAP 80 mm Hg"
+        },
+        "rationale": {
+          "en": "Shows improvement. MAP is above the 65 mm Hg target, indicating restored perfusion pressure."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Lactate 1.9 mmol/L"
+        },
+        "rationale": {
+          "en": "Shows improvement. Lactate has fallen below 2 mmol/L, showing improved tissue perfusion."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Urine output 40 mL/h"
+        },
+        "rationale": {
+          "en": "Shows improvement. Output above 30 mL/h indicates adequate kidney perfusion."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Oriented to person, place and time"
+        },
+        "rationale": {
+          "en": "Shows improvement. Return to baseline mental status reflects better cerebral perfusion."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Fine crackles at both bases"
+        },
+        "rationale": {
+          "en": "Requires follow-up. New crackles after about 1.9 L of fluid suggest fluid accumulating in the lungs."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "SpO2 91% on 2 L/min"
+        },
+        "rationale": {
+          "en": "Requires follow-up. SpO2 is falling below the 92% target despite oxygen, which together with crackles suggests fluid overload."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Shows improvement"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Requires follow-up"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Evaluate sepsis care by trending perfusion markers (MAP, lactate, urine output, mental status). Large-volume fluid resuscitation can cause pulmonary edema, especially in older adults, so new crackles and falling SpO2 must be reported even while other markers improve."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/23-3-septic-shock",
+        "section": "23.3 Septic Shock",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
+        "publisher": "Society of Critical Care Medicine",
+        "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-002-1",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "caseId": "nclex-rn-case-002",
+    "ncjmm": "recognize-cues",
+    "stem": {
+      "en": "Highlight the findings in the admission note that indicate fluid volume excess."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Has slept upright in a recliner for the past 3 nights."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Indicates fluid excess. Orthopnea occurs because lying flat shifts fluid into the pulmonary circulation."
+        }
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Ran out of furosemide 5 days ago."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Not a finding of fluid excess. This is a likely cause of the decompensation, important for teaching, but it is history rather than a sign."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "Reports a 2.5 kg weight gain in 4 days."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Indicates fluid excess. Rapid weight gain reflects fluid retention, not tissue gain."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Fine crackles bilaterally to mid-lung fields."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Indicates fluid excess. Crackles reflect fluid in the alveoli from raised pulmonary capillary pressure."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Alert and oriented × 3."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not indicate fluid excess. Normal mental status is a reassuring finding."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Coughing frothy, pink-tinged sputum."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Indicates fluid excess. Frothy pink sputum is a classic sign of pulmonary edema."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Jugular venous distension to the angle of the jaw at 45°."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Indicates fluid excess. JVD reflects raised right-sided and central venous pressure."
+        }
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "3+ pitting edema to mid-shin bilaterally."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Indicates fluid excess. Dependent pitting edema reflects excess interstitial fluid."
+        }
+      },
+      {
+        "id": "s9",
+        "text": {
+          "en": "Bowel sounds present in all quadrants."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not indicate fluid excess. This is a normal finding."
+        }
+      }
+    ],
+    "answer": [
+      "s1",
+      "s3",
+      "s4",
+      "s6",
+      "s7",
+      "s8"
+    ],
+    "rationale": {
+      "en": "In decompensated heart failure, fluid backs up into the lungs (orthopnea, crackles, frothy pink sputum, low SpO2) and the venous system (jugular venous distension, edema, rapid weight gain). A gain of about 1 kg reflects about 1 L of retained fluid. Distinguish findings from their causes, such as running out of a diuretic."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-3-heart-failure",
+        "section": "12.3 Heart Failure",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/34-2-loop-diuretics",
+        "section": "34.2 Loop Diuretics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-002-2",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-002",
+    "ncjmm": "analyze-cues",
+    "stem": {
+      "en": "Complete the sentences by choosing the most likely option for each blank."
+    },
+    "template": {
+      "en": "The client's orthopnea and crackles are caused by [[b1]]. The BNP of 1450 ng/L reflects [[b2]], and the 2.5 kg weight gain most likely represents [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "bacterial infection of the lower airways"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "bronchospasm narrowing the small airways"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "raised pulmonary capillary pressure from left ventricular failure"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "a large pleural effusion compressing the lung"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Left ventricular failure raises pressure in the pulmonary veins and capillaries, pushing fluid into the alveoli. There is no fever or consolidation for infection, no wheeze for bronchospasm, and the X-ray shows edema rather than effusion."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "ventricular wall stretch from volume overload"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "death of heart muscle cells"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a pulmonary embolism"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "kidney failure"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "BNP is released from stretched ventricular walls; the rise from 380 to 1450 ng/L shows worsening volume and pressure overload. Troponin, not BNP, reflects myocardial cell death, and it is normal here."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "increased muscle mass"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "about 2.5 L of retained fluid"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "fat gain from eating out"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "ascites from liver failure"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Short-term weight change reflects fluid: each kilogram is about 1 litre. Tissue or fat gain cannot occur this fast, and there is no evidence of liver disease."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "When the left ventricle fails, pressure backs up into the pulmonary capillaries and fluid moves into the alveoli, causing crackles and orthopnea. BNP is released when the ventricles are stretched by volume and pressure; a normal value is below 100 ng/L (pg/mL). Sudden weight gain reflects retained fluid, about 1 L per kg."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-3-heart-failure",
+        "section": "12.3 Heart Failure",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-002-3",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-002",
+    "ncjmm": "prioritize-hypotheses",
+    "stem": {
+      "en": "Based on the admission findings, which client problem should the nurse address first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Knowledge gap about daily weights and refilling prescriptions"
+        },
+        "rationale": {
+          "en": "Incorrect. Teaching is important to prevent readmission, but it is not urgent while the client is hypoxemic and short of breath."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Impaired gas exchange from fluid in the alveoli"
+        },
+        "rationale": {
+          "en": "Correct. SpO2 88%, RR 30, crackles and frothy sputum show that oxygenation is compromised now, which is the priority."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Risk for hypokalemia once diuretic therapy starts"
+        },
+        "rationale": {
+          "en": "Incorrect. This is a real risk to monitor, but a potential problem comes after an actual threat to breathing."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Risk for skin breakdown over the swollen lower legs"
+        },
+        "rationale": {
+          "en": "Incorrect. Skin protection is needed, but it is not life-threatening and comes after oxygenation."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Use the ABCs to set priorities: a problem that affects airway, breathing or oxygenation comes before risk problems and teaching. In acute pulmonary edema, oxygenation is the top priority, followed by measures that remove the excess fluid."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-3-heart-failure",
+        "section": "12.3 Heart Failure",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-002-4",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "caseId": "nclex-rn-case-002",
+    "ncjmm": "generate-solutions",
+    "stem": {
+      "en": "Which interventions should the nurse expect to include in the plan of care for this client? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Position in high Fowler's with legs dependent"
+        },
+        "rationale": {
+          "en": "Correct. Sitting upright with legs down reduces venous return and pulmonary congestion and eases breathing."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Titrate oxygen to keep SpO2 at 92% or higher"
+        },
+        "rationale": {
+          "en": "Correct. Supplemental oxygen treats hypoxemia; the ordered target is 92% or higher."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give a 500 mL 0.9% NaCl bolus for the low SpO2"
+        },
+        "rationale": {
+          "en": "Incorrect. Extra fluid would worsen pulmonary edema; the client already has too much fluid."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Weigh daily before breakfast on the same scale and keep strict intake and output"
+        },
+        "rationale": {
+          "en": "Correct. Consistent daily weights and intake and output show whether fluid is being removed."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Encourage at least 3 L of oral fluid per day"
+        },
+        "rationale": {
+          "en": "Incorrect. The order is a fluid restriction of 1.5 L/day; extra fluid worsens congestion."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Give IV furosemide as ordered and monitor potassium"
+        },
+        "rationale": {
+          "en": "Correct. The loop diuretic removes excess fluid, and potassium must be monitored because furosemide causes potassium loss."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Care in acute decompensated heart failure aims to improve oxygenation (upright position, oxygen to keep SpO2 at least 92%), remove excess fluid (IV loop diuretic) and track fluid status (strict intake and output, daily weights on the same scale at the same time). Monitor potassium closely because loop diuretics cause potassium loss."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-3-heart-failure",
+        "section": "12.3 Heart Failure",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/34-2-loop-diuretics",
+        "section": "34.2 Loop Diuretics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-002-5",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-002",
+    "ncjmm": "take-action",
+    "stem": {
+      "en": "The nurse prepares to give furosemide 40 mg IV. Place the nurse's actions in the order they should be performed."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Inject furosemide slowly over 1–2 minutes"
+        },
+        "rationale": {
+          "en": "Third. A slow IV push reduces the risk of hearing damage from rapid administration."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Check the most recent potassium and the current blood pressure"
+        },
+        "rationale": {
+          "en": "First. A low potassium or low BP may require the nurse to hold the dose or call the prescriber."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Weigh the client the next morning before breakfast"
+        },
+        "rationale": {
+          "en": "Fifth. A daily weight at the same time evaluates overall fluid loss over 24 hours."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Confirm IV patency with a saline flush"
+        },
+        "rationale": {
+          "en": "Second. Confirming patency prevents infiltration and ensures the full dose reaches the circulation."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Measure urine output over the next hour"
+        },
+        "rationale": {
+          "en": "Fourth. IV furosemide acts within minutes, so urine output in the first hour shows the immediate response."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "a",
+      "e",
+      "c"
+    ],
+    "rationale": {
+      "en": "Before an IV loop diuretic, check potassium and blood pressure because furosemide can cause hypokalemia and hypotension. Confirm IV patency, push the dose slowly (over 1–2 minutes) to reduce the risk of ototoxicity, then evaluate the effect by urine output and next-day weight."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/34-2-loop-diuretics",
+        "section": "34.2 Loop Diuretics",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-3-heart-failure",
+        "section": "12.3 Heart Failure",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-002-6",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-002",
+    "ncjmm": "evaluate-outcomes",
+    "stem": {
+      "en": "The nurse compares the client's findings on admission and the next morning (see exhibit). For each Day 2 finding, indicate whether it shows that treatment is effective or that it needs follow-up."
+    },
+    "exhibit": {
+      "title": {
+        "en": "Comparison of findings"
+      },
+      "table": [
+        [
+          {
+            "en": "Finding"
+          },
+          {
+            "en": "Day 1, 0500"
+          },
+          {
+            "en": "Day 2, 0600"
+          }
+        ],
+        [
+          {
+            "en": "Weight"
+          },
+          {
+            "en": "92.4 kg"
+          },
+          {
+            "en": "90.6 kg"
+          }
+        ],
+        [
+          {
+            "en": "SpO2"
+          },
+          {
+            "en": "88% on room air"
+          },
+          {
+            "en": "95% on 2 L/min"
+          }
+        ],
+        [
+          {
+            "en": "Lung sounds"
+          },
+          {
+            "en": "Crackles to mid-lung fields"
+          },
+          {
+            "en": "Crackles at bases only"
+          }
+        ],
+        [
+          {
+            "en": "Sleeping position"
+          },
+          {
+            "en": "Upright in a recliner"
+          },
+          {
+            "en": "In bed on 2 pillows"
+          }
+        ],
+        [
+          {
+            "en": "Edema"
+          },
+          {
+            "en": "3+ to mid-shin"
+          },
+          {
+            "en": "2+ at ankles"
+          }
+        ],
+        [
+          {
+            "en": "Blood pressure"
+          },
+          {
+            "en": "162/94 mm Hg"
+          },
+          {
+            "en": "124/72 mm Hg"
+          }
+        ],
+        [
+          {
+            "en": "Potassium"
+          },
+          {
+            "en": "3.6 mmol/L"
+          },
+          {
+            "en": "3.1 mmol/L"
+          }
+        ]
+      ]
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Weight 90.6 kg"
+        },
+        "rationale": {
+          "en": "Effective. A 1.8 kg loss reflects about 1.8 L of fluid removed."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Crackles at bases only"
+        },
+        "rationale": {
+          "en": "Effective. Less extensive crackles show reduced pulmonary congestion."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Sleeps in bed on 2 pillows"
+        },
+        "rationale": {
+          "en": "Effective. Less orthopnea indicates less fluid in the lungs."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Edema 2+ at ankles"
+        },
+        "rationale": {
+          "en": "Effective. Edema has decreased in grade and extent."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Blood pressure 124/72 mm Hg"
+        },
+        "rationale": {
+          "en": "Effective. Lower blood pressure reduces afterload and reflects less volume overload."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Potassium 3.1 mmol/L"
+        },
+        "rationale": {
+          "en": "Needs follow-up. Hypokalemia from the loop diuretic increases the risk of dysrhythmias and should be reported for replacement."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Treatment effective"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Needs follow-up"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c1",
+      "r5": "c1",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Evaluate diuresis by trends in weight, lung sounds, oxygen needs, orthopnea, edema and blood pressure. Loop diuretics cause potassium loss; a potassium of 3.1 mmol/L needs follow-up because hypokalemia raises the risk of dysrhythmias in a client with heart failure."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/12-3-heart-failure",
+        "section": "12.3 Heart Failure",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/34-2-loop-diuretics",
+        "section": "34.2 Loop Diuretics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-003-1",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "caseId": "nclex-rn-case-003",
+    "ncjmm": "recognize-cues",
+    "stem": {
+      "en": "For each finding, indicate whether it is a long-standing (chronic) finding of COPD or a sign of the acute exacerbation."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Barrel chest"
+        },
+        "rationale": {
+          "en": "Chronic. Long-term air trapping increases the anteroposterior chest diameter."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Finger clubbing"
+        },
+        "rationale": {
+          "en": "Chronic. Clubbing develops slowly with long-standing hypoxemia."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Hemoglobin 168 g/L"
+        },
+        "rationale": {
+          "en": "Chronic. Secondary polycythemia is a long-term response to chronic hypoxemia."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Sputum increased and changed from white to green"
+        },
+        "rationale": {
+          "en": "Acute exacerbation. More, purulent sputum is a core sign of an exacerbation, often from infection."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "SpO2 85% on room air (usual 89–91%)"
+        },
+        "rationale": {
+          "en": "Acute exacerbation. Saturation is below the client's own baseline."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "RR 28/min with neck accessory muscle use"
+        },
+        "rationale": {
+          "en": "Acute exacerbation. Increased work of breathing shows worsening airflow obstruction."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Chronic COPD finding"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Sign of acute exacerbation"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c2",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Compare findings with the client's baseline. Barrel chest, clubbing and polycythemia develop over years of air trapping and chronic hypoxemia. An exacerbation is shown by more dyspnea, more and purulent sputum, more work of breathing and oxygen saturation below the client's usual level."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-5-disorders-of-the-lower-respiratory-system-chronic-obstructive-pulmonary-disease",
+        "section": "11.5 Disorders of the Lower Respiratory System: Chronic Obstructive Pulmonary Disease",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-003-2",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-003",
+    "ncjmm": "analyze-cues",
+    "stem": {
+      "en": "Complete the sentences about the 1400 arterial blood gas and exacerbation by choosing the most likely option for each blank."
+    },
+    "template": {
+      "en": "The ABG shows [[b1]] that is [[b2]] by renal retention of bicarbonate. The change in sputum colour and amount suggests the exacerbation was most likely triggered by [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "metabolic alkalosis"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "respiratory alkalosis"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "metabolic acidosis"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "respiratory acidosis"
+            }
+          }
+        ],
+        "answer": "d",
+        "rationale": {
+          "en": "PaCO2 is high (52 mm Hg) and pH is on the acidic side of normal (7.36), so the primary problem is retained carbon dioxide: respiratory acidosis. The high bicarbonate is the compensation, not the primary problem."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "uncompensated"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "partially compensated"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "fully compensated"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "The pH is within 7.35–7.45, so compensation is full. With partial compensation, the pH would still be below 7.35."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a bacterial respiratory infection"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a pulmonary embolism"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "acute heart failure"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "a pneumothorax"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "More purulent sputum, low-grade fever and leukocytosis point to a respiratory infection, the most common trigger. The X-ray shows no pneumothorax or edema."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Interpret an ABG in steps: pH (acidic or alkaline), PaCO2 (respiratory) and HCO3⁻ (metabolic), then compensation. A pH in the normal range with high PaCO2 and high HCO3⁻ in COPD is a fully compensated respiratory acidosis: the kidneys have retained bicarbonate over time. Respiratory acidosis is the most common blood gas abnormality in COPD."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-5-disorders-of-the-lower-respiratory-system-chronic-obstructive-pulmonary-disease",
+        "section": "11.5 Disorders of the Lower Respiratory System: Chronic Obstructive Pulmonary Disease",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-003-3",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "caseId": "nclex-rn-case-003",
+    "ncjmm": "prioritize-hypotheses",
+    "stem": {
+      "en": "The nurse finds the client at 1600 (see exhibit). Which explanation is most likely for the change in the client's condition?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "Nurses' note, Day 1, 1600"
+      },
+      "text": {
+        "en": "A family member increased the oxygen to 6 L/min at 1500 because the client \"looked tired.\" The client is now difficult to rouse; he responds to his name, then drifts off. RR 12/min and shallow. SpO2 98%. HR 100/min. Skin warm and flushed.\nArterial blood gas on 6 L/min: pH 7.27, PaCO2 74 mm Hg, PaO2 92 mm Hg, HCO3⁻ 33 mmol/L."
+      }
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Restful sleep now that oxygenation has improved"
+        },
+        "rationale": {
+          "en": "Incorrect. Difficulty rousing with a falling pH and rising PaCO2 is not normal sleep; it is a sign of CO2 narcosis."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hypoxic brain injury from worsening hypoxemia"
+        },
+        "rationale": {
+          "en": "Incorrect. PaO2 is 92 mm Hg and SpO2 98%, so the client is not hypoxemic."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Sedation from the first dose of prednisone"
+        },
+        "rationale": {
+          "en": "Incorrect. Corticosteroids do not cause sedation; they are more likely to cause insomnia or agitation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Worsening hypercapnia associated with excess oxygen"
+        },
+        "rationale": {
+          "en": "Correct. PaCO2 has risen from 52 to 74 mm Hg and pH has fallen to 7.27 after oxygen was increased, causing CO2 narcosis."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "In clients who retain CO2, high-flow oxygen can raise PaCO2 by worsening ventilation–perfusion matching and reducing ventilatory drive. Drowsiness with a falling RR and a high SpO2 is a warning sign of hypercapnic respiratory failure, not of rest. Oxygen in COPD is titrated to a target range (usually 88–92%) and checked with blood gases."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-5-disorders-of-the-lower-respiratory-system-chronic-obstructive-pulmonary-disease",
+        "section": "11.5 Disorders of the Lower Respiratory System: Chronic Obstructive Pulmonary Disease",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the 88–92% SpO2 target wording against current Canadian Thoracic Society or local guidance (the cited OpenStax section says to set SpO2 targets with the team and recheck CO2 after oxygen is started)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-003-4",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-003",
+    "ncjmm": "generate-solutions",
+    "stem": {
+      "en": "Based on the 1600 findings, which actions should the nurse take? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Reduce the oxygen flow to keep SpO2 between 88% and 92%"
+        },
+        "rationale": {
+          "en": "Correct. Returning to the ordered target limits further CO2 retention while preventing hypoxemia."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Notify the provider and respiratory therapist about noninvasive ventilation"
+        },
+        "rationale": {
+          "en": "Correct. pH 7.27 with rising PaCO2 meets the ordered criteria for noninvasive ventilation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Raise the head of the bed to high Fowler's"
+        },
+        "rationale": {
+          "en": "Correct. An upright position improves diaphragm movement and ventilation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Apply a non-rebreather mask at 15 L/min"
+        },
+        "rationale": {
+          "en": "Incorrect. More oxygen would worsen hypercapnia; the client is not hypoxemic."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Give a PRN sedative so the client can rest"
+        },
+        "rationale": {
+          "en": "Incorrect. Sedatives depress breathing and would worsen CO2 retention."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Offer oral fluids to loosen secretions"
+        },
+        "rationale": {
+          "en": "Incorrect. A drowsy client is at risk of aspiration; nothing should be given by mouth."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "For acute hypercapnic respiratory failure in COPD: titrate oxygen back to the target range, position upright, and get the team (provider and respiratory therapist) to assess for noninvasive ventilation, which supports ventilation and lowers PaCO2. Avoid sedatives and oral intake in a drowsy client. Teach the family not to adjust oxygen."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-5-disorders-of-the-lower-respiratory-system-chronic-obstructive-pulmonary-disease",
+        "section": "11.5 Disorders of the Lower Respiratory System: Chronic Obstructive Pulmonary Disease",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the 88–92% SpO2 target wording against current Canadian guidance."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-003-5",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-003",
+    "ncjmm": "take-action",
+    "stem": {
+      "en": "Noninvasive ventilation (BiPAP) is started at 1630. Which action by the nurse is most appropriate during the first hour?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stay with the client, check the mask for leaks, and reassess consciousness and breathing often"
+        },
+        "rationale": {
+          "en": "Correct. Close monitoring ensures effective ventilation, early detection of failure and coaching to tolerate the mask."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Remove the mask every 15 minutes to offer sips of water"
+        },
+        "rationale": {
+          "en": "Incorrect. Frequent removal interrupts ventilation, and a drowsy client should not take oral fluids."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Apply wrist restraints so the client cannot remove the mask"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraints are a last resort; coaching and reassurance come first, and restraints raise aspiration risk if vomiting occurs."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Reduce vital sign checks to every 4 hours so the client can rest"
+        },
+        "rationale": {
+          "en": "Incorrect. The client is unstable; monitoring must increase, not decrease."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "The first hour of noninvasive ventilation is a period of close observation: check mask fit and leaks, client comfort and tolerance, level of consciousness, work of breathing and the follow-up blood gas. Failure to improve may mean the client needs intubation."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-5-disorders-of-the-lower-respiratory-system-chronic-obstructive-pulmonary-disease",
+        "section": "11.5 Disorders of the Lower Respiratory System: Chronic Obstructive Pulmonary Disease",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-003-6",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "caseId": "nclex-rn-case-003",
+    "ncjmm": "evaluate-outcomes",
+    "stem": {
+      "en": "The nurse reviews the 1830 note. Highlight the findings that indicate the client's condition is improving."
+    },
+    "exhibit": {
+      "title": {
+        "en": "Arterial blood gas trend"
+      },
+      "table": [
+        [
+          {
+            "en": "Time"
+          },
+          {
+            "en": "pH"
+          },
+          {
+            "en": "PaCO2"
+          },
+          {
+            "en": "PaO2"
+          },
+          {
+            "en": "HCO3⁻"
+          }
+        ],
+        [
+          {
+            "en": "1400 (room air)"
+          },
+          {
+            "en": "7.36"
+          },
+          {
+            "en": "52 mm Hg"
+          },
+          {
+            "en": "50 mm Hg"
+          },
+          {
+            "en": "29 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "1600 (6 L/min)"
+          },
+          {
+            "en": "7.27"
+          },
+          {
+            "en": "74 mm Hg"
+          },
+          {
+            "en": "92 mm Hg"
+          },
+          {
+            "en": "33 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "1830 (BiPAP, FiO2 0.28)"
+          },
+          {
+            "en": "7.34"
+          },
+          {
+            "en": "60 mm Hg"
+          },
+          {
+            "en": "60 mm Hg"
+          },
+          {
+            "en": "32 mmol/L"
+          }
+        ]
+      ]
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Awake and answering questions appropriately in French."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Improving. Improved alertness shows CO2 narcosis is resolving."
+        }
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Expiratory wheezes persist throughout."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Not evidence of improvement. Wheezes show ongoing bronchospasm that still needs bronchodilator therapy."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "RR 20/min with less accessory muscle use."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Improving. Lower rate and effort show reduced work of breathing."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Reddened area on the bridge of the nose under the mask."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Not improvement. This is an early pressure injury from the mask that needs padding and repositioning."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "ABG pH 7.34, PaCO2 60 mm Hg."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Improving. pH is rising and PaCO2 falling compared with 1600."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Reports a dry mouth."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Not evidence of improvement. A dry mouth is a common comfort issue with positive-pressure ventilation."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "SpO2 90% on FiO2 0.28."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Improving. Saturation is within the 88–92% target without excess oxygen."
+        }
+      }
+    ],
+    "answer": [
+      "s1",
+      "s3",
+      "s5",
+      "s7"
+    ],
+    "rationale": {
+      "en": "Evaluate noninvasive ventilation by level of consciousness, respiratory rate and work of breathing, ABG trend (rising pH, falling PaCO2) and SpO2 within the target range. Also watch for complications, such as pressure injury from the mask and dry mucous membranes."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-5-disorders-of-the-lower-respiratory-system-chronic-obstructive-pulmonary-disease",
+        "section": "11.5 Disorders of the Lower Respiratory System: Chronic Obstructive Pulmonary Disease",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-004-1",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "caseId": "nclex-rn-case-004",
+    "ncjmm": "recognize-cues",
+    "stem": {
+      "en": "Highlight the findings in the 0200 assessment that require follow-up."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Drowsy but oriented; answers slowly."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. A decreased level of consciousness reflects acidosis and dehydration."
+        }
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Pupils equal and reactive to light."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require follow-up. This is a normal finding."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "Deep, rapid respirations."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Kussmaul breathing is the respiratory compensation for metabolic acidosis."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Fruity odour on breath."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Acetone on the breath indicates ketone production."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Temperature 37.4 °C."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require follow-up. The temperature is within normal limits."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Mucous membranes dry; skin turgor poor."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. These are signs of fluid volume deficit from osmotic diuresis and vomiting."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "No peripheral edema."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Does not require follow-up. This is an expected normal finding."
+        }
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "HR 124/min, BP 98/58 mm Hg."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Requires follow-up. Tachycardia and low blood pressure reflect a reduced circulating volume."
+        }
+      }
+    ],
+    "answer": [
+      "s1",
+      "s3",
+      "s4",
+      "s6",
+      "s8"
+    ],
+    "rationale": {
+      "en": "DKA presents with signs of acidosis (Kussmaul respirations, fruity breath from acetone, altered level of consciousness) and of fluid volume deficit from osmotic diuresis and vomiting (dry mucous membranes, poor skin turgor, tachycardia, low blood pressure)."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/21-2-diabetes-mellitus",
+        "section": "21.2 Diabetes Mellitus",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Diabetes Canada Clinical Practice Guidelines, Chapter 15: Hyperglycemic Emergencies in Adults",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-15",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-004-2",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-004",
+    "ncjmm": "analyze-cues",
+    "stem": {
+      "en": "For each finding, indicate the process it most likely reflects."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "pH 7.14 and bicarbonate 9 mmol/L"
+        },
+        "rationale": {
+          "en": "Ketoacidosis. Ketoacids consume bicarbonate and lower the pH."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Beta-hydroxybutyrate 6.2 mmol/L"
+        },
+        "rationale": {
+          "en": "Ketoacidosis. Beta-hydroxybutyrate is the main ketone body; a high level confirms ketosis."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "RR 32/min, deep"
+        },
+        "rationale": {
+          "en": "Ketoacidosis. Deep, rapid breathing blows off CO2 to compensate for metabolic acidosis."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Creatinine 128 µmol/L (baseline 70) and urea 12.4 mmol/L"
+        },
+        "rationale": {
+          "en": "Fluid volume deficit. Reduced kidney perfusion from dehydration raises creatinine and urea."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Dry mucous membranes and poor skin turgor"
+        },
+        "rationale": {
+          "en": "Fluid volume deficit. These reflect water loss from osmotic diuresis and vomiting."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Potassium 5.6 mmol/L"
+        },
+        "rationale": {
+          "en": "Potassium shift. Acidosis and insulin deficiency move potassium out of the cells, so the serum level is high despite low total body stores."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Ketoacidosis"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Fluid volume deficit"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Potassium shift out of cells"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c2",
+      "r6": "c3"
+    },
+    "rationale": {
+      "en": "Without insulin, fat breakdown produces ketoacids (low pH and bicarbonate, high anion gap, high beta-hydroxybutyrate) and hyperglycemia causes osmotic diuresis (fluid deficit). Acidosis and lack of insulin shift potassium out of cells, so serum potassium may be normal or high even though total body potassium is low."
+    },
+    "references": [
+      {
+        "title": "Diabetes Canada Clinical Practice Guidelines, Chapter 15: Hyperglycemic Emergencies in Adults",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-15",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/21-2-diabetes-mellitus",
+        "section": "21.2 Diabetes Mellitus",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-004-3",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "caseId": "nclex-rn-case-004",
+    "ncjmm": "prioritize-hypotheses",
+    "stem": {
+      "en": "Complete the sentences by choosing the most likely option for each blank."
+    },
+    "template": {
+      "en": "The priority problem is [[b1]]. Although the serum potassium is 5.6 mmol/L, the nurse anticipates [[b2]] once treatment begins, because insulin [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "hyperkalemia requiring dialysis"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "fluid volume deficit with ketoacidosis"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "risk for infection from gastroenteritis"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "hypoglycemia from missed meals"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Hypovolemia and severe acidosis threaten perfusion and life now. The potassium is only mildly high and will fall with treatment; the glucose is high, not low."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a further rise in serum potassium"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "no change in serum potassium"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a rapid fall in serum potassium"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "a rise in serum sodium"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Insulin, correction of acidosis and fluid replacement all lower serum potassium, which can cause dangerous hypokalemia if it is not monitored and replaced."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "moves potassium into cells"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "increases potassium absorption from the gut"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "blocks potassium excretion by the kidneys"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "releases potassium from muscle"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Insulin stimulates cellular uptake of potassium; this same effect is used to treat hyperkalemia."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "In DKA, the immediate threats are fluid volume deficit and acidosis. Insulin moves potassium into cells, and fluids dilute it and increase its excretion in urine, so serum potassium usually falls quickly once treatment starts. This is why potassium is checked before insulin and replaced in the IV fluid once it is below 5.0–5.5 mmol/L."
+    },
+    "references": [
+      {
+        "title": "Diabetes Canada Clinical Practice Guidelines, Chapter 15: Hyperglycemic Emergencies in Adults",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-15",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+        "section": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-004-4",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-004",
+    "ncjmm": "generate-solutions",
+    "stem": {
+      "en": "Which orders should the nurse expect for this client's DKA management? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "0.9% NaCl at 500 mL/h for the first 4 hours"
+        },
+        "rationale": {
+          "en": "Correct. Isotonic saline restores circulating volume and kidney perfusion."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Regular insulin IV infusion at 0.1 units/kg/h"
+        },
+        "rationale": {
+          "en": "Correct. A continuous IV infusion of short-acting insulin stops ketone production; regular insulin is the insulin given IV."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Insulin glargine 20 units IV push"
+        },
+        "rationale": {
+          "en": "Incorrect. Long-acting insulin is never given IV, and a bolus is not needed."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Capillary blood glucose every hour"
+        },
+        "rationale": {
+          "en": "Correct. Hourly checks guide the infusion and detect a too-rapid fall or hypoglycemia."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Add dextrose to the IV once glucose falls to 14 mmol/L"
+        },
+        "rationale": {
+          "en": "Correct. Dextrose lets insulin continue until ketoacidosis resolves without causing hypoglycemia."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Sodium bicarbonate IV because the pH is below 7.30"
+        },
+        "rationale": {
+          "en": "Incorrect. Bicarbonate is reserved for shock or pH 7.0 or lower because it can worsen hypokalemia."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Adult DKA care includes isotonic saline (for example 500 mL/h for 4 hours when not in shock), an IV infusion of short-acting insulin at 0.1 units/kg/h, hourly glucose checks, and dextrose added when glucose reaches 14 mmol/L so insulin can continue until the anion gap closes. Bicarbonate is reserved for shock or pH 7.0 or lower."
+    },
+    "references": [
+      {
+        "title": "Diabetes Canada Clinical Practice Guidelines, Chapter 15: Hyperglycemic Emergencies in Adults",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-15",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+        "section": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-004-5",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-004",
+    "ncjmm": "take-action",
+    "stem": {
+      "en": "At 0300, the repeat potassium is 5.1 mmol/L and the client has voided 400 mL. Place the nurse's actions for the insulin infusion in the order they should be performed."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Start the insulin infusion at 5.8 units/h"
+        },
+        "rationale": {
+          "en": "Third. The infusion starts only after potassium is confirmed and the dose is double-checked."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Add dextrose to the IV when glucose reaches 14 mmol/L"
+        },
+        "rationale": {
+          "en": "Fifth. This comes later, once glucose has fallen, to prevent hypoglycemia while insulin continues."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Confirm the serum potassium is 3.3 mmol/L or higher"
+        },
+        "rationale": {
+          "en": "First. Insulin lowers potassium; starting it when potassium is below 3.3 mmol/L can cause dangerous hypokalemia."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Check capillary blood glucose 1 hour after starting"
+        },
+        "rationale": {
+          "en": "Fourth. Hourly glucose checks guide the infusion rate."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Complete an independent double-check of the insulin and pump settings with a second nurse"
+        },
+        "rationale": {
+          "en": "Second. Independent double-checks reduce errors with high-alert insulin infusions."
+        }
+      }
+    ],
+    "answer": [
+      "c",
+      "e",
+      "a",
+      "d",
+      "b"
+    ],
+    "rationale": {
+      "en": "Before starting an insulin infusion in DKA, confirm potassium is at least 3.3 mmol/L. Insulin is a high-alert medication: complete an independent double-check of the drug, concentration, dose and pump settings. Then monitor glucose hourly and add dextrose at 14 mmol/L so insulin can continue until the anion gap closes."
+    },
+    "references": [
+      {
+        "title": "Diabetes Canada Clinical Practice Guidelines, Chapter 15: Hyperglycemic Emergencies in Adults",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-15",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+        "section": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-004-6",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "caseId": "nclex-rn-case-004",
+    "ncjmm": "evaluate-outcomes",
+    "stem": {
+      "en": "The nurse reviews the client's results (see exhibit). For each finding at 1000, indicate whether it shows improvement or requires follow-up."
+    },
+    "exhibit": {
+      "title": {
+        "en": "Results, Day 1"
+      },
+      "table": [
+        [
+          {
+            "en": "Finding"
+          },
+          {
+            "en": "0200"
+          },
+          {
+            "en": "0600"
+          },
+          {
+            "en": "1000"
+          }
+        ],
+        [
+          {
+            "en": "Glucose"
+          },
+          {
+            "en": "28.6 mmol/L"
+          },
+          {
+            "en": "17.4 mmol/L"
+          },
+          {
+            "en": "12.9 mmol/L (dextrose added 0900)"
+          }
+        ],
+        [
+          {
+            "en": "pH / bicarbonate"
+          },
+          {
+            "en": "7.14 / 9 mmol/L"
+          },
+          {
+            "en": "7.24 / 14 mmol/L"
+          },
+          {
+            "en": "7.33 / 19 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "Anion gap"
+          },
+          {
+            "en": "26 mmol/L"
+          },
+          {
+            "en": "18 mmol/L"
+          },
+          {
+            "en": "11 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "Potassium"
+          },
+          {
+            "en": "5.6 mmol/L"
+          },
+          {
+            "en": "4.2 mmol/L"
+          },
+          {
+            "en": "3.2 mmol/L"
+          }
+        ],
+        [
+          {
+            "en": "Respiratory rate"
+          },
+          {
+            "en": "32/min, deep"
+          },
+          {
+            "en": "24/min"
+          },
+          {
+            "en": "18/min"
+          }
+        ],
+        [
+          {
+            "en": "Level of consciousness"
+          },
+          {
+            "en": "Drowsy"
+          },
+          {
+            "en": "Alert"
+          },
+          {
+            "en": "Alert; asking to eat"
+          }
+        ]
+      ]
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Anion gap 11 mmol/L"
+        },
+        "rationale": {
+          "en": "Shows improvement. A normal anion gap shows that ketoacidosis has resolved."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "pH 7.33, bicarbonate 19 mmol/L"
+        },
+        "rationale": {
+          "en": "Shows improvement. Acid–base balance is nearly normal."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Potassium 3.2 mmol/L"
+        },
+        "rationale": {
+          "en": "Requires follow-up. Potassium below 3.3 mmol/L is dangerous on an insulin infusion and needs immediate replacement and reporting."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Respiratory rate 18/min"
+        },
+        "rationale": {
+          "en": "Shows improvement. Kussmaul breathing has resolved as acidosis corrects."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Alert and asking to eat"
+        },
+        "rationale": {
+          "en": "Shows improvement. Improved consciousness and appetite show recovery and readiness to plan the switch to subcutaneous insulin."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Glucose 12.9 mmol/L on dextrose"
+        },
+        "rationale": {
+          "en": "Shows improvement. Glucose is in the 12–14 mmol/L target while insulin continues."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Shows improvement"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Requires follow-up"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c1",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "DKA resolves when the anion gap normalizes (12 mmol/L or less), not when glucose falls. As acidosis corrects, potassium moves into cells and can fall below normal; potassium below 3.3–3.5 mmol/L needs prompt replacement. Continue the insulin infusion until the anion gap closes and overlap it with subcutaneous insulin before stopping it."
+    },
+    "references": [
+      {
+        "title": "Diabetes Canada Clinical Practice Guidelines, Chapter 15: Hyperglycemic Emergencies in Adults",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-15",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+        "section": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

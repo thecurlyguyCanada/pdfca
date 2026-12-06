@@ -1,0 +1,2251 @@
+[
+  {
+    "id": "nclex-rn-pharmacology-056",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is preparing to give digoxin 0.125 mg PO to a client with heart failure. The client's apical pulse, counted for 1 full minute, is 54 beats/min. Which action should the nurse take?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the dose and recheck the apical pulse in 1 hour"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving digoxin when the heart rate is already below 60 beats/min can worsen bradycardia; reassessing afterward does not prevent the harm."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Withhold the dose and notify the prescriber"
+        },
+        "rationale": {
+          "en": "Correct. Digoxin slows conduction through the AV node. A heart rate below 60 beats/min is the usual hold parameter, and the prescriber needs to know because it may signal toxicity."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give half the dose and document the pulse"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse cannot change a prescribed dose independently, and a partial dose still slows the heart rate."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give the dose with a high-potassium snack"
+        },
+        "rationale": {
+          "en": "Incorrect. Potassium intake does not reverse digoxin-induced bradycardia, and the low heart rate is the reason to hold the dose."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Before giving digoxin, count the apical pulse for 1 full minute. Hold the dose and notify the prescriber if the rate is below 60 beats/min (or below the parameter the prescriber has set), and watch for other signs of toxicity."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/19-6-adjunct-medications-used-in-heart-failure",
+        "section": "19.6 Adjunct Medications Used in Heart Failure: Cardiac Glycosides",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-057",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse reviews the record of a 79-year-old client who takes digoxin daily. Which findings increase this client's risk of digoxin toxicity? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Takes the dose with breakfast every morning"
+        },
+        "rationale": {
+          "en": "Incorrect. Taking digoxin at the same time each day with or without food is appropriate and does not raise toxicity risk."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Serum potassium 3.1 mmol/L after furosemide was increased"
+        },
+        "rationale": {
+          "en": "Correct. Hypokalemia makes the myocardium more sensitive to digoxin and is a classic trigger of toxicity in clients taking loop diuretics."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Serum creatinine rising from 90 to 160 µmol/L"
+        },
+        "rationale": {
+          "en": "Correct. Digoxin is cleared mainly by the kidneys, so worsening kidney function causes the drug to accumulate."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Amiodarone started 3 days ago for atrial fibrillation"
+        },
+        "rationale": {
+          "en": "Correct. Amiodarone raises serum digoxin concentrations; the digoxin dose usually has to be reduced and levels monitored."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Uses acetaminophen 500 mg occasionally for knee pain"
+        },
+        "rationale": {
+          "en": "Incorrect. Acetaminophen does not interact meaningfully with digoxin; NSAIDs, which can reduce kidney function, are the analgesics of concern."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Serum magnesium 0.55 mmol/L"
+        },
+        "rationale": {
+          "en": "Correct. Hypomagnesemia, like hypokalemia, increases the risk of digoxin-induced dysrhythmias."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "c",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Digoxin has a narrow therapeutic index. Hypokalemia, hypomagnesemia, reduced kidney function, older age and interacting drugs such as amiodarone (and some calcium channel blockers) all raise the risk of toxicity, so monitor electrolytes, kidney function and digoxin levels."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/19-6-adjunct-medications-used-in-heart-failure",
+        "section": "19.6 Adjunct Medications Used in Heart Failure: Cardiac Glycosides",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-058",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client who has taken amiodarone for 8 months for ventricular dysrhythmia tells the clinic nurse about a new dry cough and getting short of breath while climbing one flight of stairs. Which response by the nurse is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"A dry cough is a common, harmless effect of this drug.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Cough is the expected effect of ACE inhibitors, not amiodarone; with amiodarone, new respiratory symptoms may signal serious toxicity."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Try an over-the-counter cough suppressant for a week.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Masking the cough delays assessment of possible pulmonary toxicity, which can be fatal."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Stop taking amiodarone until your next appointment.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Stopping an antidysrhythmic abruptly without the prescriber can allow a life-threatening dysrhythmia to recur; the decision belongs to the prescriber after assessment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"I will arrange for you to be assessed today, because amiodarone can affect the lungs.\""
+        },
+        "rationale": {
+          "en": "Correct. New cough and dyspnea in a client taking amiodarone suggest pulmonary toxicity (pneumonitis or fibrosis) and need prompt assessment, such as a chest X-ray and pulmonary function tests."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Amiodarone can cause pulmonary toxicity, liver injury, thyroid dysfunction, eye changes, photosensitivity and new dysrhythmias. Any new cough or dyspnea needs prompt medical assessment. Baseline and periodic chest X-ray, pulmonary function, liver, thyroid and eye monitoring is required."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/17-4-class-iii-potassium-channel-blockers",
+        "section": "17.4 Class III: Potassium Channel Blockers",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-059",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is teaching a client who is starting oral amiodarone. For each statement, indicate whether it is appropriate or inappropriate teaching."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Use sunscreen and wear protective clothing outdoors."
+        },
+        "rationale": {
+          "en": "Appropriate. Amiodarone causes photosensitivity and can cause a blue-grey skin discolouration, so sun protection is needed."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Drink grapefruit juice each morning to help absorb the tablet."
+        },
+        "rationale": {
+          "en": "Inappropriate. Grapefruit inhibits amiodarone metabolism and raises drug levels; clients should avoid grapefruit and grapefruit juice."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Report a new cough or shortness of breath promptly."
+        },
+        "rationale": {
+          "en": "Appropriate. These can be early signs of amiodarone pulmonary toxicity, which can be fatal."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Report weight gain, feeling cold and fatigue, or weight loss, heat intolerance and anxiety."
+        },
+        "rationale": {
+          "en": "Appropriate. Amiodarone contains iodine and can cause either hypothyroidism or hyperthyroidism, so thyroid function is monitored."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Stop the drug on your own if your vision becomes blurred."
+        },
+        "rationale": {
+          "en": "Inappropriate. Vision changes should be reported for an eye exam, but stopping an antidysrhythmic without the prescriber can be dangerous."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Keep appointments for blood tests, chest X-ray and eye exams."
+        },
+        "rationale": {
+          "en": "Appropriate. Baseline and regular liver, thyroid, lung and eye monitoring is required because of amiodarone's many toxicities."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Appropriate teaching"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Inappropriate teaching"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c1",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "Teaching for amiodarone focuses on its organ toxicities (lung, liver, thyroid, eye, skin), avoiding grapefruit, keeping monitoring appointments and reporting new symptoms rather than stopping the drug independently."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/17-4-class-iii-potassium-channel-blockers",
+        "section": "17.4 Class III: Potassium Channel Blockers",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-060",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with type 1 diabetes is started on metoprolol for hypertension. Which teaching point is most important for the nurse to include?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"This drug can hide a fast heartbeat and shakiness when your blood glucose is low, so check your glucose if you feel sweaty or unwell.\""
+        },
+        "rationale": {
+          "en": "Correct. Beta blockers blunt the adrenergic warning signs of hypoglycemia (tachycardia, tremor, anxiety); sweating usually remains, so more frequent glucose checks are needed."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Take an extra dose if your heart rate rises above 100 beats/min.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Clients should never self-adjust doses this way; a fast heart rate should be reported."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Your insulin dose will no longer be needed once your blood pressure is controlled.\""
+        },
+        "rationale": {
+          "en": "Incorrect. People with type 1 diabetes always need insulin; metoprolol has no glucose-lowering role."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Stop the drug if you feel tired during the first week.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Fatigue is a common early effect; stopping a beta blocker abruptly can cause rebound tachycardia, hypertension or angina."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Beta blockers can mask the adrenergic signs of hypoglycemia and may alter glucose control. Clients with diabetes should monitor glucose closely, recognize sweating and confusion as warning signs, and never stop a beta blocker abruptly."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/18-4-beta-adrenergic-blockers",
+        "section": "18.4 Beta-Adrenergic Blockers",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Practice Guidelines, Chapter 14: Hypoglycemia",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-14",
+        "section": "Treatment of hypoglycemia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-061",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A prescriber orders propranolol (a nonselective beta blocker) for several clients. For which clients should the nurse question the prescription before giving it? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client with severe Raynaud phenomenon and cold, painful fingers"
+        },
+        "rationale": {
+          "en": "Correct. Beta blockers can worsen peripheral vasospasm and the symptoms of Raynaud phenomenon, so the prescriber should be consulted."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client with a resting apical pulse of 48 beats/min"
+        },
+        "rationale": {
+          "en": "Correct. Beta blockers slow the heart rate further; the usual hold parameter is a rate below 60 beats/min."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client who takes propranolol to prevent migraines"
+        },
+        "rationale": {
+          "en": "Incorrect. Migraine prophylaxis is a recognized use of propranolol and is not a reason to question the order."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client with moderate persistent asthma who uses an inhaled corticosteroid daily"
+        },
+        "rationale": {
+          "en": "Correct. Nonselective beta blockade of beta-2 receptors in the airways can trigger bronchospasm; beta blockers are contraindicated in moderate to severe asthma."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A client with essential hypertension and a pulse of 88 beats/min"
+        },
+        "rationale": {
+          "en": "Incorrect. Hypertension with a normal heart rate is an appropriate situation for beta blocker therapy."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "A client with second-degree AV block on the cardiac monitor"
+        },
+        "rationale": {
+          "en": "Correct. Beta blockers slow AV conduction and can worsen heart block."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Question a beta blocker when the client has bradycardia, heart block, moderate to severe asthma or chronic lung disease (especially with nonselective agents) or worsening Raynaud phenomenon. Use it cautiously in clients with diabetes."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/18-4-beta-adrenergic-blockers",
+        "section": "18.4 Beta-Adrenergic Blockers",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-062",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is teaching a client who has been started on ramipril. Which instructions should the nurse include? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Take a daily potassium supplement to prevent low potassium"
+        },
+        "rationale": {
+          "en": "Incorrect. ACE inhibitors tend to raise potassium; supplements are given only if prescribed for a measured deficit."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stand up quickly to prevent dizziness after the first dose"
+        },
+        "rationale": {
+          "en": "Incorrect. First-dose hypotension is possible, so the client should change position slowly."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell your prescriber if you are pregnant or planning a pregnancy"
+        },
+        "rationale": {
+          "en": "Correct. ACE inhibitors can cause fetal injury and death, especially in the second and third trimesters."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Report a persistent dry cough to your prescriber"
+        },
+        "rationale": {
+          "en": "Correct. A nonproductive cough is a common ACE inhibitor effect; the prescriber may switch to another drug such as an ARB."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Avoid salt substitutes that contain potassium"
+        },
+        "rationale": {
+          "en": "Correct. ACE inhibitors reduce aldosterone and raise serum potassium; potassium-based salt substitutes increase the risk of hyperkalemia."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Seek emergency care right away for swelling of the lips, tongue or throat"
+        },
+        "rationale": {
+          "en": "Correct. Angioedema is a rare but potentially life-threatening effect of ACE inhibitors and can occur at any time during therapy."
+        }
+      }
+    ],
+    "answer": [
+      "c",
+      "d",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "ACE inhibitor teaching covers angioedema (an emergency), hyperkalemia (avoid potassium salt substitutes and supplements unless prescribed), dry cough, first-dose hypotension and avoidance in pregnancy."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/18-2-angiotensin-converting-enzyme-ace-inhibitors",
+        "section": "18.2 Angiotensin-Converting Enzyme (ACE) Inhibitors",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-063",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "Two hours after a dose of lisinopril, a client on a medical unit says their tongue feels thick. The nurse notes swelling of the lips and a hoarse voice. Which action should the nurse take first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the next scheduled antihypertensive early"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving more drug does not treat angioedema, and the ACE inhibitor itself is the likely cause."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Document the finding and reassess in 30 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Waiting is dangerous; airway swelling can progress quickly to obstruction."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Assess the airway and call the rapid response team"
+        },
+        "rationale": {
+          "en": "Correct. Tongue and lip swelling with hoarseness suggest ACE inhibitor angioedema affecting the airway. Airway assessment and urgent help come first, and the ACE inhibitor must be stopped."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Teach the client to avoid salt substitutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Teaching about potassium is unrelated to the immediate airway threat."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "ACE inhibitor angioedema is a medical emergency. Prioritize the airway (ABCs), call for urgent help, stop the drug and report it, and make sure the client is not given another ACE inhibitor in the future."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/18-2-angiotensin-converting-enzyme-ace-inhibitors",
+        "section": "18.2 Angiotensin-Converting Enzyme (ACE) Inhibitors",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-064",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client with heart failure takes valsartan and spironolactone. This morning's serum potassium is 5.9 mmol/L. Both drugs are due now. What should the nurse do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give both drugs and encourage foods rich in potassium"
+        },
+        "rationale": {
+          "en": "Incorrect. Both drugs raise potassium, and adding potassium-rich foods would worsen hyperkalemia."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hold both drugs, notify the prescriber and anticipate cardiac monitoring"
+        },
+        "rationale": {
+          "en": "Correct. ARBs and potassium-sparing diuretics both raise potassium. A level of 5.9 mmol/L risks dangerous dysrhythmias, so the doses should be held, the result reported and an ECG or monitoring anticipated."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give valsartan only, because spironolactone is a diuretic that lowers potassium"
+        },
+        "rationale": {
+          "en": "Incorrect. Spironolactone is potassium-sparing and raises potassium; both drugs contribute to hyperkalemia."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give both drugs and recheck the potassium tomorrow"
+        },
+        "rationale": {
+          "en": "Incorrect. Continuing both drugs with known hyperkalemia risks cardiac dysrhythmias before tomorrow's result."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "ARBs and ACE inhibitors raise potassium, and the risk is greater with potassium-sparing diuretics such as spironolactone. Monitor potassium, hold doses and report results above the normal range (about 3.5 to 5.0 mmol/L), and teach clients to avoid potassium salt substitutes."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/18-3-angiotensin-ii-receptor-blockers-arbs",
+        "section": "18.3 Angiotensin II Receptor Blockers (ARBs)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/18-6-diuretics",
+        "section": "18.6 Diuretics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-065",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "Complete the statements about diuretic therapy."
+    },
+    "template": {
+      "en": "A client taking furosemide is most at risk for [[b1]], which increases the risk of toxicity from [[b2]]. A client taking spironolactone should be taught to avoid [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "hypokalemia"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "hypercalcemia"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "hyperkalemia"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Loop diuretics such as furosemide cause loss of potassium in the urine, which can lead to hypokalemia."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "digoxin"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "metformin"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "levothyroxine"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Low potassium makes the heart more sensitive to digoxin, so clients taking both drugs need potassium monitoring."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "green leafy vegetables"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "potassium-based salt substitutes"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "calcium-rich dairy foods"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Spironolactone is potassium-sparing, so potassium salt substitutes can cause hyperkalemia."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Loop and thiazide diuretics waste potassium, which can trigger digoxin toxicity. Potassium-sparing diuretics such as spironolactone can cause hyperkalemia. Match teaching about potassium intake to the type of diuretic."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/18-6-diuretics",
+        "section": "18.6 Diuretics",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/19-6-adjunct-medications-used-in-heart-failure",
+        "section": "19.6 Adjunct Medications Used in Heart Failure: Cardiac Glycosides",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-066",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client has taken hydrochlorothiazide for 6 weeks. Which laboratory result should the nurse report to the prescriber?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Potassium 3.0 mmol/L"
+        },
+        "rationale": {
+          "en": "Correct. Thiazide diuretics cause potassium loss; 3.0 mmol/L is below the normal range (about 3.5 to 5.0 mmol/L) and can cause weakness and dysrhythmias."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Sodium 139 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This is within the normal range (about 135 to 145 mmol/L)."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Fasting glucose 5.4 mmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. Thiazides can raise glucose, but 5.4 mmol/L is a normal fasting value."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Creatinine 78 µmol/L"
+        },
+        "rationale": {
+          "en": "Incorrect. This creatinine is within the usual adult range and does not suggest kidney injury."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Thiazide diuretics can cause hypokalemia, hyponatremia, hyperglycemia and hyperuricemia. Monitor electrolytes, glucose and kidney function, and report potassium below the normal range."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/18-6-diuretics",
+        "section": "18.6 Diuretics",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-067",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "Complete the teaching for a client prescribed a transdermal nitroglycerin patch for stable angina."
+    },
+    "template": {
+      "en": "Apply the patch to a clean, hairless area and remove it for [[b1]] each day to prevent [[b2]]. Do not use the patch to treat [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "10 to 12 hours"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1 to 2 hours"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "30 minutes"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "A nitrate-free interval of about 10 to 12 hours, often overnight, keeps the drug working."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "skin cancer"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "hypokalemia"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "nitrate tolerance"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Continuous nitrate exposure causes tolerance, so the drug loses its anti-anginal effect."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a tension headache"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "high blood pressure"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "acute chest pain"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Patches act slowly and are for prevention; acute angina is treated with sublingual nitroglycerin and emergency care if pain persists."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Transdermal nitrates prevent angina. Rotate sites, avoid hairy skin, allow a daily nitrate-free interval of 10 to 12 hours to prevent tolerance, and use sublingual nitroglycerin, not a patch, for acute chest pain."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/18-7-nitrates",
+        "section": "18.7 Nitrates",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-068",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client in the emergency department reports crushing chest pain. Blood pressure is 128/76 mm Hg. Sublingual nitroglycerin is prescribed. Before giving it, which question is most important for the nurse to ask?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Do you have any allergies to shellfish or iodine?\""
+        },
+        "rationale": {
+          "en": "Incorrect. Iodine allergy matters for contrast media, not for nitroglycerin."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"When did you last eat or drink?\""
+        },
+        "rationale": {
+          "en": "Incorrect. Food intake does not affect the safety of sublingual nitroglycerin."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Do you take any medication for high cholesterol?\""
+        },
+        "rationale": {
+          "en": "Incorrect. Statins do not interact dangerously with nitrates."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Have you taken sildenafil, tadalafil or a similar drug in the past few days?\""
+        },
+        "rationale": {
+          "en": "Correct. PDE5 inhibitors combined with nitrates can cause profound, life-threatening hypotension. Recent use is a contraindication that must be ruled out first."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Nitrates are contraindicated with phosphodiesterase-5 inhibitors (sildenafil, tadalafil, vardenafil) because together they cause severe hypotension. Also hold nitrates and notify the prescriber if systolic BP is below 90 mm Hg."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/18-7-nitrates",
+        "section": "18.7 Nitrates",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-069",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is teaching a client who has been prescribed atorvastatin. Which statements by the client show correct understanding? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"I will call my provider if I have unexplained muscle pain or weakness.\""
+        },
+        "rationale": {
+          "en": "Correct. Myalgia, myopathy and rarely rhabdomyolysis are the main adverse effects of statins and must be reported."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Dark, cola-coloured urine is a reason to get help right away.\""
+        },
+        "rationale": {
+          "en": "Correct. Dark urine with muscle pain suggests rhabdomyolysis, which can cause acute kidney injury."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"I can drink large amounts of grapefruit juice with this pill.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Large amounts of grapefruit juice can raise levels of some statins (such as atorvastatin and simvastatin) and increase the risk of muscle toxicity."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"I should keep following a heart-healthy diet and stay active.\""
+        },
+        "rationale": {
+          "en": "Correct. Statins add to, and do not replace, lifestyle measures for cardiovascular risk reduction."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "\"If I forget a dose, I will take two the next day.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Doubling doses increases adverse effects; the client should take the next dose as scheduled."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "\"I will report yellowing of my skin or eyes.\""
+        },
+        "rationale": {
+          "en": "Correct. Liver injury is rare but possible; jaundice should be reported."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Statin teaching: report muscle pain or weakness and dark urine (rhabdomyolysis), report signs of liver injury, avoid large amounts of grapefruit with interacting statins, keep up lifestyle changes and do not double missed doses."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/21-2-statins-hmg-coa-reductase-inhibitors-and-pcsk9-inhibitors",
+        "section": "21.2 Statins (HMG-CoA Reductase Inhibitors) and PCSK9 Inhibitors",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-070",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse is preparing discharge teaching for a client newly started on warfarin for atrial fibrillation. Which instructions should the nurse include? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "If you miss a dose, take a double dose the next day"
+        },
+        "rationale": {
+          "en": "Incorrect. Doubling a dose raises the risk of bleeding; the client should follow the clinic's missed-dose instructions."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep all appointments for INR blood tests"
+        },
+        "rationale": {
+          "en": "Correct. Warfarin doses are adjusted based on the INR, so regular monitoring is essential."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Report black or tarry stools, blood in the urine or unusual bruising"
+        },
+        "rationale": {
+          "en": "Correct. These are signs of bleeding, the main adverse effect of warfarin."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Stop eating all green vegetables while you take warfarin"
+        },
+        "rationale": {
+          "en": "Incorrect. Vitamin K foods do not need to be avoided; large changes in intake are the problem."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Check with your pharmacist before starting any new medicine, herbal product or antibiotic"
+        },
+        "rationale": {
+          "en": "Correct. Many drugs and natural health products, especially antibiotics, change the INR. The INR is usually checked within about a week of starting an interacting drug."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Keep the amount of vitamin K in your diet consistent from week to week"
+        },
+        "rationale": {
+          "en": "Correct. Vitamin K opposes warfarin; a steady intake, not avoidance, keeps the INR stable."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "c",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "Warfarin teaching: keep vitamin K intake consistent, attend INR monitoring, recognize and report bleeding, check every new drug or natural health product for interactions, and never double doses."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Warfarin Therapy Management",
+        "publisher": "Government of British Columbia, BC Guidelines (Guidelines and Protocols Advisory Committee)",
+        "url": "https://www2.gov.bc.ca/gov/content/health/practitioner-professional-resources/bc-guidelines/warfarin",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-071",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client taking warfarin for atrial fibrillation (target INR 2.0 to 3.0) has a routine INR of 5.6. The client has no bleeding and feels well. Which order should the nurse anticipate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Protamine sulfate IV and recheck the INR in 1 hour"
+        },
+        "rationale": {
+          "en": "Incorrect. Protamine reverses heparin, not warfarin."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Vitamin K 10 mg IM today and continue the usual warfarin dose"
+        },
+        "rationale": {
+          "en": "Incorrect. IM vitamin K is avoided because absorption is unpredictable and it can cause a hematoma, and the warfarin dose should not continue unchanged."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hold warfarin, consider low-dose oral vitamin K, and recheck the INR"
+        },
+        "rationale": {
+          "en": "Correct. For an INR above 5 without bleeding, warfarin is held and low-dose oral vitamin K (such as 1 to 2 mg) may be given if bleeding risk is high, with a repeat INR to guide restarting."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Continue warfarin and recheck the INR at the next monthly visit"
+        },
+        "rationale": {
+          "en": "Incorrect. Bleeding risk rises steeply with an INR between 5 and 9, so closer action and follow-up are needed."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Reversing warfarin uses vitamin K. Oral low doses are preferred when there is no bleeding, and IV vitamin K plus prothrombin complex concentrate are reserved for serious bleeding. Avoid the SC and IM routes. Most clients have a target INR of 2 to 3, and bleeding risk climbs sharply above 5."
+    },
+    "references": [
+      {
+        "title": "Warfarin Therapy Management",
+        "publisher": "Government of British Columbia, BC Guidelines (Guidelines and Protocols Advisory Committee)",
+        "url": "https://www2.gov.bc.ca/gov/content/health/practitioner-professional-resources/bc-guidelines/warfarin",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the INR threshold and oral vitamin K dose (1 to 2 mg) match current Thrombosis Canada / BC guidance."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-072",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse is teaching a client who has been started on apixaban twice daily for atrial fibrillation. Which statement by the client indicates understanding?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"I won't need regular INR tests, but I must not skip doses because the protection wears off within about a day.\""
+        },
+        "rationale": {
+          "en": "Correct. DOACs need no routine INR monitoring, and their short half-life (about 12 hours) means missed doses quickly leave the client unprotected against stroke."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"I need to avoid all foods that contain vitamin K.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Vitamin K intake does not affect apixaban; dietary vitamin K matters for warfarin."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"I'll take ibuprofen for my back pain because it's safer than acetaminophen.\""
+        },
+        "rationale": {
+          "en": "Incorrect. NSAIDs add to the bleeding risk of anticoagulants; acetaminophen is usually the safer choice."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"If I see blood in my stool, I'll wait until my next yearly check-up to mention it.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Signs of bleeding must be reported promptly; potentially serious bleeding needs emergency care."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "DOACs (apixaban, rivaroxaban, edoxaban, dabigatran) need no routine coagulation monitoring, but adherence is critical because of their short half-lives. Check kidney function and CBC before and during therapy, avoid NSAIDs and teach the signs of bleeding and stroke."
+    },
+    "references": [
+      {
+        "title": "Direct Oral Anticoagulants (DOACs)",
+        "publisher": "Government of British Columbia, BC Guidelines (Guidelines and Protocols Advisory Committee)",
+        "url": "https://www2.gov.bc.ca/gov/content/health/practitioner-professional-resources/bc-guidelines/doac",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-073",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A nurse is comparing warfarin with apixaban to plan client teaching. For each statement, indicate whether it applies to warfarin, apixaban, or both."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Requires regular INR testing to adjust the dose"
+        },
+        "rationale": {
+          "en": "Warfarin. Warfarin dosing is titrated to the INR; INR and aPTT do not reliably measure DOAC effect."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Effect is reversed with vitamin K"
+        },
+        "rationale": {
+          "en": "Warfarin. Warfarin blocks vitamin K-dependent clotting factors; vitamin K does not reverse factor Xa inhibitors."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Is the anticoagulant used for a client with a mechanical heart valve"
+        },
+        "rationale": {
+          "en": "Warfarin. DOACs are not used with mechanical heart valves; warfarin is the oral anticoagulant of choice."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Dose may be adjusted based on creatinine clearance, age and weight"
+        },
+        "rationale": {
+          "en": "Apixaban. DOAC dosing depends on kidney function (Cockcroft-Gault creatinine clearance), age and weight, so kidney function is checked regularly."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Bleeding risk increases when taken with NSAIDs"
+        },
+        "rationale": {
+          "en": "Both. NSAIDs and antiplatelet drugs add to the bleeding risk of every anticoagulant."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Most of the effect is lost within about a day of a missed dose"
+        },
+        "rationale": {
+          "en": "Apixaban. Its half-life is about 12 hours, so missed doses quickly leave the client unprotected; warfarin's effect lasts for days."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Warfarin"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Apixaban"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Both"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c3",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Warfarin: INR-guided dosing, vitamin K interactions and reversal, and use with mechanical valves. DOACs: fixed dosing adjusted for kidney function, age and weight, no routine INR monitoring, short half-life, so adherence is critical. Both carry bleeding risk that NSAIDs increase."
+    },
+    "references": [
+      {
+        "title": "Direct Oral Anticoagulants (DOACs)",
+        "publisher": "Government of British Columbia, BC Guidelines (Guidelines and Protocols Advisory Committee)",
+        "url": "https://www2.gov.bc.ca/gov/content/health/practitioner-professional-resources/bc-guidelines/doac",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Warfarin Therapy Management",
+        "publisher": "Government of British Columbia, BC Guidelines (Guidelines and Protocols Advisory Committee)",
+        "url": "https://www2.gov.bc.ca/gov/content/health/practitioner-professional-resources/bc-guidelines/warfarin",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-074",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client on day 7 of a continuous IV heparin infusion for pulmonary embolism has a platelet count of 62 × 10⁹/L; the baseline was 210 × 10⁹/L. The client's left calf is newly swollen. Which action should the nurse take?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Increase the heparin rate because the client has a new clot"
+        },
+        "rationale": {
+          "en": "Incorrect. A new clot with falling platelets suggests HIT, which is worsened, not treated, by more heparin."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stop the heparin infusion and notify the prescriber immediately"
+        },
+        "rationale": {
+          "en": "Correct. A drop in platelets of more than 50% 5 to 10 days after starting heparin, with a new thrombosis, suggests heparin-induced thrombocytopenia. All heparin must be stopped and a non-heparin anticoagulant started."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give protamine sulfate and continue to monitor the aPTT"
+        },
+        "rationale": {
+          "en": "Incorrect. Protamine reverses heparin's anticoagulant effect but does not treat HIT, and leaving the client without anticoagulation risks more clotting."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Switch the heparin flushes to enoxaparin injections"
+        },
+        "rationale": {
+          "en": "Incorrect. Low-molecular-weight heparin cross-reacts in HIT and must also be avoided."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Heparin-induced thrombocytopenia is an immune reaction that causes a large fall in platelets, typically 5 to 10 days after heparin starts, and paradoxical thrombosis. Stop all heparin, including flushes and LMWH, notify the prescriber and expect a non-heparin anticoagulant (such as argatroban). Document the reaction as an allergy."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-075",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "Complete the statements about anticoagulant monitoring."
+    },
+    "template": {
+      "en": "The effect of a continuous IV unfractionated heparin infusion is monitored with the [[b1]] or anti-Xa level. The antidote for heparin is [[b2]]. Warfarin therapy is monitored with the [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "aPTT"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "platelet count"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "INR"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "IV heparin is titrated to the aPTT or anti-Xa level according to the institution's protocol, usually checked about every 6 hours during titration."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "naloxone"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "protamine sulfate"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "vitamin K"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "Protamine sulfate binds and neutralizes heparin; vitamin K reverses warfarin."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "anti-Xa level"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "aPTT"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "INR"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "The INR, calculated from the prothrombin time, guides warfarin dosing; most clients target 2 to 3."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Match the test and antidote to the drug. Unfractionated heparin: aPTT or anti-Xa, reversed with protamine. Warfarin: INR, reversed with vitamin K (plus prothrombin complex concentrate for serious bleeding). Also check platelets during heparin therapy because of the risk of HIT."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-076",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client is discharged on ASA 81 mg and clopidogrel after a coronary stent was placed. Which instructions should the nurse include? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell your dentist and any surgeon that you take these drugs"
+        },
+        "rationale": {
+          "en": "Correct. Procedures need planning because P2Y12 inhibitors are often held for 5 to 7 days before surgery, but only on the cardiologist's advice."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Check with a pharmacist before taking over-the-counter pain relievers such as ibuprofen"
+        },
+        "rationale": {
+          "en": "Correct. NSAIDs increase GI bleeding risk when added to antiplatelet drugs."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Expect to have INR blood tests every week"
+        },
+        "rationale": {
+          "en": "Incorrect. Antiplatelet drugs do not need INR monitoring; the INR monitors warfarin."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Do not stop either drug unless your cardiologist tells you to"
+        },
+        "rationale": {
+          "en": "Correct. Stopping antiplatelet therapy early can cause stent thrombosis and myocardial infarction."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Take an extra clopidogrel tablet if you feel chest pain"
+        },
+        "rationale": {
+          "en": "Incorrect. Chest pain needs emergency assessment (call 9-1-1), not extra antiplatelet doses."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Report black, tarry stools or vomit that looks like coffee grounds"
+        },
+        "rationale": {
+          "en": "Correct. Dual antiplatelet therapy raises the risk of GI bleeding, which must be reported promptly."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Antiplatelet teaching: recognize and report bleeding, avoid NSAIDs, tell all providers before procedures, and never stop dual antiplatelet therapy after a stent without the cardiologist, because stent thrombosis can be fatal."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/20-3-antiplatelets",
+        "section": "20.3 Antiplatelets",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-077",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "At 2100, a client is prescribed insulin glargine 18 units and insulin lispro 4 units for a high bedtime glucose. How should the nurse give these insulins?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Draw up lispro first, then glargine, in the same syringe"
+        },
+        "rationale": {
+          "en": "Incorrect. The clear-before-cloudy mixing rule applies to regular insulin with NPH; glargine must not be mixed with any insulin."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Draw up glargine first, then lispro, in the same syringe"
+        },
+        "rationale": {
+          "en": "Incorrect. Mixing in either order changes glargine's acidic formulation and its long, peakless action."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give only the glargine and hold the lispro until morning"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse cannot omit a prescribed correction dose without consulting the prescriber."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give them as two separate injections at different sites"
+        },
+        "rationale": {
+          "en": "Correct. Glargine must not be mixed or diluted with other insulins, so each insulin is given as a separate injection."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Long-acting basal insulins such as glargine are not mixed with other insulins. Only specific combinations, such as regular insulin with NPH, may be mixed (clear before cloudy). Use independent double checks for insulin, a high-alert medication."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+        "section": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm that the lispro correction-dose scenario matches typical Canadian hospital insulin order sets."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-078",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "For each insulin, indicate its category of action."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Insulin lispro"
+        },
+        "rationale": {
+          "en": "Rapid-acting. Onset in about 10 to 15 minutes, so it is given just before or with a meal, with food available."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Regular (human) insulin"
+        },
+        "rationale": {
+          "en": "Short-acting. Onset in about 30 minutes, so it is given about 30 minutes before a meal; it is the insulin used IV."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "NPH (isophane) insulin"
+        },
+        "rationale": {
+          "en": "Intermediate-acting. A cloudy suspension with a peak several hours after injection that must be gently rolled to mix."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Insulin glargine"
+        },
+        "rationale": {
+          "en": "Long-acting. Provides basal coverage for about 24 hours with no pronounced peak; it is clear and must not be mixed."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Rapid-acting"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Short-acting"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Intermediate-acting"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Long-acting"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4"
+    },
+    "rationale": {
+      "en": "Knowing the insulin category lets the nurse time doses with meals and anticipate when hypoglycemia is most likely (around the peak). Rapid- and short-acting insulins cover meals, NPH covers part of the day, and long-acting insulins provide basal coverage."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+        "section": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-079",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A conscious adult client with type 2 diabetes is shaky and sweaty. The capillary blood glucose is 3.2 mmol/L. Complete the nurse's plan."
+    },
+    "template": {
+      "en": "Give [[b1]] of fast-acting carbohydrate, such as glucose tablets, then recheck the blood glucose in [[b2]]. Repeat the treatment if the glucose is still below [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "50 g"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5 g"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "15 g"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Diabetes Canada recommends 15 g of carbohydrate, preferably glucose or sucrose tablets or solution, for mild to moderate hypoglycemia in adults."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "5 minutes"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "60 minutes"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "15 minutes"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Recheck after 15 minutes, which gives the carbohydrate time to raise the blood glucose."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "4.0 mmol/L"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2.0 mmol/L"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "7.0 mmol/L"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Hypoglycemia is treated until the glucose is at least 4.0 mmol/L; then the client has their usual meal or a snack."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Diabetes Canada's \"rule of 15\" for adults: give 15 g of fast-acting carbohydrate, recheck in 15 minutes and repeat if the glucose is still below 4.0 mmol/L. For an unconscious client, give glucagon (or IV glucose if access is available) and call for help."
+    },
+    "references": [
+      {
+        "title": "Clinical Practice Guidelines, Chapter 14: Hypoglycemia",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/full-guidelines/chapter-14",
+        "section": "Treatment of hypoglycemia",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-080",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with type 2 diabetes is starting metformin. Which points should the nurse include in the teaching? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Hold metformin and contact your provider if you are vomiting or cannot keep fluids down"
+        },
+        "rationale": {
+          "en": "Correct. Metformin is on Diabetes Canada's sick-day list, because dehydration can reduce kidney clearance and raise the risk of adverse effects."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Limit alcohol, which increases the risk of lactic acidosis"
+        },
+        "rationale": {
+          "en": "Correct. Heavy alcohol use increases the risk of metformin-associated lactic acidosis."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Stop metformin if your stools become loose in the first week"
+        },
+        "rationale": {
+          "en": "Incorrect. Early GI upset usually improves; the client should report it rather than stop on their own."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell staff you take metformin before any test that uses iodinated contrast dye"
+        },
+        "rationale": {
+          "en": "Correct. Metformin may be held around contrast studies when kidney function is reduced, because of the risk of lactic acidosis."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Take metformin with meals to reduce stomach upset"
+        },
+        "rationale": {
+          "en": "Correct. GI effects such as nausea and diarrhea are common at the start and are lessened when the drug is taken with food."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Expect frequent low blood glucose when metformin is used alone"
+        },
+        "rationale": {
+          "en": "Incorrect. Metformin alone rarely causes hypoglycemia; the risk rises when it is combined with insulin or a sulfonylurea."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ],
+    "rationale": {
+      "en": "Metformin teaching: take with meals, report GI effects, avoid excess alcohol, hold it on sick days when dehydrated (SADMANS) and around iodinated contrast when kidney function is reduced. Long-term use can lower vitamin B12."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/28-3-oral-antidiabetic-drugs",
+        "section": "28.3 Oral Antidiabetic Drugs",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Practice Guidelines, Appendix 8: Sick-Day Medication List",
+        "publisher": "Diabetes Canada",
+        "url": "https://www.diabetes.ca/for-professionals/appendices/appendix-8",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

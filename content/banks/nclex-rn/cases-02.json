@@ -1,0 +1,406 @@
+[
+  {
+    "id": "nclex-rn-case-011",
+    "title": {
+      "en": "Postpartum client with heavy bleeding after birth"
+    },
+    "tabs": [
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' Notes"
+        },
+        "content": {
+          "en": "Day 0, 1015 h. 32-year-old client, G2 P2, had a spontaneous vaginal birth at 0915 h after an 18-hour labour induced with oxytocin. Newborn weight 4.3 kg. Placenta delivered spontaneously and intact at 0925 h. First-degree perineal laceration repaired. Epidural catheter removed at 0945 h. Last void at 0500 h. Oxytocin infusion running per the postpartum protocol.\n\nAssessment at 1015 h: Fundus soft and boggy, palpated 2 cm above the umbilicus and displaced to the right. Perineal pad saturated in 15 minutes with several large clots. Lochia is dark red. Perineal repair intact with mild edema. Client reports feeling dizzy and thirsty. Newborn breastfeeding with an effective latch."
+        }
+      },
+      {
+        "id": "history",
+        "label": {
+          "en": "History"
+        },
+        "content": {
+          "en": "Asthma since childhood; uses a salbutamol inhaler as needed, last used 3 weeks ago. No known drug allergies. Previous birth 3 years ago without complications. Hemoglobin on admission 118 g/L. Blood type O positive."
+        }
+      },
+      {
+        "id": "vitals",
+        "label": {
+          "en": "Vital Signs"
+        },
+        "content": {
+          "en": "0930 h: BP 118/72 mm Hg, HR 84/min, RR 18/min, T 37.2 °C, SpO2 98% on room air.\n1015 h: BP 102/60 mm Hg, HR 108/min, RR 22/min, T 37.3 °C, SpO2 97% on room air."
+        }
+      },
+      {
+        "id": "orders",
+        "label": {
+          "en": "Provider Orders"
+        },
+        "content": {
+          "en": "Oxytocin infusion per postpartum hemorrhage (PPH) protocol.\nMethylergonovine 0.2 mg IM PRN for uterine atony.\nCarboprost 250 mcg IM PRN for uterine atony.\nMisoprostol PRN per PPH protocol.\nTranexamic acid 1 g IV over 10 minutes PRN per PPH protocol.\nStraight (in-and-out) urinary catheter PRN for retention.\nCBC STAT PRN."
+        }
+      }
+    ]
+  },
+  {
+    "id": "nclex-rn-case-012",
+    "title": {
+      "en": "Hypertension at 35 weeks of pregnancy"
+    },
+    "tabs": [
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' Notes"
+        },
+        "content": {
+          "en": "1400 h, obstetric triage. 27-year-old client, G1 P0, at 35 weeks' gestation. Reports a headache since this morning that did not improve with acetaminophen 650 mg, \"seeing spots\", and pain in the upper abdomen under the ribs. Says her rings feel tight. Fetal movements are active. Mild swelling of the ankles at the end of the day. Deep tendon reflexes 3+ with 2 beats of ankle clonus. Urine dipstick protein 3+.\nPrenatal record: BP 112/70 mm Hg at 20 weeks; 128/82 mm Hg at 32 weeks."
+        }
+      },
+      {
+        "id": "vitals",
+        "label": {
+          "en": "Vital Signs"
+        },
+        "content": {
+          "en": "1400 h: BP 162/108 mm Hg, HR 92/min, RR 18/min, T 36.9 °C, SpO2 98% on room air.\n1415 h: BP 164/110 mm Hg on repeat measurement.\nFetal heart rate: baseline 140/min with moderate variability, no decelerations."
+        }
+      },
+      {
+        "id": "labs",
+        "label": {
+          "en": "Laboratory Results"
+        },
+        "content": {
+          "en": "Hemoglobin 118 g/L\nPlatelets 92 × 10⁹/L\nAST 110 U/L\nALT 98 U/L\nCreatinine 70 µmol/L"
+        }
+      },
+      {
+        "id": "orders",
+        "label": {
+          "en": "Provider Orders"
+        },
+        "content": {
+          "en": "Admit to the labour and birth unit.\nMagnesium sulfate 4 g IV loading dose over 20 minutes, then 1 g/h.\nLabetalol 20 mg IV now for BP 160/110 mm Hg or higher, per protocol.\nContinuous electronic fetal monitoring.\nIndwelling urinary catheter; strict intake and output.\nCBC, liver enzymes and creatinine every 6 hours; magnesium level per protocol."
+        }
+      }
+    ]
+  },
+  {
+    "id": "nclex-rn-case-013",
+    "title": {
+      "en": "Newborn of a parent with gestational diabetes"
+    },
+    "tabs": [
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' Notes"
+        },
+        "content": {
+          "en": "Term newborn born at 39 weeks by vaginal birth at 0800 h. Birthing parent is 34 years old with gestational diabetes treated with insulin. Birth weight 4.4 kg (large for gestational age). Apgar scores 8 and 9. Skin-to-skin after birth; breastfed briefly at 0830 h.\n\n1000 h assessment: Newborn is jittery when unwrapped; the tremors stop when the limbs are held. Axillary temperature 36.2 °C. Weak suck; falls asleep after a few seconds at the breast. Hands and feet bluish; trunk pink. RR 52/min, HR 148/min. Milia on the nose. Heel-stick blood glucose 2.1 mmol/L."
+        }
+      },
+      {
+        "id": "orders",
+        "label": {
+          "en": "Newborn Hypoglycemia Protocol"
+        },
+        "content": {
+          "en": "If blood glucose is below 2.6 mmol/L and the newborn can feed: give 40% dextrose gel 0.5 mL/kg buccally, then breastfeed (or give expressed colostrum); recheck glucose 30 minutes after the feed.\nIf glucose is below 1.8 mmol/L, or the newborn has seizures, apnea or marked lethargy, or glucose stays low after 2 gel treatments: notify the provider STAT for IV dextrose.\nKeep the newborn warm; skin-to-skin is encouraged."
+        }
+      }
+    ]
+  },
+  {
+    "id": "nclex-rn-case-014",
+    "title": {
+      "en": "Toddler with vomiting and diarrhea"
+    },
+    "tabs": [
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' Notes"
+        },
+        "content": {
+          "en": "1100 h, emergency department triage. 18-month-old brought in by parents with 3 days of vomiting and watery diarrhea (8 stools yesterday). A child at the same daycare had a similar illness. Parent reports 1 wet diaper in the past 12 hours and says the child \"cries without tears.\" Child is irritable but consolable by a parent. Mucous membranes dry, eyes appear sunken, capillary refill 3 seconds. No blood in stools. Weight 11.0 kg (12.0 kg at a clinic visit last week)."
+        }
+      },
+      {
+        "id": "vitals",
+        "label": {
+          "en": "Vital Signs"
+        },
+        "content": {
+          "en": "T 38.2 °C, HR 150/min, RR 30/min, BP 90/56 mm Hg, SpO2 99% on room air."
+        }
+      },
+      {
+        "id": "labs",
+        "label": {
+          "en": "Laboratory Results"
+        },
+        "content": {
+          "en": "Sodium 136 mmol/L\nPotassium 3.3 mmol/L\nChloride 106 mmol/L\nBicarbonate 17 mmol/L\nGlucose 3.9 mmol/L\nUrea 7.8 mmol/L"
+        }
+      },
+      {
+        "id": "orders",
+        "label": {
+          "en": "Provider Orders"
+        },
+        "content": {
+          "en": "Oral rehydration solution (ORS) trial: small, frequent amounts; reassess hydration hourly.\nWeigh all diapers; strict intake and output.\nIf ORS fails: insert IV and give 0.9% sodium chloride 20 mL/kg bolus, then reassess."
+        }
+      }
+    ]
+  },
+  {
+    "id": "nclex-rn-case-015",
+    "title": {
+      "en": "School-age child with an asthma exacerbation"
+    },
+    "tabs": [
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' Notes"
+        },
+        "content": {
+          "en": "1930 h, emergency department. 7-year-old with asthma brought in by a parent. Cold symptoms for 2 days. Since this afternoon has used salbutamol 2 puffs every 2 hours with little relief. Uses a fluticasone inhaler \"when she remembers.\" Child is sitting upright, leaning forward with hands on knees, speaking in 2- to 3-word phrases, and looks anxious. Suprasternal and intercostal retractions. Expiratory wheezes heard in all lung fields. Clear nasal discharge. Weight 24 kg."
+        }
+      },
+      {
+        "id": "vitals",
+        "label": {
+          "en": "Vital Signs"
+        },
+        "content": {
+          "en": "T 37.6 °C, HR 136/min, RR 38/min, BP 104/66 mm Hg, SpO2 89% on room air."
+        }
+      },
+      {
+        "id": "orders",
+        "label": {
+          "en": "Provider Orders"
+        },
+        "content": {
+          "en": "Oxygen to keep SpO2 at 92% or higher.\nSalbutamol by metered-dose inhaler (MDI) with spacer every 20 minutes for 3 doses.\nIpratropium by MDI with spacer with each of the first 3 salbutamol doses.\nDexamethasone PO once.\nContinuous cardiorespiratory and SpO2 monitoring; reassess after each treatment."
+        }
+      }
+    ]
+  },
+  {
+    "id": "nclex-rn-case-016",
+    "title": {
+      "en": "Older adult with sudden confusion"
+    },
+    "tabs": [
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' Notes"
+        },
+        "content": {
+          "en": "0800 h, medical unit. 84-year-old client admitted from home with his daughter. French is his first language; he speaks some English. History of mild Alzheimer disease diagnosed 2 years ago. Daughter reports that at baseline he is oriented to person and place, follows conversations, walks with a walker, and is continent.\n\nSince yesterday afternoon he has been confused and \"not himself\", drowsy at times, then restless and picking at his blankets. He loses track of the conversation and cannot keep his attention on questions. New urinary incontinence since yesterday. He has eaten and drunk little for 2 days. Urine cloudy and foul-smelling. He has been forgetful of recent events for 2 years. He walks with a walker and wears hearing aids and glasses. No facial droop; moves all limbs equally; speech not slurred."
+        }
+      },
+      {
+        "id": "meds",
+        "label": {
+          "en": "Home Medications"
+        },
+        "content": {
+          "en": "Oxybutynin 5 mg PO twice daily (started 10 days ago for urinary urgency).\nDiphenhydramine 25 mg PO at bedtime (over the counter, for sleep, for 1 month).\nAmlodipine 5 mg PO daily.\nDonepezil 5 mg PO daily."
+        }
+      },
+      {
+        "id": "vitals",
+        "label": {
+          "en": "Vital Signs"
+        },
+        "content": {
+          "en": "T 38.1 °C, HR 104/min, BP 108/64 mm Hg, RR 20/min, SpO2 95% on room air."
+        }
+      },
+      {
+        "id": "labs",
+        "label": {
+          "en": "Laboratory Results"
+        },
+        "content": {
+          "en": "WBC 13.8 × 10⁹/L\nSodium 147 mmol/L\nCreatinine 132 µmol/L (baseline 88 µmol/L)\nUrinalysis: positive for nitrites and leukocyte esterase\nUrine culture: pending"
+        }
+      },
+      {
+        "id": "orders",
+        "label": {
+          "en": "Provider Orders"
+        },
+        "content": {
+          "en": "Urine culture before the first antibiotic dose.\nCeftriaxone IV every 24 hours.\n0.9% sodium chloride IV at 75 mL/h.\nHold oxybutynin and diphenhydramine.\nConfusion Assessment Method (CAM) every shift.\nFall precautions."
+        }
+      }
+    ]
+  },
+  {
+    "id": "nclex-rn-case-017",
+    "title": {
+      "en": "Adult with alcohol withdrawal after a fall"
+    },
+    "tabs": [
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' Notes"
+        },
+        "content": {
+          "en": "Day 2, 0700 h, medical unit. 52-year-old client admitted yesterday after a fall at home with a right distal radius fracture (cast applied) and a scalp laceration. CT head negative. Reports drinking about 12 beers a day for many years. Last drink about 32 hours ago.\n\nClient is restless and anxious. His hands tremble when extended and he is sweating heavily. Reports nausea. Says he sees \"bugs crawling on the wall.\" Oriented to person and place, not to date. Right forearm cast intact; fingers warm and pink with brisk capillary refill. CIWA-Ar score 22."
+        }
+      },
+      {
+        "id": "vitals",
+        "label": {
+          "en": "Vital Signs"
+        },
+        "content": {
+          "en": "BP 164/98 mm Hg, HR 118/min, RR 22/min, T 37.9 °C, SpO2 96% on room air."
+        }
+      },
+      {
+        "id": "labs",
+        "label": {
+          "en": "Laboratory Results"
+        },
+        "content": {
+          "en": "Magnesium 0.62 mmol/L\nPotassium 3.4 mmol/L\nGlucose 4.8 mmol/L\nAST 92 U/L\nALT 48 U/L\nPlatelets 110 × 10⁹/L"
+        }
+      },
+      {
+        "id": "orders",
+        "label": {
+          "en": "Provider Orders"
+        },
+        "content": {
+          "en": "CIWA-Ar every hour while the score is 10 or higher.\nLorazepam IV per the symptom-triggered alcohol withdrawal protocol.\nThiamine 100 mg IV daily, before any dextrose-containing fluid.\nMagnesium sulfate IV replacement per protocol.\nSeizure precautions; fall precautions.\n0.9% sodium chloride IV at 100 mL/h."
+        }
+      }
+    ]
+  },
+  {
+    "id": "nclex-rn-case-018",
+    "title": {
+      "en": "Young adult with suicidal thoughts in the emergency department"
+    },
+    "tabs": [
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' Notes"
+        },
+        "content": {
+          "en": "2300 h, emergency department. 19-year-old university student who uses they/them pronouns, brought in by their roommate. The roommate found a text the client sent to friends: \"Thank you for everything. I'm sorry.\" The client recently ended a two-year relationship and is failing two courses. Last week they gave their guitar to their brother. They say, \"Everyone would be better off without me.\" They have been saving their prescribed sertraline and have about 40 tablets at home. They drank 4 beers tonight. History of self-harm (cutting) at age 16.\n\nWhen asked directly, the client says they planned to take all the tablets tomorrow when the roommate is away. The client is calm and answers questions. They are close to their older sister, who is on her way, and say their cat \"needs me.\""
+        }
+      },
+      {
+        "id": "vitals",
+        "label": {
+          "en": "Vital Signs"
+        },
+        "content": {
+          "en": "BP 122/78 mm Hg, HR 88/min, RR 16/min, T 36.8 °C, SpO2 99% on room air."
+        }
+      },
+      {
+        "id": "orders",
+        "label": {
+          "en": "Provider Orders"
+        },
+        "content": {
+          "en": "Constant one-to-one observation.\nPsychiatry consultation.\nSearch belongings per ED policy."
+        }
+      }
+    ]
+  },
+  {
+    "id": "nclex-rn-case-019",
+    "title": {
+      "en": "Long-term care resident who fell at night"
+    },
+    "tabs": [
+      {
+        "id": "history",
+        "label": {
+          "en": "History"
+        },
+        "content": {
+          "en": "88-year-old resident of a long-term care home. Osteoporosis, mild vascular dementia, heart failure and insomnia. Walks with a walker. Prefers to go to the toilet on her own at night. Her daughter is her power of attorney for personal care (substitute decision-maker).\nMedications: furosemide 40 mg PO at 2000 h; lorazepam 0.5 mg PO at bedtime; alendronate weekly; vitamin D daily."
+        }
+      },
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' Notes"
+        },
+        "content": {
+          "en": "0310 h. The PSW found the resident on the floor between the bed and the bathroom. Her walker was against the far wall. She says she \"needed to get to the toilet.\" She is wearing socks without grips. The bed is in a low position; the bed alarm was not turned on. The night light in the bathroom is on.\n\nRight leg is shortened and externally rotated. Reports right hip and groin pain 9/10 with any movement. Unable to lift or move the right leg. Right foot warm, pedal pulse palpable, can wiggle toes. Alert and oriented to person (her baseline). 2 cm skin tear on the left forearm."
+        }
+      },
+      {
+        "id": "vitals",
+        "label": {
+          "en": "Vital Signs"
+        },
+        "content": {
+          "en": "0315 h: BP 148/86 mm Hg, HR 102/min, RR 20/min, T 36.6 °C, SpO2 96% on room air."
+        }
+      }
+    ]
+  },
+  {
+    "id": "nclex-rn-case-020",
+    "title": {
+      "en": "Adult with cellulitis and MRSA"
+    },
+    "tabs": [
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' Notes"
+        },
+        "content": {
+          "en": "0900 h, medical unit. 61-year-old client with type 2 diabetes admitted overnight from the emergency department with cellulitis of the left lower leg. Lives with their partner.\n\nLeft lower leg: red, warm, swollen and tender; borders were marked with a skin marker at 0300 h. Redness now extends 3 cm beyond the marked border. Small open area on the shin with yellow purulent drainage. Reports pain 7/10 and chills. Right leg intact. Pedal pulses palpable in both feet. Alert and oriented."
+        }
+      },
+      {
+        "id": "vitals",
+        "label": {
+          "en": "Vital Signs"
+        },
+        "content": {
+          "en": "0900 h: T 38.6 °C, HR 108/min, RR 22/min, BP 112/70 mm Hg, SpO2 97% on room air."
+        }
+      },
+      {
+        "id": "labs",
+        "label": {
+          "en": "Laboratory Results"
+        },
+        "content": {
+          "en": "WBC 15.2 × 10⁹/L\nLactate 1.8 mmol/L\nCapillary blood glucose 14.2 mmol/L\nCreatinine 84 µmol/L\nWound culture (preliminary): methicillin-resistant Staphylococcus aureus (MRSA)"
+        }
+      },
+      {
+        "id": "orders",
+        "label": {
+          "en": "Provider Orders"
+        },
+        "content": {
+          "en": "Contact precautions.\nVancomycin IV per pharmacy dosing; trough level before the 4th dose.\nBlood cultures × 2 before the next antibiotic dose.\nElevate the left leg.\nAcetaminophen PO PRN for pain or fever.\nInsulin per protocol."
+        }
+      }
+    ]
+  }
+]

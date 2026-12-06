@@ -1,0 +1,1173 @@
+[
+  {
+    "id": "rex-pn-management-of-care-051",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Kaur speaks Punjabi and very little English. The RPN needs her consent for a new wound care treatment that the RPN will provide. Her 12-year-old grandson offers to interpret. Which actions are appropriate? Select all that apply.",
+      "fr": "Mme Kaur parle pendjabi et très peu anglais. L'IAA doit obtenir son consentement pour un nouveau traitement de plaie qu'elle donnera elle-même. Son petit-fils de 12 ans offre d'interpréter. Quelles actions sont appropriées? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Arrange a qualified interpreter, in person or by phone or video",
+          "fr": "Faire appel à un interprète qualifié, en personne, par téléphone ou par vidéo"
+        },
+        "rationale": {
+          "en": "Correct. Informed consent depends on the client understanding the information; a qualified interpreter supports accurate, confidential communication.",
+          "fr": "Bonne réponse. Le consentement éclairé exige que la cliente comprenne l'information; un interprète qualifié favorise une communication exacte et confidentielle."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Accept the grandson's offer to interpret, since family knows her best",
+          "fr": "Accepter l'offre du petit-fils d'interpréter, puisque la famille la connaît le mieux"
+        },
+        "rationale": {
+          "en": "Incorrect. A child may not convey medical information accurately and may filter what is said; it also compromises her privacy.",
+          "fr": "Incorrect. Un enfant peut ne pas transmettre l'information médicale avec exactitude et peut filtrer les propos; cela compromet aussi sa vie privée."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask her to explain the treatment back in her own words through the interpreter",
+          "fr": "Lui demander de reformuler le traitement dans ses propres mots par l'intermédiaire de l'interprète"
+        },
+        "rationale": {
+          "en": "Correct. Checking understanding confirms she can understand and appreciate the decision.",
+          "fr": "Bonne réponse. Vérifier sa compréhension confirme qu'elle peut comprendre et évaluer la décision."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Document the interpreter's involvement in the consent discussion",
+          "fr": "Consigner la participation de l'interprète à la discussion sur le consentement"
+        },
+        "rationale": {
+          "en": "Correct. CNO requires documenting relevant communication, including with interpreters.",
+          "fr": "Bonne réponse. L'OIIO exige de consigner les communications pertinentes, y compris avec les interprètes."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Proceed if she nods and smiles while the RPN explains in English",
+          "fr": "Procéder si elle hoche la tête et sourit pendant que l'IAA explique en anglais"
+        },
+        "rationale": {
+          "en": "Incorrect. Nodding is not evidence of understanding; consent obtained this way would not be informed.",
+          "fr": "Incorrect. Un hochement de tête ne prouve pas la compréhension; un consentement ainsi obtenu ne serait pas éclairé."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "For consent to be informed, the client must receive and understand the information a reasonable person would need. Nurses assess and meet clients' language and communication needs in ways they understand, check understanding, and document communication with interpreters (HCCA s. 11; CNO Code of Conduct 2.5; Documentation).",
+      "fr": "Pour que le consentement soit éclairé, la cliente doit recevoir et comprendre l'information dont une personne raisonnable aurait besoin. L'infirmière évalue les besoins linguistiques et de communication et y répond d'une façon que la cliente comprend, vérifie la compréhension et consigne les communications avec les interprètes (LCSS, art. 11; OIIO, Code de conduite 2.5; Documentation)."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 2, statement 2.5",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 11 Informed consent",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Documentation",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf",
+        "section": "Communication — accountabilities",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm employer/CNO guidance on avoiding minors and family members as medical interpreters."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-052",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client's health card shows the legal name 'Jonathan,' but on admission the client tells the RPN, 'Please call me Alex. I use they/them pronouns.' Which actions show inclusive, respectful care? Select all that apply.",
+      "fr": "La carte santé d'une personne indique le nom légal « Jonathan », mais à l'admission, la personne dit à l'IAA : « Appelez-moi Alex, s'il vous plaît. J'utilise les pronoms iel. » Quelles actions témoignent de soins inclusifs et respectueux? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Address the client as Alex",
+          "fr": "S'adresser à la personne en l'appelant Alex"
+        },
+        "rationale": {
+          "en": "Correct. CNO's Code of Conduct requires nurses to address clients by their preferred name.",
+          "fr": "Bonne réponse. Le Code de conduite de l'OIIO exige d'appeler les clients par leur nom préféré."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Use they/them pronouns when speaking about the client",
+          "fr": "Utiliser les pronoms iel lorsqu'on parle de la personne"
+        },
+        "rationale": {
+          "en": "Correct. Using the client's pronouns respects their identity.",
+          "fr": "Bonne réponse. Utiliser les pronoms de la personne respecte son identité."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Record the preferred name and pronouns as the organization's policy allows",
+          "fr": "Consigner le nom préféré et les pronoms selon ce que permet la politique de l'organisation"
+        },
+        "rationale": {
+          "en": "Correct. Documentation should respect how a client self-identifies, which helps the whole team.",
+          "fr": "Bonne réponse. La documentation doit respecter la façon dont la personne s'identifie, ce qui aide toute l'équipe."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Use the legal name at handover so the team is not confused",
+          "fr": "Utiliser le nom légal au rapport pour ne pas semer la confusion dans l'équipe"
+        },
+        "rationale": {
+          "en": "Incorrect. Legal name is used for identification checks, but referring to the client by it at handover disregards their stated name.",
+          "fr": "Incorrect. Le nom légal sert aux vérifications d'identité, mais l'utiliser au rapport ne respecte pas le nom choisi par la personne."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Ask detailed questions about the client's gender history that are unrelated to their care",
+          "fr": "Poser des questions détaillées sur le parcours de genre de la personne sans lien avec ses soins"
+        },
+        "rationale": {
+          "en": "Incorrect. Questions should relate to care needs; unnecessary probing is disrespectful and collects information not needed.",
+          "fr": "Incorrect. Les questions doivent porter sur les besoins de soins; une enquête inutile est irrespectueuse et recueille des renseignements non nécessaires."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Nurses address clients by their preferred name, title and pronouns, do not act on stereotypes, and document in a way that respects how clients self-identify (CNO Code of Conduct 2.2, 2.7; Documentation).",
+      "fr": "L'infirmière s'adresse aux clients par leur nom, titre et pronoms préférés, n'agit pas selon des stéréotypes et consigne d'une façon qui respecte l'identité déclarée de la personne (OIIO, Code de conduite 2.2 et 2.7; Documentation)."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 2, statements 2.2 and 2.7",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Documentation",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf",
+        "section": "Communication — accountabilities",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-053",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Bearskin, a First Nations client on a medical unit, asks whether an Elder from his community can visit to perform a smudging ceremony and whether a traditional healer can be part of his care. What is the RPN's most appropriate response?",
+      "fr": "M. Bearskin, un client des Premières Nations hospitalisé dans une unité de médecine, demande si une Aînée de sa communauté peut venir faire une cérémonie de purification par la fumée et si un guérisseur traditionnel peut participer à ses soins. Quelle est la réponse la plus appropriée de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell him smudging is not allowed because of the hospital's fire safety rules",
+          "fr": "Lui dire que la purification par la fumée est interdite en raison des règles de sécurité incendie de l'hôpital"
+        },
+        "rationale": {
+          "en": "Incorrect. Assuming a refusal without checking organizational policy and options creates a barrier to culturally safe care.",
+          "fr": "Incorrect. Présumer un refus sans vérifier la politique et les options de l'organisation crée un obstacle à des soins culturellement sécuritaires."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain that traditional healing can be arranged only after discharge",
+          "fr": "Expliquer que la guérison traditionnelle ne peut être organisée qu'après le congé"
+        },
+        "rationale": {
+          "en": "Incorrect. Delaying his cultural and spiritual care without reason does not respect his choices.",
+          "fr": "Incorrect. Retarder sans raison ses soins culturels et spirituels ne respecte pas ses choix."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Agree only if the physician writes an order for the ceremony",
+          "fr": "Accepter seulement si le médecin rédige une ordonnance pour la cérémonie"
+        },
+        "rationale": {
+          "en": "Incorrect. A spiritual practice is not a medical treatment requiring an order; this adds an unnecessary barrier.",
+          "fr": "Incorrect. Une pratique spirituelle n'est pas un traitement médical exigeant une ordonnance; cela ajoute un obstacle inutile."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Support the request and work with him, the team and the organization's Indigenous health or spiritual care services to arrange it within policy",
+          "fr": "Appuyer la demande et collaborer avec lui, l'équipe et les services de santé autochtone ou de soins spirituels de l'organisation pour l'organiser selon les politiques"
+        },
+        "rationale": {
+          "en": "Correct. Culturally safe care involves the people and community the client wants involved; CNO includes Indigenous and traditional healers in the health care team.",
+          "fr": "Bonne réponse. Des soins culturellement sécuritaires incluent les personnes et la communauté que le client souhaite faire participer; l'OIIO inclut les guérisseurs autochtones et traditionnels dans l'équipe de soins."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Nurses provide culturally safe care by collaborating with clients and any person or community they want involved, including Elders, traditional healers and spiritual care providers, and by advocating for culturally safe practice environments (CNO Code of Conduct, Principles 1 and 2).",
+      "fr": "L'infirmière offre des soins culturellement sécuritaires en collaborant avec le client et toute personne ou communauté qu'il souhaite faire participer, y compris des Aînés, des guérisseurs traditionnels et des intervenants en soins spirituels, et en préconisant des milieux de pratique culturellement sécuritaires (OIIO, Code de conduite, principes 1 et 2)."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 1, statement 1.5; Principle 2, statement 2.12",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/prac/41069_privacy.pdf",
+        "section": "Use — health care team",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-054",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ms. Abara has been told she needs a below-knee amputation. She tells the RPN, 'I'm not ready to decide. I want another surgeon's opinion, but I don't want to upset my doctor.' What is the RPN's best action?",
+      "fr": "On a dit à Mme Abara qu'elle doit subir une amputation sous le genou. Elle dit à l'IAA : « Je ne suis pas prête à décider. Je veux l'avis d'un autre chirurgien, mais je ne veux pas fâcher mon médecin. » Quelle est la meilleure action de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Support her right to seek another opinion and communicate her request to the most responsible physician",
+          "fr": "Appuyer son droit d'obtenir un autre avis et transmettre sa demande au médecin le plus responsable"
+        },
+        "rationale": {
+          "en": "Correct. Advocacy includes supporting clients' right to seek other opinions and helping them access timely care that meets their needs.",
+          "fr": "Bonne réponse. La défense des intérêts comprend le soutien du droit des clients d'obtenir d'autres avis et l'aide pour accéder en temps opportun à des soins adaptés."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Encourage her to sign the consent today so the surgery is not delayed",
+          "fr": "L'encourager à signer le consentement aujourd'hui pour ne pas retarder la chirurgie"
+        },
+        "rationale": {
+          "en": "Incorrect. Pressuring her undermines voluntary consent, one of the required elements.",
+          "fr": "Incorrect. Exercer une pression compromet le caractère volontaire du consentement, un élément exigé."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell her that asking for a second opinion might offend her surgeon",
+          "fr": "Lui dire que demander un deuxième avis pourrait offenser son chirurgien"
+        },
+        "rationale": {
+          "en": "Incorrect. This reinforces her fear and discourages her from using her rights.",
+          "fr": "Incorrect. Cela renforce sa crainte et la décourage d'exercer ses droits."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Find a second surgeon herself and arrange the consultation without telling the team",
+          "fr": "Trouver elle-même un deuxième chirurgien et organiser la consultation sans en informer l'équipe"
+        },
+        "rationale": {
+          "en": "Incorrect. Acting outside the team bypasses proper referral processes and communication.",
+          "fr": "Incorrect. Agir en dehors de l'équipe contourne les processus d'orientation et la communication appropriés."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Nurses advocate for clients by respecting their right to make informed, voluntary decisions, including the right to seek other opinions, and by communicating clients' requests to the responsible provider (CNO Code of Conduct 1.4, 3.9; BCCNM Consent standard).",
+      "fr": "L'infirmière défend les intérêts des clients en respectant leur droit de prendre des décisions éclairées et volontaires, y compris celui d'obtenir d'autres avis, et en transmettant leurs demandes au fournisseur responsable (OIIO, Code de conduite 1.4 et 3.9; BCCNM, norme sur le consentement)."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 1, statement 1.4; Principle 3, statement 3.9",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Consent",
+        "publisher": "British Columbia College of Nurses and Midwives (BCCNM)",
+        "url": "https://www.bccnm.ca/LPN/PracticeStandards/Pages/consent.aspx",
+        "section": "Standard 12",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 11(1) Elements of consent",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-055",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mr. Tanaka, 70, is capable and understands that stopping dialysis will likely lead to his death. He decides to stop, and the team arranges palliative care. Which ethical value does the team's response mainly reflect?",
+      "fr": "M. Tanaka, 70 ans, est capable et comprend qu'arrêter la dialyse entraînera probablement son décès. Il décide d'arrêter, et l'équipe organise des soins palliatifs. Quelle valeur éthique la réponse de l'équipe reflète-t-elle principalement?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Distributive justice",
+          "fr": "La justice distributive"
+        },
+        "rationale": {
+          "en": "Incorrect. Justice concerns the fair allocation of resources and equitable care, not this individual's choice.",
+          "fr": "Incorrect. La justice concerne la répartition équitable des ressources et des soins, et non ce choix individuel."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Respect for autonomy",
+          "fr": "Le respect de l'autonomie"
+        },
+        "rationale": {
+          "en": "Correct. Honouring a capable person's informed choice, even when it leads to death, respects his autonomy and dignity.",
+          "fr": "Bonne réponse. Respecter le choix éclairé d'une personne capable, même s'il mène au décès, respecte son autonomie et sa dignité."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Nonmaleficence over the client's wishes",
+          "fr": "La non-malfaisance au-dessus des souhaits du client"
+        },
+        "rationale": {
+          "en": "Incorrect. Overriding his decision to avoid harm would be paternalism, which the team did not do.",
+          "fr": "Incorrect. Passer outre à sa décision pour éviter un préjudice serait du paternalisme, ce que l'équipe n'a pas fait."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Fidelity to the original treatment plan",
+          "fr": "La fidélité au plan de traitement initial"
+        },
+        "rationale": {
+          "en": "Incorrect. Fidelity means keeping commitments to the client; it does not require continuing a treatment he has refused.",
+          "fr": "Incorrect. La fidélité consiste à tenir ses engagements envers le client; elle n'exige pas de poursuivre un traitement qu'il a refusé."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Respect for autonomy means honouring a capable person's right to make informed decisions about their own care, including refusing life-sustaining treatment. CNA's Code of Ethics names honouring dignity and autonomy as a core value, and CNO expects nurses to respect clients' choices and decisions.",
+      "fr": "Le respect de l'autonomie consiste à honorer le droit d'une personne capable de prendre des décisions éclairées sur ses soins, y compris refuser un traitement de maintien de la vie. Le Code de déontologie de l'AIIC fait du respect de la dignité et de l'autonomie une valeur fondamentale, et l'OIIO s'attend à ce que l'infirmière respecte les choix et décisions des clients."
+    },
+    "references": [
+      {
+        "title": "Code of Ethics for Registered Nurses and Licensed/Registered Practical Nurses (2025)",
+        "publisher": "Canadian Nurses Association",
+        "url": "https://www.cna-aiic.ca/en/nursing/regulated-nursing-in-canada/nursing-ethics/2025-coe",
+        "section": "Value 1: Honouring the Dignity and Autonomy of All People",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 1, statements 1.3–1.4",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-056",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Ms. Dubé asks the RPN, 'Are my biopsy results back? Is it cancer?' The RPN sees that the pathology report, which shows malignancy, was filed an hour ago, and the physician has not yet discussed it with her. What is the RPN's best response?",
+      "fr": "Mme Dubé demande à l'IAA : « Est-ce que les résultats de ma biopsie sont arrivés? Est-ce un cancer? » L'IAA voit que le rapport de pathologie, qui montre une tumeur maligne, a été versé au dossier il y a une heure, et que le médecin n'en a pas encore discuté avec elle. Quelle est la meilleure réponse de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tell her the results are not back yet so she does not worry before the physician visits",
+          "fr": "Lui dire que les résultats ne sont pas encore arrivés pour qu'elle ne s'inquiète pas avant la visite du médecin"
+        },
+        "rationale": {
+          "en": "Incorrect. Nurses must be truthful; deceiving her damages trust.",
+          "fr": "Incorrect. L'infirmière doit être honnête; la tromper nuit à la confiance."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell her the report shows cancer, since she has a right to her information",
+          "fr": "Lui dire que le rapport montre un cancer, puisqu'elle a droit à ses renseignements"
+        },
+        "rationale": {
+          "en": "Incorrect. She does have a right to her information, but communicating a diagnosis is a controlled act outside RPN authority.",
+          "fr": "Incorrect. Elle a bien droit à ses renseignements, mais communiquer un diagnostic est un acte autorisé qui dépasse les pouvoirs de l'IAA."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell her honestly that the results are back and arrange for the physician to discuss them with her as soon as possible",
+          "fr": "Lui dire honnêtement que les résultats sont arrivés et faire en sorte que le médecin en discute avec elle le plus tôt possible"
+        },
+        "rationale": {
+          "en": "Correct. This is truthful and timely while respecting scope: communicating a diagnosis is a controlled act not authorized to RPNs.",
+          "fr": "Bonne réponse. Cette réponse est véridique et rapide tout en respectant le champ d'exercice : communiquer un diagnostic est un acte autorisé que l'IAA n'est pas habilitée à poser."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Change the subject and leave the room to avoid answering",
+          "fr": "Changer de sujet et quitter la chambre pour éviter de répondre"
+        },
+        "rationale": {
+          "en": "Incorrect. Avoidance leaves her anxious and unsupported and does not move her care forward.",
+          "fr": "Incorrect. L'évitement la laisse anxieuse et sans soutien, et ne fait pas avancer ses soins."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Nurses are truthful in their practice and support clients' timely access to information, while working within their legal scope. Communicating a diagnosis is a controlled act; the RPN is honest about what is available and arranges for an authorized provider to discuss it promptly (CNO Code of Conduct 3.2, 5.10; Scope of Practice).",
+      "fr": "L'infirmière est honnête dans sa pratique et favorise l'accès rapide des clients à l'information, tout en respectant son champ d'exercice légal. Communiquer un diagnostic est un acte autorisé; l'IAA est honnête sur ce qui est disponible et fait en sorte qu'un fournisseur autorisé en discute rapidement (OIIO, Code de conduite 3.2 et 5.10; Champ d'exercice)."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 3, statement 3.2; Principle 5, statement 5.10",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Scope of Practice",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49041-scope-of-practice.pdf",
+        "section": "Controlled acts authorized to RNs and RPNs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-057",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN realizes she gave a client his 0800 metoprolol at 1000 because she missed it on the medication record. The client's vital signs are stable and he has no symptoms. After assessing the client, what is the RPN's most appropriate next action?",
+      "fr": "Une IAA se rend compte qu'elle a donné à un client son métoprolol de 8 h à 10 h parce qu'elle l'avait oublié sur le relevé d'administration des médicaments. Les signes vitaux du client sont stables et il n'a aucun symptôme. Après avoir évalué le client, quelle est l'action suivante la plus appropriée de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Take no further action, because the client was not harmed",
+          "fr": "Ne rien faire de plus, puisque le client n'a subi aucun préjudice"
+        },
+        "rationale": {
+          "en": "Incorrect. CNO requires reporting errors whether or not harm has occurred.",
+          "fr": "Incorrect. L'OIIO exige de signaler les erreurs, qu'il y ait eu préjudice ou non."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Change the time on the medication record to 0800 so the record matches the order",
+          "fr": "Changer l'heure au relevé d'administration pour 8 h afin que le dossier corresponde à l'ordonnance"
+        },
+        "rationale": {
+          "en": "Incorrect. Recording a false time is falsifying the record.",
+          "fr": "Incorrect. Inscrire une heure fausse constitue une falsification du dossier."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask a colleague to keep the error between them to avoid discipline",
+          "fr": "Demander à une collègue de garder l'erreur entre elles pour éviter des mesures disciplinaires"
+        },
+        "rationale": {
+          "en": "Incorrect. Hiding errors prevents learning and violates the duty to report and to be truthful.",
+          "fr": "Incorrect. Cacher une erreur empêche l'apprentissage et viole l'obligation de signaler et d'être honnête."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Notify the prescriber and complete an incident report according to organizational policy",
+          "fr": "Aviser le prescripteur et remplir un rapport d'incident selon la politique de l'organisation"
+        },
+        "rationale": {
+          "en": "Correct. Nurses report errors to relevant individuals whether or not harm occurred, which supports client safety and system learning.",
+          "fr": "Bonne réponse. L'infirmière signale les erreurs aux personnes concernées, qu'il y ait eu préjudice ou non, ce qui favorise la sécurité et l'apprentissage du système."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Nurses take accountability for their errors and report any error, unsafe behaviour or system issue to the appropriate people, whether or not harm occurred (CNO Code of Conduct 6.3–6.4). Documentation must reflect what actually happened.",
+      "fr": "L'infirmière assume la responsabilité de ses erreurs et signale toute erreur, tout comportement dangereux ou tout problème de système aux personnes concernées, qu'il y ait eu préjudice ou non (OIIO, Code de conduite 6.3–6.4). La documentation doit refléter ce qui s'est réellement passé."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 6, statements 6.3–6.4",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Documentation",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf",
+        "section": "Documentation requirements",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-058",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nursing team is discussing why incident reports and quality improvement reviews matter. Which statements are accurate? Select all that apply.",
+      "fr": "Une équipe infirmière discute de l'importance des rapports d'incident et des examens d'amélioration de la qualité. Quels énoncés sont exacts? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "They help identify system issues that contribute to errors",
+          "fr": "Ils aident à cerner les problèmes de système qui contribuent aux erreurs"
+        },
+        "rationale": {
+          "en": "Correct. Reporting system issues lets the organization fix underlying causes.",
+          "fr": "Bonne réponse. Signaler les problèmes de système permet à l'organisation de corriger les causes sous-jacentes."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "They should be completed for near misses and errors that caused no harm",
+          "fr": "Ils doivent être remplis pour les incidents évités de justesse et les erreurs sans préjudice"
+        },
+        "rationale": {
+          "en": "Correct. CNO expects reporting whether or not harm has occurred.",
+          "fr": "Bonne réponse. L'OIIO s'attend à un signalement, qu'il y ait eu préjudice ou non."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Their main purpose is to identify and discipline the nurse at fault",
+          "fr": "Leur but principal est d'identifier et de sanctionner l'infirmière fautive"
+        },
+        "rationale": {
+          "en": "Incorrect. The purpose is learning and safer care; a blame-focused culture discourages reporting.",
+          "fr": "Incorrect. Le but est l'apprentissage et des soins plus sécuritaires; une culture de blâme décourage le signalement."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Nurses participate in and advocate for improving quality in their practice setting",
+          "fr": "Les infirmières participent à l'amélioration de la qualité dans leur milieu de pratique et la préconisent"
+        },
+        "rationale": {
+          "en": "Correct. This is an expectation in CNO's Code of Conduct.",
+          "fr": "Bonne réponse. C'est une attente du Code de conduite de l'OIIO."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "An incident report replaces documenting the event and the client's care in the health record",
+          "fr": "Un rapport d'incident remplace la consignation de l'événement et des soins au client dans le dossier de santé"
+        },
+        "rationale": {
+          "en": "Incorrect. The client's record must still contain an accurate account of the event, assessment and care.",
+          "fr": "Incorrect. Le dossier du client doit quand même contenir un compte rendu exact de l'événement, de l'évaluation et des soins."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": {
+      "en": "Reporting errors, near misses and system issues, whether or not harm occurred, supports a safe organizational culture and quality improvement. Nurses also document the client's care accurately in the health record (CNO Code of Conduct 4.12, 6.4–6.5; Documentation).",
+      "fr": "Signaler les erreurs, les incidents évités de justesse et les problèmes de système, qu'il y ait eu préjudice ou non, favorise une culture organisationnelle sécuritaire et l'amélioration de la qualité. L'infirmière consigne aussi avec exactitude les soins au client dans le dossier de santé (OIIO, Code de conduite 4.12 et 6.4–6.5; Documentation)."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 4, statement 4.12; Principle 6, statements 6.4–6.5",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Documentation",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf",
+        "section": "Why document?",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-059",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "At the start of a night shift, an RPN notices that a colleague smells of alcohol, has slurred speech and is unsteady while preparing medications. What should the RPN do first?",
+      "fr": "Au début d'un quart de nuit, une IAA remarque qu'une collègue sent l'alcool, a l'élocution pâteuse et est instable pendant qu'elle prépare des médicaments. Que doit faire l'IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stop the colleague from providing care and immediately notify the charge nurse or manager",
+          "fr": "Empêcher la collègue de donner des soins et aviser immédiatement l'infirmière responsable ou la gestionnaire"
+        },
+        "rationale": {
+          "en": "Correct. Nurses must protect clients from harm by acting to stop unsafe practice and reporting it to the appropriate person.",
+          "fr": "Bonne réponse. L'infirmière doit protéger les clients en agissant pour faire cesser une pratique dangereuse et en la signalant à la personne appropriée."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Offer to give the colleague's medications and watch her for the rest of the shift",
+          "fr": "Offrir de donner les médicaments de la collègue et la surveiller pour le reste du quart"
+        },
+        "rationale": {
+          "en": "Incorrect. Covering for an impaired colleague leaves clients at risk and does not address the problem.",
+          "fr": "Incorrect. Couvrir une collègue avec facultés affaiblies laisse les clients à risque et ne règle pas le problème."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Talk with the colleague privately at the end of the shift about getting help",
+          "fr": "Parler en privé avec la collègue à la fin du quart pour qu'elle obtienne de l'aide"
+        },
+        "rationale": {
+          "en": "Incorrect. Support matters, but waiting until the end of the shift exposes clients to danger now.",
+          "fr": "Incorrect. Le soutien est important, mais attendre la fin du quart expose les clients à un danger immédiat."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Report the colleague directly to CNO before speaking to anyone on the unit",
+          "fr": "Signaler la collègue directement à l'OIIO avant de parler à qui que ce soit dans l'unité"
+        },
+        "rationale": {
+          "en": "Incorrect. A report to the regulator may be needed later, but the immediate priority is removing the risk to clients on the unit.",
+          "fr": "Incorrect. Un signalement à l'ordre pourrait être nécessaire plus tard, mais la priorité immédiate est d'éliminer le risque pour les clients de l'unité."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Nurses do not practise while impaired, and they protect clients by taking action to stop unsafe practice and reporting unsafe behaviour to employers and, when appropriate, the regulator (CNO Code of Conduct 5.9, 6.4, 6.8).",
+      "fr": "L'infirmière ne pratique pas avec les facultés affaiblies et protège les clients en agissant pour faire cesser une pratique dangereuse et en signalant les comportements dangereux à l'employeur et, au besoin, à l'ordre (OIIO, Code de conduite 5.9, 6.4 et 6.8)."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 5, statement 5.9; Principle 6, statements 6.4 and 6.8",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-060",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN arrives for her shift and finds she has been assigned to care for her close friend and neighbour, who was admitted overnight. Other nurses are available on the unit. What should the RPN do?",
+      "fr": "Une IAA arrive pour son quart et constate qu'on lui a assigné son amie proche et voisine, admise pendant la nuit. D'autres infirmières sont disponibles dans l'unité. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Accept the assignment, because a familiar nurse will make her friend more comfortable",
+          "fr": "Accepter l'affectation, car une infirmière familière mettra son amie plus à l'aise"
+        },
+        "rationale": {
+          "en": "Incorrect. A dual relationship can blur boundaries and affect judgment and confidentiality when alternatives exist.",
+          "fr": "Incorrect. Une double relation peut brouiller les limites et nuire au jugement et à la confidentialité lorsqu'il existe d'autres options."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell the charge nurse about the relationship and ask to be reassigned",
+          "fr": "Informer l'infirmière responsable de la relation et demander une autre affectation"
+        },
+        "rationale": {
+          "en": "Correct. Nurses avoid caring for family and friends and transfer care whenever possible to prevent conflicts and protect privacy.",
+          "fr": "Bonne réponse. L'infirmière évite de soigner ses proches et ses amis et transfère les soins lorsque c'est possible pour prévenir les conflits et protéger la vie privée."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Accept the assignment but avoid reading her friend's chart",
+          "fr": "Accepter l'affectation, mais éviter de lire le dossier de son amie"
+        },
+        "rationale": {
+          "en": "Incorrect. Safe care requires reviewing the chart; the better option is reassignment.",
+          "fr": "Incorrect. Des soins sécuritaires exigent la consultation du dossier; la meilleure option est une autre affectation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Swap with another nurse without telling the charge nurse why",
+          "fr": "Échanger avec une autre infirmière sans dire pourquoi à l'infirmière responsable"
+        },
+        "rationale": {
+          "en": "Incorrect. Being transparent with the charge nurse ensures appropriate assignment and accountability.",
+          "fr": "Incorrect. La transparence avec l'infirmière responsable assure une affectation appropriée et la responsabilisation."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Nurses should avoid providing care to family and friends except when they cannot transfer care, and must identify and avoid conflicts of interest (CNO Professional Boundaries; Code of Conduct 5.5).",
+      "fr": "L'infirmière doit éviter de soigner ses proches et ses amis, sauf si elle ne peut pas transférer les soins, et doit cerner et éviter les conflits d'intérêts (OIIO, Limites professionnelles; Code de conduite 5.5)."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Professional Boundaries and Nurse-Client Relationships",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41033_therapeutic.pdf",
+        "section": "Providing nursing care to family and friends",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 5, statement 5.5",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-061",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "An LPN in British Columbia is caring for Mr. Nguyen, whose capacity has fluctuated since a head injury. According to BCCNM's Consent practice standard, which actions are expected of the LPN? Select all that apply.",
+      "fr": "Une infirmière auxiliaire autorisée de la Colombie-Britannique soigne M. Nguyen, dont la capacité fluctue depuis un traumatisme crânien. Selon la norme de pratique sur le consentement du BCCNM, quelles actions sont attendues de l'IAA? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Verify who is authorized to make health care decisions for the client",
+          "fr": "Vérifier qui est autorisé à prendre des décisions de soins pour le client"
+        },
+        "rationale": {
+          "en": "Correct. BCCNM directs nurses to verify who has authority to make decisions for the client.",
+          "fr": "Bonne réponse. Le BCCNM demande de vérifier qui a le pouvoir de prendre des décisions pour le client."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell Mr. Nguyen about care before giving it, even when his representative has consented",
+          "fr": "Informer M. Nguyen des soins avant de les donner, même si son représentant a consenti"
+        },
+        "rationale": {
+          "en": "Correct. BCCNM requires informing the client of care before it is given, even when found incapable.",
+          "fr": "Bonne réponse. Le BCCNM exige d'informer le client des soins avant de les donner, même s'il a été jugé incapable."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Document any finding of incapacity and communicate it to the health care team",
+          "fr": "Consigner toute constatation d'incapacité et la communiquer à l'équipe de soins"
+        },
+        "rationale": {
+          "en": "Correct. Findings of incapacity are documented and shared with the team.",
+          "fr": "Bonne réponse. Les constatations d'incapacité sont consignées et communiquées à l'équipe."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Treat yesterday's capacity assessment as valid for all of today's decisions",
+          "fr": "Considérer l'évaluation de la capacité d'hier comme valide pour toutes les décisions d'aujourd'hui"
+        },
+        "rationale": {
+          "en": "Incorrect. Capacity can change over time; nurses continually assess it and support the client's participation when able.",
+          "fr": "Incorrect. La capacité peut changer avec le temps; l'infirmière l'évalue continuellement et favorise la participation du client lorsqu'il le peut."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Obtain one consent at admission that covers all care for the stay",
+          "fr": "Obtenir un seul consentement à l'admission qui couvre tous les soins du séjour"
+        },
+        "rationale": {
+          "en": "Incorrect. Consent is ongoing; clients can agree, decline or withdraw at any time.",
+          "fr": "Incorrect. Le consentement est continu; le client peut accepter, refuser ou retirer son consentement en tout temps."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "BCCNM's Consent standard requires nurses, including LPNs, to verify decision-making authority, assess capacity on an ongoing basis, document and communicate findings of incapacity, and inform clients of care before it is given, even when a representative has consented.",
+      "fr": "La norme sur le consentement du BCCNM exige des infirmières, y compris les IAA, de vérifier qui a le pouvoir décisionnel, d'évaluer la capacité de façon continue, de consigner et de communiquer les constatations d'incapacité et d'informer les clients des soins avant de les donner, même si un représentant a consenti."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Consent",
+        "publisher": "British Columbia College of Nurses and Midwives (BCCNM)",
+        "url": "https://www.bccnm.ca/LPN/PracticeStandards/Pages/consent.aspx",
+        "section": "Standards 1, 2, 7 and 10",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-062",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "In British Columbia, an adult client is incapable of consenting to a non-emergency treatment. The client has no committee of the person, no representation agreement and no guardian with authority for this decision. Who may give or refuse consent?",
+      "fr": "En Colombie-Britannique, une cliente adulte est incapable de consentir à un traitement non urgent. Elle n'a pas de curateur à la personne, pas de convention de représentation ni de tuteur ayant autorité pour cette décision. Qui peut donner ou refuser le consentement?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The LPN providing the care, because the treatment is not an emergency",
+          "fr": "L'IAA qui donne les soins, puisque le traitement n'est pas urgent"
+        },
+        "rationale": {
+          "en": "Incorrect. Nurses do not consent on behalf of their clients.",
+          "fr": "Incorrect. L'infirmière ne consent pas au nom de ses clients."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ontario's Public Guardian and Trustee, as the substitute of last resort",
+          "fr": "Le Tuteur et curateur public de l'Ontario, à titre de mandataire de dernier recours"
+        },
+        "rationale": {
+          "en": "Incorrect. Ontario's statute and office do not apply to decisions about a client in British Columbia.",
+          "fr": "Incorrect. La loi et l'organisme ontariens ne s'appliquent pas aux décisions concernant une cliente en Colombie-Britannique."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A temporary substitute decision maker chosen under the Health Care (Consent) and Care Facility (Admission) Act",
+          "fr": "Un mandataire temporaire choisi en vertu de la Health Care (Consent) and Care Facility (Admission) Act"
+        },
+        "rationale": {
+          "en": "Correct. BCCNM lists a temporary substitute decision maker chosen under s. 16 of that Act as a client's representative who may consent.",
+          "fr": "Bonne réponse. Le BCCNM inclut le mandataire temporaire choisi en vertu de l'article 16 de cette loi parmi les représentants qui peuvent consentir."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Whichever family member arrives at the hospital first",
+          "fr": "Le premier membre de la famille qui arrive à l'hôpital"
+        },
+        "rationale": {
+          "en": "Incorrect. Authority is set by legislation, not by who arrives first.",
+          "fr": "Incorrect. Le pouvoir est fixé par la loi, et non par l'ordre d'arrivée."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "In BC, consent for an incapable adult comes from a legally authorized representative: a committee of the person, a representative under a representation agreement, or, when none exists, a temporary substitute decision maker chosen under s. 16 of the Health Care (Consent) and Care Facility (Admission) Act. Nurses verify who has authority.",
+      "fr": "En Colombie-Britannique, le consentement pour une adulte incapable provient d'un représentant légalement autorisé : un curateur à la personne, un représentant en vertu d'une convention de représentation ou, à défaut, un mandataire temporaire choisi en vertu de l'article 16 de la Health Care (Consent) and Care Facility (Admission) Act. L'infirmière vérifie qui détient ce pouvoir."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Consent",
+        "publisher": "British Columbia College of Nurses and Midwives (BCCNM)",
+        "url": "https://www.bccnm.ca/LPN/PracticeStandards/Pages/consent.aspx",
+        "section": "Glossary — Client's representative; Temporary substitute decision maker",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: verify current BC Health Care (Consent) and Care Facility (Admission) Act s. 16 ranking and who chooses the TSDM (BC Laws site was unavailable during drafting)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-management-of-care-063",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Rossi is incapable of deciding about a proposed change to her diuretic. Her husband, her substitute decision-maker, asks the RPN for her current medication list and recent electrolyte results before he decides. A colleague says PHIPA prevents sharing without Mrs. Rossi's consent. What should the RPN do?",
+      "fr": "Mme Rossi est incapable de décider au sujet d'une modification proposée de son diurétique. Son mari, son mandataire spécial, demande à l'IAA la liste actuelle de ses médicaments et ses derniers résultats d'électrolytes avant de décider. Une collègue affirme que la LPRPS empêche de les communiquer sans le consentement de Mme Rossi. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Refuse, because only Mrs. Rossi can consent to the release of her information",
+          "fr": "Refuser, car seule Mme Rossi peut consentir à la communication de ses renseignements"
+        },
+        "rationale": {
+          "en": "Incorrect. When the client is incapable, her substitute decision-maker acts for her and is entitled to the information.",
+          "fr": "Incorrect. Lorsque la cliente est incapable, son mandataire spécial agit pour elle et a droit aux renseignements."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask the husband to submit a written access request and wait up to 30 days",
+          "fr": "Demander au mari de présenter une demande d'accès écrite et d'attendre jusqu'à 30 jours"
+        },
+        "rationale": {
+          "en": "Incorrect. A formal access request is not needed to give a substitute the information for a current treatment decision.",
+          "fr": "Incorrect. Une demande d'accès officielle n'est pas nécessaire pour donner au mandataire l'information requise pour une décision de traitement actuelle."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Share only the medication list, since lab results must come from the physician",
+          "fr": "Communiquer seulement la liste des médicaments, puisque les résultats de laboratoire doivent provenir du médecin"
+        },
+        "rationale": {
+          "en": "Incorrect. The substitute is entitled to the same information a capable client would receive to make the decision; the nurse involves the prescriber as needed for interpretation.",
+          "fr": "Incorrect. Le mandataire a droit aux mêmes renseignements qu'une cliente capable recevrait pour décider; l'infirmière fait intervenir le prescripteur au besoin pour l'interprétation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Provide the information he needs, because a substitute decision-maker is entitled to the information required for an informed decision",
+          "fr": "Fournir les renseignements dont il a besoin, car le mandataire spécial a droit aux renseignements nécessaires à une décision éclairée"
+        },
+        "rationale": {
+          "en": "Correct. HCCA s. 22 entitles the substitute decision-maker to all information required for informed consent, and this prevails over anything to the contrary in PHIPA.",
+          "fr": "Bonne réponse. L'article 22 de la LCSS donne au mandataire spécial le droit de recevoir tous les renseignements nécessaires à un consentement éclairé, et cette règle l'emporte sur toute disposition contraire de la LPRPS."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Before giving or refusing consent for an incapable person, the substitute decision-maker is entitled to all the information required for informed consent, and this right prevails over PHIPA (HCCA s. 22). A substitute has the right to the same information a capable client could access.",
+      "fr": "Avant de donner ou de refuser son consentement pour une personne incapable, le mandataire spécial a droit à tous les renseignements nécessaires à un consentement éclairé, et ce droit l'emporte sur la LPRPS (LCSS, art. 22). Le mandataire a droit aux mêmes renseignements qu'une cliente capable pourrait obtenir."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 22 Information",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/globalassets/docs/policy/41020_consent.pdf",
+        "section": "Summary",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

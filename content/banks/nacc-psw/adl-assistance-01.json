@@ -1,0 +1,1783 @@
+[
+  {
+    "id": "nacc-psw-adl-assistance-001",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mr. Okafor, 82, lives in a long-term care home. His care plan lists a morning bath, but he tells the PSW he has always bathed in the evening and would like to keep doing so. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Explain that the schedule is fixed and give him the bath in the morning"
+        },
+        "rationale": {
+          "en": "Incorrect. Insisting on the set time ignores his right to make choices about his personal care and can damage trust."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Skip his bath until he agrees to the scheduled morning time"
+        },
+        "rationale": {
+          "en": "Incorrect. Withholding care to get agreement is disrespectful and could be neglect; his hygiene needs still have to be met."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Respect his choice and report it so the care plan can be updated"
+        },
+        "rationale": {
+          "en": "Correct. Clients have the right to direct their own personal care. The PSW honours the preference and reports it so the team can adjust the plan and the schedule."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask his daughter to persuade him to bathe in the morning instead"
+        },
+        "rationale": {
+          "en": "Incorrect. Mr. Okafor can make this choice himself. Asking family to override him does not respect his autonomy."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "The Ontario PSW Training Standard (VLO 8) expects PSWs to support clients' right to direct their own personal care and to respect personal and cultural preferences. When a preference changes the routine, honour it where it is safe and report it to the supervisor so the plan of care is updated."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Training Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 8, elements A and B",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-002",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ms. Lindqvist, 74, is recovering at home after a hip replacement. She can wash her face, arms and chest slowly but tires when she reaches for her legs. Which approach best supports her recovery during the morning wash?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Set up her supplies, let her wash what she can, and help with the rest"
+        },
+        "rationale": {
+          "en": "Correct. Restorative care encourages clients to do as much as they safely can, which keeps up function and dignity, while the PSW helps with what is beyond the client's ability."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wash her completely yourself so she can save all her energy for physiotherapy"
+        },
+        "rationale": {
+          "en": "Incorrect. Doing everything for a client who can take part promotes dependence and loss of function."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Leave her to complete the whole wash alone and check back later"
+        },
+        "rationale": {
+          "en": "Incorrect. She tires when reaching her legs after hip surgery; leaving her alone risks a fall or incomplete care."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Postpone the wash until she can manage it without any help"
+        },
+        "rationale": {
+          "en": "Incorrect. Hygiene needs must still be met; delaying care risks skin problems, odour and discomfort."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Restorative and rehabilitative care aims for the client's maximum functional independence. PSWs encourage clients to do whatever they are able to do and assist with the rest, in keeping with the plan of care and the client's preferences."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Training Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 8, element D",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/amcare-partial-bed-bath/",
+        "section": "4.3 Personal Hygiene Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-003",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW is filling a basin for a client's bed bath. What is the safe water temperature?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "About 45 °C, because the water cools quickly during a bed bath"
+        },
+        "rationale": {
+          "en": "Incorrect. Water above 40 °C can scald fragile skin, especially in older adults with reduced temperature sensation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "About 50 °C, so the client does not feel chilled"
+        },
+        "rationale": {
+          "en": "Incorrect. Water this hot is a serious burn risk. Warmth is maintained by covering the client and closing windows, not by hotter water."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Whatever feels comfortable on the PSW's gloved hand"
+        },
+        "rationale": {
+          "en": "Incorrect. A gloved hand is not a reliable gauge, and the worker's sensation differs from the client's."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "No higher than 40 °C, and the client tests it for comfort"
+        },
+        "rationale": {
+          "en": "Correct. Bath water should not exceed 40 °C, and letting the client test the water confirms it is comfortable."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Bath water should be no higher than 40 °C. Older adults have thinner skin and decreased temperature sensitivity, so they burn more easily; check the temperature and let the client test the water before washing."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/amcare-partial-bed-bath/",
+        "section": "4.3 Personal Hygiene Care",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/41-1-growth-and-development-stages",
+        "section": "41.1 Growth and Development Stages (older adults)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-004",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "During a bed bath, how should the PSW wash the client's eyes?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "With mild soap and warm water, wiping from the outer corner in toward the nose"
+        },
+        "rationale": {
+          "en": "Incorrect. Soap irritates the eyes, and wiping toward the nose moves debris toward the tear duct."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "With water only, wiping from the inner corner outward, a clean area for each eye"
+        },
+        "rationale": {
+          "en": "Correct. Soap irritates the eyes. Wiping from the inner corner outward moves debris away from the tear duct, and a clean part of the cloth for each eye prevents spreading microorganisms."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "With soapy water, using the same section of the washcloth for both eyes"
+        },
+        "rationale": {
+          "en": "Incorrect. Reusing the same part of the cloth can carry microorganisms from one eye to the other."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "With a dry cloth, rubbing firmly to loosen and remove any crusting"
+        },
+        "rationale": {
+          "en": "Incorrect. Firm rubbing with a dry cloth can injure the eye and the delicate skin around it."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Wash the eyes first, without soap, from the inner corner by the nose outward, using a clean part of the washcloth for each wipe. Then wash the face, ears and neck, and continue from clean areas to dirty areas."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/amcare-partial-bed-bath/",
+        "section": "4.3 Personal Hygiene Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-005",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "While giving Mrs. Haddad a bed bath, the PSW notices a red area over her tailbone that stays red after she has been turned onto her side. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Massage the area with lotion to improve blood flow"
+        },
+        "rationale": {
+          "en": "Incorrect. Rubbing or massaging reddened skin can damage the tissue further."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep her off the area, avoid rubbing it, and report it to the nurse"
+        },
+        "rationale": {
+          "en": "Correct. A red area over a bony prominence may be the start of a pressure injury. Relieving pressure and reporting lets the nurse assess it and update the plan."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Place a heating pad on the area to increase circulation"
+        },
+        "rationale": {
+          "en": "Incorrect. Heat on damaged skin can cause burns, and heat applications are used only when the care plan directs."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Note it on the flow sheet and raise it at the weekly care conference"
+        },
+        "rationale": {
+          "en": "Incorrect. Skin changes need prompt reporting; waiting a week can let the injury get worse."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Observe the skin during every bath for colour, temperature, swelling, bruises, open or red areas. Do not massage or rub reddened areas, because they may be early pressure injuries. Relieve pressure and report and document skin changes promptly."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/amcare-partial-bed-bath/",
+        "section": "4.3 Personal Hygiene Care",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-4-positioning-in-bed",
+        "section": "9.4 Positioning in Bed",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-006",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Tremblay, 79, is sitting in the bathtub when he tells the PSW he feels weak and light-headed. What should the PSW do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Help him stand up right away so he can step out of the tub"
+        },
+        "rationale": {
+          "en": "Incorrect. Standing a light-headed client on a wet surface could cause him to faint and fall. Drain the tub and get help first."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Leave the bathroom quickly to find the nurse"
+        },
+        "rationale": {
+          "en": "Incorrect. A weak or faint client must never be left alone in the bath."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Add more warm water so he can relax and recover"
+        },
+        "rationale": {
+          "en": "Incorrect. The bath should be stopped, not prolonged. Warm water can make light-headedness worse."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Stay with him, drain the tub, and call for help"
+        },
+        "rationale": {
+          "en": "Correct. The bath stops at the first sign of weakness or faintness. Draining the tub before moving him reduces the risk of slipping or sliding under the water, and staying with him keeps him safe while help comes."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Never leave a weak client alone in the bath, and stop the bath at the first sign of discomfort, weakness or feeling faint. Drain the tub before helping the client out, call for help, and report the event. Baths are kept to about 20 minutes or less."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/amcare-partial-bed-bath/",
+        "section": "4.3 Personal Hygiene Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-007",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mrs. Nguyen can brush her own teeth but needs the PSW to set up her supplies while she is in bed. How should the PSW position her?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Lying flat on her back with one pillow under her head"
+        },
+        "rationale": {
+          "en": "Incorrect. Lying flat lets fluid run to the back of the throat, where it can be aspirated."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Lying on her stomach with her head turned to one side"
+        },
+        "rationale": {
+          "en": "Incorrect. This position does not let her see or manage her supplies and is not used for self-care."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Sitting upright in a high sitting position"
+        },
+        "rationale": {
+          "en": "Correct. A high sitting position helps prevent choking and aspiration of water and toothpaste while she brushes and rinses."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "With the head of the bed raised only slightly, about 15 degrees"
+        },
+        "rationale": {
+          "en": "Incorrect. A slight elevation does not give enough protection against aspiration while she brushes."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Encourage clients to do their own mouth care whenever possible, using adaptive aids if needed. A client who brushes independently should sit high and upright to prevent choking or aspiration. Mouth care is done at least morning and evening and after meals."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/oral-hygiene/",
+        "section": "4.2 Oral Hygiene",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-008",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW is providing mouth care for Mr. Boateng, who is unconscious. How should he be positioned?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "On his side with his head turned to the side and a basin at his mouth"
+        },
+        "rationale": {
+          "en": "Correct. Side-lying with the head turned lets fluid drain out of the mouth into the basin, reducing the risk of choking and aspiration."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Flat on his back with his head tilted back on a pillow and the mouth open"
+        },
+        "rationale": {
+          "en": "Incorrect. Fluid pools at the back of the throat, and an unconscious client cannot swallow or cough it out."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Sitting upright in high Fowler's position with his chin raised high"
+        },
+        "rationale": {
+          "en": "Incorrect. An unconscious client cannot protect his airway; raising the chin directs fluid toward the throat."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "On his stomach with his face resting on a towel"
+        },
+        "rationale": {
+          "en": "Incorrect. Prone positioning makes it hard to see into the mouth and give care safely."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Clients who are unconscious or cannot swallow need mouth care about every two hours. Position them side-lying with the head turned to the side, protect the pillow with a towel, hold a basin at the mouth, and use only small amounts of liquid so secretions do not pool."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/oral-hygiene/",
+        "section": "4.2 Oral Hygiene",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-009",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "While giving mouth care to an unconscious client, the PSW needs to keep the client's mouth open. What should the PSW use?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Two gloved fingers placed between the back teeth"
+        },
+        "rationale": {
+          "en": "Incorrect. The client may bite down without meaning to and injure the PSW's fingers."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A metal spoon pressed against the lower teeth"
+        },
+        "rationale": {
+          "en": "Incorrect. A hard metal object can chip teeth and injure the gums."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Firm pressure on the jaw until the mouth opens"
+        },
+        "rationale": {
+          "en": "Incorrect. Forcing the jaw can hurt the client and may trigger a bite reflex."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A padded tongue depressor or a second toothbrush"
+        },
+        "rationale": {
+          "en": "Correct. These hold the mouth open safely without putting the PSW's fingers at risk."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Never place your fingers in the mouth of an unconscious client. Use a padded tongue depressor or a second toothbrush to keep the mouth open, clean with a dry toothbrush or a swab moistened with water and squeezed out, and avoid harsh products such as alcohol-based mouthwash."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/oral-hygiene/",
+        "section": "4.2 Oral Hygiene",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-010",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW is cleaning a resident's dentures at the sink. Which action helps prevent damage to the dentures?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Soak them in very hot water to kill germs"
+        },
+        "rationale": {
+          "en": "Incorrect. Hot water can warp dentures so that they no longer fit."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Line the sink with a towel and use warm, not hot, water"
+        },
+        "rationale": {
+          "en": "Correct. A towel cushions the dentures if they slip, and warm water cleans them without warping them."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Hold them over the empty sink so the water drains away"
+        },
+        "rationale": {
+          "en": "Incorrect. Dentures dropped onto a hard sink can crack or break."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wrap them in a paper towel on the tray while cleaning the mouth"
+        },
+        "rationale": {
+          "en": "Incorrect. Dentures wrapped in paper are easily thrown away by mistake; they belong in a labelled denture cup."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Handle dentures over a towel-lined sink, clean them with denture products and warm water, and store them in a labelled, covered denture cup in cool, clean water. Report broken or missing dentures and any mouth sores or bleeding gums."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/oral-hygiene/",
+        "section": "4.2 Oral Hygiene",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-011",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "When providing perineal care to a female client, in which direction should the PSW wash?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "From front to back, using a clean part of the cloth for each stroke"
+        },
+        "rationale": {
+          "en": "Correct. Washing from the urinary opening toward the anus moves from clean to dirty and keeps bacteria away from the urinary tract."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "From back to front, finishing at the urinary opening"
+        },
+        "rationale": {
+          "en": "Incorrect. This carries bacteria from the anal area toward the urinary opening and can cause a urinary tract infection."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "In small circles over the whole perineum, using one part of the cloth"
+        },
+        "rationale": {
+          "en": "Incorrect. Circular scrubbing with the same part of the cloth spreads microorganisms across the area."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Back and forth across the labia until the area looks clean"
+        },
+        "rationale": {
+          "en": "Incorrect. Back-and-forth strokes move microorganisms between dirty and clean areas."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Perineal care moves from clean to dirty: wash from the urinary meatus toward the anus (front to back), use a clean part of the washcloth for each stroke, and clean the anal area last with the client turned on her side."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/perineal-care/",
+        "section": "4.4 Perineal Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-012",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW is giving perineal care to Mr. Ruiz, who is uncircumcised. After washing and rinsing the head of the penis, what must the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Leave the foreskin pulled back so the skin can air-dry"
+        },
+        "rationale": {
+          "en": "Incorrect. A retracted foreskin can constrict the penis and cause swelling."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Apply powder under the foreskin to keep the area dry"
+        },
+        "rationale": {
+          "en": "Incorrect. Powder is not part of routine perineal care and can cake and irritate moist skin."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Return the foreskin to its natural position over the head of the penis"
+        },
+        "rationale": {
+          "en": "Correct. A foreskin left pulled back can tighten behind the head of the penis and cause painful swelling, so it is always returned after care."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wash the shaft again, then move back up to rewash the head of the penis"
+        },
+        "rationale": {
+          "en": "Incorrect. Care moves from clean to dirty: from the urinary opening outward, then down the shaft, not back up."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "For male perineal care, wash the head of the penis from the urinary meatus outward in a circular motion, then wash down the shaft. For an uncircumcised client, draw back the foreskin to wash, then always return it to its natural position to prevent swelling."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/perineal-care/",
+        "section": "4.4 Perineal Care",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/urinary-elimination/",
+        "section": "7.2 Urinary Elimination",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-013",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "Ms. Kaur takes a blood thinner and bruises and bleeds easily. She asks the PSW to shave her legs. What should the PSW do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Check the care plan for the type of razor she may safely use"
+        },
+        "rationale": {
+          "en": "Correct. Clients at higher risk of bleeding may be limited to an electric razor. The care plan tells the PSW which method is safe."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Use a new safety razor and press firmly for a close shave"
+        },
+        "rationale": {
+          "en": "Incorrect. Firm pressure with a blade increases the risk of cuts, which can bleed heavily in this client."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Shave against the direction of hair growth to finish faster"
+        },
+        "rationale": {
+          "en": "Incorrect. Shaving against the hair growth irritates the skin and increases nicks."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Borrow her roommate's electric razor for the shave"
+        },
+        "rationale": {
+          "en": "Incorrect. Razors are never shared because they can spread infection, including bloodborne infections."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Get consent and check the care plan before shaving. Electric razors carry less risk of injury and are used for clients at higher risk of bleeding. Never share razors; with a bladed razor, hold the skin taut and shave in the direction of hair growth. Report cuts and skin problems."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/shaving-the-client/",
+        "section": "4.6 Shaving the Client",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: source says some medications and conditions raise bleeding risk but does not name anticoagulants; confirm Ontario employer policy on razor type for clients on blood thinners."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-014",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mr. Ahmadi, who has diabetes, asks the PSW to cut his thick toenails. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Soak his feet in hot water, then cut the nails straight across"
+        },
+        "rationale": {
+          "en": "Incorrect. PSWs do not cut toenails for clients with diabetes, and hot water can burn feet with reduced sensation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Trim the nails with clippers, taking care not to nick the skin"
+        },
+        "rationale": {
+          "en": "Incorrect. Even a small cut can heal poorly and become infected in a client with diabetes."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Explain the PSW cannot cut them and report it to the supervisor"
+        },
+        "rationale": {
+          "en": "Correct. Toenail care for a client with diabetes is done by a podiatrist or a specially trained nurse. The PSW reports the need so it can be arranged."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "File the thick nails down short and round the corners"
+        },
+        "rationale": {
+          "en": "Incorrect. Toenail care, including shaping thick nails, is referred for specialized foot care in a client with diabetes."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Never perform toenail care for a client with diabetes; these clients need a podiatrist or specially trained nurse. PSWs may wash, dry and inspect the feet, and report redness, drainage, swelling, thick or ingrown nails and other changes."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/nailcare/",
+        "section": "4.7 Nail Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm Ontario employer policy on PSW nail filing and foot care for clients with diabetes."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-015",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "Mrs. Osei has right-sided weakness after a stroke. When the PSW helps her put on a cardigan, which arm goes into a sleeve first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Her left arm, the strong side"
+        },
+        "rationale": {
+          "en": "Incorrect. Dressing the strong arm first leaves too little slack to ease the weak arm in without pulling on it."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Whichever arm is closer to where the PSW is standing"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW's position does not decide the order; the weak arm goes in first."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Neither; the cardigan is draped over her shoulders instead"
+        },
+        "rationale": {
+          "en": "Incorrect. This does not dress her properly and does not support her taking part in her own care."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Her right arm, the weak side"
+        },
+        "rationale": {
+          "en": "Correct. The weak or painful arm is dressed first, while the garment has the most slack, so it can be eased in without strain."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Dress the weak or painful side first and undress the strong side first. This uses the slack in the garment to protect the weak limb. Adaptive clothing, such as front fasteners and elastic waists, makes dressing easier."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/grooming-and-dressing/",
+        "section": "4.8 Grooming and Dressing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-016",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Fournier, who has moderate dementia, gets upset when choosing her clothes from a full closet. Which approach is best?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Choose an outfit and dress her quickly without discussion"
+        },
+        "rationale": {
+          "en": "Incorrect. Removing all choice takes away her autonomy and may increase her distress."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Offer two outfits and let her choose one"
+        },
+        "rationale": {
+          "en": "Correct. Limiting the choice to two keeps her involved in the decision while reducing confusion and stress."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Lay all her clothes on the bed so she can see every option"
+        },
+        "rationale": {
+          "en": "Incorrect. More choices increase confusion and anxiety for a person with dementia."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Leave her in her nightgown until she decides on her own"
+        },
+        "rationale": {
+          "en": "Incorrect. This does not meet her needs and can affect her dignity; simplifying the choice helps her decide."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Simplify choices for clients with cognitive impairment: lay out one outfit or offer two, keep the environment calm, do one task at a time, and let the client do as much as possible. This protects autonomy while reducing stress."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/grooming-and-dressing/",
+        "section": "4.8 Grooming and Dressing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-017",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "When is the best time to apply a client's anti-embolism stockings?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "After breakfast, once the client has walked to the dining room"
+        },
+        "rationale": {
+          "en": "Incorrect. Legs swell after standing and walking, which makes stockings harder to apply and less effective."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "In the morning, while the client is still lying in bed"
+        },
+        "rationale": {
+          "en": "Correct. Legs are least swollen before the client gets up, so the stockings go on smoothly and work best."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "At bedtime only, so they work while the client sleeps"
+        },
+        "rationale": {
+          "en": "Incorrect. The stockings are applied in the morning before the client gets up and worn as the care plan directs."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Right after a shower, while the skin is still damp"
+        },
+        "rationale": {
+          "en": "Incorrect. Damp skin makes it hard to pull the stockings on smoothly and can leave wrinkles."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Apply anti-embolism stockings in the morning before the client gets up, with the client supine. If the client has been up, have them lie down with legs raised for at least 15 minutes first. Keep the stockings smooth, and remove them as the care plan directs, at least once a day."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/anti-embolism-stockings/",
+        "section": "4.9 Anti-Embolism Stockings",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-018",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "An hour after the PSW applies anti-embolism stockings, Mr. Lee says his toes are tingling. The PSW sees that the top of one stocking has rolled down and is digging into his leg. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Fold the top band over once more so it sits lower on the leg"
+        },
+        "rationale": {
+          "en": "Incorrect. Rolling or folding the band makes it tighter and restricts circulation even more."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Cut the elastic top band so the stocking feels looser on his leg"
+        },
+        "rationale": {
+          "en": "Incorrect. Altering the stocking damages it and changes the compression; fit problems are reported to the supervisor."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Smooth the stocking and report the tingling to the nurse right away"
+        },
+        "rationale": {
+          "en": "Correct. A rolled band acts like a tight band around the leg. Removing the roll restores even pressure, and tingling must be reported promptly."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Reassure him that tingling is normal for the first few days"
+        },
+        "rationale": {
+          "en": "Incorrect. Numbness, tingling or pain in the legs is not expected and must be reported."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Wrinkles or rolled bands in anti-embolism stockings can restrict circulation and cause pressure injuries. Keep stockings smooth, check the legs regularly, and report numbness, tingling, pain, colour or temperature changes, or stockings that dig in or do not fit."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/anti-embolism-stockings/",
+        "section": "4.9 Anti-Embolism Stockings",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-019",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "When helping Mrs. Mendes off the commode, the PSW notices her urine is cloudy and has a strong odour. She says it burns when she voids. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Save the urine for the nurse to see and report her symptoms promptly"
+        },
+        "rationale": {
+          "en": "Correct. Cloudy, strong-smelling urine and burning can signal infection. Saving the urine and reporting lets the nurse assess."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell her she has a bladder infection and should drink cranberry juice"
+        },
+        "rationale": {
+          "en": "Incorrect. PSWs do not diagnose or recommend treatment; the nurse assesses the findings."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Empty the commode and document that she voided"
+        },
+        "rationale": {
+          "en": "Incorrect. Throwing away unusual urine without reporting means the nurse cannot assess a possible problem."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wait to see whether the burning is still there tomorrow"
+        },
+        "rationale": {
+          "en": "Incorrect. Burning, cloudiness and a strong odour need prompt reporting, not a delay."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Normal urine is pale yellow to straw-coloured and clear, with a faint odour, and voiding is painless. Report changes in colour, clarity, odour, amount or frequency and any pain or burning, and save unusual urine for the nurse or supervisor to inspect."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/urinary-elimination/",
+        "section": "7.2 Urinary Elimination",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-020",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Dubois has severe arthritis in his hips and often wets himself because he cannot reach the bathroom in time. He says he is embarrassed. Which action by the PSW best supports his continence?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Limit his drinks in the afternoon so he needs the toilet less often"
+        },
+        "rationale": {
+          "en": "Incorrect. Restricting fluids without direction can cause dehydration and concentrated urine; fluid plans come from the care team."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Put him in an adult brief and change it once each shift"
+        },
+        "rationale": {
+          "en": "Incorrect. A brief alone does not address the cause, and wet products left on cause skin breakdown and loss of dignity."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Remind him to hold his urine until the next scheduled toileting time on the unit"
+        },
+        "rationale": {
+          "en": "Incorrect. Delaying voiding when he feels the urge leads to more accidents."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Help him to the toilet at regular times and answer his bell promptly"
+        },
+        "rationale": {
+          "en": "Correct. His bladder control is intact; the problem is getting there in time. Regular toileting and prompt help prevent accidents and protect his dignity."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Functional incontinence occurs when a person with bladder control cannot reach the toilet in time, for example because of limited mobility. Regular toileting, prompt help, easy-to-manage clothing and adaptive devices in the care plan support continence. Change wet products promptly and give thorough skin care."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/urinary-elimination/",
+        "section": "7.2 Urinary Elimination",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Training Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 8, element G",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-021",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 1,
+    "stem": {
+      "en": "Where should the PSW attach the urinary drainage bag of a client with an indwelling catheter who is resting in bed?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "To the bed rail, where the bag is easy to see"
+        },
+        "rationale": {
+          "en": "Incorrect. Bed rails move up and down, which can pull on the catheter or lift the bag above the bladder."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "On the mattress beside the client's hip"
+        },
+        "rationale": {
+          "en": "Incorrect. At this height urine can flow back toward the bladder, increasing the risk of infection."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "To the IV pole beside the bed"
+        },
+        "rationale": {
+          "en": "Incorrect. Hanging the bag high lets urine flow back into the bladder."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "To the bed frame, below the level of the bladder"
+        },
+        "rationale": {
+          "en": "Correct. Below the bladder, urine drains by gravity and cannot flow back toward the bladder, and the frame does not move."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Keep the urinary drainage bag below bladder level so urine drains by gravity and does not flow back. Keep the tubing free of kinks and twists, and never hang the bag on a bed rail."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/urinary-elimination/",
+        "section": "7.2 Urinary Elimination",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-022",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "During perineal care for a client with an indwelling catheter, how should the PSW clean the catheter tubing?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "From the urinary opening down along the tubing, away from the body"
+        },
+        "rationale": {
+          "en": "Correct. Cleaning away from the urinary opening keeps bacteria from being pushed into the urinary tract."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "From the tubing up toward the urinary opening"
+        },
+        "rationale": {
+          "en": "Incorrect. Wiping toward the opening carries bacteria into the urinary tract."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "By gently pulling the catheter out a little to clean more of it"
+        },
+        "rationale": {
+          "en": "Incorrect. Never pull on a catheter; it can injure the bladder and urethra."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "By disconnecting the tubing from the bag to clean the joint"
+        },
+        "rationale": {
+          "en": "Incorrect. Opening the drainage system lets bacteria in and is not part of routine catheter care."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Clean the catheter daily during perineal care, from the urinary meatus downward along the tubing, never toward the body, with water no hotter than 40 °C. Do not pull on the catheter, and report sores, swelling, crusting, leakage or bleeding."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/urinary-elimination/",
+        "section": "7.2 Urinary Elimination",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Training Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 8, element G",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-023",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 3,
+    "stem": {
+      "en": "At the end of the shift, the PSW finds very little urine in Mrs. Clarke's catheter drainage bag. The tubing is twisted and pinned under her thigh. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Clamp the tubing for an hour so the bladder can fill, then release it"
+        },
+        "rationale": {
+          "en": "Incorrect. Tubing is never clamped unless ordered; clamping can overfill the bladder."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Straighten the tubing so urine drains, then report the low output"
+        },
+        "rationale": {
+          "en": "Correct. Removing the obstruction restores drainage, and the nurse needs to know about the low output so she can assess the client."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Pull gently on the catheter to check that it is still in place"
+        },
+        "rationale": {
+          "en": "Incorrect. Pulling on a catheter can injure the bladder and urethra."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Record the amount and let the next shift see if output increases"
+        },
+        "rationale": {
+          "en": "Incorrect. A blocked tube needs action now and the low output needs prompt reporting."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Check often that catheter tubing is not kinked, twisted or trapped under the client and that the bag is below the bladder. Do not clamp tubing unless ordered. Record output and report low output and any problems with the tubing or bag."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/urinary-elimination/",
+        "section": "7.2 Urinary Elimination",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/caring-for-clients-with-tubes-and-devices/",
+        "section": "10.2 Caring for Clients with Tubes and Devices",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-024",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW is applying an external (condom) catheter for Mr. Fontaine. Which step is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Wrap tape tightly in a complete circle around the base of the penis"
+        },
+        "rationale": {
+          "en": "Incorrect. A tight ring of tape can cut off circulation; if tape is used, it is applied in a spiral as directed."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Apply the catheter over any red or broken skin to protect it"
+        },
+        "rationale": {
+          "en": "Incorrect. Sores and red or broken skin are reported, not covered; the device can make the damage worse."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Leave about 2.5 cm between the tip of the penis and the catheter end"
+        },
+        "rationale": {
+          "en": "Correct. This space prevents the drainage tip from rubbing and irritating the head of the penis."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Leave the foreskin pulled back so the sheath fits more snugly"
+        },
+        "rationale": {
+          "en": "Incorrect. The foreskin must be returned to its natural position, or swelling can result."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "An external catheter is less invasive than an indwelling catheter. Clean and dry the penis, return the foreskin, leave about 2.5 cm (1 inch) between the glans and the drainage tip, never wrap tape in a tight circle, keep the tubing free of kinks with the bag below the bladder, and report skin problems."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/urinary-elimination/",
+        "section": "7.2 Urinary Elimination",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Training Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "Vocational Learning Outcome 8, element G",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-adl-assistance-025",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "adl-assistance",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Ito has had hard, dry stools. She tells the PSW she often ignores the urge to go because she does not want to bother the staff. Her care plan encourages fluids and fibre. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give her a laxative from the bottle her son left in her drawer"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving a medication that is not in the plan of care is outside the PSW role; medication questions go to the nurse."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Suggest she drink less so she needs the bathroom less often"
+        },
+        "rationale": {
+          "en": "Incorrect. Low fluid intake makes stools harder and worsens constipation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Encourage her to call whenever she feels the urge and respond promptly"
+        },
+        "rationale": {
+          "en": "Correct. Answering the urge promptly helps prevent constipation and shows her that asking for help is welcome."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Schedule her toileting only after meals so she uses the call bell less often"
+        },
+        "rationale": {
+          "en": "Incorrect. Making her wait when she feels the urge lets the urge pass and adds to constipation."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Ignoring or delaying the urge to defecate contributes to constipation, as do low fluid and fibre intake, inactivity and lack of privacy. Encourage clients to call when they need to go, respond promptly, provide privacy, and follow the care plan for fluids, fibre and activity."
+    },
+    "references": [
+      {
+        "title": "Personal Care Skills for Health Care Assistants",
+        "publisher": "Thompson Rivers University (BCcampus open textbook)",
+        "url": "https://hcalabtheoryandpractice.pressbooks.tru.ca/chapter/bowel-elimination/",
+        "section": "7.3 Bowel Elimination",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

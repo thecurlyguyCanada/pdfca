@@ -1,0 +1,1826 @@
+[
+  {
+    "id": "nacc-psw-safety-ipac-026",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mrs. Yamamoto's plan of care in a long-term care home includes a physical restraint ordered to prevent serious bodily harm. Under Ontario regulations, at a minimum how often must she be released from the device and repositioned?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "At least once every 4 hours"
+        },
+        "rationale": {
+          "en": "Incorrect. Four hours is too long. Long periods without release increase the risk of pressure injuries, contractures and distress."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "At least once every 8 hours"
+        },
+        "rationale": {
+          "en": "Incorrect. Every 8 hours is how often registered staff must reassess the restraint, not the minimum for release and repositioning."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "At least once every 2 hours"
+        },
+        "rationale": {
+          "en": "Correct. O. Reg. 246/22 requires that a resident restrained by a physical device be released and repositioned at least once every two hours, and at any other time her condition requires."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Only when she asks to be released"
+        },
+        "rationale": {
+          "en": "Incorrect. Release and repositioning are required on a schedule and as needed, whether or not she asks. Many restrained residents cannot ask."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "In Ontario long-term care, a resident restrained by a physical device must be monitored at least every hour, released and repositioned at least every 2 hours (and whenever needed), and reassessed by registered staff at least every 8 hours. Every release and repositioning is documented."
+    },
+    "references": [
+      {
+        "title": "O. Reg. 246/22: General, under the Fixing Long-Term Care Act, 2021",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/220246",
+        "section": "s. 119 Requirements relating to restraining by a physical device",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-027",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Lefebvre, who has dementia, keeps trying to stand up from his chair in the lounge, and he is at risk of falling. Which action should the PSW try first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Tuck a blanket tightly around him so he cannot get up"
+        },
+        "rationale": {
+          "en": "Incorrect. A blanket used to limit movement is a physical restraint and is not allowed unless it meets all the legal conditions."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Push his chair close against the wall so he cannot rise"
+        },
+        "rationale": {
+          "en": "Incorrect. Using furniture to stop a resident from getting up restricts his movement and acts as a restraint."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the nurse for a sedative so that he stays seated"
+        },
+        "rationale": {
+          "en": "Incorrect. Using a drug to control behaviour is chemical restraint. Unmet needs should be looked at first."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Check whether he needs the toilet, is in pain or wants to walk"
+        },
+        "rationale": {
+          "en": "Correct. Restless behaviour often has a cause, such as needing the toilet, pain, hunger or boredom. Meeting the need is an alternative to restraint and is person-centred."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Restraints are a last resort. Alternatives include meeting basic needs (toileting, pain, hunger), regular routines, diversional activities, supervision and alarms. Under the Fixing Long-Term Care Act, 2021, alternatives must be considered, and tried where appropriate, before restraint is added to a plan of care."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills, 9.5 Limited Movement Devices",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-5-limited-movement-devices",
+        "section": "Alternatives to Restraints",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fixing Long-Term Care Act, 2021, S.O. 2021, c. 39, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/21f39",
+        "section": "s. 35 (2) Provision in plan of care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-028",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW is about to help reposition a client in bed. Which body position best protects the PSW's back?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Feet together, knees straight, and bending at the waist"
+        },
+        "rationale": {
+          "en": "Incorrect. Bending at the waist with straight knees puts large forces on the lower back and is a major cause of back injury."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Standing at arm's length and reaching across the bed"
+        },
+        "rationale": {
+          "en": "Incorrect. The farther the load is from the body, the greater the strain on the back."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Feet apart, knees bent, back straight, and close to the client"
+        },
+        "rationale": {
+          "en": "Correct. A wide base of support, bent knees, a straight back and keeping the load close to the body reduce strain on the spine."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Twisting at the waist to turn toward the client"
+        },
+        "rationale": {
+          "en": "Incorrect. Twisting while lifting or moving a load is a known risk factor for back injury. Turn the whole body by moving the feet."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Good body mechanics: wide base of support, bend at the knees and hips, keep the back straight, keep the load close, avoid twisting, raise the bed to a working height, and use equipment or extra help when needed."
+    },
+    "references": [
+      {
+        "title": "Lifting - General (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/ergonomics/lifting-general.html",
+        "section": "What are the risk factors that contribute to lifting injuries?",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills, 9.3 Transferring Patients",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+        "section": "Safety with Transferring, Lifting, and Ambulating Patients",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-029",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 3,
+    "stem": {
+      "en": "Ms. Rivera's plan of care calls for a two-person transfer with a mechanical floor lift. Her usual PSW partner is on a break, and Ms. Rivera is asking to get up now for a family visit. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use the lift alone, since Ms. Rivera is small and cooperative"
+        },
+        "rationale": {
+          "en": "Incorrect. Her size and cooperation do not change the plan of care or the manufacturer's requirements. Lifts can swing or tip when used by one person."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Do a one-person manual transfer instead of using the lift"
+        },
+        "rationale": {
+          "en": "Incorrect. A manual transfer goes against the plan of care and the mobility assessment, and risks a fall or a worker injury."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask her visiting daughter to help operate the lift"
+        },
+        "rationale": {
+          "en": "Incorrect. Family members are not trained in the employer's lift procedures. The lift must be operated by trained workers."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Explain the short wait and find a second trained worker before using the lift"
+        },
+        "rationale": {
+          "en": "Correct. The plan and the manufacturer's instructions set the number of workers needed. Using the lift alone puts both Ms. Rivera and the PSW at risk."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Follow the plan of care and the manufacturer's instructions for lifts, including the number of workers. Mechanical lifts must be operated by workers trained in their use. If a needed resource is unavailable, explain the wait to the client and get help rather than take a shortcut."
+    },
+    "references": [
+      {
+        "title": "Lifting - General (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/ergonomics/lifting-general.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Client handling in health care",
+        "publisher": "Ontario Ministry of Labour, Immigration, Training and Skills Development",
+        "url": "https://www.ontario.ca/page/client-handling-health-care",
+        "section": "Measures and procedures; Machinery and equipment",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills, 9.3 Transferring Patients",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+        "section": "Sling Transfer",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-030",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "Before using a mechanical lift, a PSW inspects the sling and notices that one strap is frayed and the stitching is coming apart. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Take the sling out of use, report it, and get a suitable sling"
+        },
+        "rationale": {
+          "en": "Correct. Lift equipment and slings must be inspected before each use. Defective equipment must be reported and not used."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Use the sling carefully this one time and report it afterward"
+        },
+        "rationale": {
+          "en": "Incorrect. A damaged sling could tear during the lift and cause a fall. It must not be used, even once."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tie a knot in the frayed strap to make it stronger"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the equipment yourself is unsafe and against the manufacturer's instructions."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Use a bed sheet instead of the sling to do the lift"
+        },
+        "rationale": {
+          "en": "Incorrect. A sheet is not designed or approved for use with the lift and could fail. Only compatible, approved slings may be used."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Client handling equipment and slings must be inspected right before use, maintained as the manufacturer recommends, and reported and removed from use if defective. Under the OHSA, workers must report defective equipment to the employer or supervisor."
+    },
+    "references": [
+      {
+        "title": "Client handling in health care",
+        "publisher": "Ontario Ministry of Labour, Immigration, Training and Skills Development",
+        "url": "https://www.ontario.ca/page/client-handling-health-care",
+        "section": "Machinery and equipment",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Occupational Health and Safety Act, R.S.O. 1990, c. O.1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/90o01",
+        "section": "s. 28 (1) (c) Duties of workers",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-031",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW puts a transfer (gait) belt on a client before helping him walk. Which technique is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Fasten it at the waist over clothing so two fingers fit underneath"
+        },
+        "rationale": {
+          "en": "Correct. The belt goes around the waist over clothing. Being able to fit two fingers between the belt and the client means it is secure but not too tight."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Fasten it snugly over bare skin at the level of the chest"
+        },
+        "rationale": {
+          "en": "Incorrect. The belt goes at the waist over clothing. Placing it on bare skin or around the chest can cause skin injury and discomfort."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Fasten it loosely at the hips so it can slide up if he falls"
+        },
+        "rationale": {
+          "en": "Incorrect. A loose belt can slip and does not give the PSW a secure grip."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Hold the belt from the front with both hands while walking ahead"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW should stand behind and slightly to the side of the client, holding the belt with an underhand grip."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "A transfer belt is applied at the waist over clothing, snug enough that two fingers fit underneath. During walking, the worker stands behind and to the side and holds the belt with an underhand grip. Follow the plan of care and check for reasons not to use a belt (such as some abdominal conditions)."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills, 9.3 Transferring Patients",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+        "section": "Gait Belt",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-032",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Mohammed's plan of care says he can stand and pivot to his wheelchair with one PSW. Today, when the PSW asks him to stand, his legs buckle and he cannot bear weight. What is the best action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Try again with more force, holding him under the arms"
+        },
+        "rationale": {
+          "en": "Incorrect. Pulling under the arms can injure his shoulders and the PSW's back, and he could fall."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stop, help him sit back down safely, and report to the nurse for reassessment"
+        },
+        "rationale": {
+          "en": "Correct. His ability has changed from what the plan of care describes. Mobility status must be reassessed and the transfer method revised before it is attempted again."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask a coworker to help lift him by the arms and legs into the chair"
+        },
+        "rationale": {
+          "en": "Incorrect. A manual two-person lift is not in the plan and risks injury. A change in mobility needs reassessment, not an improvised lift."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Finish the transfer and mention it at the end of the shift"
+        },
+        "rationale": {
+          "en": "Incorrect. A sudden loss of weight bearing may be a sign of illness and must be reported promptly, not at the end of the shift."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "If a client's mobility changes, stop the transfer, keep the client safe, and report the change. Client mobility assessments and transfer methods must be reviewed and revised when status changes. PSWs follow the plan of care and do not change transfer methods on their own."
+    },
+    "references": [
+      {
+        "title": "Client handling in health care",
+        "publisher": "Ontario Ministry of Labour, Immigration, Training and Skills Development",
+        "url": "https://www.ontario.ca/page/client-handling-health-care",
+        "section": "Measures and procedures",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills, 9.3 Transferring Patients",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+        "section": "Weight-Bearing Transfer",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 7 B",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-033",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "While a PSW is helping a client make lunch, oil in a frying pan on the stove catches fire. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Pour a glass of water onto the burning oil"
+        },
+        "rationale": {
+          "en": "Incorrect. Water spreads burning oil and can make the fire much larger."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Slide a lid over the pan and turn off the burner"
+        },
+        "rationale": {
+          "en": "Correct. Covering the pan cuts off the oxygen, and turning off the stove removes the heat. The pan should not be moved until it has cooled completely."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Carry the burning pan outside through the back door"
+        },
+        "rationale": {
+          "en": "Incorrect. Moving the pan can spill burning oil and cause burns or spread the fire."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wave a dish towel over the pan to smother the flames"
+        },
+        "rationale": {
+          "en": "Incorrect. A towel can catch fire and spread the flames to the PSW and the kitchen."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "For a stovetop pot or pan fire, slide a well-fitting lid over it, turn off the heat, and leave it to cool. Never use water on cooking oil fires. If the fire is not quickly controlled, get everyone out and call the fire department from outside."
+    },
+    "references": [
+      {
+        "title": "Fire safety at home",
+        "publisher": "Office of the Fire Marshal, Government of Ontario",
+        "url": "https://www.ontario.ca/page/fire-safety-home",
+        "section": "Cooking safety",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fire Extinguishers - Portable (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/safety_haz/fire_extinguishers.html",
+        "section": "What are the different types of portable fire extinguishers?",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-034",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW who has been trained to use a portable fire extinguisher must put out a small wastebasket fire. Which sequence follows the PASS method?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Push the handle, aim, shake the extinguisher, spray in one spot"
+        },
+        "rationale": {
+          "en": "Incorrect. This does not follow PASS. The pin must be pulled first, and the spray is swept across the fire area."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Pull the pin, alert others, spray the top of the flames, step back"
+        },
+        "rationale": {
+          "en": "Incorrect. PASS is Pull, Aim, Squeeze, Sweep. Spraying only the top of the flames does not put out the fire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Press the trigger, aim, squeeze again, and spray once briefly"
+        },
+        "rationale": {
+          "en": "Incorrect. The pin must be pulled first, and the fire must be swept until it is fully out, not sprayed once."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Pull the pin, aim, squeeze the handle, sweep side to side"
+        },
+        "rationale": {
+          "en": "Correct. PASS stands for Pull, Aim, Squeeze, Sweep. Sweep the spray until the fire is completely out."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "PASS: Pull the pin, Aim the extinguisher, Squeeze the handle, Sweep the fire area. Use an extinguisher only if you are trained and the fire is small, and always keep yourself between the fire and your escape route."
+    },
+    "references": [
+      {
+        "title": "Fire Extinguishers - Portable (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/safety_haz/fire_extinguishers.html",
+        "section": "What you should know when using a portable fire extinguisher?",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-035",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW in a long-term care home sees an armchair in the lounge burning, with flames spreading up the curtains. An extinguisher hangs on the wall nearby. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use the extinguisher on the curtains before calling anyone"
+        },
+        "rationale": {
+          "en": "Incorrect. Fighting a fire that is already spreading delays the alarm and puts the PSW and residents at risk."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Open the lounge windows to let the smoke out"
+        },
+        "rationale": {
+          "en": "Incorrect. Opening windows feeds the fire more oxygen and can spread smoke and fire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Pull the fire alarm and follow the home's fire plan to move residents away"
+        },
+        "rationale": {
+          "en": "Correct. A fire that is spreading beyond where it started should not be fought with a portable extinguisher. Raise the alarm and protect residents according to the fire plan."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Go and find the charge nurse to ask what to do"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving to find someone wastes time. Pulling the alarm alerts everyone and calls in the fire response at once."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Never fight a fire that is spreading beyond the spot where it started, or if you are not trained or do not have the right extinguisher. Pull the fire alarm, evacuate according to the fire plan, and call the fire department."
+    },
+    "references": [
+      {
+        "title": "Fire Extinguishers - Portable (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/safety_haz/fire_extinguishers.html",
+        "section": "What should I know about fighting fires?",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-036",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW enters a resident's room and finds a small fire in the wastebasket beside the bed. The resident is lying in bed. Following the RACE fire procedure, what should the PSW do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Move the resident out of the room, away from the fire"
+        },
+        "rationale": {
+          "en": "Correct. In RACE, R stands for Rescue: first remove anyone in immediate danger. Then Alarm, Contain (close the door) and Extinguish only if it is safe."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Try to put the fire out with a wet towel"
+        },
+        "rationale": {
+          "en": "Incorrect. Extinguishing comes last in RACE and only if safe. A resident in immediate danger must be moved first."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Close the door and leave to look for the nurse"
+        },
+        "rationale": {
+          "en": "Incorrect. Closing the door contains the fire, but the resident is still inside and in danger."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Open the window to let the smoke escape"
+        },
+        "rationale": {
+          "en": "Incorrect. Opening a window feeds the fire oxygen and is not part of RACE."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "RACE: Rescue anyone in immediate danger, raise the Alarm, Contain the fire by closing doors, and Extinguish only if the fire is small and you are trained (using PASS), or evacuate according to the facility's fire plan."
+    },
+    "references": [
+      {
+        "title": "Fire Extinguishers - Portable (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/safety_haz/fire_extinguishers.html",
+        "section": "What should I know about fighting fires?",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 7 C: fire hazards",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: No public source opened for this draft spells out the RACE acronym; confirm the order (Rescue, Alarm, Contain, Extinguish) against a current Ontario fire-safety training source."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-037",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "During a home visit in a two-storey house, a PSW notices that there is no smoke alarm outside the client's bedroom on the second floor. What is the most appropriate action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Assume the alarm on the main floor is enough for the house"
+        },
+        "rationale": {
+          "en": "Incorrect. Every storey and the area outside every sleeping area needs a working smoke alarm. One alarm on the main floor is not enough."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Report it to the supervisor so the client and family can be told"
+        },
+        "rationale": {
+          "en": "Correct. Ontario law requires a working smoke alarm on every storey and outside all sleeping areas. The PSW reports the hazard so it can be fixed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Move the kitchen smoke alarm upstairs to outside the bedroom"
+        },
+        "rationale": {
+          "en": "Incorrect. This leaves the main floor unprotected, and moving alarms is not the PSW's task unless the agency allows it."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell the client to keep the bedroom door open at night instead"
+        },
+        "rationale": {
+          "en": "Incorrect. An open door does not replace a required smoke alarm and may let smoke spread into the bedroom."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "By law, every home in Ontario must have a working smoke alarm on every storey and outside all sleeping areas. Smoke alarms should be tested monthly. PSWs identify and report fire hazards in the client's home."
+    },
+    "references": [
+      {
+        "title": "Fire safety at home",
+        "publisher": "Office of the Fire Marshal, Government of Ontario",
+        "url": "https://www.ontario.ca/page/fire-safety-home",
+        "section": "Smoke alarms",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 7 C: fire hazards",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-038",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "While a PSW is in a client's home, the carbon monoxide (CO) alarm starts sounding, and the client says she has a headache. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Open the windows and stay inside until the alarm stops"
+        },
+        "rationale": {
+          "en": "Incorrect. Staying inside exposes everyone to more carbon monoxide. Leaving the home comes first."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Press the silence button and give the client acetaminophen"
+        },
+        "rationale": {
+          "en": "Incorrect. Silencing the alarm ignores a life-threatening hazard, and her headache may be a symptom of CO poisoning."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Call the supervisor from the kitchen for instructions"
+        },
+        "rationale": {
+          "en": "Incorrect. Making calls from inside delays getting out of the home. Call for help once everyone is outside."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Get the client and everyone else outside, then call 9-1-1"
+        },
+        "rationale": {
+          "en": "Correct. A sounding CO alarm means everyone must leave the home at once. Call 9-1-1 from outside the building."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Carbon monoxide is an invisible, odourless gas produced by fuel-burning appliances, and headache is an early symptom of poisoning. If a CO alarm sounds, get everyone out right away and call 9-1-1 from outside. Then report the event to the supervisor."
+    },
+    "references": [
+      {
+        "title": "Carbon monoxide safety",
+        "publisher": "Office of the Fire Marshal, Government of Ontario",
+        "url": "https://www.ontario.ca/page/carbon-monoxide-safety",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-039",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client uses a portable electric space heater in her living room. Which safety measure should the PSW encourage?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use the heater to dry towels draped over the top"
+        },
+        "rationale": {
+          "en": "Incorrect. Covering a heater with fabric can start a fire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Run the heater cord under the rug to prevent tripping"
+        },
+        "rationale": {
+          "en": "Incorrect. Cords under rugs can be damaged and overheat, which can start a fire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep the heater at least 1 metre from anything that can burn"
+        },
+        "rationale": {
+          "en": "Correct. Space heaters should be kept at least one metre (three feet) from curtains, furniture, clothing and other items that can burn."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Plug the heater into a chain of extension cords"
+        },
+        "rationale": {
+          "en": "Incorrect. Linking extension cords can overload them and is a fire hazard. Heavy appliances should be plugged directly into an outlet."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Leading causes of home fires in Ontario include cooking, smoking, electrical equipment and heating. Keep space heaters at least 1 metre from anything that can burn, do not run cords under rugs, and check cords for damage."
+    },
+    "references": [
+      {
+        "title": "Fire safety at home",
+        "publisher": "Office of the Fire Marshal, Government of Ontario",
+        "url": "https://www.ontario.ca/page/fire-safety-home",
+        "section": "Heating safety; Electrical safety",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-040",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "In a long-term care home, a PSW pours a concentrated disinfectant from its original supplier container into a spray bottle that other staff will use on later shifts. Under WHMIS, what does the spray bottle need?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "No label, because it is the same product as in the original container"
+        },
+        "rationale": {
+          "en": "Incorrect. Once the product is in a new container, people can no longer see the supplier label. A workplace label is needed."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A workplace label with the product name, safe handling information and a reference to the SDS"
+        },
+        "rationale": {
+          "en": "Correct. When a hazardous product is decanted into another container that others will use or that will not be used up right away, a workplace label is required."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A handwritten label with the PSW's initials and the date only"
+        },
+        "rationale": {
+          "en": "Incorrect. Initials and a date do not tell users what the product is, how to handle it safely or where to find the SDS."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Only a red tape mark so staff know it holds a chemical"
+        },
+        "rationale": {
+          "en": "Incorrect. A tape mark gives no product name or safety information and does not meet WHMIS labelling requirements."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Under WHMIS, a workplace label is required when a hazardous product is decanted into another container, unless it stays under the control of the person who decanted it and is used up in that shift. A workplace label gives the product name, safe handling precautions and a reference to the safety data sheet (SDS)."
+    },
+    "references": [
+      {
+        "title": "WHMIS - Labels (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/chemicals/whmis_ghs/labels.html",
+        "section": "What information is required on a workplace label?",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-041",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 1,
+    "stem": {
+      "en": "A cleaning product splashes into a PSW's eye. Which WHMIS document gives the first-aid measures for this product?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The employer's emergency colour codes poster"
+        },
+        "rationale": {
+          "en": "Incorrect. The colour codes poster explains how to call emergency codes, not first aid for a specific chemical."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The resident's plan of care"
+        },
+        "rationale": {
+          "en": "Incorrect. The plan of care describes the resident's needs, not hazard information about workplace chemicals."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The incident report form"
+        },
+        "rationale": {
+          "en": "Incorrect. An incident report records what happened after the event. It does not give first-aid instructions for a product."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The product's safety data sheet (SDS)"
+        },
+        "rationale": {
+          "en": "Correct. The SDS includes a first-aid measures section that describes what to do for each route of exposure, such as eye contact. SDSs must be readily available to workers."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Under WHMIS, every hazardous product must have an up-to-date safety data sheet (SDS) that is readily available to workers. The SDS includes hazard identification, first-aid measures, safe handling and storage, and what to do in an emergency."
+    },
+    "references": [
+      {
+        "title": "WHMIS - Safety Data Sheet (SDS) (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/chemicals/whmis_ghs/sds.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "WHMIS - General (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/chemicals/whmis_ghs/general.html",
+        "section": "As a worker, what should I do when using a hazardous product?",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-042",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 1,
+    "stem": {
+      "en": "The WHMIS label on a cleaning product shows the signal word \"Danger.\" What does this signal word tell the PSW?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The product is safe to use if it is diluted with water"
+        },
+        "rationale": {
+          "en": "Incorrect. The signal word says how severe the hazard is. It does not mean the product becomes safe when diluted."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The product has a more severe hazard than one labelled \"Warning\""
+        },
+        "rationale": {
+          "en": "Correct. WHMIS uses only two signal words. \"Danger\" is used for high-risk hazards, and \"Warning\" for less severe hazards."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The product is a consumer product and is not covered by WHMIS"
+        },
+        "rationale": {
+          "en": "Incorrect. Signal words appear on WHMIS supplier labels to show hazard severity. They do not mean the product is exempt."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The product may be used only by registered nursing staff"
+        },
+        "rationale": {
+          "en": "Incorrect. Signal words do not say which job category may use a product. Training and safe-handling instructions apply to all workers who use it."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "WHMIS labels include a product identifier, pictograms, a signal word, hazard and precautionary statements, and supplier information. The signal word \"Danger\" means a more severe hazard than \"Warning.\" Read the label and SDS before using a product."
+    },
+    "references": [
+      {
+        "title": "WHMIS - Labels (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/chemicals/whmis_ghs/labels.html",
+        "section": "What is a signal word?",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-043",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 3,
+    "stem": {
+      "en": "A PSW arrives for a scheduled home visit. The client's adult son answers the door smelling of alcohol, shouting and threatening to \"make the PSW pay\" for being late. The client is inside. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Go in quickly and finish the care, since the client depends on the visit"
+        },
+        "rationale": {
+          "en": "Incorrect. Entering a threatening situation puts the PSW at risk of harm. The employer, not the PSW alone, must decide how to provide care safely."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Argue calmly with the son on the doorstep until he lets the PSW in"
+        },
+        "rationale": {
+          "en": "Incorrect. Staying to argue raises the risk of violence. The PSW should leave and report."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Not enter, move to a safe place, and contact the supervisor right away"
+        },
+        "rationale": {
+          "en": "Correct. A worker should not enter any situation where they feel threatened. Leaving, getting to safety and reporting lets the employer plan a safe way to meet the client's needs."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Leave a note for the client and report the event at the next staff meeting"
+        },
+        "rationale": {
+          "en": "Incorrect. A threat of violence must be reported right away, not later. The client's care also needs urgent follow-up."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "PSWs who work alone in the community should not enter a situation where they feel unsafe, should leave if they feel threatened, should keep a charged phone within reach, and should report concerns to the supervisor right away. Employers must have measures for summoning help and reporting workplace violence."
+    },
+    "references": [
+      {
+        "title": "Working Alone - Off-site (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/hsprograms/workingalone_offsite.html",
+        "section": "What are some tips for working off-site?",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Occupational Health and Safety Act, R.S.O. 1990, c. O.1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/90o01",
+        "section": "s. 32.0.2 Program, violence",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-044",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "In a long-term care home, a resident's family member tells a PSW, \"If you touch my mother's things again, I'll break your arm.\" Under Ontario's Occupational Health and Safety Act, how should the PSW treat this statement?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "As a normal reaction from a stressed family that needs no report"
+        },
+        "rationale": {
+          "en": "Incorrect. Stress may explain the behaviour, but a threat of physical harm is still workplace violence and must be reported."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "As workplace violence, to be reported under the employer's program"
+        },
+        "rationale": {
+          "en": "Correct. Under the OHSA, a statement a worker can reasonably take as a threat of physical force is workplace violence. The employer's program must include a way for workers to report it."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "As workplace violence only if the family member actually hits the PSW"
+        },
+        "rationale": {
+          "en": "Incorrect. The OHSA definition includes threats and attempts, not only actual physical force."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "As a private matter for the PSW to settle with the family member"
+        },
+        "rationale": {
+          "en": "Incorrect. Workplace violence is a workplace health and safety matter that the employer must investigate and deal with."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Under the OHSA, workplace violence includes the use of physical force, an attempt to use physical force, and a statement or behaviour that a worker can reasonably take as a threat of physical force. Employers must have a workplace violence policy and program, including how to report incidents."
+    },
+    "references": [
+      {
+        "title": "Occupational Health and Safety Act, R.S.O. 1990, c. O.1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/90o01",
+        "section": "s. 1 (1) definition of \"workplace violence\"; s. 32.0.2",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Violence and Harassment in the Workplace (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/psychosocial/violence.html",
+        "section": "What is workplace violence and harassment?",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-045",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 3,
+    "stem": {
+      "en": "Which statement about a PSW's right to refuse unsafe work in an Ontario long-term care home is accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "PSWs in long-term care have no right to refuse any unsafe work"
+        },
+        "rationale": {
+          "en": "Incorrect. They do have a right to refuse, but it is limited in the two situations set out in the Act."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A PSW may refuse any task they do not like, as long as they tell a coworker"
+        },
+        "rationale": {
+          "en": "Incorrect. A refusal must be based on reason to believe the work is likely to endanger them, and it is reported to the employer or supervisor, not just a coworker."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A PSW may refuse to work only after a ministry inspector agrees"
+        },
+        "rationale": {
+          "en": "Incorrect. The worker starts the refusal by reporting it. An inspector is called in only if the matter is not resolved."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The right does not apply when refusing would directly endanger a resident's life, health or safety"
+        },
+        "rationale": {
+          "en": "Correct. Under section 43 of the OHSA, workers in long-term care homes and hospitals cannot refuse when the danger is a normal part of the job or when refusing would directly endanger another person."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Under the OHSA, workers may refuse work they believe is likely to endanger them, including because of workplace violence. For workers in hospitals and long-term care homes, the right is limited when the danger is inherent in the work or when refusing would directly endanger someone else."
+    },
+    "references": [
+      {
+        "title": "Occupational Health and Safety Act, R.S.O. 1990, c. O.1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/90o01",
+        "section": "s. 43 Refusal to work",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-046",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW notices that the brakes on a resident's wheelchair no longer hold the chair still. What does the Occupational Health and Safety Act require the PSW to do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Report the defect to the supervisor"
+        },
+        "rationale": {
+          "en": "Correct. Workers must report to their employer or supervisor any missing or defective equipment that may endanger them or others."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Fix the brakes with tools from home"
+        },
+        "rationale": {
+          "en": "Incorrect. Repairs should be done by qualified people under the employer's maintenance process. The worker's duty is to report the defect."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep using the chair until the next safety audit"
+        },
+        "rationale": {
+          "en": "Incorrect. Using defective equipment may endanger the resident and workers. The defect must be reported now."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell the resident not to lean forward in the chair"
+        },
+        "rationale": {
+          "en": "Incorrect. This puts the responsibility on the resident and does not fix the hazard. The defect must be reported."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Under section 28 of the OHSA, workers must use required protective equipment, report defective or missing equipment and any known hazards to the employer or supervisor, and not work in a way that may endanger themselves or others."
+    },
+    "references": [
+      {
+        "title": "Occupational Health and Safety Act, R.S.O. 1990, c. O.1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/90o01",
+        "section": "s. 28 Duties of workers",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 7 C: equipment safety",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-047",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "At lunch, Mrs. Mercredi starts coughing forcefully after a bite of sandwich. She can speak and is breathing. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage her to keep coughing and stay with her"
+        },
+        "rationale": {
+          "en": "Correct. A person who can speak, cough forcefully and breathe has mild choking. Coughing is the most effective way to clear the airway."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give 5 back blows right away"
+        },
+        "rationale": {
+          "en": "Incorrect. Back blows are for severe choking, when the person cannot speak, cough or breathe."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give her a glass of water to wash the food down"
+        },
+        "rationale": {
+          "en": "Incorrect. Drinking during choking can make the obstruction worse or cause aspiration."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Put her on the floor and start chest compressions"
+        },
+        "rationale": {
+          "en": "Incorrect. CPR is started only if the person becomes unresponsive. She is awake and breathing."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Mild choking (the person can speak, cough or breathe): encourage coughing and stay with the person. Severe choking (cannot speak, cough or breathe, or makes high-pitched sounds): give back blows and abdominal thrusts. Report the event to the nurse or supervisor."
+    },
+    "references": [
+      {
+        "title": "Helping a Choking Adult (first aid poster)",
+        "publisher": "Canadian Red Cross",
+        "url": "https://cdn.redcross.ca/prodmedia/crc/documents/fa_poster_chokingadult_web.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-048",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Tanaka suddenly clutches his throat while eating. He cannot speak, cough or breathe. Another staff member has gone to call for help. What should the PSW do now?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Encourage him to cough and wait to see if it clears"
+        },
+        "rationale": {
+          "en": "Incorrect. He cannot cough or breathe, so waiting wastes critical time. This is severe choking and needs action right away."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Sweep his mouth blindly with a finger to find the food"
+        },
+        "rationale": {
+          "en": "Incorrect. A blind finger sweep can push the object deeper into the airway."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Lay him down and start CPR while he is still conscious"
+        },
+        "rationale": {
+          "en": "Incorrect. CPR is started if he becomes unresponsive. While he is conscious, back blows and abdominal thrusts are used."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give 5 firm back blows, then 5 abdominal thrusts, and repeat"
+        },
+        "rationale": {
+          "en": "Correct. This is severe choking. Canadian Red Cross first aid is to alternate 5 back blows and 5 abdominal thrusts until the object comes out or he can breathe or cough."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "For a conscious adult with severe choking, give 5 back blows between the shoulder blades, then 5 abdominal thrusts, and repeat until the object comes out or the person can breathe or cough. If the person becomes unresponsive, call 9-1-1 and start CPR, beginning with chest compressions."
+    },
+    "references": [
+      {
+        "title": "Helping a Choking Adult (first aid poster)",
+        "publisher": "Canadian Red Cross",
+        "url": "https://cdn.redcross.ca/prodmedia/crc/documents/fa_poster_chokingadult_web.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Confirm the back-blow and abdominal-thrust sequence matches current Canadian Red Cross / Heart & Stroke first aid guidance (guidance on choking was updated in 2025)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-049",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "While a PSW is visiting Ms. Cardinal at home, she falls to the floor and has a seizure with stiffening and jerking of her arms and legs. Which action is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Hold her arms and legs still to stop the jerking"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraining a person during a seizure can cause injury and does not stop the seizure."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Put a spoon in her mouth so she does not swallow her tongue"
+        },
+        "rationale": {
+          "en": "Incorrect. Never put objects or fingers in the mouth. A person cannot swallow their tongue, and objects can break teeth or block the airway."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Time the seizure, move hard objects away, and cushion her head"
+        },
+        "rationale": {
+          "en": "Correct. Seizure first aid is to stay with the person, time the seizure, protect them from injury, and cushion the head with something soft and flat."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give her sips of water to help her come around faster"
+        },
+        "rationale": {
+          "en": "Incorrect. Nothing should be given by mouth until she is fully alert and can swallow safely."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Seizure first aid: stay calm, time the seizure, move hazards away, cushion the head, do not restrain, put nothing in the mouth, and turn the person onto their side when it is safe. Call 9-1-1 if the seizure lasts more than 5 minutes or if other emergency signs are present, then report to the supervisor."
+    },
+    "references": [
+      {
+        "title": "Seizure First Aid",
+        "publisher": "Epilepsy Ontario",
+        "url": "https://epilepsyontario.org/about-epilepsy/first-aid/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-050",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "A long-term care home's emergency plan sets aside PPE and hand hygiene supplies for outbreaks and pandemics. While restocking the emergency supply, a PSW finds boxes of masks past their expiry date. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Leave them in place, since masks never lose effectiveness"
+        },
+        "rationale": {
+          "en": "Incorrect. Expired PPE may not perform as intended. The home must have a process to make sure emergency supplies are not expired."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Take the expired masks home for personal use"
+        },
+        "rationale": {
+          "en": "Incorrect. Taking employer supplies is not appropriate, and it does not fix the gap in the emergency stock."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Throw them out without telling anyone"
+        },
+        "rationale": {
+          "en": "Incorrect. Removing stock without reporting it leaves the home short of PPE during an outbreak. The supervisor needs to know so the stock can be replaced."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Report the expired stock to the supervisor according to the home's process"
+        },
+        "rationale": {
+          "en": "Correct. Ontario requires long-term care emergency plans to set aside PPE and supplies and to have a process to make sure they have not expired. Reporting lets the stock be replaced."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Pandemic and outbreak readiness in Ontario long-term care includes written emergency plans for outbreaks, epidemics and pandemics, with PPE, hand hygiene products and cleaning supplies set aside and checked for expiry. PSWs follow the plan and report gaps."
+    },
+    "references": [
+      {
+        "title": "O. Reg. 246/22: General, under the Fixing Long-Term Care Act, 2021",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/220246",
+        "section": "s. 268 Emergency plans",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 7: pandemic planning",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

@@ -1,0 +1,341 @@
+[
+  {
+    "id": "rex-pn-health-promotion-051",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "According to the BCCNM practice standard on Indigenous cultural safety, cultural humility, and anti-racism, cultural humility begins with which action by the nurse?",
+      "fr": "Selon la norme d'exercice du BCCNM sur la sécurité culturelle autochtone, l'humilité culturelle et la lutte contre le racisme, l'humilité culturelle commence par quelle action de l'infirmière?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Memorizing the cultural practices of each First Nation in the region",
+          "fr": "Mémoriser les pratiques culturelles de chaque Première Nation de la région"
+        },
+        "rationale": {
+          "en": "Incorrect. Learning about local communities matters, but cultural humility starts with the nurse's own self-reflection.",
+          "fr": "Incorrect. Se renseigner sur les communautés locales est important, mais l'humilité culturelle commence par l'autoréflexion de l'infirmière."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Asking Indigenous clients to teach the staff about their culture and traditions",
+          "fr": "Demander aux clients autochtones d'enseigner leur culture et leurs traditions au personnel"
+        },
+        "rationale": {
+          "en": "Incorrect. Placing the burden of education on clients is not the starting point; nurses are responsible for their own learning.",
+          "fr": "Incorrect. Faire porter le fardeau de l'éducation aux clients n'est pas le point de départ; les infirmières sont responsables de leur propre apprentissage."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Reflecting on their own values, biases and privileges and how these affect the relationship",
+          "fr": "Réfléchir à ses propres valeurs, préjugés et privilèges, et à leur effet sur la relation"
+        },
+        "rationale": {
+          "en": "Correct. The standard states that cultural humility begins with self-examination of one's values, assumptions, beliefs and privileges.",
+          "fr": "Bonne réponse. La norme précise que l'humilité culturelle commence par un examen de ses propres valeurs, présupposés, croyances et privilèges."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Treating every client in exactly the same way, regardless of background",
+          "fr": "Traiter chaque client exactement de la même façon, peu importe ses origines"
+        },
+        "rationale": {
+          "en": "Incorrect. Identical treatment ignores the effects of colonialism and racism; culturally safe care responds to the person's experience.",
+          "fr": "Incorrect. Un traitement identique ignore les effets du colonialisme et du racisme; des soins culturellement sécuritaires tiennent compte de l'expérience de la personne."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Cultural humility is a lifelong process that begins with self-reflection on one's own values, assumptions, biases and privileges. It supports relationships based on respect, open dialogue and shared decision-making with Indigenous clients.",
+      "fr": "L'humilité culturelle est un processus continu qui commence par une réflexion sur ses propres valeurs, présupposés, préjugés et privilèges. Elle favorise des relations fondées sur le respect, un dialogue ouvert et la prise de décision partagée avec les clients autochtones."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Indigenous Cultural Safety, Cultural Humility, and Anti-racism",
+        "publisher": "BC College of Nurses and Midwives",
+        "url": "https://www.bccnm.ca/Documents/cultural_safety_humility/All_PS_cultural_safety_humility.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-052",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "The family of an Anishinaabe client asks the RPN whether they can hold a smudging ceremony in the client's hospital room before surgery tomorrow. What is the RPN's best response?",
+      "fr": "La famille d'un client anishinaabe demande à l'IAA si elle peut tenir une cérémonie de purification par la fumée (smudging) dans la chambre d'hôpital du client avant sa chirurgie demain. Quelle est la meilleure réponse de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Smoke is not allowed anywhere in the hospital, so this cannot happen.\"",
+          "fr": "« La fumée est interdite partout à l'hôpital; ce n'est donc pas possible. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Refusing outright ignores the client's cultural rights; many organizations have processes to support ceremony safely.",
+          "fr": "Incorrect. Refuser d'emblée ignore les droits culturels du client; de nombreux établissements ont des processus pour soutenir les cérémonies de façon sécuritaire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"You can go ahead quietly as long as no one else on the unit finds out.\"",
+          "fr": "« Vous pouvez le faire discrètement, tant que personne d'autre sur l'unité ne le sait. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Bypassing the organization's process can create safety risks and does not support the family properly.",
+          "fr": "Incorrect. Contourner le processus de l'établissement peut créer des risques pour la sécurité et ne soutient pas adéquatement la famille."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"We can include this in the plan of care; I'll contact our Indigenous health team to arrange it.\"",
+          "fr": "« Nous pouvons l'inclure dans le plan de soins; je vais joindre notre équipe de santé autochtone pour l'organiser. »"
+        },
+        "rationale": {
+          "en": "Correct. Nurses incorporate Indigenous cultural practices and ceremonies into care where able, and involve supports such as Indigenous navigators.",
+          "fr": "Bonne réponse. Les infirmières intègrent les pratiques et cérémonies culturelles autochtones aux soins lorsque c'est possible et font appel à des ressources comme les intervenants-pivots autochtones."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Ceremonies should wait until after discharge so that care is not disrupted.\"",
+          "fr": "« Les cérémonies devraient attendre après le congé pour ne pas perturber les soins. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Ceremony before surgery may be important to the client's well-being; delaying it dismisses the request.",
+          "fr": "Incorrect. Une cérémonie avant la chirurgie peut être importante pour le bien-être du client; la reporter revient à rejeter la demande."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Culturally safe care acknowledges Indigenous clients' cultural rights and incorporates ceremonies and protocols into the plan of care where able, involving family, Elders, Indigenous navigators and organizational resources as requested.",
+      "fr": "Des soins culturellement sécuritaires reconnaissent les droits culturels des clients autochtones et intègrent les cérémonies et protocoles au plan de soins lorsque c'est possible, en faisant appel à la famille, aux Aînés, aux intervenants-pivots autochtones et aux ressources de l'établissement selon les souhaits exprimés."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Indigenous Cultural Safety, Cultural Humility, and Anti-racism",
+        "publisher": "BC College of Nurses and Midwives",
+        "url": "https://www.bccnm.ca/Documents/cultural_safety_humility/All_PS_cultural_safety_humility.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Confirm French terminology for smudging and Indigenous patient navigator roles."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-053",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RPN hears a colleague say about an Indigenous client who asked for pain medication, \"They're all just drug-seeking.\" Which actions are consistent with the BCCNM practice standard? Select all that apply.",
+      "fr": "Une IAA entend une collègue dire, à propos d'un client autochtone qui a demandé un analgésique : « Ils cherchent tous juste de la drogue. » Quelles actions sont conformes à la norme d'exercice du BCCNM? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Help the colleague recognize the stereotype and its harm",
+          "fr": "Aider la collègue à reconnaître le stéréotype et le tort qu'il cause"
+        },
+        "rationale": {
+          "en": "Correct. Nurses help colleagues identify and eliminate racist attitudes, language or behaviour.",
+          "fr": "Bonne réponse. Les infirmières aident leurs collègues à reconnaître et à éliminer les attitudes, propos ou comportements racistes."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Make sure the client's pain is assessed and managed as for any other client",
+          "fr": "S'assurer que la douleur du client est évaluée et soulagée comme pour tout autre client"
+        },
+        "rationale": {
+          "en": "Correct. Supporting the client includes ensuring that racism does not lead to unequal care.",
+          "fr": "Bonne réponse. Soutenir le client implique de veiller à ce que le racisme n'entraîne pas des soins inéquitables."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Report the behaviour to leadership or the regulatory college, as appropriate",
+          "fr": "Signaler le comportement à la direction ou à l'ordre professionnel, selon le cas"
+        },
+        "rationale": {
+          "en": "Correct. The standard includes reporting acts of racism to leadership and/or the regulatory college.",
+          "fr": "Bonne réponse. La norme prévoit le signalement des actes racistes à la direction ou à l'ordre professionnel."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Say nothing, because the comment was not made in front of the client",
+          "fr": "Ne rien dire, puisque le commentaire n'a pas été fait devant le client"
+        },
+        "rationale": {
+          "en": "Incorrect. Racist comments shape care even when the client does not hear them; nurses must take action.",
+          "fr": "Incorrect. Les commentaires racistes influencent les soins même si le client ne les entend pas; l'infirmière doit agir."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Document in the chart that the client may be drug-seeking",
+          "fr": "Consigner au dossier que le client pourrait chercher de la drogue"
+        },
+        "rationale": {
+          "en": "Incorrect. Charting a stereotype is inaccurate and spreads bias to the rest of the team.",
+          "fr": "Incorrect. Consigner un stéréotype est inexact et propage le préjugé au reste de l'équipe."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Reflect on their own assumptions about Indigenous clients",
+          "fr": "Réfléchir à ses propres présupposés à l'égard des clients autochtones"
+        },
+        "rationale": {
+          "en": "Correct. Self-reflection on stereotypes and assumptions is a core principle of the standard.",
+          "fr": "Bonne réponse. Réfléchir à ses propres stéréotypes et présupposés est un principe fondamental de la norme."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "Anti-racist practice means taking action: helping colleagues recognize racist language, supporting clients who experience racism, reporting racist acts to leadership or the regulatory college, and reflecting on one's own assumptions. Indigenous-specific racism leads to poorer access and outcomes.",
+      "fr": "Une pratique antiraciste exige d'agir : aider les collègues à reconnaître les propos racistes, soutenir les clients qui subissent du racisme, signaler les actes racistes à la direction ou à l'ordre professionnel et réfléchir à ses propres présupposés. Le racisme envers les Autochtones nuit à l'accès aux soins et aux résultats de santé."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Indigenous Cultural Safety, Cultural Humility, and Anti-racism",
+        "publisher": "BC College of Nurses and Midwives",
+        "url": "https://www.bccnm.ca/Documents/cultural_safety_humility/All_PS_cultural_safety_humility.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-054",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "A First Nations family caring for a child with complex needs tells the RPN they have waited months for a mobility device while different governments decide who will pay. What should the RPN tell the family about Jordan's Principle?",
+      "fr": "Une famille des Premières Nations qui prend soin d'un enfant ayant des besoins complexes dit à l'IAA qu'elle attend depuis des mois une aide à la mobilité pendant que différents gouvernements décident qui paiera. Que devrait dire l'IAA à la famille au sujet du principe de Jordan?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"It only covers First Nations children who also have private health insurance.\"",
+          "fr": "« Il ne couvre que les enfants des Premières Nations qui ont aussi une assurance santé privée. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Jordan's Principle supports First Nations children; it is not tied to private insurance.",
+          "fr": "Incorrect. Le principe de Jordan soutient les enfants des Premières Nations; il n'est pas lié à une assurance privée."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"It helps First Nations children get needed products and services; applying is free and staff can help.\"",
+          "fr": "« Il aide les enfants des Premières Nations à obtenir les produits et services nécessaires; la demande est gratuite et du personnel peut aider. »"
+        },
+        "rationale": {
+          "en": "Correct. There is no fee to access Jordan's Principle, and regional focal points and service coordinators help families submit requests.",
+          "fr": "Bonne réponse. L'accès au principe de Jordan est gratuit, et les responsables régionaux et coordonnateurs de services aident les familles à présenter leur demande."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"It is a federal compensation program for residential school survivors and their families.\"",
+          "fr": "« C'est un programme fédéral d'indemnisation pour les survivants des pensionnats et leurs familles. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Jordan's Principle is not a residential school compensation program.",
+          "fr": "Incorrect. Le principe de Jordan n'est pas un programme d'indemnisation lié aux pensionnats."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"It is an emergency service, so you should call it instead of 911 in a crisis.\"",
+          "fr": "« C'est un service d'urgence; vous devriez l'appeler au lieu du 911 en cas de crise. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Jordan's Principle does not provide emergency services; families should call 911 in an emergency.",
+          "fr": "Incorrect. Le principe de Jordan n'offre pas de services d'urgence; en cas d'urgence, il faut appeler le 911."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Jordan's Principle is a legal rule that helps First Nations children access the products, services and supports they need without delays caused by jurisdictional disputes. It is free to access, and urgent requests can be made through a 24/7 call centre; it is not an emergency service.",
+      "fr": "Le principe de Jordan est une règle juridique qui aide les enfants des Premières Nations à obtenir les produits, services et soutiens dont ils ont besoin, sans retards causés par des conflits de compétence. L'accès est gratuit et les demandes urgentes peuvent être faites par un centre d'appels ouvert jour et nuit; ce n'est pas un service d'urgence."
+    },
+    "references": [
+      {
+        "title": "Jordan's Principle",
+        "publisher": "Indigenous Services Canada",
+        "url": "https://www.sac-isc.gc.ca/eng/1568396042341/1568396159824",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

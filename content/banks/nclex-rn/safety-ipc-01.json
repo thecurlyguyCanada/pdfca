@@ -1,0 +1,2104 @@
+[
+  {
+    "id": "nclex-rn-safety-ipc-001",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN has finished setting up supplies at the bedside and is about to insert an indwelling urinary catheter. Which of the 4 Moments for Hand Hygiene applies immediately before the insertion?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Before initial client or client environment contact"
+        },
+        "rationale": {
+          "en": "Incorrect. This moment applies when the nurse first enters the client's space; it does not replace the separate moment immediately before an aseptic task."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Before an aseptic procedure"
+        },
+        "rationale": {
+          "en": "Correct. Inserting a urinary catheter is an aseptic procedure, so hands are cleaned immediately before it to keep organisms, including the client's own, from entering the body."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "After body fluid exposure risk"
+        },
+        "rationale": {
+          "en": "Incorrect. This moment applies after the task, once there has been a risk of contact with urine or other body fluids."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "After client or client environment contact"
+        },
+        "rationale": {
+          "en": "Incorrect. This moment applies when leaving the client's space, not immediately before an invasive procedure."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Ontario's 4 Moments for Hand Hygiene are: before initial client/environment contact, before an aseptic procedure, after body fluid exposure risk, and after client/environment contact. A single care sequence can contain several moments; the moment before an aseptic procedure is performed immediately before the procedure even if hands were cleaned on entry."
+    },
+    "references": [
+      {
+        "title": "Best Practices for Hand Hygiene in All Health Care Settings, 4th edition",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2014/bp-hand-hygiene.pdf",
+        "section": "3. Indications and Moments for Hand Hygiene during Health Care Activities",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-002",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN on a medical unit is deciding between alcohol-based hand rub (ABHR) and soap and running water. In which situations should the nurse wash with soap and running water? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A glove tore during incontinence care and stool is visible on the nurse's hand"
+        },
+        "rationale": {
+          "en": "Correct. Hands that are visibly soiled must be washed with soap and running water, because organic material inhibits the action of alcohol."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Gloves have just been removed after caring for a client with C. difficile infection, and a dedicated staff handwashing sink is immediately available"
+        },
+        "rationale": {
+          "en": "Correct. Soap and water are theoretically better at removing C. difficile spores, so PHO advises washing after glove removal when a staff sink is immediately available (ABHR is used if it is not)."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Before entering the room of a client on droplet precautions, with clean-looking hands"
+        },
+        "rationale": {
+          "en": "Incorrect. ABHR is the preferred method when hands are not visibly soiled; it is faster, more effective and gentler on skin."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "After taking the blood pressure of a client colonized with MRSA, with no visible soiling"
+        },
+        "rationale": {
+          "en": "Incorrect. ABHR is effective against MRSA and is preferred when hands are not visibly soiled."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Before preparing oral medications at the medication cart, with clean-looking hands"
+        },
+        "rationale": {
+          "en": "Incorrect. Hand hygiene is required before handling medications, but ABHR is appropriate when hands are not visibly soiled."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b"
+    ],
+    "rationale": {
+      "en": "ABHR (70–90% alcohol) is the preferred method of hand hygiene when hands are not visibly soiled. Wash with soap and running water when hands are visibly soiled, and, for C. difficile, after glove removal when a dedicated staff sink is immediately available."
+    },
+    "references": [
+      {
+        "title": "Best Practices for Hand Hygiene in All Health Care Settings, 4th edition",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2014/bp-hand-hygiene.pdf",
+        "section": "ABHR vs. soap and water",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Annex C: Testing, Surveillance and Management of Clostridioides difficile in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/C/2013/cdiff-testing-surveillance-management.pdf",
+        "section": "3. Hand Hygiene",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-003",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is about to enter the room of a client on droplet and contact precautions to provide direct care. Place the steps for putting on personal protective equipment (PPE) in the correct order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Put on the mask and mould the metal piece over the nose"
+        },
+        "rationale": {
+          "en": "Third. The mask is secured and fitted after the gown and before the eye protection that sits over it."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Put on gloves, pulling them over the cuffs of the gown"
+        },
+        "rationale": {
+          "en": "Last. Gloves go on last and overlap the gown cuffs so the wrists are covered and the gloves stay clean until care starts."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Perform hand hygiene"
+        },
+        "rationale": {
+          "en": "First. Hands are cleaned before any PPE is touched so the equipment is not contaminated as it is put on."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Put on eye protection and adjust it to fit"
+        },
+        "rationale": {
+          "en": "Fourth. Eye protection is placed over the face and eyes after the mask is secured."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Put on the gown and tie it at the neck and waist"
+        },
+        "rationale": {
+          "en": "Second. The gown goes on before the mask so the mask ties or loops are not disturbed and gloves can later cover the gown cuffs."
+        }
+      }
+    ],
+    "answer": [
+      "c",
+      "e",
+      "a",
+      "d",
+      "b"
+    ],
+    "rationale": {
+      "en": "PHO's recommended sequence for putting on PPE is: hand hygiene, gown, mask or N95 respirator, eye protection, then gloves. PPE is put on just before the interaction and selected from a point-of-care risk assessment."
+    },
+    "references": [
+      {
+        "title": "Recommended Steps: Putting On and Taking Off Personal Protective Equipment (PPE)",
+        "publisher": "Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/nCoV/ipac/ppe-recommended-steps.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Personal Protective Equipment (PPE)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-004",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RN is leaving the room of a client on droplet and contact precautions while wearing gloves, a gown, a procedure mask and a face shield. Place the steps for removing PPE in the correct order, up to and including removal of the mask. (The final hand hygiene after the mask is removed is not listed.)"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Remove the face shield by lifting it up and away from the face without touching the front"
+        },
+        "rationale": {
+          "en": "Fourth. Eye protection is removed by the parts that did not face the client, after hands have been cleaned."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Untie the gown, pull it away from the body and roll it inside out into the waste container"
+        },
+        "rationale": {
+          "en": "Second. The gown is removed next, keeping the contaminated outer surface turned inward."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Remove the mask using the ties or ear loops, pulling it forward away from the face"
+        },
+        "rationale": {
+          "en": "Fifth. The mask is removed last because it protects the nurse's mouth and nose until the other items are off; hand hygiene follows."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Remove the gloves without touching bare skin to the outside of the gloves"
+        },
+        "rationale": {
+          "en": "First. Gloves are the most contaminated item and are removed first."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Perform hand hygiene"
+        },
+        "rationale": {
+          "en": "Third. Hands are cleaned after the gloves and gown come off and before touching the face area to remove facial protection."
+        }
+      }
+    ],
+    "answer": [
+      "d",
+      "b",
+      "e",
+      "a",
+      "c"
+    ],
+    "rationale": {
+      "en": "PHO's sequence for taking off PPE is: gloves, gown, hand hygiene, eye protection, mask or N95 respirator, then hand hygiene again. Removal follows a strict protocol because most self-contamination happens while taking PPE off."
+    },
+    "references": [
+      {
+        "title": "Recommended Steps: Putting On and Taking Off Personal Protective Equipment (PPE)",
+        "publisher": "Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/nCoV/ipac/ppe-recommended-steps.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Personal Protective Equipment (PPE)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-005",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "Arjun Mehta, 58, is admitted with fever and a new cough. The cause is not yet known, and he is placed on droplet and contact precautions while testing is pending. Which PPE should the RN wear to auscultate his lungs?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A fit-tested N95 respirator and gloves"
+        },
+        "rationale": {
+          "en": "Incorrect. An N95 respirator is used for airborne precautions (for example, suspected tuberculosis); this combination also omits the gown and eye protection."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A procedure mask only, because droplets travel less than two metres"
+        },
+        "rationale": {
+          "en": "Incorrect. Auscultation is within two metres and involves direct contact, so eye protection, a gown and gloves are also needed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A gown, gloves, a procedure mask and eye protection"
+        },
+        "rationale": {
+          "en": "Correct. Contact precautions require gloves and a gown for direct care, and droplet precautions require a mask and eye protection within two metres of the client."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A gown and gloves only, if Mr. Mehta wears a mask during the assessment"
+        },
+        "rationale": {
+          "en": "Incorrect. Masking the client does not remove the requirement for the nurse's facial protection within two metres."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "PIDAC recommends droplet and contact precautions for an acute respiratory infection that is not yet diagnosed. Droplet precautions mean a mask and eye protection within two metres; contact precautions mean gloves and a gown for direct care."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Table 2: Clinical Syndromes Requiring Additional Precautions Pending Diagnosis; Droplet Precautions",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-006",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "In the emergency department, a client reports three weeks of productive cough, night sweats and weight loss. A household member was recently diagnosed with active pulmonary tuberculosis. Which action should the RN take first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Have the client wear a procedure mask and arrange placement in an airborne infection isolation room with the door closed"
+        },
+        "rationale": {
+          "en": "Correct. Symptoms and exposure suggest active pulmonary TB, which needs airborne precautions right away: a negative-pressure room with the door closed, a mask on the client outside that room, and a fit-tested N95 respirator for staff."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Put a fit-tested N95 respirator on the client until a room is available"
+        },
+        "rationale": {
+          "en": "Incorrect. An N95 respirator protects the wearer from inhaling particles and is never placed on a client; the client wears a procedure mask."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Place the client in a shared room with the privacy curtain closed"
+        },
+        "rationale": {
+          "en": "Incorrect. A curtain does not contain airborne particles; suspected TB requires an airborne infection isolation room."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wait for sputum results before starting any precautions"
+        },
+        "rationale": {
+          "en": "Incorrect. Precautions start as soon as symptoms suggest the infection; waiting for results allows exposure of others."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Additional precautions are based on the clinical syndrome and are started at the onset of symptoms, before the diagnosis is confirmed. Risk factors and symptoms suggestive of active TB require airborne precautions: an airborne infection isolation room (negative pressure, door closed) and fit-tested, seal-checked N95 respirators for staff."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Table 2; Airborne Transmission and Airborne Precautions",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/10-4-infection-control-and-patient-safety",
+        "section": "10.4 Infection Control and Patient Safety — Airborne Precautions",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-007",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is admitting clients while their diagnoses are pending. For each presentation, select the Additional Precautions to start in addition to Routine Practices."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Adult with an acute respiratory infection of unknown cause"
+        },
+        "rationale": {
+          "en": "Droplet and contact. An undiagnosed acute respiratory infection needs facial protection within two metres plus gloves and gown for direct care."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Diarrhea of suspected acute infectious cause"
+        },
+        "rationale": {
+          "en": "Contact. Infectious diarrhea (for example, C. difficile or norovirus) spreads through direct and indirect contact."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Fever with a rash suggestive of varicella"
+        },
+        "rationale": {
+          "en": "Airborne. Varicella spreads by the airborne route; the client needs an airborne infection isolation room and only immune staff should enter."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Risk factors and symptoms suggestive of active pulmonary tuberculosis"
+        },
+        "rationale": {
+          "en": "Airborne. Suspected TB requires an airborne infection isolation room and a fit-tested N95 respirator for staff."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Abscess with drainage not contained by the dressing"
+        },
+        "rationale": {
+          "en": "Contact. Uncontained drainage contaminates hands, surfaces and equipment."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Contact"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Droplet and contact"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Airborne"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c2",
+      "r2": "c1",
+      "r3": "c3",
+      "r4": "c3",
+      "r5": "c1"
+    },
+    "rationale": {
+      "en": "Additional Precautions are chosen by clinical syndrome while the diagnosis is pending (PIDAC Table 2), and they are always added to Routine Practices such as hand hygiene and point-of-care risk assessment."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Table 2: Clinical Syndromes Requiring Additional Precautions Pending Diagnosis",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-008",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN who has been fit-tested is preparing to care for a client on airborne precautions. When must the RN perform a seal check of the N95 respirator?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Only during the periodic fit test"
+        },
+        "rationale": {
+          "en": "Incorrect. Fit testing selects the right model and size; the seal check is a separate check done every time it is worn."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Only when using a respirator model the RN has not worn before"
+        },
+        "rationale": {
+          "en": "Incorrect. A seal check is needed with every use, including familiar models."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "After leaving the room, before discarding the respirator"
+        },
+        "rationale": {
+          "en": "Incorrect. The check must be done before exposure; after leaving the room is too late to protect the nurse."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Every time the respirator is put on, before entering the room"
+        },
+        "rationale": {
+          "en": "Correct. A seal check confirms a tight facial seal each time the respirator is applied; poor fit and leakage are the main causes of respirator failure."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Staff wear an N95 respirator model they have been fit-tested for, perform a seal check every time it is applied, change it if wet or soiled, remove it correctly and clean their hands afterward. An N95 respirator is never put on a client."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Box 10: Appropriate Use of N95 Respirators; Glossary: Seal-Check",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-009",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "Femi Okafor, 72, has laboratory-confirmed C. difficile infection and is in a single room on a medical unit. Which measures should the RN include in his care? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Dedicate a commode chair and other personal care items to Mr. Okafor"
+        },
+        "rationale": {
+          "en": "Correct. Dedicated toileting equipment limits spread of spores to other clients."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ensure his bathroom is cleaned and disinfected twice daily with a sporicidal agent"
+        },
+        "rationale": {
+          "en": "Correct. Spores are most concentrated in the room and bathroom; PHO recommends twice-daily cleaning of the bathroom with a sporicide."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Perform staff hand hygiene at the sink in Mr. Okafor's bathroom after care"
+        },
+        "rationale": {
+          "en": "Incorrect. Hand hygiene should not be done at the client's sink because it can recontaminate the provider's hands."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wear gloves and a gown for direct care"
+        },
+        "rationale": {
+          "en": "Correct. Contact precautions apply; gloves also reduce hand contamination with spores."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Send a repeat stool test once diarrhea stops to confirm he is no longer infectious"
+        },
+        "rationale": {
+          "en": "Incorrect. Re-testing is not recommended to decide when to stop precautions."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Clean his commode with the routine disinfectant before sharing it with a roommate"
+        },
+        "rationale": {
+          "en": "Incorrect. The commode is dedicated to the client; when precautions end, equipment is cleaned with a sporicide before use by anyone else."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": {
+      "en": "C. difficile spores survive on surfaces and resist many disinfectants. Management includes contact precautions, a single room with dedicated toileting, sporicidal cleaning, meticulous hand hygiene (not at the client's sink), and dedicated equipment."
+    },
+    "references": [
+      {
+        "title": "Annex C: Testing, Surveillance and Management of Clostridioides difficile in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/C/2013/cdiff-testing-surveillance-management.pdf",
+        "section": "Accommodation; Hand Hygiene; Environmental Cleaning",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-010",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "Marie Tremblay has laboratory-confirmed C. difficile infection and is on contact precautions. She has now had formed stools for two days. Her son asks when the precautions can end. Which response by the RN is accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "They can usually stop after 48 hours without diarrhea, in consultation with Infection Prevention and Control, once her room has had a sporicidal terminal clean"
+        },
+        "rationale": {
+          "en": "Correct. For confirmed infection, precautions may be stopped after at least 48 hours of formed or normal stool, with IPAC input, and only after terminal cleaning with a sporicide."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "She needs a negative stool test before the precautions can stop"
+        },
+        "rationale": {
+          "en": "Incorrect. Re-testing for C. difficile is not recommended to decide when to discontinue precautions."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "They continue until she finishes her full course of antibiotics"
+        },
+        "rationale": {
+          "en": "Incorrect. The criterion is the absence of diarrhea for 48 hours, not completion of treatment."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "They can stop as soon as she has her first formed stool"
+        },
+        "rationale": {
+          "en": "Incorrect. A single formed stool is not enough; at least 48 hours without diarrhea is required."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "For confirmed C. difficile infection, contact precautions may be discontinued when the client has had at least 48 hours without diarrhea, in consultation with IPAC, after the room and bathroom have received terminal cleaning with a sporicide. Repeat testing is not used for clearance."
+    },
+    "references": [
+      {
+        "title": "Annex C: Testing, Surveillance and Management of Clostridioides difficile in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/C/2013/cdiff-testing-surveillance-management.pdf",
+        "section": "10. Discontinuation of Precautions for CDI",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-011",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "The RN reviews overnight admission notes. Highlight the findings for which Additional Precautions should be started while the diagnosis is pending."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Client A: new cough, runny nose and temperature 38.6 °C since yesterday."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. An acute respiratory infection of unknown cause requires droplet and contact precautions pending diagnosis."
+        }
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Client B: healed abdominal incision with no drainage."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. A healed incision with no drainage poses no added transmission risk; Routine Practices apply."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "Client C: three loose, watery stools since 0400 with abdominal cramping."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. Diarrhea of suspected infectious cause requires contact precautions in a single room."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Client D: capillary blood glucose 6.2 mmol/L before breakfast."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. This is a normal pre-meal glucose and has no bearing on infection transmission."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Client E: fever with a petechial rash; meningitis is suspected."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. Suspected meningitis or sepsis with petechial rash of unknown cause requires droplet precautions for an adult pending diagnosis."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Client F: walks with a four-wheeled walker and needs standby assistance."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. This is a mobility and fall-risk finding, not an infection-transmission cue."
+        }
+      }
+    ],
+    "answer": [
+      "s1",
+      "s3",
+      "s5"
+    ],
+    "rationale": {
+      "en": "Additional Precautions are started from the clinical syndrome, not the confirmed diagnosis: respiratory infection (droplet and contact), infectious diarrhea (contact), and fever with petechial rash suggesting meningitis (droplet in adults)."
+    },
+    "references": [
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Table 2: Clinical Syndromes Requiring Additional Precautions Pending Diagnosis",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-012",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is performing a sterile dressing change. Which action maintains the sterility of the field?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Placing sterile gauze on the 2.5 cm border of the sterile drape"
+        },
+        "rationale": {
+          "en": "Incorrect. The 2.5 cm (1 in) outer border of a sterile package or drape is considered unsterile."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Reaching across the sterile field to pick up the forceps"
+        },
+        "rationale": {
+          "en": "Incorrect. Arms and sleeves are not sterile, so reaching over the field contaminates it."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Turning briefly to the supply cart while the field is behind the RN"
+        },
+        "rationale": {
+          "en": "Incorrect. A sterile field that is out of the nurse's sight is considered contaminated."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keeping the sterile-gloved hands above waist level and within sight"
+        },
+        "rationale": {
+          "en": "Correct. Anything held below the waist or out of view is considered contaminated."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Principles of sterile technique: keep the field in view, keep sterile gloves above the waist, never reach over the field, treat the 2.5 cm border as unsterile, and consider anything wet as contaminated."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/10-3-sterile-technique",
+        "section": "10.3 Sterile Technique",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-013",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is supervising a nursing student who is setting up a sterile field for a central line dressing. Which events contaminate the field? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Saline splashes onto the sterile drape and soaks through it"
+        },
+        "rationale": {
+          "en": "Correct. A wet sterile surface is considered contaminated because moisture lets microorganisms move through."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The student turns away from the field to answer a question"
+        },
+        "rationale": {
+          "en": "Correct. A field that is out of sight can no longer be confirmed as sterile."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A sterile-gloved hand drops below the student's waist"
+        },
+        "rationale": {
+          "en": "Correct. Anything below waist level is considered unsterile, including a sterile-gloved hand."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A sterile gauze pad is placed well inside the edge of the field"
+        },
+        "rationale": {
+          "en": "Incorrect. Items placed inside the outer border remain sterile."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Sterile saline is poured slowly into a sterile bowl placed at the side of the field"
+        },
+        "rationale": {
+          "en": "Incorrect. Pouring slowly into a bowl from the side, not over the field, avoids splashing and maintains sterility."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "The stethoscope around the student's neck swings forward and touches the field"
+        },
+        "rationale": {
+          "en": "Correct. Any unsterile object touching the field contaminates it."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "A sterile field is contaminated if it becomes wet, is out of view, is touched by an unsterile object, or if sterile items fall below the waist. Solutions are poured slowly from the side into a sterile container to avoid splashing."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/10-3-sterile-technique",
+        "section": "10.3 Sterile Technique",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-014",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "A visitor's nosebleed has left a spill of blood on the hard floor of a hallway. Place the RN's steps for cleaning the spill in the correct order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Contain the spill and wipe up the blood with disposable towels"
+        },
+        "rationale": {
+          "en": "Fourth. Visible blood is removed before disinfection, because organic matter reduces the disinfectant's effect."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Gather the spill supplies before putting on PPE"
+        },
+        "rationale": {
+          "en": "First. Supplies are assembled before PPE so the nurse does not leave the spill or touch clean items with contaminated gloves."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Remove the gloves and perform hand hygiene"
+        },
+        "rationale": {
+          "en": "Last. Hand hygiene follows glove removal after the area is cleaned and disinfected."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Put on gloves, adding a gown and facial protection if splashing is possible"
+        },
+        "rationale": {
+          "en": "Third. PPE is selected by the risk of contact and splashing."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Apply a hospital disinfectant to the whole area for the manufacturer's contact time, then wipe again"
+        },
+        "rationale": {
+          "en": "Fifth. The disinfectant must stay wet for the stated contact time to work."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Restrict traffic around the spill and check nearby surfaces for splashes"
+        },
+        "rationale": {
+          "en": "Second. Limiting access prevents people from tracking blood and exposes the full extent of the spill."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "f",
+      "d",
+      "a",
+      "e",
+      "c"
+    ],
+    "rationale": {
+      "en": "Blood spills are contained, cleaned and disinfected immediately: assemble supplies, restrict the area, don PPE, remove visible blood, disinfect for the full contact time, then remove gloves and clean hands. Materials soaked enough that blood can be squeezed out go into biomedical waste."
+    },
+    "references": [
+      {
+        "title": "Best Practices for Environmental Cleaning for Infection Prevention and Control in All Health Care Settings, 3rd edition",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2018/bp-environmental-cleaning.pdf",
+        "section": "12. Cleaning Spills of Blood and Body Substances; Appendix 23",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-015",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "While discarding a used subcutaneous syringe, an RN sustains a needlestick injury to a finger. What should the nurse do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Soak the finger in a bleach solution to kill bloodborne viruses"
+        },
+        "rationale": {
+          "en": "Incorrect. Recommended first aid is rinsing and gentle washing; harsh chemicals damage tissue and are not part of exposure first aid."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Complete the online incident report before leaving the medication area"
+        },
+        "rationale": {
+          "en": "Incorrect. Reporting is essential and must be prompt, but first aid comes before paperwork."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Rinse the site thoroughly under running water and gently wash it with soap and water"
+        },
+        "rationale": {
+          "en": "Correct. Immediate first aid (rinsing and gently washing the wound) comes first, followed right away by reporting the exposure."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the client for consent to be tested for hepatitis B, hepatitis C and HIV"
+        },
+        "rationale": {
+          "en": "Incorrect. Source testing is arranged through occupational health or the employer's process after first aid and reporting."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "After a blood or body fluid exposure, give immediate first aid (rinse and gently wash skin; flush exposed eyes, nose or mouth with running water), report the exposure immediately, and follow occupational health direction for assessment and follow-up."
+    },
+    "references": [
+      {
+        "title": "Needlestick and Sharps Injuries (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/diseases/needlestick_injuries.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-016",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is observing a nursing student give injections. Which action by the student requires the RN to intervene?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Activating the needle's safety shield immediately after the injection"
+        },
+        "rationale": {
+          "en": "Incorrect. Activating the safety feature right after use is the correct practice."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Discarding the needle and syringe together into the bedside sharps container"
+        },
+        "rationale": {
+          "en": "Incorrect. Placing the whole unit in a point-of-care sharps container without recapping is correct."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Reporting a used lancet found on a client's bedside table"
+        },
+        "rationale": {
+          "en": "Incorrect. Staff should report sharps found left at the bedside, so this is appropriate."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Pushing a used needle into a sharps container that is filled to the top"
+        },
+        "rationale": {
+          "en": "Correct. Overfilled containers cause needlestick injuries; containers should be replaced when they are three-quarters full, and sharps are never forced in."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Sharps safety: use safety-engineered devices, do not recap, discard immediately into a puncture-resistant container at the point of care, never force sharps in or reach into the container, and replace containers when three-quarters full."
+    },
+    "references": [
+      {
+        "title": "Needlestick and Sharps Injuries (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/diseases/needlestick_injuries.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/10-4-infection-control-and-patient-safety",
+        "section": "10.4 Infection Control and Patient Safety — Disposing Sharps Safely",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-017",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "A unit's sharps-injury prevention committee is reviewing measures. Classify each measure according to the hierarchy of controls."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Switching a client from a subcutaneous to an oral medication when clinically appropriate, so no needle is used"
+        },
+        "rationale": {
+          "en": "Elimination. Removing the need for a needle removes the hazard entirely, which is the most effective control."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Using syringes with a retractable needle"
+        },
+        "rationale": {
+          "en": "Engineering control. A device with a built-in injury-prevention feature isolates the worker from the sharp."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Mounting puncture-resistant sharps containers at each point of care"
+        },
+        "rationale": {
+          "en": "Engineering control. Disposal containers placed where sharps are used isolate the hazard immediately after use."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "A unit rule that sharps are never passed from hand to hand"
+        },
+        "rationale": {
+          "en": "Administrative control. A safe work practice changes how people work rather than the equipment."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Cut-resistant gloves for staff who handle waste bags"
+        },
+        "rationale": {
+          "en": "Personal protective equipment. PPE is the last line of defence when other controls cannot remove the risk."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Elimination"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Engineering control"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Administrative control"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Personal protective equipment"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c2",
+      "r4": "c3",
+      "r5": "c4"
+    },
+    "rationale": {
+      "en": "The hierarchy of controls ranks hazard controls from most to least effective: elimination, substitution, engineering controls, administrative controls, and PPE. Sharps-injury programs apply it by reducing needle use, using safety-engineered devices and containers, setting safe work practices, and using PPE last."
+    },
+    "references": [
+      {
+        "title": "Hierarchy of Controls (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/hsprograms/hazard/hierarchy_controls.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Needlestick and Sharps Injuries (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/diseases/needlestick_injuries.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-018",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "On a hospital medical unit, two clients in different rooms develop a new fever and cough three days after admission, and a staff member on the unit is off sick with similar symptoms. The charge RN suspects an acute respiratory infection outbreak. Which action should be taken immediately?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Move the two symptomatic clients into one room so they are cohorted"
+        },
+        "rationale": {
+          "en": "Incorrect. Cohorting is used for laboratory-confirmed cases with the same organism; untested clients from different rooms should not be grouped."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wait for laboratory confirmation before changing practices on the unit"
+        },
+        "rationale": {
+          "en": "Incorrect. Investigation and control measures proceed at the same time; waiting allows further spread."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Place the symptomatic clients on Additional Precautions, arrange testing, and notify Infection Prevention and Control"
+        },
+        "rationale": {
+          "en": "Correct. As soon as an outbreak is suspected, symptomatic clients go on Additional Precautions (single rooms where possible) and are tested, and IPAC is notified so public health can be informed."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Stop all visits, including essential caregivers, until the outbreak is declared over"
+        },
+        "rationale": {
+          "en": "Incorrect. Visitor restrictions follow the facility policy, and essential caregivers are generally not restricted."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "When an ARI outbreak is suspected, act at once: place symptomatic clients on Additional Precautions and test them, notify IPAC, leadership, occupational health and the public health unit, pause admissions and limit staff movement, and convene the outbreak management team."
+    },
+    "references": [
+      {
+        "title": "Best Practices for the Prevention of Acute Respiratory Infection Transmission in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/A/24/acute-respiratory-infection-transmission.pdf",
+        "section": "3.4 Outbreak Recognition; 3.5.1 Overview of Immediate Actions",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-019",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN has been off work with an acute respiratory infection and asks when she may return. According to PHO guidance for health care workers, which criteria apply? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Her fever has resolved"
+        },
+        "rationale": {
+          "en": "Correct. Resolution of fever is one of the return-to-work criteria."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Her symptoms have resolved or have been improving for 24 hours"
+        },
+        "rationale": {
+          "en": "Correct. Symptoms must be resolved or improving for 24 hours."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "She has a negative test result to prove she is no longer infectious"
+        },
+        "rationale": {
+          "en": "Incorrect. Testing for cause or clearance is not necessary for return to work."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Any vomiting or diarrhea has resolved for at least 48 hours"
+        },
+        "rationale": {
+          "en": "Correct. Gastrointestinal symptoms must be resolved for at least 48 hours."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "She no longer has even a mild lingering cough"
+        },
+        "rationale": {
+          "en": "Incorrect. A mild lingering cough does not always mean ongoing infectiousness and does not on its own prevent return."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": {
+      "en": "Health care workers should stay home when sick with a suspected or confirmed ARI and can return when fever has resolved, symptoms are resolved or improving for 24 hours, and any GI symptoms have resolved for at least 48 hours. Clearance testing is not needed; follow the organization's occupational health policy."
+    },
+    "references": [
+      {
+        "title": "Best Practices for the Prevention of Acute Respiratory Infection Transmission in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/A/24/acute-respiratory-infection-transmission.pdf",
+        "section": "1.4 Healthy Workplace Policies and Health Care Worker Immunization",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Routine Practices and Additional Precautions in All Health Care Settings",
+        "publisher": "Public Health Ontario (Provincial Infectious Diseases Advisory Committee)",
+        "url": "https://www.publichealthontario.ca/-/media/Documents/B/2012/bp-rpap-healthcare-settings.pdf",
+        "section": "Healthy Workplace Policies",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm return-to-work criteria and any masking requirement before day 10 against the current PHO ARI document and employer OHS policy."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-020",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "In a long-term care home, a PSW reports that Harjit Sandhu's urine looks cloudy and smells strong. Mrs. Sandhu has no fever, no new urinary symptoms and no change in behaviour or function. Her daughter asks the RN to 'test the urine to be safe.' Which action is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Test the urine with a dipstick to rule out an infection"
+        },
+        "rationale": {
+          "en": "Incorrect. Dipsticks should not be used to diagnose a UTI in long-term care residents."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain that a urine culture is sent only when a resident has clinical signs and symptoms of a UTI, and continue to monitor her"
+        },
+        "rationale": {
+          "en": "Correct. Cloudy or smelly urine alone does not indicate infection; bacteria in older adults' urine are common and treating them causes harm."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Send a urine culture now so the result is ready if symptoms appear"
+        },
+        "rationale": {
+          "en": "Incorrect. Cultures are obtained only when indicated clinical signs and symptoms are present."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the physician for an antibiotic as a precaution"
+        },
+        "rationale": {
+          "en": "Incorrect. Antibiotics without clinical criteria increase resistance and side effects without benefit."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "PHO's long-term care UTI program: obtain urine cultures only when residents have indicated clinical signs and symptoms, do not use dipsticks to diagnose UTI, prescribe antibiotics only when criteria are met, reassess with culture results, and stop routine screening."
+    },
+    "references": [
+      {
+        "title": "Urinary Tract Infection Program (long-term care)",
+        "publisher": "Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/en/health-topics/antimicrobial-stewardship/uti-program",
+        "section": "Five key practice changes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-021",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which practices support antimicrobial stewardship? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Reassessing the antibiotic once culture and susceptibility results are available"
+        },
+        "rationale": {
+          "en": "Correct. Results allow the prescriber to narrow, change or stop therapy."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Routine urine screening of all residents on admission to long-term care"
+        },
+        "rationale": {
+          "en": "Incorrect. Routine screening without symptoms leads to unnecessary antibiotics; PHO advises stopping it."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Not using urine dipsticks to diagnose a urinary tract infection"
+        },
+        "rationale": {
+          "en": "Correct. Dipstick results do not reliably distinguish infection from harmless bacteriuria."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Choosing the right drug, dose, duration and route for each client"
+        },
+        "rationale": {
+          "en": "Correct. Stewardship programs aim to optimize selection, dosing, duration and route."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Continuing a broad-spectrum antibiotic even after results show a narrower option"
+        },
+        "rationale": {
+          "en": "Incorrect. Unnecessary broad-spectrum use drives resistance; therapy should be narrowed when possible."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Antimicrobial stewardship promotes the judicious use of antimicrobials to limit resistance: right drug, dose, duration and route; test only when indicated; and reassess therapy when results return."
+    },
+    "references": [
+      {
+        "title": "Antimicrobial Stewardship",
+        "publisher": "Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/en/health-topics/antimicrobial-stewardship",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Urinary Tract Infection Program (long-term care)",
+        "publisher": "Public Health Ontario",
+        "url": "https://www.publichealthontario.ca/en/health-topics/antimicrobial-stewardship/uti-program",
+        "section": "Five key practice changes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-022",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "Before giving scheduled medications, how should the RN identify a client who is alert and oriented?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Confirm the room and bed number on the assignment sheet"
+        },
+        "rationale": {
+          "en": "Incorrect. A room or bed number is not a client identifier; clients move and can be in the wrong bed."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask the client to state their full name and date of birth and compare them with the wristband and the medication administration record"
+        },
+        "rationale": {
+          "en": "Correct. At least two client-specific identifiers, confirmed against the wristband and MAR, are required every time medications are given."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Call the client by name and wait for the client to answer"
+        },
+        "rationale": {
+          "en": "Incorrect. Clients may answer to a name that is not theirs, particularly if anxious, hard of hearing or confused."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Check the name card on the door against the medication record"
+        },
+        "rationale": {
+          "en": "Incorrect. A door sign is a location marker, not a verified identifier attached to the client."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Use at least two client identifiers (such as full name and date of birth) every time care, medications or treatments are given. The client states them when able, and the nurse checks them against the wristband and MAR. Room number is never an identifier."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
+        "section": "11.1 Rights of Medication Administration — Patient Identification",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-023",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN on a medicine unit is reviewing safety measures for clients at risk of injury. Classify each measure as a restraint or an alternative to restraint."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Raising all four side rails so the client cannot get out of bed"
+        },
+        "rationale": {
+          "en": "Restraint. Side rails used to stop a client from leaving the bed restrict movement and count as a physical restraint."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "A wheelchair lap belt the client cannot release independently"
+        },
+        "rationale": {
+          "en": "Restraint. A device the client cannot easily remove that limits movement is a physical restraint."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "A sedating medication given to control the client's behaviour"
+        },
+        "rationale": {
+          "en": "Restraint. A drug used to manage behaviour rather than treat a condition is a chemical restraint."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Placing the bed in the lowest position with a floor mat beside it"
+        },
+        "rationale": {
+          "en": "Alternative. This reduces injury if the client gets up or falls without limiting movement."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Moving the client to a room near the nursing station"
+        },
+        "rationale": {
+          "en": "Alternative. Closer observation meets the safety need while preserving freedom of movement."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Offering music or a familiar activity to calm a restless client"
+        },
+        "rationale": {
+          "en": "Alternative. Diversion can reduce restlessness without restricting the client."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Restraint"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Alternative to restraint"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c2",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "A restraint is any physical, mechanical or chemical means that limits a client's movement, including side rails or sheets used to restrict movement. Ontario's Patient Restraints Minimization Act, 2001 aims to minimize restraint use and requires facilities to encourage alternatives whenever reasonably available."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-5-limited-movement-devices",
+        "section": "9.5 Limited Movement Devices — Use of Restraints; Alternatives to Restraints",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Patient Restraints Minimization Act, 2001, S.O. 2001, c. 16",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/01p16",
+        "section": "ss. 1, 3, 7",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-024",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "In an Ontario public hospital, Lucien Dubois, 81, has delirium and keeps trying to climb out of bed. No one is in immediate danger. His daughter, who is his substitute decision-maker, asks the RN to 'tie him in so he doesn't fall.' Which response is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Apply a vest restraint, because the substitute decision-maker has asked for it"
+        },
+        "rationale": {
+          "en": "Incorrect. A request alone does not justify restraint; restraints are used only when needed to prevent serious bodily harm and alternatives are not enough."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask the physician for a standing as-needed order for wrist restraints for the rest of his stay"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraint orders should not be standing or PRN orders; any restraint is reassessed and removed as soon as possible."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Raise all four side rails, because side rails are not considered a restraint"
+        },
+        "rationale": {
+          "en": "Incorrect. Side rails used to keep a client in bed are a restraint and can increase injury if the client climbs over them."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Explain that restraints are a last resort, use alternatives such as a low bed, frequent checks and family presence, and ask the team to reassess the cause of his delirium"
+        },
+        "rationale": {
+          "en": "Correct. Ontario law aims to minimize restraint use and requires facilities to try alternatives whenever reasonably available; treating the delirium addresses the cause of the behaviour."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Under the Patient Restraints Minimization Act, 2001, a hospital may restrain a client only when necessary to prevent serious bodily harm (with a consented plan of treatment, or under the common law duty in an emergency), and it must have policies encouraging alternatives. Restraints do not prevent falls and can cause injury."
+    },
+    "references": [
+      {
+        "title": "Patient Restraints Minimization Act, 2001, S.O. 2001, c. 16",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/01p16",
+        "section": "ss. 3, 5, 6, 7",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-5-limited-movement-devices",
+        "section": "9.5 Limited Movement Devices — Use of Restraints; Alternatives to Restraints",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-025",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client in an Ontario hospital has a soft wrist restraint applied after alternatives failed to stop him from pulling out his endotracheal tube. Which actions should the RN include in the client's care? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Monitor and reassess the client as required by hospital policy"
+        },
+        "rationale": {
+          "en": "Correct. Hospitals must ensure restrained clients are monitored and reassessed according to the regulations and policy."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Document the behaviour that led to the restraint and the alternatives tried"
+        },
+        "rationale": {
+          "en": "Correct. Documentation includes the behaviour, alternatives attempted, the type of restraint, the time applied and client teaching."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Remove the restraint at the earliest possible time"
+        },
+        "rationale": {
+          "en": "Correct. A restraint is discontinued as soon as it is no longer needed to prevent harm."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Rely on the standing restraint order written at admission"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraint orders should not be standing or PRN; the need is reassessed continuously."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Remove the restraint regularly to check skin, circulation and range of motion"
+        },
+        "rationale": {
+          "en": "Correct. Immobility from restraints can cause pressure injury, contractures and circulation problems, so the area is assessed regularly."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Choose the most restrictive device so the client cannot get loose"
+        },
+        "rationale": {
+          "en": "Incorrect. The least restrictive option that keeps the client safe is used."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "When a restraint is unavoidable, use the least restrictive device, monitor and reassess often, release it regularly to assess skin, circulation and needs, document thoroughly, and discontinue at the earliest possible time."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-5-limited-movement-devices",
+        "section": "9.5 Limited Movement Devices — Nursing Considerations for Restraint Management",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Patient Restraints Minimization Act, 2001, S.O. 2001, c. 16",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/01p16",
+        "section": "ss. 8, 10",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm Ontario monitoring and reassessment intervals with the hospital's restraint policy (source text describes US federal intervals)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

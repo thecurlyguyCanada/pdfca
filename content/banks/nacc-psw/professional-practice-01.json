@@ -1,0 +1,1459 @@
+[
+  {
+    "id": "nacc-psw-professional-practice-001",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW in long-term care realizes she served Mr. Kowalski a regular-texture lunch, but his care plan says minced texture. He has eaten a few bites and is not coughing. What should she do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Say nothing, because he is not coughing and seems fine"
+        },
+        "rationale": {
+          "en": "Incorrect. Hiding an error is not accountable practice, and choking or aspiration problems can appear later."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Mention it to his family at their next visit later this week"
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse needs to know now so the resident can be monitored. A delayed, informal mention is not reporting."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Remove the tray, stay with him, and report the error to the nurse now"
+        },
+        "rationale": {
+          "en": "Correct. The PSW makes the resident safe, then acknowledges and reports the mistake right away so the nurse can assess and monitor him."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask a coworker to quietly switch the trays so that no one notices the mix-up"
+        },
+        "rationale": {
+          "en": "Incorrect. Covering up an error is dishonest and puts the resident at risk."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Accountable practice means taking responsibility for your own actions: make the client safe, acknowledge and report the mistake promptly, take corrective action, and reflect on how to prevent it from happening again."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 2, element A",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "O. Reg. 215/24: Code of Ethics (Health and Supportive Care Providers Oversight Authority Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/240215",
+        "section": "ss. 3 and 5, Honesty and Integrity",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-professional-practice-002",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 2,
+    "stem": {
+      "en": "At the end of her shift, a PSW realizes she charted that she repositioned a client at 1400, but she was called away and never did it. What is the correct action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Correct the entry following agency policy without erasing it, and tell the nurse"
+        },
+        "rationale": {
+          "en": "Correct. Records must be accurate. The entry is corrected the approved way so the original stays readable, and the nurse is told about the missed care."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Cover the old entry with correction fluid and write the right information on top"
+        },
+        "rationale": {
+          "en": "Incorrect. Obliterating an entry is not acceptable; corrections must leave the original visible and follow policy."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Leave the entry as it is, because one missed turn is a very minor issue"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving a false entry is dishonest, and a missed turn can matter for skin integrity."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Reposition the client now and leave the original 1400 time in the chart"
+        },
+        "rationale": {
+          "en": "Incorrect. Repositioning now is good, but the record would still be false about when care was given."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Documentation must be complete, accurate and timely. A PSW must never sign a record they know is false or misleading. Errors are corrected according to employer policy, without erasing the original, and missed care is reported."
+    },
+    "references": [
+      {
+        "title": "O. Reg. 215/24: Code of Ethics (Health and Supportive Care Providers Oversight Authority Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/240215",
+        "section": "ss. 16, 23 and 37",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 2, element A",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm correction method wording (electronic vs paper records vary by employer)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-professional-practice-003",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW wakes up with a fever and vomiting two hours before her day shift. What is the most professional action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Go to work anyway, because the unit is already short-staffed"
+        },
+        "rationale": {
+          "en": "Incorrect. Working while ill risks spreading infection to clients and coworkers and may make care unsafe."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Text a coworker and ask her to cover the shift without telling anyone"
+        },
+        "rationale": {
+          "en": "Incorrect. Informal swaps without the employer's knowledge mean the schedule may not be covered safely."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Stay home and not call in, since the employer will notice she is missing"
+        },
+        "rationale": {
+          "en": "Incorrect. Failing to call leaves clients without care and is unreliable and unprofessional."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Call the employer as early as possible, following the sick-call policy"
+        },
+        "rationale": {
+          "en": "Correct. Reliable practice means giving as much notice as possible, following employer policy, so the shift can be covered."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Reliability includes regular attendance, punctuality and giving reasonable notice of schedule changes according to employer policy. Staying home when ill and calling in early protects clients and lets the employer arrange coverage."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 2, element E",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-professional-practice-004",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW in a long-term care home has eight residents. One resident becomes very anxious and needs one-to-one support for 45 minutes. The PSW realizes two scheduled baths will not get done. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Skip the two baths and chart them as given so the records look complete"
+        },
+        "rationale": {
+          "en": "Incorrect. Charting care that was not given is falsifying records and is never acceptable."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell the nurse or supervisor as soon as she knows, so tasks can be reassigned"
+        },
+        "rationale": {
+          "en": "Correct. When she cannot complete assigned work, the PSW notifies the appropriate person promptly so care can be reorganized."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Rush through all of her remaining care so that everything gets finished"
+        },
+        "rationale": {
+          "en": "Incorrect. Rushing increases the risk of falls, injury and errors and makes care less person-centred."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Leave the two baths for the next shift without telling anyone they were missed"
+        },
+        "rationale": {
+          "en": "Incorrect. Unreported missed care can be overlooked entirely; the team must be told."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "PSWs complete work as assigned and notify the appropriate person when they cannot. Recognizing when time limits and complex needs require extra time, and telling the supervisor early, lets the team solve the problem together."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 2, elements E and F",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-professional-practice-005",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 3,
+    "stem": {
+      "en": "A PSW returns from break and gets four requests at once. Which client should she go to first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Mr. Diallo, who says he has new chest pressure and looks pale and sweaty"
+        },
+        "rationale": {
+          "en": "Correct. New chest pressure with pallor and sweating may be a medical emergency. She goes to him first and calls the nurse right away."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ms. Ross, who is at high risk of falling, asking for help to get to the toilet"
+        },
+        "rationale": {
+          "en": "Incorrect. This is urgent and should be handled next or with a coworker's help, but a possible life-threatening emergency comes first."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Mrs. Lee, who wants help changing her blouse before her family visits"
+        },
+        "rationale": {
+          "en": "Incorrect. This is a reasonable request but can safely wait until the urgent needs are met."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Mr. Ortiz, who asks for fresh water and the TV remote from his table"
+        },
+        "rationale": {
+          "en": "Incorrect. This is a comfort request that can wait a few minutes or be handled by a coworker."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Set priorities in keeping with safe work practices: life-threatening changes first (and report to the nurse at once), then safety risks such as fall risk, then routine and comfort needs. The PSW reports changes but does not assess or diagnose."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 2, element F",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-professional-practice-006",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 3,
+    "stem": {
+      "en": "A community PSW's client fell during the visit. The client is not injured, and the PSW followed agency policy and is waiting with him for the nurse. She will now be about 40 minutes late for her next client, who relies on her to prepare breakfast. What should she do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Leave the client who fell so that she can get to the next visit on time"
+        },
+        "rationale": {
+          "en": "Incorrect. She must stay as directed until the nurse arrives; leaving early puts the fallen client at risk."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Arrive late and shorten the next visit without telling anyone about it"
+        },
+        "rationale": {
+          "en": "Incorrect. Unreported changes to visits can leave care undone, and the next client is not informed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Skip the third client of the day to make up the lost time on her schedule"
+        },
+        "rationale": {
+          "en": "Incorrect. Cancelling a visit on her own leaves a client without care. Schedule changes are made with the agency."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Call the agency office to report the delay so the next client is informed"
+        },
+        "rationale": {
+          "en": "Correct. She notifies the appropriate person so the next client can be told and the schedule can be adjusted together."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "When unexpected events or time constraints affect the schedule, the PSW keeps the current client safe and notifies the client and/or the agency right away so the issue can be resolved together. Timely services matter; when there is a delay, explain it and take steps to limit harm."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 2, element F",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "O. Reg. 215/24: Code of Ethics (Health and Supportive Care Providers Oversight Authority Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/240215",
+        "section": "s. 32, Timeliness",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-professional-practice-007",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 1,
+    "stem": {
+      "en": "A PSW uses a systematic problem-solving approach for a client who has stopped eating breakfast. What is the first step?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Carry out the quickest solution that comes to mind"
+        },
+        "rationale": {
+          "en": "Incorrect. Acting before understanding the problem may miss the real cause, such as pain or poorly fitting dentures."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Identify the problem by gathering information about it"
+        },
+        "rationale": {
+          "en": "Correct. Problem solving starts by defining the problem: observing, asking the client and gathering facts before choosing a solution."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Evaluate whether the chosen solution is now working"
+        },
+        "rationale": {
+          "en": "Incorrect. Evaluation is the last step, after a solution has been chosen and carried out."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Pick a solution that a coworker used for someone else"
+        },
+        "rationale": {
+          "en": "Incorrect. Solutions should fit this client's needs, care plan and the setting's policies."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "A systematic approach to problem solving is: identify the problem and gather information, consider options, choose and carry out the best option (consulting the team as needed), then evaluate. Problems beyond the PSW's role are referred to the right team member."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 2, element B",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-professional-practice-008",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 2,
+    "stem": {
+      "en": "A home care client has a new ceiling lift that the PSW has never been trained to use. The client's spouse says, \"It's easy, just push the buttons.\" What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use the lift, following the spouse's instructions step by step"
+        },
+        "rationale": {
+          "en": "Incorrect. A family member's instructions do not replace proper training and could lead to injury."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Try the lift alone first to learn the controls, then use it"
+        },
+        "rationale": {
+          "en": "Incorrect. Experimenting with unfamiliar equipment during care is unsafe for both the client and the PSW."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Not use it, and contact the supervisor to arrange training first"
+        },
+        "rationale": {
+          "en": "Correct. The PSW recognizes the task is beyond current training, seeks guidance and uses a safe alternative from the care plan meanwhile."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Lift the client manually instead, as she did before the lift arrived"
+        },
+        "rationale": {
+          "en": "Incorrect. Changing the transfer method without direction may be unsafe; the supervisor must be consulted."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "PSWs recognize when a task exceeds their knowledge, skills and abilities and seek guidance. Some skills require extra training that is specific to the workplace or to the client, and the PSW must get that training before doing the task."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 2, elements A and D",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "O. Reg. 215/24: Code of Ethics (Health and Supportive Care Providers Oversight Authority Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/240215",
+        "section": "s. 18, Capability",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-professional-practice-009",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RN offers to delegate a controlled act to a PSW for one home care client. The PSW has watched the procedure once but has never done it. What is the PSW's best response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Accept, because the RN is accountable for anything that goes wrong"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW is accountable for her own actions and may accept only if she can do the act safely."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Refuse, because PSWs are never allowed to perform delegated acts"
+        },
+        "rationale": {
+          "en": "Incorrect. PSWs may accept delegation under the RHPA when they have the knowledge, skill and judgment to do it safely."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Accept right away and learn the remaining steps while doing it with the client"
+        },
+        "rationale": {
+          "en": "Incorrect. Learning on the client without proper teaching puts the client at risk."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Explain that she needs teaching and supervised practice before she accepts"
+        },
+        "rationale": {
+          "en": "Correct. A PSW accepts delegation only when she has the knowledge, skill and judgment to carry out the act safely and effectively."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Ontario's Code of Ethics for registered PSWs states they may accept delegation of a controlled act only when they have the necessary knowledge, skill and judgment. Delegation is client-specific and requires teaching; the PSW remains accountable for her own actions."
+    },
+    "references": [
+      {
+        "title": "O. Reg. 215/24: Code of Ethics (Health and Supportive Care Providers Oversight Authority Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/240215",
+        "section": "s. 14, Accepting delegation",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 2, element D",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm delegation wording with current CNO delegation guidance and employer policy."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-professional-practice-010",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which statement best describes reflective practice for a PSW?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Thinking about your own care to find strengths and areas to improve"
+        },
+        "rationale": {
+          "en": "Correct. Reflective practice means looking at your own actions and their outcomes to find strengths, gaps and ways to improve."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Repeating each task the same way so the routine never changes"
+        },
+        "rationale": {
+          "en": "Incorrect. Reflection is meant to improve practice, not keep it from changing."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Comparing your own speed with your coworkers' at each shift"
+        },
+        "rationale": {
+          "en": "Incorrect. Reflection focuses on the quality of your own care, not on competing with others."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Asking the supervisor to point out every mistake you have made"
+        },
+        "rationale": {
+          "en": "Incorrect. Feedback helps, but reflection is your own responsibility to examine your practice."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Reflective practice is identifying your own strengths, needs and gaps in knowledge or skill and taking responsibility to find resources to address them. It supports lifelong learning and safer care."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 2, element C",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-professional-practice-011",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which pattern is most typical of job burnout in a PSW?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Brief nervousness before trying a new skill for the first time"
+        },
+        "rationale": {
+          "en": "Incorrect. Short-term stress before a challenge is common and can be positive; it is not burnout."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Feeling tired after an unusually busy shift, then recovering"
+        },
+        "rationale": {
+          "en": "Incorrect. Fatigue that resolves with rest is normal. Burnout is ongoing."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Months of exhaustion, cynicism about work and impatience with clients"
+        },
+        "rationale": {
+          "en": "Correct. Burnout is described as long-lasting exhaustion, negativity or cynicism, and a reduced sense of accomplishment, often with irritability."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Feeling excited and motivated at the start of a new position"
+        },
+        "rationale": {
+          "en": "Incorrect. Enthusiasm and motivation are the opposite of burnout."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Job burnout is chronic physical, emotional and mental exhaustion with cynicism and a reduced sense of accomplishment. Signs include irritability with clients or coworkers, detachment, sleep and appetite changes, and withdrawal. Early recognition allows support."
+    },
+    "references": [
+      {
+        "title": "Mental Health - Job Burnout (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety",
+        "url": "https://www.ccohs.ca/oshanswers/psychosocial/mh/mentalhealth_jobburnout.html",
+        "section": "What is meant by job burnout? What are some general effects of job burnout?",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 2, element G",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-professional-practice-012",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 2,
+    "stem": {
+      "en": "A coworker tells a PSW she dreads coming to work, has trouble sleeping and has been snapping at residents. What is the most helpful response?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Quietly take over her residents so she can rest, without telling anyone"
+        },
+        "rationale": {
+          "en": "Incorrect. Covering in secret overloads the PSW and hides a problem that can affect resident safety."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Listen, and suggest she use the confidential Employee Assistance Program"
+        },
+        "rationale": {
+          "en": "Correct. Peer support and pointing to workplace resources such as an EAP help her get support; concerns about resident care are still reported."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell her everyone on the unit is stressed and she just needs to toughen up"
+        },
+        "rationale": {
+          "en": "Incorrect. Dismissing her feelings is unsupportive and may make her stress worse."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Suggest she take a sleeping pill from home before her next shift"
+        },
+        "rationale": {
+          "en": "Incorrect. Recommending medication is outside the PSW's role and could impair her at work."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "PSWs identify signs of stress in themselves and coworkers, support peers and use workplace resources such as Employee Assistance Programs. If stress affects how residents are treated, the PSW must also report that to the supervisor."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 2, element G",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Workplace Stress - General (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety",
+        "url": "https://www.ccohs.ca/oshanswers/psychosocial/stress.html",
+        "section": "Are there organizations that can help?",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-professional-practice-013",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 2,
+    "stem": {
+      "en": "On the PSW's last visit, a client's daughter offers her a $200 gift card \"for all you've done for Mom.\" What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Thank her warmly, politely decline, and follow the employer's gift policy"
+        },
+        "rationale": {
+          "en": "Correct. Accepting a gift of more than nominal value can create a conflict of interest. Declining politely protects the professional relationship."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Accept it, because the services are ending and the gift is a thank-you"
+        },
+        "rationale": {
+          "en": "Incorrect. The end of services does not make a valuable gift acceptable; it can still create an actual or perceived conflict."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Accept it and share the gift card with the rest of the team at the office"
+        },
+        "rationale": {
+          "en": "Incorrect. Sharing the gift does not change that a valuable gift was accepted against professional boundaries."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Accept it, but only if the daughter promises not to mention it to the agency"
+        },
+        "rationale": {
+          "en": "Incorrect. Secrecy makes this worse; it shows the PSW knows it breaks boundaries and policy."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "PSWs keep professional boundaries and do not accept gifts from clients or families unless the gift is of nominal value given as courtesy or hospitality and accepting is reasonable, or declining would harm the relationship. Always follow employer policy."
+    },
+    "references": [
+      {
+        "title": "O. Reg. 215/24: Code of Ethics (Health and Supportive Care Providers Oversight Authority Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/240215",
+        "section": "s. 27 (b), Boundaries",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-professional-practice-014",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mrs. Fournier, a long-time home care client, tells her PSW, \"I'm leaving you something in my will.\" She then asks the PSW to witness her signature on a legal document. What should the PSW do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Witness the document, since the client is capable and asked her directly"
+        },
+        "rationale": {
+          "en": "Incorrect. The PSW Code of Ethics says registrants must not act as a witness when a client signs legal documents."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Thank her and suggest she put the gift in writing so it is clear"
+        },
+        "rationale": {
+          "en": "Incorrect. Encouraging a will in her favour is improper influence and a conflict of interest."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask a family member to witness instead, and accept the gift privately"
+        },
+        "rationale": {
+          "en": "Incorrect. Accepting a bequest from a client and keeping it private is a serious boundary violation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Politely decline to witness or discuss the will, and tell the supervisor"
+        },
+        "rationale": {
+          "en": "Correct. The PSW must not influence a will in her own favour or witness legal documents, and should report the situation to the supervisor."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "A PSW must not influence a client to make or change a will in the PSW's favour and must not witness a client's signature on legal documents. Such situations create conflicts of interest and should be reported to the supervisor."
+    },
+    "references": [
+      {
+        "title": "O. Reg. 215/24: Code of Ethics (Health and Supportive Care Providers Oversight Authority Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/240215",
+        "section": "s. 47, Wills and other documents; s. 27, Boundaries",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-professional-practice-015",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with no close family asks her PSW to become her power of attorney for personal care. How should the PSW respond?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Agree, because she knows the client's wishes better than anyone else does"
+        },
+        "rationale": {
+          "en": "Incorrect. Knowing the client well does not remove the conflict between being her paid worker and her SDM."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Decline, explain it is a conflict of interest, and tell the supervisor"
+        },
+        "rationale": {
+          "en": "Correct. Acting as a client's power of attorney or SDM is a conflict of interest that PSWs must avoid. The supervisor can help the client find other options."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Agree, but only after the services from the agency have ended"
+        },
+        "rationale": {
+          "en": "Incorrect. The relationship formed through care still creates a perceived conflict of interest."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Agree, as long as the arrangement is kept out of the client's chart"
+        },
+        "rationale": {
+          "en": "Incorrect. Hiding the arrangement adds dishonesty to the conflict of interest."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "PSWs avoid personal, financial or commercial situations that could create an actual or perceived conflict of interest, such as acting as a client's power of attorney or substitute decision-maker, accepting valuable gifts, or selling products to clients."
+    },
+    "references": [
+      {
+        "title": "O. Reg. 215/24: Code of Ethics (Health and Supportive Care Providers Oversight Authority Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/240215",
+        "section": "s. 27 (a), Boundaries; s. 9, Conflicts of interest",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-professional-practice-016",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 1,
+    "stem": {
+      "en": "At a resident's 100th birthday party, a PSW takes a photo with the resident on her personal phone and wants to post it on her own social media. What should she do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Post it, because birthday photos are positive and not private"
+        },
+        "rationale": {
+          "en": "Incorrect. Even a positive photo identifies the resident and shares personal health information without authorization."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Post it, but leave out the resident's name in the caption"
+        },
+        "rationale": {
+          "en": "Incorrect. A face, setting or context can still identify the resident, so privacy is not protected."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Not post it; client images and details stay off personal social media"
+        },
+        "rationale": {
+          "en": "Correct. Posting client photos or information on personal accounts breaches privacy and employer policy, even with good intentions."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Post it after checking with the other PSWs at the party"
+        },
+        "rationale": {
+          "en": "Incorrect. Coworkers cannot authorize the disclosure of a resident's personal information."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "PSWs must follow privacy legislation such as PHIPA and employer privacy policies. Client photos and information do not go on personal social media. Any photos for the home follow its consent process."
+    },
+    "references": [
+      {
+        "title": "O. Reg. 215/24: Code of Ethics (Health and Supportive Care Providers Oversight Authority Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/240215",
+        "section": "s. 36, Privacy and confidentiality",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 2, definition of \"agent\"; s. 17, Agents and information",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-professional-practice-017",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW receives a social media friend request from the adult son of a client she visits twice a week. What is the most appropriate action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Accept it, since he is family and not the client herself"
+        },
+        "rationale": {
+          "en": "Incorrect. Personal online connections with a client's family blur professional boundaries."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Accept it, but hide her posts about work from his view"
+        },
+        "rationale": {
+          "en": "Incorrect. Accepting still creates a personal relationship that can affect the care relationship."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Accept it once she stops providing care to the client"
+        },
+        "rationale": {
+          "en": "Incorrect. This sidesteps the issue; she should follow employer policy, which usually discourages such contact."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Decline it, keeping the relationship professional per policy"
+        },
+        "rationale": {
+          "en": "Correct. Declining keeps professional boundaries and avoids actual or perceived conflicts of interest."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "PSWs maintain professional boundaries with clients and their families, both in person and online. Personal social media connections can blur boundaries, so follow the employer's social media policy and keep online behaviour respectful."
+    },
+    "references": [
+      {
+        "title": "O. Reg. 215/24: Code of Ethics (Health and Supportive Care Providers Oversight Authority Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/240215",
+        "section": "s. 27, Boundaries; s. 28, Social media",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: employer social media policies vary; confirm the general boundary guidance."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-professional-practice-018",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which action best shows a PSW's commitment to lifelong learning?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Noticing a gap in her dementia care skills and taking the employer's course"
+        },
+        "rationale": {
+          "en": "Correct. Identifying a gap and taking responsibility to address it shows ongoing learning and maintaining competence."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Relying only on what she learned in her PSW program years ago"
+        },
+        "rationale": {
+          "en": "Incorrect. Best practices change, so relying only on past training is not continuing learning."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Avoiding clients whose needs she has not met in the past"
+        },
+        "rationale": {
+          "en": "Incorrect. Avoidance does not build skill; she should seek learning and guidance instead."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Waiting for a supervisor to require training before learning anything new"
+        },
+        "rationale": {
+          "en": "Incorrect. Lifelong learning means taking initiative, not waiting to be told."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "PSWs take initiative in lifelong learning: they identify gaps in knowledge and skills, take ownership of finding resources such as in-services and courses, and keep improving their competence."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 2, element C",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "O. Reg. 215/24: Code of Ethics (Health and Supportive Care Providers Oversight Authority Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/240215",
+        "section": "s. 20, Maintaining competence",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-professional-practice-019",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW took a non-prescription allergy pill that makes her very drowsy. An hour before her shift she still feels slow and unsteady. What should she do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Go to work and avoid tasks such as transfers that need full attention"
+        },
+        "rationale": {
+          "en": "Incorrect. Impairment affects all care. She cannot safely pick and choose tasks while drowsy."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Drink strong coffee on the way to work and then work as usual"
+        },
+        "rationale": {
+          "en": "Incorrect. Caffeine does not reliably reverse drug-related drowsiness or make her safe."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell her supervisor she is not fit for duty and not work while impaired"
+        },
+        "rationale": {
+          "en": "Correct. A PSW must not provide care while under the influence of a substance that may impair her ability to give safe care."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Work the shift and ask a coworker to watch her during transfers"
+        },
+        "rationale": {
+          "en": "Incorrect. Working impaired puts clients and coworkers at risk, whoever is watching."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "PSWs must not provide services while under the influence of any substance, including medications, that they know or ought to know may impair their ability. Being honest with the supervisor about fitness for work protects clients."
+    },
+    "references": [
+      {
+        "title": "O. Reg. 215/24: Code of Ethics (Health and Supportive Care Providers Oversight Authority Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/240215",
+        "section": "s. 21, No substance abuse; s. 18, Capability",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-professional-practice-020",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "professional-practice",
+    "difficulty": 3,
+    "stem": {
+      "en": "A home care client is often rude and critical of a PSW but has never threatened her. The PSW is frustrated and wants to stop going to his home starting tomorrow. What should she do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Stop going tomorrow, because she has the right to choose which clients she sees"
+        },
+        "rationale": {
+          "en": "Incorrect. A PSW must not stop needed services on her own unless she may be harmed or the employer directs it."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Report it to her supervisor and keep giving care until a plan is made"
+        },
+        "rationale": {
+          "en": "Correct. The PSW keeps providing needed care while the supervisor reviews the situation and decides on any change."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Shorten each visit so she spends less time with the client"
+        },
+        "rationale": {
+          "en": "Incorrect. Cutting visits on her own means needed care may not be given."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell the client that she will quit if his rude comments continue"
+        },
+        "rationale": {
+          "en": "Incorrect. Threatening the client is unprofessional and could be seen as emotional abuse."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "A PSW should not discontinue needed services unless the client requests it and alternatives are arranged, the PSW reasonably believes she may be harmed, or the employer directs it. Frustration is reported to the supervisor; threats, violence or harassment are reported as workplace safety issues."
+    },
+    "references": [
+      {
+        "title": "O. Reg. 215/24: Code of Ethics (Health and Supportive Care Providers Oversight Authority Act, 2021)",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/regulation/240215",
+        "section": "s. 22, Discontinuation",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 2, element G",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Occupational Health and Safety Act, R.S.O. 1990, c. O.1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/90o01",
+        "section": "s. 32.0.6, Program, harassment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

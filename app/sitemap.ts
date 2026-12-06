@@ -3,6 +3,7 @@ import { getAllToolSlugs } from '@/lib/toolConfig';
 import { getAllGuideSlugs } from '@/lib/guideConfig';
 import { i18n, Locale } from '@/lib/i18n-config';
 import { getToolArticle } from '@/lib/toolArticles';
+import { packSitemapPairs } from '@/lib/packs/sitemap';
 
 const baseUrl = 'https://www.pdfcanada.ca';
 
@@ -131,6 +132,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
             });
         });
     });
+
+    // Packs: translated slugs, so each language points at its own URL (hreflang pairs from lib/packs/routes).
+    for (const [en, fr] of packSitemapPairs()) {
+        const languages = { 'en-CA': `${baseUrl}/en/${en}`, en: `${baseUrl}/en/${en}`, 'fr-CA': `${baseUrl}/fr/${fr}`, fr: `${baseUrl}/fr/${fr}`, 'x-default': `${baseUrl}/en/${en}` };
+        for (const [locale, p] of [['en', en], ['fr', fr]] as const) {
+            routes.push({ url: `${baseUrl}/${locale}/${p}`, lastModified: new Date('2026-12-06T12:00:00Z'), changeFrequency: 'weekly', priority: 0.7, alternates: { languages } });
+        }
+    }
 
     return routes;
 }

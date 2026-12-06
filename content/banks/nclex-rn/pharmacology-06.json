@@ -1,0 +1,479 @@
+[
+  {
+    "id": "nclex-rn-pharmacology-106",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client taking phenytoin for a seizure disorder has new nystagmus, an unsteady gait and slurred speech. The serum phenytoin level is 110 µmol/L (laboratory reference range 40 to 80 µmol/L). Which action should the nurse take?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Hold the next dose, notify the prescriber and put fall precautions in place"
+        },
+        "rationale": {
+          "en": "Correct. Nystagmus, ataxia and slurred speech with a level above range indicate phenytoin toxicity. Hold the drug, report and protect the client from falls."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give the dose because the level shows the client is adherent"
+        },
+        "rationale": {
+          "en": "Incorrect. A level above range with neurological signs means toxicity; giving more drug raises it further."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Increase the dose because these are signs of an impending seizure"
+        },
+        "rationale": {
+          "en": "Incorrect. These are classic signs of toxicity, not of an impending seizure."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Encourage the client to walk to improve coordination"
+        },
+        "rationale": {
+          "en": "Incorrect. Ataxia increases fall risk; the client needs assistance and fall precautions."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Phenytoin has a narrow therapeutic range and nonlinear kinetics, so small dose changes can cause large rises in level. Early toxicity shows as nystagmus, ataxia, slurred speech and drowsiness. Long-term effects include gingival hyperplasia (teach good oral hygiene) and osteoporosis, and interactions are common."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/12-1-epilepsy-and-anticonvulsant-drugs",
+        "section": "12.1 Epilepsy and Anticonvulsant Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the SI reference range for total phenytoin (about 40 to 80 µmol/L) used by Canadian laboratories."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-107",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "An 84-year-old client in long-term care has had two falls this month and new periods of confusion. Which medications should the nurse flag for the interprofessional team to review for possible deprescribing? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Zopiclone 7.5 mg at bedtime"
+        },
+        "rationale": {
+          "en": "Correct. Sedative-hypnotics increase the risk of falls, fractures and memory problems in older adults; guidance advises avoiding them in this group."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Oxybutynin 5 mg twice daily for overactive bladder"
+        },
+        "rationale": {
+          "en": "Correct. Oxybutynin is anticholinergic and can worsen cognition in older adults."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Vitamin D 1000 units daily"
+        },
+        "rationale": {
+          "en": "Incorrect. Vitamin D supports bone health and is not a cause of falls or confusion."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Diphenhydramine 25 mg at bedtime for sleep"
+        },
+        "rationale": {
+          "en": "Correct. Diphenhydramine is strongly anticholinergic and causes confusion, drowsiness and falls in older adults."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Acetaminophen 650 mg three times daily for osteoarthritis pain"
+        },
+        "rationale": {
+          "en": "Incorrect. Acetaminophen at an appropriate daily dose is a preferred analgesic for older adults and does not cause confusion or falls."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Polyethylene glycol 17 g daily for constipation"
+        },
+        "rationale": {
+          "en": "Incorrect. This osmotic laxative is generally well tolerated in older adults and does not cause sedation."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": {
+      "en": "Older adults are more sensitive to anticholinergic and sedating drugs because of age-related changes in kidney and liver function and in the brain. Medications on Beers-type lists (sedating antihistamines, benzodiazepines and z-drugs, bladder antimuscarinics, tricyclics) should be reviewed for tapering or safer alternatives after falls or delirium."
+    },
+    "references": [
+      {
+        "title": "Medications and memory",
+        "publisher": "Canadian Deprescribing Network",
+        "url": "https://www.deprescribingnetwork.ca/memory",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Sleep well without medication",
+        "publisher": "Canadian Deprescribing Network",
+        "url": "https://www.deprescribingnetwork.ca/sleep",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/1-4-special-considerations",
+        "section": "1.4 Special Considerations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-108",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with rheumatoid arthritis is about to receive a first dose of adalimumab (a TNF-alpha inhibitor). Which finding in the record is most important for the nurse to confirm before giving the drug?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Baseline blood glucose"
+        },
+        "rationale": {
+          "en": "Incorrect. Glucose is not the key pre-treatment screen for TNF inhibitors."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Result of latent tuberculosis screening"
+        },
+        "rationale": {
+          "en": "Correct. TNF-alpha inhibitors and other biologics can reactivate latent tuberculosis, so screening (and treatment if positive) must be done before starting."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Date of the last dental cleaning"
+        },
+        "rationale": {
+          "en": "Incorrect. Dental history is not a critical pre-treatment requirement for this drug."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A live measles, mumps and rubella (MMR) vaccine planned for the same visit"
+        },
+        "rationale": {
+          "en": "Incorrect. Live vaccines are generally avoided during biologic immunosuppressive therapy; this is not a safety check to confirm before the dose."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Before biologics such as TNF-alpha inhibitors, confirm TB screening and hepatitis B status, update non-live vaccines, and avoid live vaccines during therapy. Teach clients to report fever, cough or other signs of infection promptly."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/6-3-immunosuppressants-biologics-monoclonal-antibodies-and-biosimilar-drugs",
+        "section": "6.3 Immunosuppressants, Biologics, Monoclonal Antibodies, and Biosimilar Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-109",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client who received chemotherapy 10 days ago has an absolute neutrophil count (ANC) of 0.4 × 10⁹/L. Complete the nurse's analysis."
+    },
+    "template": {
+      "en": "The client's ANC indicates a high risk for [[b1]] because the client is near the chemotherapy [[b2]]. The nurse teaches the client to report a temperature of [[b3]] right away and to avoid cleaning the cat litter box."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "hyperkalemia"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "infection"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "bleeding"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "A low ANC (neutropenia) removes the first-line defence against bacteria and fungi, so infection, and possibly sepsis, is the main risk."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "peak"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "nadir"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "loading dose"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "The nadir, the lowest point of bone marrow suppression, often occurs about 7 to 14 days after treatment, depending on the drug."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "38.0 °C or higher"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "37.2 °C or higher"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "39.5 °C or higher"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "A fever of 38.0 °C or higher in a client with neutropenia can signal febrile neutropenia, an oncologic emergency that needs immediate assessment and antibiotics."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Myelosuppression from chemotherapy peaks at the nadir. With neutropenia, the priorities are infection prevention (hand hygiene, food safety, avoiding litter boxes and sick contacts) and immediate reporting of fever, which may be the only sign of infection."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/8-2-chemotherapeutic-drugs",
+        "section": "8.2 Chemotherapeutic Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm the fever threshold against the local febrile neutropenia protocol (some use a single 38.3 °C or a sustained 38.0 °C)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-pharmacology-110",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse on a pediatric unit reviews several medication plans. For each plan, indicate whether it is appropriate or requires clarification with the prescriber."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "ASA for fever in a 7-year-old with influenza"
+        },
+        "rationale": {
+          "en": "Requires clarification. ASA is avoided in children and teens (under about 16 years) with a viral illness because of the risk of Reye syndrome."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Tetracycline for a 6-year-old with a skin infection"
+        },
+        "rationale": {
+          "en": "Requires clarification. Tetracyclines can permanently stain developing teeth and affect bone growth in young children."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Acetaminophen dose calculated in mg/kg using today's weight and independently double-checked"
+        },
+        "rationale": {
+          "en": "Appropriate. Pediatric doses are weight-based, and independent double checks reduce calculation errors."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Using a household teaspoon to measure a liquid antibiotic at home"
+        },
+        "rationale": {
+          "en": "Requires clarification. Household spoons vary in size; families should use an oral syringe or a marked measuring device."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Fluoxetine started for a 15-year-old, with a plan to watch closely for new suicidal thoughts"
+        },
+        "rationale": {
+          "en": "Appropriate. Antidepressants carry a warning about suicidal thinking in children, adolescents and young adults, so close monitoring is the expected plan."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Appropriate"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Requires clarification"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c2",
+      "r2": "c2",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c1"
+    },
+    "rationale": {
+      "en": "Children differ in pharmacokinetics and have age-specific drug risks. Use weight-based dosing with double checks, accurate measuring devices, avoid ASA with viral illness and tetracyclines in young children, and monitor adolescents on antidepressants for suicidality."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/1-4-special-considerations",
+        "section": "1.4 Special Considerations",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/14-2-nonopioid-analgesics",
+        "section": "14.2 Nonopioid Analgesics",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+        "section": "7.2 Antibiotic, Antiviral/Anti-COVID-19, and Antifungal Drugs",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax (Rice University)",
+        "url": "https://openstax.org/books/pharmacology/pages/13-1-antidepressants",
+        "section": "13.1 Antidepressants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

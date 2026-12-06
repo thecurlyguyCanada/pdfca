@@ -1,0 +1,146 @@
+[
+  {
+    "id": "nacc-psw-safety-ipac-051",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW working in an Ontario hospital cannot find a patient with dementia who was in his room 15 minutes ago, and he is not on the unit. Using the colour codes commonly used in Ontario hospitals, which code is called for a missing person?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Code Red"
+        },
+        "rationale": {
+          "en": "Incorrect. Code Red means fire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Code White"
+        },
+        "rationale": {
+          "en": "Incorrect. Code White means a violent or potentially violent person."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Code Yellow"
+        },
+        "rationale": {
+          "en": "Correct. Code Yellow is the code for a missing person, such as a patient who has left the unit or the hospital without authorization."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Code Blue"
+        },
+        "rationale": {
+          "en": "Incorrect. Code Blue means an adult cardiac or respiratory arrest."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Ontario hospitals use colour codes supported by the Ontario Hospital Association, for example Red (fire), Blue (adult cardiac arrest), White (violent person), Yellow (missing person), Green (evacuation), Brown (hazardous spill) and Black (bomb threat). Codes can vary slightly by facility, so learn your employer's emergency codes and procedures."
+    },
+    "references": [
+      {
+        "title": "Emergency Codes",
+        "publisher": "Niagara Health",
+        "url": "https://www.niagarahealth.on.ca/site/emergency-codes",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 7 E: employer's emergency protocols",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Emergency colour codes vary slightly between facilities; confirm Code Yellow/Red/White/Blue meanings against current OHA-standard usage."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nacc-psw-safety-ipac-052",
+    "exam": "nacc-psw",
+    "type": "mcq",
+    "category": "safety-ipac",
+    "difficulty": 2,
+    "stem": {
+      "en": "During a transfer, Mrs. Dubois slips, but the PSW guides her safely back onto the bed. She is not hurt. What should the PSW do next?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Do nothing, because she was not injured"
+        },
+        "rationale": {
+          "en": "Incorrect. Near misses must be reported. They show a risk that could cause harm the next time."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Write in her chart that the PSW was not at fault"
+        },
+        "rationale": {
+          "en": "Incorrect. Documentation should be a factual account of what happened, not an opinion about blame."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Mention it to a coworker and continue with the next resident"
+        },
+        "rationale": {
+          "en": "Incorrect. Telling a coworker is not formal reporting. The nurse must be told, and the employer's incident process must be followed."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell the nurse and complete an incident report as the employer's policy requires"
+        },
+        "rationale": {
+          "en": "Correct. An incident report is needed after an unusual occurrence or near miss, even when no one is injured. Reporting helps the team find and fix the cause."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "PSWs complete an incident or accident report after any unusual occurrence, near miss or workplace injury, following employer policy and legislated requirements. Reports are factual, objective and completed promptly, and the nurse or supervisor is told right away."
+    },
+    "references": [
+      {
+        "title": "Personal Support Worker Standard (January 2022)",
+        "publisher": "Ontario Ministry of Colleges and Universities",
+        "url": "https://files.ontario.ca/mcu-personal-support-worker-jan2022-41469-en-2022-03-31.pdf",
+        "section": "VLO 7 G: incident/accident reports",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

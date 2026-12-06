@@ -1,0 +1,2083 @@
+[
+  {
+    "id": "nclex-rn-safety-ipc-026",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "Lan Nguyen, 79, is on the first day after hip surgery. She is receiving opioid analgesia, has an IV infusion, and at night repeatedly tries to get out of bed alone, saying she needs to use the toilet. Which intervention best reduces her risk of falling?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Raise all four side rails so she cannot climb out of bed"
+        },
+        "rationale": {
+          "en": "Incorrect. Side rails used to keep a client in bed are a restraint, and climbing over them can cause a more serious fall."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep the bed low and locked with the call bell in reach, and round on her often, offering help to the toilet"
+        },
+        "rationale": {
+          "en": "Correct. A low, locked bed, a reachable call bell and scheduled rounding with toileting address her urge to get up without restricting her."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Apply a vest restraint at night while staffing is lower"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraints do not prevent falls, can cause serious injury, and are a last resort after alternatives."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask for a sedative at bedtime so she sleeps through the night"
+        },
+        "rationale": {
+          "en": "Incorrect. Sedatives add to fall risk and would act as a chemical restraint rather than meet her toileting need."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Fall prevention addresses the client's modifiable risk factors and unmet needs (such as toileting) with measures like a low, locked bed, call bell in reach, non-slip footwear, frequent rounding and closer observation, rather than restraints or sedation."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "9.1 Safety: Individual and Environmental — Risk for Falls; Unfolding Case Study #2",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-5-limited-movement-devices",
+        "section": "9.5 Limited Movement Devices — Alternatives to Restraints",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-027",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is completing a fall-risk assessment for an older adult in the community. Which findings increase the client's risk of falling? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Lower body weakness"
+        },
+        "rationale": {
+          "en": "Correct. Weak leg muscles reduce the ability to recover balance."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Vision problems"
+        },
+        "rationale": {
+          "en": "Correct. Poor vision makes it harder to see obstacles and changes in surface."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Taking a sedative and an antihypertensive"
+        },
+        "rationale": {
+          "en": "Correct. Sedatives, antihypertensives and antidepressants can cause dizziness, drowsiness or low blood pressure."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Loose throw rugs and clutter in the hallway"
+        },
+        "rationale": {
+          "en": "Correct. Environmental tripping hazards are a common, modifiable cause of falls."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Wears well-fitting, closed-heel shoes with non-slip soles"
+        },
+        "rationale": {
+          "en": "Incorrect. Appropriate footwear reduces fall risk; poor footwear increases it."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Attends a weekly strength and balance class"
+        },
+        "rationale": {
+          "en": "Incorrect. Exercise that builds strength and balance helps prevent falls."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Most falls result from several risk factors combined, and many are modifiable: lower body weakness, walking and balance problems, certain medications, vision problems, foot pain or poor footwear, vitamin D deficiency and home hazards."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "9.1 Safety: Individual and Environmental — Risk for Falls",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-028",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "The RN finds Stanisław Kowalski, 84, on the floor beside his bed. He is awake and says he slipped while getting up. What should the RN do first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Help him back into bed right away so he is comfortable"
+        },
+        "rationale": {
+          "en": "Incorrect. Lifting him before assessment risks worsening an unrecognized injury and injuring staff."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Complete an incident report while the details are fresh"
+        },
+        "rationale": {
+          "en": "Incorrect. The fall must be reported, but client assessment and safety come first."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Stay with him, call for help, and assess him for injury, including head injury and pain, before he is moved"
+        },
+        "rationale": {
+          "en": "Correct. Moving a client before assessment can worsen an injury such as a hip fracture or spinal injury; the first priority is assessment and getting help."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Raise all four side rails to keep him from getting up again"
+        },
+        "rationale": {
+          "en": "Incorrect. This does not address his immediate condition, and side rails used this way are a restraint."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "After a fall, the nurse stays with the client, calls for help, assesses for injury before moving the client, then uses safe handling to move the client, notifies the provider, reports the incident and reviews fall-prevention measures."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "9.1 Safety: Individual and Environmental — Risk for Falls; Unfolding Case Study #2: Part 4",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: source supports fall reporting and prevention; confirm the post-fall assessment sequence against the agency's post-fall protocol."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-029",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is making a home visit to Rosa Alvarez, 80. Highlight the findings that increase her risk of falling."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Lives alone in a one-storey home with smoke alarms tested last month."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. A one-storey home and working smoke alarms are not fall risks."
+        }
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Loose throw rugs line the hallway to the bathroom."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. Rugs and clutter are environmental tripping hazards."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "Takes lorazepam at bedtime for sleep."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. Sedatives and tranquilizers increase the risk of falls, especially at night."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Wears worn, backless slippers around the house."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. Poor footwear is a known fall risk factor."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Has grab bars beside the toilet and in the tub."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. Grab bars are a protective measure."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Says she feels unsteady when she stands and worries about falling."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. Feeling unsteady and worrying about falling are fall-risk screening cues that need further assessment."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Eats three meals a day and drinks about 1.5 L of fluid daily."
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. Adequate intake does not increase fall risk."
+        }
+      }
+    ],
+    "answer": [
+      "s2",
+      "s3",
+      "s4",
+      "s6"
+    ],
+    "rationale": {
+      "en": "Fall risk screening asks about unsteadiness, worry about falling and past falls; a positive screen leads to assessment of modifiable factors such as medications, footwear, vision, strength and home hazards."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "9.1 Safety: Individual and Environmental — Risk for Falls",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-030",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "Ji-woo Park has painful osteoarthritis of the right knee and is learning to walk with a single-point cane. Which instruction by the RN is correct?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Hold the cane in your right hand and move it forward with your right leg"
+        },
+        "rationale": {
+          "en": "Incorrect. Holding the cane on the affected side gives less support and alters the gait."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Hold the cane in your left hand and move it forward with your right leg"
+        },
+        "rationale": {
+          "en": "Correct. The cane is held on the side opposite the weak or painful leg and moves with that leg to share the load."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Adjust the cane so your elbow is fully straight when you hold it"
+        },
+        "rationale": {
+          "en": "Incorrect. The elbow should be slightly bent (about 15 degrees), with the top of the cane at the wrist crease."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Move the cane forward only after both legs have stepped"
+        },
+        "rationale": {
+          "en": "Incorrect. The cane advances with the affected leg so it supports that leg as it bears weight."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "A cane is held in the hand opposite the weak or painful leg, advanced with that leg, and fitted so the top is at the wrist crease with the elbow bent about 15 degrees."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+        "section": "9.3 Transferring Patients — Cane",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-031",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is planning to ambulate several clients. For which client is use of a gait belt contraindicated?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client with an unsteady gait after a stroke"
+        },
+        "rationale": {
+          "en": "Incorrect. A gait belt helps the nurse steady a client with impaired balance."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client who had abdominal surgery yesterday"
+        },
+        "rationale": {
+          "en": "Correct. Recent chest, back or abdominal surgery is a contraindication because the belt presses on the incision area."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client with peripheral neuropathy in both feet"
+        },
+        "rationale": {
+          "en": "Incorrect. Reduced sensation increases fall risk, and a gait belt is an appropriate support."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client who is weight-bearing as tolerated after a knee replacement"
+        },
+        "rationale": {
+          "en": "Incorrect. A gait belt is appropriate to support this client during early ambulation."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Gait belts reduce falls and strain on the nurse but are contraindicated with abdominal aneurysm, gastrostomy tubes, hernias, severe cardiac or respiratory conditions, and recent chest, back or abdominal surgery."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+        "section": "9.3 Transferring Patients — Gait Belt",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-032",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is helping a client who can bear partial weight move from the bed to a wheelchair using a stand-and-pivot transfer with a gait belt. Place the steps in the correct order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Apply the gait belt snugly over the client's clothing"
+        },
+        "rationale": {
+          "en": "Third. The belt gives the nurse a secure hold without gripping the client's arms."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "On a count, help the client stand, pivot toward the chair and lower into the seat"
+        },
+        "rationale": {
+          "en": "Last. Rocking and standing on a count coordinates the effort; the client then pivots and sits."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Explain the steps to the client and confirm the client can bear partial weight"
+        },
+        "rationale": {
+          "en": "First. Assessing ability and explaining the plan lets the client help and confirms the method is safe."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Face the client with back straight, knees bent and feet apart, grasping the belt on both sides"
+        },
+        "rationale": {
+          "en": "Fourth. A wide base of support and bent knees protect the nurse's back."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Place the wheelchair close to the bed and lock its brakes"
+        },
+        "rationale": {
+          "en": "Second. A locked chair positioned close by shortens the pivot and keeps the chair from rolling."
+        }
+      }
+    ],
+    "answer": [
+      "c",
+      "e",
+      "a",
+      "d",
+      "b"
+    ],
+    "rationale": {
+      "en": "Safe transfers start with assessing the client, having the right equipment and communicating the steps. Partial weight-bearing clients can use a stand-and-pivot transfer with a gait belt applied over clothing, using good body mechanics."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+        "section": "9.3 Transferring Patients — Safety with Transferring, Lifting, and Ambulating Patients; Weight-Bearing Transfer; Gait Belt",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: wheelchair placement and brake-locking step reflects common practice; confirm against agency safe-handling procedure."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-033",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "A PSW is preparing to move a dependent client from bed to chair with a full-body sling lift. Which action by the PSW requires the RN to intervene?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Using the sling made for that lift model"
+        },
+        "rationale": {
+          "en": "Incorrect. Equipment should match and never be substituted, so this is correct."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Rolling the client side to side to place the sling"
+        },
+        "rationale": {
+          "en": "Incorrect. Turning the client side to side is the usual way to position the sling."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Planning to operate the lift alone because the unit is busy"
+        },
+        "rationale": {
+          "en": "Correct. Most facilities and manufacturers require two trained caregivers to operate a client lift safely."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Explaining each step to the client before lifting"
+        },
+        "rationale": {
+          "en": "Incorrect. Clear communication reduces fear and helps the client cooperate."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Mechanical lifts protect clients and staff during dependent transfers. They require trained staff (usually two caregivers), the correct sling for the device, and clear communication with the client."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+        "section": "9.3 Transferring Patients — Non-Weight-Bearing Transfer",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-034",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "Which practices reduce the RN's risk of a musculoskeletal injury during client handling? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Assessing the client's ability to help before the transfer"
+        },
+        "rationale": {
+          "en": "Correct. Knowing what the client can do determines the method and equipment needed."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Using lift equipment the RN has been trained to use"
+        },
+        "rationale": {
+          "en": "Correct. Proper equipment and training are core to safe client handling."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keeping a wide base of support with knees bent and back straight"
+        },
+        "rationale": {
+          "en": "Correct. Good body mechanics reduce strain on the back."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Using a sling from a different manufacturer when the correct sling is missing"
+        },
+        "rationale": {
+          "en": "Incorrect. Equipment should never be substituted if the correct item is not available."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Lifting a dependent client by hand with two staff because it is faster than getting the lift"
+        },
+        "rationale": {
+          "en": "Incorrect. Manual lifting of dependent clients is a leading cause of nurse injury; mechanical aids should be used."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Telling the client each step and encouraging them to help as able"
+        },
+        "rationale": {
+          "en": "Correct. Communication and client participation make transfers safer and promote independence."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "Musculoskeletal injuries are among the most common injuries in nursing. Safe client handling means assessing the client, using trained-for equipment, communicating, and using good body mechanics within an ergonomics program."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/9-3-transferring-patients",
+        "section": "9.3 Transferring Patients — Safety with Transferring, Lifting, and Ambulating Patients",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "9.1 Safety: Individual and Environmental — Workplace Safety Concerns",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-035",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "A housekeeper splashes a concentrated disinfectant on her forearm. The RN opens the product's safety data sheet (SDS). Which SDS section describes first-aid measures by route of exposure?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Section 2"
+        },
+        "rationale": {
+          "en": "Incorrect. Section 2 is Hazard identification: classification, pictograms, signal word and hazard statements."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Section 7"
+        },
+        "rationale": {
+          "en": "Incorrect. Section 7 covers safe handling and storage."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Section 4"
+        },
+        "rationale": {
+          "en": "Correct. Section 4 (First-aid measures) lists first aid by route (inhalation, skin, eye, ingestion) and symptoms to watch for."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Section 8"
+        },
+        "rationale": {
+          "en": "Incorrect. Section 8 covers exposure controls and personal protection, such as PPE and engineering controls."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Under WHMIS, hazardous products used at work must have supplier labels and a 16-section SDS. Workers should know where SDSs are kept; Section 4 gives first-aid measures and Section 8 gives the PPE needed."
+    },
+    "references": [
+      {
+        "title": "WHMIS - Safety Data Sheets (SDSs) (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/chemicals/whmis_ghs/sds.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "WHMIS - General (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/chemicals/whmis_ghs/general.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-036",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "Ama Boateng, 34, has a documented latex allergy. Shortly after a urinary catheter is inserted, she develops hives, wheezing and dizziness, and the RN learns the kit contained latex. What is the priority action?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Remove the latex source and call for emergency help to treat possible anaphylaxis"
+        },
+        "rationale": {
+          "en": "Correct. Hives with wheezing and dizziness suggest anaphylaxis, a life-threatening emergency; stopping exposure and getting immediate help come first."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Apply cool compresses to the hives and reassess in 30 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Wheezing and dizziness signal a systemic reaction that cannot wait."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Document the reaction and update her allergy band"
+        },
+        "rationale": {
+          "en": "Incorrect. Documentation is needed, but only after emergency treatment has started."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give an oral antihistamine and continue to monitor"
+        },
+        "rationale": {
+          "en": "Incorrect. An oral antihistamine alone does not treat airway or circulatory compromise from anaphylaxis."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Latex allergy can range from skin reactions to anaphylaxis (wheezing, hives, swelling, shortness of breath, low blood pressure, dizziness). Prevention means latex-free products and team communication; if anaphylaxis occurs, remove the source and get emergency help immediately."
+    },
+    "references": [
+      {
+        "title": "Latex Allergy (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/diseases/latex.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/10-4-infection-control-and-patient-safety",
+        "section": "10.4 Infection Control and Patient Safety — Latex Sensitivity",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-037",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is reviewing fire-extinguisher classes during unit fire-safety training. For each fire, select the class of fire it represents."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Paper towels burning in a wastebasket"
+        },
+        "rationale": {
+          "en": "Class A. Ordinary combustibles such as paper, wood, cloth and plastics."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "A spilled flammable solvent burning on a counter"
+        },
+        "rationale": {
+          "en": "Class B. Flammable liquids, gases, oils and paints."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "An infusion pump sparking and burning while still plugged in"
+        },
+        "rationale": {
+          "en": "Class C. Energized (live) electrical equipment."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Cooking oil burning in a deep fryer in the cafeteria kitchen"
+        },
+        "rationale": {
+          "en": "Class K. Combustible cooking oils and fats in cooking appliances."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Bed linen burning on a stretcher"
+        },
+        "rationale": {
+          "en": "Class A. Cloth is an ordinary combustible."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Class A"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Class B"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Class C"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Class K"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4",
+      "r5": "c1"
+    },
+    "rationale": {
+      "en": "Fires are classed by fuel: A ordinary combustibles, B flammable liquids and gases, C energized electrical equipment, D combustible metals, K cooking oils and fats. Use an extinguisher rated for the class of fire."
+    },
+    "references": [
+      {
+        "title": "Fire Extinguishers (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/safety_haz/fire_extinguishers.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-038",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN who is trained to use a portable fire extinguisher decides it is safe to put out a small wastebasket fire. Place the steps of the PASS technique in order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Squeeze the trigger or top handle"
+        },
+        "rationale": {
+          "en": "Third. Squeezing releases the extinguishing agent."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Pull the pin on the extinguisher"
+        },
+        "rationale": {
+          "en": "First. Pulling the pin unlocks the handle."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Sweep the spray across the fire area until it is completely out"
+        },
+        "rationale": {
+          "en": "Last. Sweeping covers the burning area; for floor fires, sweep from the edges in."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Aim the nozzle at the fire"
+        },
+        "rationale": {
+          "en": "Second. The nozzle is aimed before discharge so the agent reaches the fire."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "a",
+      "c"
+    ],
+    "rationale": {
+      "en": "PASS = Pull, Aim, Squeeze, Sweep. Fight a fire only if trained, the fire is small and contained, and the right extinguisher is available; keep the escape route behind you and never walk away from a fire that might reignite."
+    },
+    "references": [
+      {
+        "title": "Fire Extinguishers (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/safety_haz/fire_extinguishers.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-039",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN discovers a fire in a linen cart in the hallway. Flames are already spreading up the wall. What should the RN do?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use the nearest extinguisher, because trained staff can put out any fire that started in a cart"
+        },
+        "rationale": {
+          "en": "Incorrect. Staff should never fight a fire that is spreading beyond the spot where it started."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Go back to the nursing station to check which extinguisher class is needed"
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving to look up the class delays raising the alarm while the fire spreads."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Fight the fire while standing with the fire between the RN and the exit"
+        },
+        "rationale": {
+          "en": "Incorrect. Anyone fighting a fire must keep the escape route behind them, and this fire is already too large."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Pull the fire alarm, move people in immediate danger away from the area, and call the fire department"
+        },
+        "rationale": {
+          "en": "Correct. A fire spreading beyond where it started should not be fought with a portable extinguisher; raise the alarm, evacuate the area and call the fire department."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Do not fight a fire if it is spreading, you are not trained or confident, or you do not have the right extinguisher. Pull the alarm, evacuate the area and call the fire department, following the facility's fire emergency plan."
+    },
+    "references": [
+      {
+        "title": "Fire Extinguishers (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/safety_haz/fire_extinguishers.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-040",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "After a bus crash, an RN is triaging people at the scene using the START system. Select the triage category for each person."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Walking and talking, with a forearm laceration and controlled bleeding"
+        },
+        "rationale": {
+          "en": "Green. People who can walk with minor injuries are the walking wounded."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Cannot walk because of an open lower-leg fracture; alert, follows commands, radial pulse present, respirations 22/min"
+        },
+        "rationale": {
+          "en": "Yellow. A serious injury, but breathing, perfusion and mental status allow treatment to be delayed."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Respiratory rate 36/min and unable to follow simple commands"
+        },
+        "rationale": {
+          "en": "Red. Abnormal breathing and altered mental status signal a life-threatening condition needing immediate treatment."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "No breathing and no pulse, with injuries not compatible with life"
+        },
+        "rationale": {
+          "en": "Black. Black is used for those who are deceased or not expected to survive."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "No radial pulse, with capillary refill longer than 2 seconds"
+        },
+        "rationale": {
+          "en": "Red. Poor perfusion is life-threatening and needs immediate care."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Red (immediate)"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Yellow (delayed)"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Green (minor)"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Black (deceased or expectant)"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c3",
+      "r2": "c2",
+      "r3": "c1",
+      "r4": "c4",
+      "r5": "c1"
+    },
+    "rationale": {
+      "en": "START triage sorts casualties by ability to walk, respiratory rate, perfusion (radial pulse or capillary refill) and ability to follow commands: red = immediate, yellow = delayed, green = minor (walking wounded), black = deceased or expectant."
+    },
+    "references": [
+      {
+        "title": "Population Health for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/population-health/pages/32-5-the-nurses-role-in-emergency-preparedness-and-disaster-response",
+        "section": "32.5 The Nurse's Role in Emergency Preparedness and Disaster Response",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: START thresholds (respirations above 30/min, capillary refill above 2 seconds) are from the START algorithm figure; confirm against the Canadian/provincial mass-casualty triage tool used locally."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-041",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which actions are part of an RN's role in emergency preparedness and planning, before a disaster occurs? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Maintaining a personal and professional preparedness plan"
+        },
+        "rationale": {
+          "en": "Correct. Nurses who have their own household and work plans in place are able to respond."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Taking part in disaster exercises in the workplace"
+        },
+        "rationale": {
+          "en": "Correct. Drills test plans and build familiarity with roles and the chain of command."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Knowing where to find the agency's emergency plans, policies and resources"
+        },
+        "rationale": {
+          "en": "Correct. Knowing the plan ahead of time allows a fast, coordinated response."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Triaging casualties as they arrive at the emergency department"
+        },
+        "rationale": {
+          "en": "Incorrect. Triage happens during the response phase, not preparedness."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Referring staff for mental health support after the event"
+        },
+        "rationale": {
+          "en": "Incorrect. This belongs to the recovery phase."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "The disaster cycle has mitigation/preparedness, response and recovery phases. Preparedness competencies include a personal and professional plan, participation in exercises, knowledge of emergency plans and resources, and plans for vulnerable populations."
+    },
+    "references": [
+      {
+        "title": "Population Health for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/population-health/pages/32-5-the-nurses-role-in-emergency-preparedness-and-disaster-response",
+        "section": "32.5 The Nurse's Role in Emergency Preparedness and Disaster Response",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-042",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN hangs an IV bag, and a second RN notices it is the wrong concentration before the infusion is started. The client is not harmed. What should the RN do next?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Nothing further, because the error did not reach the client"
+        },
+        "rationale": {
+          "en": "Incorrect. Near misses are valuable warning signs and should be reported even when no harm occurs."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Report the nurse who selected the bag to the manager for discipline"
+        },
+        "rationale": {
+          "en": "Incorrect. A just culture responds to human error by examining processes, not by blaming individuals."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Quietly return the bag to pharmacy without telling anyone"
+        },
+        "rationale": {
+          "en": "Incorrect. Hiding the event prevents the team from learning and leaves the hazard in place."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Report the near miss through the organization's incident reporting system"
+        },
+        "rationale": {
+          "en": "Correct. Near misses are reported so contributing factors can be found and fixed before an error reaches a client."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "A near miss (close call) is an event that could have caused harm but did not reach the client. Reporting near misses in a non-punitive culture lets organizations correct system causes such as look-alike products or storage."
+    },
+    "references": [
+      {
+        "title": "Definitions of Terms",
+        "publisher": "Institute for Safe Medication Practices Canada (ISMP Canada)",
+        "url": "https://ismpcanada.ca/resource/definitions-of-terms/",
+        "section": "Near Miss or Close Call",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "9.1 Safety: Individual and Environmental — Near Events or Misses; Just Culture",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-043",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "A nurse manager is building a just culture on the unit. Which statements reflect a just culture? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Staff feel safe reporting errors and near misses without fear of blame"
+        },
+        "rationale": {
+          "en": "Correct. A just culture emphasizes a non-punitive response to errors and near misses."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Human error is managed by examining and correcting the process that allowed it"
+        },
+        "rationale": {
+          "en": "Correct. Most errors come from poor processes, so the system is fixed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Reckless behaviour, such as working while intoxicated, is treated differently from human error"
+        },
+        "rationale": {
+          "en": "Correct. A just culture draws clear lines between human error, at-risk behaviour and reckless behaviour."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Every medication error leads to discipline of the nurse involved"
+        },
+        "rationale": {
+          "en": "Incorrect. Automatic discipline discourages reporting and ignores system causes."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Incident reviews focus only on which person made the mistake"
+        },
+        "rationale": {
+          "en": "Incorrect. Incident analysis looks at system and human-factor contributors, not just the individual."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Near misses are reported so the organization can learn from them"
+        },
+        "rationale": {
+          "en": "Correct. Learning from near misses prevents future harm."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "In a just culture, people can raise concerns and report safety events without fear, errors are analyzed for system causes, and responses differ for human error, at-risk behaviour and reckless behaviour."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "9.1 Safety: Individual and Environmental — Just Culture; Culture of Safety",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-044",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RN scans a client's medication and wristband, and the barcode scanner displays a dose-mismatch alert. Believing the scanner is malfunctioning, the RN overrides the alert and gives the medication, which turns out to be the wrong dose. In a just culture, how is the RN's choice best classified?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "At-risk behaviour"
+        },
+        "rationale": {
+          "en": "Correct. The RN chose to bypass a safety check, believing the risk was justified or not recognizing it; this is at-risk behaviour."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Simple human error"
+        },
+        "rationale": {
+          "en": "Incorrect. Human error is an unintended slip; overriding the alert was a deliberate choice."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Reckless behaviour"
+        },
+        "rationale": {
+          "en": "Incorrect. Reckless behaviour is conscious disregard of a substantial, unjustifiable risk, such as working while intoxicated."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A system failure with no individual component"
+        },
+        "rationale": {
+          "en": "Incorrect. System factors matter, but the decision to override the alert is a behavioural choice that is also addressed."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Just culture distinguishes human error (inadvertent slip, fixed by improving the process), at-risk behaviour (a choice whose risk is not recognized or is thought justified, such as overriding a scanner alert) and reckless behaviour (conscious disregard of substantial risk)."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-1-safety-individual-and-environmental",
+        "section": "9.1 Safety: Individual and Environmental — Just Culture",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-045",
+    "exam": "nclex-rn",
+    "type": "highlight",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN reviews handwritten admission orders. Highlight each order that contains an abbreviation, symbol or dose designation on ISMP Canada's Do Not Use list."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Insulin regular 6 U subcut before meals"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. 'U' can be misread as 0 or 4 and cause a tenfold overdose; write 'units'."
+        }
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Levothyroxine 25 mcg PO daily"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. 'mcg' and 'daily' are acceptable forms."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": "MSO4 2 mg IV q4h PRN pain"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. Abbreviated drug names such as MSO4 can be confused with other drugs; write 'morphine'."
+        }
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Digoxin .125 mg PO daily"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. A missing leading zero can be misread as 125 mg; write 0.125 mg."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": "Furosemide 40 mg PO daily"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. This order contains no Do Not Use designations."
+        }
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Vitamin D 1000 IU PO daily"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Correct. 'IU' can be misread as IV or 10; write 'international units'."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": "Acetaminophen 650 mg PO q6h PRN fever"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Incorrect. This order contains no Do Not Use designations."
+        }
+      }
+    ],
+    "answer": [
+      "s1",
+      "s3",
+      "s4",
+      "s6"
+    ],
+    "rationale": {
+      "en": "ISMP Canada's Do Not Use list includes U, IU, abbreviated drug names, trailing zeros (X.0), missing leading zeros (.X), cc, µg, QD/OD, QOD, @ and others. Nurses clarify orders that use them before giving the drug."
+    },
+    "references": [
+      {
+        "title": "Do Not Use: Dangerous Abbreviations, Symbols and Dose Designations (2025)",
+        "publisher": "Institute for Safe Medication Practices Canada (ISMP Canada)",
+        "url": "https://ismpcanada.ca/resource/do-not-use-list/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-046",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN asks a colleague to double-check a newly calculated insulin infusion. Which approach best reflects an independent double check?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The RN reads the dose aloud and the colleague confirms it matches the order"
+        },
+        "rationale": {
+          "en": "Incorrect. Telling the checker the expected result creates bias and reduces the chance of catching an error."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "The colleague watches the RN program the pump and then signs the record"
+        },
+        "rationale": {
+          "en": "Incorrect. Observing without independently verifying is not an independent check."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The colleague separately reviews the order, calculates the dose and checks the pump settings without being told the expected result"
+        },
+        "rationale": {
+          "en": "Correct. An independent check is done without the first nurse's influence, so an error the first nurse made is visible."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The RN shows the colleague the calculation and asks whether it looks right"
+        },
+        "rationale": {
+          "en": "Incorrect. Reviewing someone else's work invites confirmation bias."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "An independent double check is a verification by a second practitioner in which the first practitioner does not communicate what the second is expected to find. It is used for high-alert medications such as insulin."
+    },
+    "references": [
+      {
+        "title": "Definitions of Terms",
+        "publisher": "Institute for Safe Medication Practices Canada (ISMP Canada)",
+        "url": "https://ismpcanada.ca/resource/definitions-of-terms/",
+        "section": "Independent Double Check; High-Alert Medications",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-047",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which statement about disclosure of patient safety incidents in Canada is accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Disclosure is an open, ongoing discussion between the client or family and the health care team about a patient safety incident"
+        },
+        "rationale": {
+          "en": "Correct. Disclosure is a formal process of open discussion that supports continuing dialogue, learning and healing."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Disclosure is needed only when an incident causes permanent harm"
+        },
+        "rationale": {
+          "en": "Incorrect. The Canadian guidelines address disclosure across patient safety incidents, including near misses."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Disclosure is a single written notice sent after the investigation is complete"
+        },
+        "rationale": {
+          "en": "Incorrect. Disclosure is a conversation that continues during incident management, not one letter at the end."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Disclosure should be avoided because it increases the nurse's legal risk"
+        },
+        "rationale": {
+          "en": "Incorrect. Disclosure is expected and is meant to meet client and family needs and support safety improvement."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "The Canadian Disclosure Guidelines describe disclosure as a formal, open and ongoing discussion between clients or families and the organization about patient safety incidents, including near misses, supporting incident management, improvement and healing."
+    },
+    "references": [
+      {
+        "title": "Canadian Disclosure Guidelines",
+        "publisher": "Healthcare Excellence Canada",
+        "url": "https://www.healthcareexcellence.ca/en/resources/canadian-disclosure-guidelines/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-048",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN is assessing the risk of violence on an emergency department shift. Which findings are warning signs or risk factors for workplace violence? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client who is pacing, agitated and raising his voice"
+        },
+        "rationale": {
+          "en": "Correct. Agitation and raised voices are warning signs of escalation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client with a history of violent incidents"
+        },
+        "rationale": {
+          "en": "Correct. A history of violence is a key warning sign."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Providing care in a room out of sight and earshot of other staff"
+        },
+        "rationale": {
+          "en": "Correct. Working alone or in isolated areas increases risk."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A family member making threats toward staff"
+        },
+        "rationale": {
+          "en": "Correct. Threats and aggressive behaviour are warning signs."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A client calmly asking questions about discharge plans"
+        },
+        "rationale": {
+          "en": "Incorrect. Calm, engaged communication is not a warning sign."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "A client sleeping comfortably after receiving analgesia"
+        },
+        "rationale": {
+          "en": "Incorrect. This does not suggest a risk of violence."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Warning signs of workplace violence include increasing tension, agitation, raised voices, threats and a history of violence; risk factors include working alone or in isolated areas, providing care, and handling prescription drugs."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-2-safety-violence",
+        "section": "9.2 Safety: Violence — Workplace Violence; Client-on-Worker Violence",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Violence and Harassment in the Workplace (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/psychosocial/violence.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-049",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RN at an Ontario hospital is assigned to a client who assaulted a staff member during a previous admission. The RN asks the manager about the risk. Under the Occupational Health and Safety Act, which statement is accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The employer must share information about the risk, including personal information, when the RN can be expected to encounter the client and the risk could cause physical injury"
+        },
+        "rationale": {
+          "en": "Correct. The employer's duty to inform includes personal information about a person with a history of violent behaviour, limited to what is reasonably necessary to protect the worker."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Privacy law prevents the employer from telling the RN anything about the client's history"
+        },
+        "rationale": {
+          "en": "Incorrect. The Act specifically requires this information to be provided when the conditions are met."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The RN may be told about the risk only if the client consents"
+        },
+        "rationale": {
+          "en": "Incorrect. The duty to inform does not depend on the client's consent."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The employer must give the RN the client's full health record so the RN can judge the risk"
+        },
+        "rationale": {
+          "en": "Incorrect. The employer must not disclose more personal information than is reasonably necessary to protect the worker."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Ontario's OHSA requires employers to have a workplace violence policy and program, assess violence risks, and inform workers about the risk from a person with a history of violent behaviour whom they can expect to encounter, disclosing no more personal information than reasonably necessary."
+    },
+    "references": [
+      {
+        "title": "Occupational Health and Safety Act, R.S.O. 1990, c. O.1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/90o01",
+        "section": "ss. 32.0.1 to 32.0.5",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-safety-ipc-050",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "A visitor is shouting and pacing at the nursing station, demanding to see his mother right now. Which actions should the RN take? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Speak calmly and acknowledge his concern"
+        },
+        "rationale": {
+          "en": "Correct. De-escalation techniques such as a calm voice and acknowledging feelings can reduce tension."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stay at a safe distance with a clear path to an exit"
+        },
+        "rationale": {
+          "en": "Correct. Keeping distance and an exit route protects the nurse if behaviour escalates."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Use the unit's procedure, such as a panic button or calling security, to summon help if he escalates"
+        },
+        "rationale": {
+          "en": "Correct. Workplace violence programs must include ways to summon immediate assistance."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Take him into a closed office alone to talk privately"
+        },
+        "rationale": {
+          "en": "Incorrect. Being isolated out of sight and earshot of others increases the risk of harm."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Report the incident to the supervisor afterward"
+        },
+        "rationale": {
+          "en": "Correct. Workers report incidents of workplace violence to the employer or supervisor so they can be investigated."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Ignore the shouting, since verbal abuse is part of the job"
+        },
+        "rationale": {
+          "en": "Incorrect. Treating violence as 'part of the job' leads to under-reporting; verbal abuse is a form of workplace violence."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Respond to escalating behaviour with de-escalation, personal safety (distance, exit route, not being alone) and the organization's procedure for summoning immediate help, then report the incident. Verbal abuse and threats count as workplace violence."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/9-2-safety-violence",
+        "section": "9.2 Safety: Violence — Workplace Violence; Client-on-Worker Violence",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Occupational Health and Safety Act, R.S.O. 1990, c. O.1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/90o01",
+        "section": "s. 32.0.2",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Violence and Harassment in the Workplace (OSH Answers)",
+        "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+        "url": "https://www.ccohs.ca/oshanswers/psychosocial/violence.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

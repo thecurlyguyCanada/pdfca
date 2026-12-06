@@ -1,0 +1,2185 @@
+[
+  {
+    "id": "nclex-rn-management-of-care-026",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A medication safety committee is classifying events reported on a medical unit. For each event, select the classification that fits, using ISMP Canada definitions."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "A pharmacist notices a tenfold dosing error on an order and corrects it before the drug is dispensed."
+        },
+        "rationale": {
+          "en": "Near miss. The event could have caused harm but was caught before it reached the client."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "A client receives an extra 500 mg dose of acetaminophen; assessment and follow-up show no injury."
+        },
+        "rationale": {
+          "en": "No-harm incident. The error reached the client but caused no injury."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "A client receives an opioid overdose, goes into respiratory arrest and dies."
+        },
+        "rationale": {
+          "en": "Critical incident. The incident resulted in serious harm (loss of life)."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Bedside barcode scanning alerts the nurse to a look-alike vial, and the nurse does not give it."
+        },
+        "rationale": {
+          "en": "Near miss. Timely intervention stopped the error before it reached the client."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "A client is given a drug despite a documented anaphylactic allergy and suffers a permanent hypoxic brain injury."
+        },
+        "rationale": {
+          "en": "Critical incident. The incident caused serious, permanent harm to a vital organ."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Near miss"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "No-harm incident"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Critical incident"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c1",
+      "r5": "c3"
+    },
+    "rationale": {
+      "en": "ISMP Canada defines a near miss as an event that could have caused harm but did not because of chance or timely intervention; a no-harm incident reaches the client without injury; and a critical incident causes serious harm such as loss of life, limb or vital organ. All of them should be reported."
+    },
+    "references": [
+      {
+        "title": "Definitions of Terms",
+        "publisher": "ISMP Canada",
+        "url": "https://ismpcanada.ca/resource/definitions-of-terms/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-027",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "The morning after a client received a dose of heparin meant for another client, he asks the RN, \"Did something go wrong with my medications last night? The night nurse seemed worried.\" The team is aware of the incident, and the client is stable. Which response by the nurse is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Everything is fine. The night nurse was just being extra careful.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This is untruthful. Nurses must be truthful, and an intentional omission is as untruthful as false information."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"You'll have to ask your physician; nurses are not allowed to talk about that.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Deflecting the question damages trust; nurses can acknowledge what happened and connect the client to the disclosure process."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"There was a pharmacy mistake, so you should file a complaint against them.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Assigning blame before the facts are reviewed is inaccurate and unprofessional, and it does not meet the client's need for information."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Yes, you received a medication that wasn't meant for you. I'll make sure the team meets with you today to explain what happened and what we are doing.\""
+        },
+        "rationale": {
+          "en": "Correct. The nurse is honest, acknowledges the event, and arranges a timely team disclosure according to the organization's process."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Disclosure is an open discussion with the client about a patient safety incident. Nurses respond truthfully, avoid blame or speculation, and support a timely, team-based disclosure that explains what happened and what is being done."
+    },
+    "references": [
+      {
+        "title": "Canadian Disclosure Guidelines",
+        "publisher": "Healthcare Excellence Canada",
+        "url": "https://www.healthcareexcellence.ca/en/resources/canadian-disclosure-guidelines/",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 5: 5.10; Glossary: Truthfulness",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Verify that the wording aligns with current Healthcare Excellence Canada disclosure guidance on who leads disclosure and what is said first."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-028",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A unit's quality committee wants to reduce falls and proposes hourly purposeful rounding. Using the Model for Improvement, which next step is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Put hourly rounding in place on every unit of the hospital at once, starting next week."
+        },
+        "rationale": {
+          "en": "Incorrect. Spreading a change before testing it risks wasted effort and harm if the change does not work as expected."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Wait until a large randomized trial shows that hourly rounding prevents falls."
+        },
+        "rationale": {
+          "en": "Incorrect. Quality improvement uses rapid real-world tests; waiting for a trial is unnecessary to learn whether a change works locally."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Test rounding on a small scale, such as with a few clients on one shift, and measure the results."
+        },
+        "rationale": {
+          "en": "Correct. PDSA cycles test a change on a small scale in the real setting, learn from the results, and refine the change before spreading it."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask staff to start rounding but skip collecting data to save time."
+        },
+        "rationale": {
+          "en": "Incorrect. Without measures, the team cannot tell whether the change is an improvement."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "The Model for Improvement asks what the team is trying to accomplish, how it will know a change is an improvement, and what change to make. Changes are tested in small Plan-Do-Study-Act (PDSA) cycles with measurement before they are implemented and spread."
+    },
+    "references": [
+      {
+        "title": "How to Improve: Model for Improvement",
+        "publisher": "Institute for Healthcare Improvement",
+        "url": "https://www.ihi.org/resources/how-to-improve",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-029",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A medical unit is working to improve completion of discharge medication teaching. Place the improvement steps in the correct order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Study: compare the results with the prediction and summarize what was learned."
+        },
+        "rationale": {
+          "en": "Study is fourth: the team analyzes the data from the test against its prediction."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Set a measurable, time-bound aim for the population and setting."
+        },
+        "rationale": {
+          "en": "The aim comes first; it answers \"What are we trying to accomplish?\""
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Act: adopt, adapt or abandon the change and plan the next cycle."
+        },
+        "rationale": {
+          "en": "Act is last: the team decides what to do based on what it learned and plans the next test."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Do: carry out the test on a small scale and record observations."
+        },
+        "rationale": {
+          "en": "Do is third: the planned test is run, and problems and observations are recorded."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Plan: describe the change, predict the result and plan how data will be collected."
+        },
+        "rationale": {
+          "en": "Plan is second: the team plans the test, including its prediction and measures."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "e",
+      "d",
+      "a",
+      "c"
+    ],
+    "rationale": {
+      "en": "Improvement work starts with a clear aim and measures, and then tests changes through Plan-Do-Study-Act cycles. Each cycle builds on the learning from the last before the change is implemented and spread."
+    },
+    "references": [
+      {
+        "title": "How to Improve: Model for Improvement",
+        "publisher": "Institute for Healthcare Improvement",
+        "url": "https://www.ihi.org/resources/how-to-improve",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-030",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A nurse educator is helping a unit council write an aim statement for a quality improvement project on pressure injuries. Which features should the aim statement include? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A measurable target, such as a percentage reduction"
+        },
+        "rationale": {
+          "en": "Correct. An aim needs a measurable target so that the team can tell whether it has been achieved."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A time frame for reaching the target"
+        },
+        "rationale": {
+          "en": "Correct. Aims are time-bound, which creates focus and allows progress to be tracked."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The population of clients who will be affected"
+        },
+        "rationale": {
+          "en": "Correct. Aims name the population whose care is to improve."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "The names of staff who will be held responsible if the target is missed"
+        },
+        "rationale": {
+          "en": "Incorrect. Quality improvement focuses on systems, not blame; naming individuals discourages participation and reporting."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "General wording such as \"improve skin care\" so the team is not limited"
+        },
+        "rationale": {
+          "en": "Incorrect. Vague aims cannot be measured and give no direction for change."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "The setting or unit where the improvement will happen"
+        },
+        "rationale": {
+          "en": "Correct. Aims identify where the improvement will take place."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "f"
+    ],
+    "rationale": {
+      "en": "A good improvement aim is time-bound and measurable and names the population and setting. It answers the first question of the Model for Improvement: \"What are we trying to accomplish?\""
+    },
+    "references": [
+      {
+        "title": "How to Improve: Model for Improvement",
+        "publisher": "Institute for Healthcare Improvement",
+        "url": "https://www.ihi.org/resources/how-to-improve",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-031",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Ms. Bearskin, an Anishinaabe client admitted with pneumonia and using nasal oxygen, asks the RN whether an Elder can come to her room for a smudging ceremony. Which action by the nurse is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Contact the hospital's Indigenous health or spiritual care service to arrange the ceremony safely, following the organization's smudging policy."
+        },
+        "rationale": {
+          "en": "Correct. Nurses incorporate Indigenous cultural rights and ceremonies into care where able and involve Elders and Indigenous navigators as the client requests, while managing safety, such as oxygen, under policy."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain that ceremonies are not allowed in hospital because of the fire risk."
+        },
+        "rationale": {
+          "en": "Incorrect. A blanket refusal denies the client's cultural rights; safety issues can usually be managed through policy and planning."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Suggest that she wait until after discharge, when she can smudge at home."
+        },
+        "rationale": {
+          "en": "Incorrect. Delaying a requested ceremony ignores the client's spiritual needs during illness, when they may matter most."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell her she can smudge outside by herself if she removes her oxygen."
+        },
+        "rationale": {
+          "en": "Incorrect. This is unsafe for a client who needs oxygen and does not facilitate the Elder's involvement or a culturally safe experience."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Culturally safe care acknowledges and incorporates Indigenous cultural rights, values and practices, including ceremonies, into the plan of care where able, and involves Elders, navigators and family as the client requests."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Indigenous Cultural Safety, Cultural Humility, and Anti-Racism",
+        "publisher": "British Columbia College of Nurses and Midwives",
+        "url": "https://www.bccnm.ca/Documents/cultural_safety_humility/All_PS_cultural_safety_humility.pdf",
+        "section": "Core concept 4: Creating safe health care experiences",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 2",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Smudging policies (location, oxygen safety) vary by organization; confirm the item does not imply a specific procedure."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-032",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Aqqiaruq, an Inuk client, 71, flew from his northern community to a southern hospital. During the admission assessment he answers briefly, avoids eye contact and pulls back when the nurse reaches for his abdomen. Which approach by the RN is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Finish the assessment quickly to limit his discomfort, and record that he is uncooperative."
+        },
+        "rationale": {
+          "en": "Incorrect. Labelling the client uncooperative reflects assumptions and ignores possible trauma or cultural factors."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain each step, ask permission before touching him, and offer to involve family or an Inuit health navigator or interpreter."
+        },
+        "rationale": {
+          "en": "Correct. A trauma-informed, culturally safe approach seeks permission before assessments, communicates clearly, and involves supports the client wants."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask him whether he has a history of residential school abuse before continuing."
+        },
+        "rationale": {
+          "en": "Incorrect. Asking abruptly about trauma is intrusive; nurses ask whether clients are open to sharing their experiences rather than demanding it."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Postpone the whole assessment until he is more willing to cooperate."
+        },
+        "rationale": {
+          "en": "Incorrect. A necessary assessment should not be abandoned; adapting the approach respects the client and supports safe care."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Trauma-informed, culturally safe practice recognizes that colonialism and intergenerational trauma can shape health care experiences. Nurses explain what will happen, seek permission before assessments or treatments, and involve the supports the client identifies."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Indigenous Cultural Safety, Cultural Humility, and Anti-Racism",
+        "publisher": "British Columbia College of Nurses and Midwives",
+        "url": "https://www.bccnm.ca/Documents/cultural_safety_humility/All_PS_cultural_safety_humility.pdf",
+        "section": "Core concept 6: Strengths-based and trauma-informed practice",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 2: 2.5, 2.6",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-033",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Which actions by an RN reflect culturally safe care and cultural humility? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Reflecting on how her own biases and position of power may affect the nurse-client relationship"
+        },
+        "rationale": {
+          "en": "Correct. Cultural humility begins with self-reflection on one's privileges, biases and power."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Addressing a client by the name, title and pronouns the client prefers"
+        },
+        "rationale": {
+          "en": "Correct. CNO's Code of Conduct requires nurses to address clients by their preferred name, title and pronoun."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Assuming that a First Nations client will prefer traditional medicine to prescribed therapy"
+        },
+        "rationale": {
+          "en": "Incorrect. Acting on stereotypes or assumptions is contrary to culturally safe care; the nurse asks the client about preferences."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Asking a client whether they would like family, an Elder or another support person involved"
+        },
+        "rationale": {
+          "en": "Correct. Nurses involve family, community and Elders as the client needs and requests."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Using a client's teenage child to interpret a sensitive conversation to save time"
+        },
+        "rationale": {
+          "en": "Incorrect. Family interpreters, especially children, may compromise accuracy and privacy; nurses meet language needs in ways the client understands."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Reporting a colleague's racist comments about a client to unit leadership"
+        },
+        "rationale": {
+          "en": "Correct. Nurses take action when they observe racism or discrimination, including reporting it to leadership."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d",
+      "f"
+    ],
+    "rationale": {
+      "en": "Cultural safety is defined by the client's experience. Nurses practise cultural humility through self-reflection, avoid stereotypes, respect identity and language needs, involve the supports the client chooses, and act against racism and discrimination."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 2",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Indigenous Cultural Safety, Cultural Humility, and Anti-Racism",
+        "publisher": "British Columbia College of Nurses and Midwives",
+        "url": "https://www.bccnm.ca/Documents/cultural_safety_humility/All_PS_cultural_safety_humility.pdf",
+        "section": "Core concepts 1, 3 and 4",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-034",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "During report, a colleague says about a First Nations client who is asking for analgesia after a hip fracture repair, \"He's probably just drug-seeking. You know how it is.\" Which response by the RN is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Say nothing during report, but give the client his analgesic a little later than requested."
+        },
+        "rationale": {
+          "en": "Incorrect. Silence lets the stereotype stand, and delaying analgesia acts on biased assumptions and harms the client."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Agree that the request seems frequent and ask the prescriber to reduce the opioid dose."
+        },
+        "rationale": {
+          "en": "Incorrect. This acts on a stereotype rather than on an objective pain assessment."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell the client what the colleague said so that he can make a complaint."
+        },
+        "rationale": {
+          "en": "Incorrect. This may cause distress and harm the relationship; the nurse should address the behaviour directly and through the proper channels."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Challenge the assumption, refocus on an objective pain assessment, and report the comment to leadership according to policy."
+        },
+        "rationale": {
+          "en": "Correct. Nurses help colleagues identify and eliminate racist attitudes, base care on assessment, and report acts of racism to leadership."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Indigenous-specific racism in health care harms clients' access to care and outcomes. Nurses must not act on stereotypes, must take appropriate action when they observe racism (address it, support the client, report it), and must base care on objective assessment."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Indigenous Cultural Safety, Cultural Humility, and Anti-Racism",
+        "publisher": "British Columbia College of Nurses and Midwives",
+        "url": "https://www.bccnm.ca/Documents/cultural_safety_humility/All_PS_cultural_safety_humility.pdf",
+        "section": "Core concept 3: Anti-racist practice",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 2: 2.2, 2.11",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-035",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mme Gagnon, a francophone client in an Ontario hospital, speaks limited English. The surgeon needs to discuss consent for surgery with her. Which actions by the RN are appropriate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Arrange a qualified interpreter or a French-speaking practitioner for the discussion."
+        },
+        "rationale": {
+          "en": "Correct. Nurses assess and meet clients' language needs in ways they understand; consent requires information the client can understand."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask her 12-year-old grandson to translate, because he is already at the bedside."
+        },
+        "rationale": {
+          "en": "Incorrect. Child interpreters may lack the vocabulary for consent discussions, may filter information, and are burdened inappropriately."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Check her understanding by asking her to explain the plan back in her own words."
+        },
+        "rationale": {
+          "en": "Correct. Teach-back confirms that the information needed for informed consent was understood."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Document the interpreter used and the mode of the discussion."
+        },
+        "rationale": {
+          "en": "Correct. CNO requires documentation of relevant communication, including with interpreters, and of the mode of communication."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Speak slowly and loudly in English so that she can follow along."
+        },
+        "rationale": {
+          "en": "Incorrect. Volume and speed do not overcome a language barrier and can feel disrespectful."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Proceed once she nods, because nodding shows agreement."
+        },
+        "rationale": {
+          "en": "Incorrect. Nodding may reflect politeness rather than understanding; it is not evidence of informed consent."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Informed consent requires information in a language and manner the client understands. Use qualified interpreters or practitioners who speak the client's language, confirm understanding, and document who interpreted and how."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 2: 2.5",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Documentation",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf",
+        "section": "Communication",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 11(2) Informed consent",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-036",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RN on a medical unit is unsure whether it is ethical to follow a family's request to withhold information from a capable client. Using the MORAL model of ethical decision-making, place the steps in order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Affirm the chosen option and act on it."
+        },
+        "rationale": {
+          "en": "Fourth step (A): the nurse commits to and carries out the chosen option."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Look back and evaluate the outcome and what could be done differently."
+        },
+        "rationale": {
+          "en": "Fifth step (L): the nurse reflects on the outcome to learn for future situations."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Massage the dilemma by gathering data and identifying relevant laws, ethics and policies."
+        },
+        "rationale": {
+          "en": "First step (M): the nurse clarifies the dilemma and the relevant facts, values, laws and policies."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Review criteria and resolve by weighing each option against ethics, laws and likely outcomes."
+        },
+        "rationale": {
+          "en": "Third step (R): options are evaluated against criteria to choose the best one."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Outline the options and the consequences of each."
+        },
+        "rationale": {
+          "en": "Second step (O): the nurse lists possible actions, ideally at least three, and their consequences."
+        }
+      }
+    ],
+    "answer": [
+      "c",
+      "e",
+      "d",
+      "a",
+      "b"
+    ],
+    "rationale": {
+      "en": "The MORAL model gives a stepwise approach to ethical dilemmas: Massage the dilemma, Outline options, Review criteria and resolve, Affirm the position and act, and Look back to evaluate."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/16-2-ethics-in-nursing-practice",
+        "section": "16.2 Ethics in Nursing Practice",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-037",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "For each situation, select the legal concept that best describes the nurse's conduct."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "A nurse forgets to reassess a post-operative client's vital signs as ordered, and a hemorrhage goes unnoticed."
+        },
+        "rationale": {
+          "en": "Negligence. Failing to act as a reasonably careful nurse would, causing harm, is negligence."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "A nurse gives an injection to a capable client who has clearly refused it."
+        },
+        "rationale": {
+          "en": "Battery. Intentionally touching or treating a person without consent is battery."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "A nurse tells an agitated client, \"If you don't take this pill, I will hold you down and inject you.\""
+        },
+        "rationale": {
+          "en": "Assault. Intentionally causing a person to fear harmful or offensive contact is assault."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "A nurse locks a capable, voluntary client in a room to stop the client from leaving the hospital."
+        },
+        "rationale": {
+          "en": "False imprisonment. Restricting a person's movement without legal authority is false imprisonment."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Negligence"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Battery"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Assault"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "False imprisonment"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c3",
+      "r4": "c4"
+    },
+    "rationale": {
+      "en": "Negligence is an unintentional failure to meet the standard of care that causes harm. Assault, battery and false imprisonment are intentional torts: threatening contact, touching without consent, and unlawfully restricting movement."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/16-3-legal-dimensions-of-care",
+        "section": "16.3 Legal Dimensions of Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: The source is a U.S. open textbook; confirm these tort definitions align with Canadian common law teaching."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-038",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "Mr. Haddad, a capable adult admitted with cellulitis and receiving IV antibiotics, tells the RN that he is leaving the hospital now to care for his children. He is not detained under any law. Which action is appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Explain the risks of leaving, notify the physician or NP, offer alternatives such as follow-up care, and document the discussion."
+        },
+        "rationale": {
+          "en": "Correct. A capable client may refuse treatment; the nurse makes sure the refusal is informed, involves the prescriber, and documents it."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell security to keep him on the unit until the physician arrives."
+        },
+        "rationale": {
+          "en": "Incorrect. Restricting a capable, voluntary client's movement without legal authority may be false imprisonment."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tell him his provincial health coverage will not pay for care if he leaves."
+        },
+        "rationale": {
+          "en": "Incorrect. This is inaccurate and coercive, and it undermines voluntariness."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Remove his IV catheter only after he signs a form; if he refuses to sign, keep him on the unit."
+        },
+        "rationale": {
+          "en": "Incorrect. Leaving cannot depend on signing a form; refusal to sign is documented, but the client may still leave."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Capable clients have the right to refuse treatment, including by leaving hospital. Nurses advocate by ensuring the client has the information needed to make an informed decision, notifying the prescriber, exploring alternatives and documenting, without coercion or restraint."
+    },
+    "references": [
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41020_consent.pdf",
+        "section": "Summary",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/16-3-legal-dimensions-of-care",
+        "section": "16.3 Legal Dimensions of Care",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-039",
+    "exam": "nclex-rn",
+    "type": "matrix",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "For each situation, indicate whether the client gave express consent, implied consent, or consent that is not valid."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "After the nurse explains that she will take a blood sample, the client rolls up his sleeve and holds out his arm."
+        },
+        "rationale": {
+          "en": "Implied consent. The client's conduct shows agreement to a simple, explained procedure."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "After the NP explains the nature, benefits, risks, alternatives and consequences of declining, the client says, \"Yes, go ahead with the PICC line.\""
+        },
+        "rationale": {
+          "en": "Express consent. The client clearly states agreement after receiving the required information."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "The client signs a surgical consent after being told, \"It's routine; there are no real risks,\" although material risks exist."
+        },
+        "rationale": {
+          "en": "Not valid. Consent obtained without material risks or through misrepresentation is not informed."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "The client agrees to a test after being told that she will lose her bed if she refuses."
+        },
+        "rationale": {
+          "en": "Not valid. Consent obtained by coercion is not voluntary."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "The client signs a written consent form after a full discussion with the surgeon."
+        },
+        "rationale": {
+          "en": "Express consent. Written agreement after full information is express consent."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Express consent"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Implied consent"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Consent not valid"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c2",
+      "r2": "c1",
+      "r3": "c3",
+      "r4": "c3",
+      "r5": "c1"
+    },
+    "rationale": {
+      "en": "Consent may be express (oral or written) or implied by conduct, but it is valid only if it relates to the treatment, is informed, is voluntary and is not obtained through misrepresentation or fraud."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 11 Elements of consent",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41020_consent.pdf",
+        "section": "Summary",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-040",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 14-year-old comes alone to a sexual health clinic in Ontario seeking treatment for a sexually transmitted infection. She asks the RN not to tell her parents. After assessment, the NP finds her capable of consenting to the treatment. Which statement is accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"We need a parent's consent before we can treat anyone younger than 16.\""
+        },
+        "rationale": {
+          "en": "Incorrect. Ontario's Health Care Consent Act, 1996 sets no minimum age for consent; capacity is the test."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Because you are capable, you can consent to this treatment yourself, and your health information stays confidential.\""
+        },
+        "rationale": {
+          "en": "Correct. A capable minor may consent to treatment, and a capable child's decision about her health information prevails over a parent's conflicting decision."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"You can consent to treatment, but we must tell your parents because you are under 16.\""
+        },
+        "rationale": {
+          "en": "Incorrect. PHIPA does not require notifying parents of a capable child's treatment; the child controls disclosure of that information."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"You must be at least 16 to consent, unless it is an emergency.\""
+        },
+        "rationale": {
+          "en": "Incorrect. The age of 16 applies to wishes and to acting as an SDM, not to a capable person's own consent to treatment."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "There is no minimum age of consent to treatment in Ontario; practitioners assess whether the young person can understand and appreciate the decision. Under PHIPA, a capable child under 16 controls consent to share information about treatment she decided on herself."
+    },
+    "references": [
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41020_consent.pdf",
+        "section": "Step 1(b) Age of consent",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 23(1) para. 2 and s. 23(3)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Confirm public health reporting duties for the specific STI are addressed separately and do not conflict with this item."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-041",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "During a well-child visit, an RN notices patterned bruises on a 6-year-old's back. The parent's explanation does not match the injuries, and the nurse has reasonable grounds to suspect the child needs protection. Which actions are appropriate under Ontario law and CNO standards? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Report the suspicion and the information it is based on to a children's aid society immediately."
+        },
+        "rationale": {
+          "en": "Correct. The Child, Youth and Family Services Act, 2017 requires anyone with reasonable grounds to suspect a child needs protection to report immediately to a society."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Make the report herself, rather than relying on the physician to report it."
+        },
+        "rationale": {
+          "en": "Correct. The duty to report is personal; the person must report directly and not rely on anyone else to report for them."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Wait until there is proof of abuse before making a report."
+        },
+        "rationale": {
+          "en": "Incorrect. The threshold is reasonable grounds to suspect; proof is not required, and delay can leave the child at risk."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the parent for consent before sharing information with the society."
+        },
+        "rationale": {
+          "en": "Incorrect. The legal duty to report applies despite confidentiality; consent is not needed, and asking could put the child at risk."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Document objective findings, including the size, location and appearance of the bruises and the explanation given."
+        },
+        "rationale": {
+          "en": "Correct. Clear, objective documentation supports the child's care and the protection process."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Tell the clinic team and follow the organization's child protection policy."
+        },
+        "rationale": {
+          "en": "Correct. Involving the team and following policy supports the child's safety, while the nurse still reports personally."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "e",
+      "f"
+    ],
+    "rationale": {
+      "en": "In Ontario, anyone who has reasonable grounds to suspect that a child needs protection must report immediately and directly to a children's aid society (CYFSA s. 125). This duty overrides confidentiality, cannot be delegated and does not require proof."
+    },
+    "references": [
+      {
+        "title": "Child, Youth and Family Services Act, 2017, S.O. 2017, c. 14, Sched. 1",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/17c14",
+        "section": "s. 125 Duty to report child in need of protection",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41069_privacy.pdf",
+        "section": "Personal health information belongs to the client",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-042",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "While an RN is inserting a nasogastric tube, the capable client pulls away and says, \"Stop! I don't want this anymore.\" Place the nurse's actions in priority order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Explore the client's concerns and answer the questions they raise."
+        },
+        "rationale": {
+          "en": "Third: once the client is safe, the nurse finds out why the client withdrew consent and provides the information asked for."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stop the procedure."
+        },
+        "rationale": {
+          "en": "First: a capable client may withdraw consent at any time, and continuing would be treatment without consent."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Inform the prescriber and document the withdrawal and the discussion."
+        },
+        "rationale": {
+          "en": "Last: the practitioner needs to know about the change in consent, and the record must reflect what happened."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Make sure the client's airway is clear and that the client is comfortable and safe."
+        },
+        "rationale": {
+          "en": "Second: after stopping, the nurse assesses for immediate effects of the partly completed procedure."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "a",
+      "c"
+    ],
+    "rationale": {
+      "en": "Consent can be withdrawn at any time (HCCA s. 14). When a capable client withdraws consent, stop, ensure safety, explore the concerns and give information, then inform the prescriber and document."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 14 Withdrawal of consent",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41020_consent.pdf",
+        "section": "Summary",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-043",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "A surgeon has found Mrs. Tremblay, 82, incapable of consenting to a hip replacement, and her son will act as SDM. Later Mrs. Tremblay tells the RN, \"I understand everything, and I don't want my son deciding for me.\" Which action should the nurse take?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Reassure her that her son will make a good decision on her behalf."
+        },
+        "rationale": {
+          "en": "Incorrect. This dismisses the client's concern and does not support her rights."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Tell her the finding is final and cannot be reviewed."
+        },
+        "rationale": {
+          "en": "Incorrect. A client has the right to ask the Consent and Capacity Board to review a finding of incapacity."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Explore her concerns and inform the surgeon who made the finding so that her options, including a Board review, can be followed up."
+        },
+        "rationale": {
+          "en": "Correct. When the finding was made by another practitioner, CNO directs the nurse to clarify the client's discomfort and inform that practitioner to discuss follow-up."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Reassess her capacity herself and, if she seems capable, cancel the son's role."
+        },
+        "rationale": {
+          "en": "Incorrect. The practitioner proposing the treatment is responsible for the capacity finding; the nurse cannot overturn it alone."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Clients found incapable have the right to apply to the Consent and Capacity Board for review. When a client is uncomfortable with a finding made by another practitioner, the nurse explores the concern and informs that practitioner so follow-up can occur."
+    },
+    "references": [
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41020_consent.pdf",
+        "section": "Appendix A: Advocating for Clients",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 32 Application for review of finding of incapacity",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-044",
+    "exam": "nclex-rn",
+    "type": "cloze",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RN is explaining to a family how a substitute decision-maker (SDM) must make treatment decisions under Ontario's Health Care Consent Act, 1996. Complete the explanation."
+    },
+    "template": {
+      "en": "The SDM must first follow any applicable wish the client expressed while [[b1]] and after reaching the age of [[b2]]. If no applicable wish is known, or it is impossible to follow, the SDM decides based on the client's [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "capable"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "in hospital"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "living at home"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Only wishes expressed while the person was capable bind the SDM."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "18"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "16"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "12"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "The Act gives binding effect to wishes expressed at age 16 or older."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "family's preferences"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "physician's recommendation"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "best interests"
+            }
+          }
+        ],
+        "answer": "c",
+        "rationale": {
+          "en": "Without an applicable wish, the SDM acts in the client's best interests, considering the client's values and beliefs, other wishes, and the likely benefits and risks of treatment."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "An SDM follows the client's prior capable wishes (expressed at 16 or older) when they apply. Otherwise, the SDM acts in the client's best interests, considering known values and beliefs, other wishes, expected benefits and risks, and less intrusive options."
+    },
+    "references": [
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "s. 21 Principles for giving or refusing consent",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41020_consent.pdf",
+        "section": "Step 5",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-045",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which actions by an RN demonstrate advocacy for clients? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Making sure a client's questions about a procedure are answered before it begins"
+        },
+        "rationale": {
+          "en": "Correct. Nurses advocate for clients' access to information about their care and treatment."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Raising an unresolved safety concern with the next level of leadership"
+        },
+        "rationale": {
+          "en": "Correct. Advocacy includes speaking up through the proper leadership structure when concerns are not addressed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Overriding a capable client's decision that the nurse believes is unwise"
+        },
+        "rationale": {
+          "en": "Incorrect. Advocacy supports the client's self-determination; it does not replace the client's decision with the nurse's."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Helping a client get information about care when other providers have not offered it"
+        },
+        "rationale": {
+          "en": "Correct. CNO states that nurses advocate for clients' access to information when it is not forthcoming from other providers."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Discouraging a client from asking for a second opinion to avoid upsetting the physician"
+        },
+        "rationale": {
+          "en": "Incorrect. This puts team comfort ahead of the client's rights and interests."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": {
+      "en": "Client advocacy means protecting clients' rights, safety and dignity: making sure they have the information they need, supporting their own decisions, and speaking up through appropriate channels when concerns are not addressed."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/16-4-advocacy-in-nursing-practice",
+        "section": "16.4 Advocacy in Nursing Practice",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41020_consent.pdf",
+        "section": "Summary",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-046",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "At discharge, the adult son of a client the RN cared for over three weeks hands her an envelope with $500 cash and says, \"Please, you deserve this.\" Which response is most appropriate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Accept the money and share it with the rest of the team."
+        },
+        "rationale": {
+          "en": "Incorrect. Sharing a large cash gift does not remove the conflict of interest or the boundary problem."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Accept the money but keep it private so that other families do not feel pressured."
+        },
+        "rationale": {
+          "en": "Incorrect. Keeping it secret makes the boundary problem worse and is not transparent."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Accept it only if the client also agrees that the nurse should have it."
+        },
+        "rationale": {
+          "en": "Incorrect. Client agreement does not remove the conflict between personal gain and professional responsibility."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Thank him warmly, decline the cash, and explain that knowing she helped is reward enough."
+        },
+        "rationale": {
+          "en": "Correct. The nurse declines respectfully, keeping professional responsibilities ahead of personal gain and maintaining boundaries."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Nurses place professional responsibilities ahead of personal gain and avoid conflicts of interest. Declining a substantial cash gift graciously protects the therapeutic relationship and public trust."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 5: 5.5, 5.6; Glossary: Personal gain",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Confirm alignment with CNO's Professional Boundaries and Nurse-Client Relationships standard on gifts, and with employer gift policies."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-047",
+    "exam": "nclex-rn",
+    "type": "sata",
+    "category": "management-of-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "A new graduate nurse wants to share a story about a memorable client on social media. Which statements about professional obligations are accurate? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client can be identified from details even when the name is left out."
+        },
+        "rationale": {
+          "en": "Correct. Information is identifying if a person can be recognized from it, alone or combined with other information."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Identifiable client information may be posted only with the client's informed consent."
+        },
+        "rationale": {
+          "en": "Correct. CNO's privacy standard says nurses never use identifiable client information on social media without the client's informed consent."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Posting in a private group with only nursing colleagues keeps the post confidential."
+        },
+        "rationale": {
+          "en": "Incorrect. Private groups can be copied and shared, and colleagues outside the circle of care have no need to know."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Deleting a post within an hour undoes a privacy breach."
+        },
+        "rationale": {
+          "en": "Incorrect. Content can be captured or shared quickly; a breach has already occurred once information is disclosed."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Professional conduct toward the health care team also applies on social media."
+        },
+        "rationale": {
+          "en": "Correct. The Code of Conduct requires nurses to treat team members with respect in all contexts, including social media."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "e"
+    ],
+    "rationale": {
+      "en": "Personal health information includes any information that could identify a client, with or without a name. Nurses do not post identifiable client information without informed consent, and their professional obligations apply online as well as at work."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41069_privacy.pdf",
+        "section": "Personal health information; Use: Accountabilities",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Code of Conduct",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/49040_code-of-conduct.pdf",
+        "section": "Principle 4: 4.5",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-048",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Mr. Vu, 84, has delirium and needs a non-urgent colonoscopy. The gastroenterologist proposing it has reasonable grounds to question his capacity. Place the steps for obtaining consent in order, according to CNO's consent guideline."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Identify the highest-ranking SDM who is available and willing to decide."
+        },
+        "rationale": {
+          "en": "Third: once the client is incapable, the highest-ranking available and willing SDM in the HCCA hierarchy is identified."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Assess the client's capacity for this specific treatment decision."
+        },
+        "rationale": {
+          "en": "First: capacity is assessed for the specific decision by the practitioner proposing the treatment."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the SDM the information needed for informed consent and obtain the decision."
+        },
+        "rationale": {
+          "en": "Fourth: the SDM is entitled to the same information a capable client would receive before deciding."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Tell the client that an SDM will make the decision."
+        },
+        "rationale": {
+          "en": "Second: once incapacity is found, the client is told that an SDM will decide, in a way suited to the client's condition."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Document the capacity finding, the SDM's identity and the decision."
+        },
+        "rationale": {
+          "en": "Last: documentation records the finding, who gave or refused consent, and the discussion."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "a",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "CNO's steps for consent are: assess capacity; give emergency treatment only if an emergency exists; tell an incapable client that an SDM will decide; identify the SDM; obtain consent from the SDM, who must receive full information; and document."
+    },
+    "references": [
+      {
+        "title": "Practice Guideline: Consent",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41020_consent.pdf",
+        "section": "Steps to obtaining consent",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Health Care Consent Act, 1996, S.O. 1996, c. 2, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/96h02",
+        "section": "ss. 20, 22",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Documentation",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf",
+        "section": "Documentation requirements",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-049",
+    "exam": "nclex-rn",
+    "type": "ordered",
+    "category": "management-of-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RN discovers that a fax with a client's discharge summary went to the wrong clinic. Place the nurse's actions in order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Report the breach immediately to the manager or privacy office, as the organization's policy requires."
+        },
+        "rationale": {
+          "en": "Second: nurses must report known or suspected privacy breaches and follow the organization's protocol."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Contact the clinic that received the fax and ask that it be returned or securely destroyed without being read further."
+        },
+        "rationale": {
+          "en": "First: containing the breach limits further unauthorized use or disclosure."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Take part in the review of how the error happened and what will prevent it from recurring."
+        },
+        "rationale": {
+          "en": "Last: learning from the incident and fixing system causes, such as fax number verification, reduces repeat breaches."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Support the organization's notice to the client, which must state that the client may complain to the Information and Privacy Commissioner."
+        },
+        "rationale": {
+          "en": "Third: the custodian must notify the client at the first reasonable opportunity and include a statement about the right to complain to the Commissioner."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "a",
+      "d",
+      "c"
+    ],
+    "rationale": {
+      "en": "When personal health information is lost or disclosed without authority, nurses contain the breach and report it. The custodian notifies the affected individual at the first reasonable opportunity, with a statement about the right to complain to the Information and Privacy Commissioner, and notifies the Commissioner when prescribed. The incident is then reviewed to prevent recurrence."
+    },
+    "references": [
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 12(2), (3)",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41069_privacy.pdf",
+        "section": "Disclosure: Accountabilities; Partners in safety",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Verify the step order against current Information and Privacy Commissioner of Ontario breach-response guidance and typical organizational policy."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-management-of-care-050",
+    "exam": "nclex-rn",
+    "type": "mcq",
+    "category": "management-of-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "A laptop containing unencrypted personal health information about 200 clinic clients is stolen from a nurse's car. Which statement about the custodian's obligations under PHIPA is accurate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "The clients must be notified at the first reasonable opportunity and told they may complain to the Information and Privacy Commissioner."
+        },
+        "rationale": {
+          "en": "Correct. PHIPA s. 12(2) requires notifying individuals of theft or loss at the first reasonable opportunity, with a statement of their right to complain to the Commissioner."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Notification is needed only if someone shows that the data were actually viewed."
+        },
+        "rationale": {
+          "en": "Incorrect. The duty to notify is triggered by theft or loss itself, not by proof that the information was viewed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "The nurse must personally phone each client before telling the employer."
+        },
+        "rationale": {
+          "en": "Incorrect. The nurse, as an agent, reports to the custodian, which is responsible for notifying individuals."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Because the theft was a crime, only the police need to be told."
+        },
+        "rationale": {
+          "en": "Incorrect. A police report does not replace the custodian's PHIPA obligations to notify clients and, when prescribed, the Commissioner."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Health information custodians must protect personal health information against theft and loss (PHIPA s. 12(1)). When a theft or loss happens, they must notify affected individuals at the first reasonable opportunity, including the right to complain to the Commissioner, and notify the Commissioner when prescribed requirements are met."
+    },
+    "references": [
+      {
+        "title": "Personal Health Information Protection Act, 2004, S.O. 2004, c. 3, Sched. A",
+        "publisher": "Government of Ontario (e-Laws)",
+        "url": "https://www.ontario.ca/laws/statute/04p03",
+        "section": "s. 12 Security; Notice of theft, loss, etc.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Confidentiality and Privacy — Personal Health Information",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41069_privacy.pdf",
+        "section": "The Personal Health Information Protection Act: Agent",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

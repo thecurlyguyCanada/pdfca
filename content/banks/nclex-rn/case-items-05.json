@@ -1,0 +1,2776 @@
+[
+  {
+    "id": "nclex-rn-case-015-1",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-015",
+    "ncjmm": "recognize-cues",
+    "type": "highlight",
+    "category": "physiological-adaptation",
+    "difficulty": 1,
+    "stem": {
+      "en": "The nurse reviews the triage note. Highlight the findings that require immediate follow-up."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Since this afternoon "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "has used salbutamol 2 puffs every 2 hours with little relief"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Needing a reliever this often without relief shows a severe exacerbation that is not responding to home treatment."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": ". Child is "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "sitting upright, leaning forward with hands on knees"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "The tripod position is used to recruit accessory muscles during severe respiratory distress."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": ", "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "speaking in 2- to 3-word phrases"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Being unable to speak in full sentences shows severe breathlessness."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "Suprasternal and intercostal retractions"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Retractions show a high work of breathing."
+        }
+      },
+      {
+        "id": "s9",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s10",
+        "text": {
+          "en": "Clear nasal discharge"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Clear rhinorrhea fits the viral cold that triggered the attack and does not need urgent action."
+        }
+      },
+      {
+        "id": "s11",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s12",
+        "text": {
+          "en": "T 37.6 °C"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A temperature of 37.6 °C is not a fever and does not need immediate action."
+        }
+      },
+      {
+        "id": "s13",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s14",
+        "text": {
+          "en": "SpO2 89% on room air"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Oxygen saturation below the ordered target shows hypoxemia and needs oxygen now."
+        }
+      },
+      {
+        "id": "s15",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s16",
+        "text": {
+          "en": "BP 104/66 mm Hg"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "This blood pressure is normal for a school-age child."
+        }
+      },
+      {
+        "id": "s17",
+        "text": {
+          "en": "."
+        },
+        "selectable": false
+      }
+    ],
+    "answer": [
+      "s2",
+      "s4",
+      "s6",
+      "s8",
+      "s14"
+    ],
+    "rationale": {
+      "en": "Recognize a severe asthma exacerbation by poor response to the reliever, tripod positioning, short phrases, retractions and low oxygen saturation."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-4-disorders-of-the-lower-respiratory-system-asthma",
+        "section": "11.4 Disorders of the Lower Respiratory System: Asthma",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-015-2",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-015",
+    "ncjmm": "analyze-cues",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Complete the statement by choosing from the lists of options."
+    },
+    "template": {
+      "en": "The retractions and short phrases indicate [[b1]] work of breathing. The SpO2 of 89% indicates [[b2]]. Using fluticasone only \"when she remembers\" most likely contributed by [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "increased"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "normal"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "decreased"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Retractions and speaking in short phrases show the child is working hard to move air."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "hypoxemia"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "adequate oxygenation"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "carbon monoxide poisoning"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "An SpO2 below 92% shows low blood oxygen from ventilation-perfusion mismatch in narrowed airways."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "leaving airway inflammation uncontrolled"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "causing bronchospasm directly"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "blocking the effect of salbutamol"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Inhaled corticosteroids are controller medicines that reduce airway inflammation; missed doses leave the airways more reactive to triggers such as viral infections."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "An asthma exacerbation combines bronchoconstriction, inflammation and mucus. Missed controller doses and viral infections are common triggers."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-4-disorders-of-the-lower-respiratory-system-asthma",
+        "section": "11.4 Disorders of the Lower Respiratory System: Asthma",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/23-2-introduction-to-the-lower-respiratory-system",
+        "section": "23.2 Introduction to the Lower Respiratory System",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-015-3",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-015",
+    "ncjmm": "prioritize-hypotheses",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Which problem should the nurse address first?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Anxiety related to the emergency department setting"
+        },
+        "rationale": {
+          "en": "Incorrect. Anxiety is real but is mostly caused by hypoxemia and will ease as breathing improves."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Risk for dehydration related to fast breathing"
+        },
+        "rationale": {
+          "en": "Incorrect. Fluid losses matter, but they are not the immediate threat to life."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Knowledge gap about the controller medication"
+        },
+        "rationale": {
+          "en": "Incorrect. Teaching is important but is done once the child is stable."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Impaired gas exchange with risk of respiratory failure"
+        },
+        "rationale": {
+          "en": "Correct. Hypoxemia and high work of breathing can progress to respiratory failure, so oxygenation is the priority."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Airway and breathing come first. In a severe asthma exacerbation, impaired gas exchange takes priority over anxiety, fluid balance and teaching."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-4-disorders-of-the-lower-respiratory-system-asthma",
+        "section": "11.4 Disorders of the Lower Respiratory System: Asthma",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-015-4",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-015",
+    "ncjmm": "generate-solutions",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "Which interventions should the nurse anticipate for this child? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Apply oxygen to keep SpO2 at the ordered target"
+        },
+        "rationale": {
+          "en": "Correct. Supplemental oxygen corrects hypoxemia while the bronchodilators take effect."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give salbutamol by MDI with spacer as ordered"
+        },
+        "rationale": {
+          "en": "Correct. A short-acting beta-agonist is the rescue medication that relaxes airway smooth muscle."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give an oral corticosteroid as ordered"
+        },
+        "rationale": {
+          "en": "Correct. A systemic corticosteroid reduces airway inflammation in a moderate to severe exacerbation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep the child sitting upright with the parent at the bedside"
+        },
+        "rationale": {
+          "en": "Correct. An upright position eases breathing, and a parent's presence reduces anxiety."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Give a sedative to reduce the child's anxiety"
+        },
+        "rationale": {
+          "en": "Incorrect. Sedatives depress the respiratory drive and are dangerous in respiratory distress."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Use the fluticasone inhaler as the rescue medication"
+        },
+        "rationale": {
+          "en": "Incorrect. Inhaled corticosteroids are controller medicines and do not relieve acute bronchospasm."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Treat an acute asthma exacerbation with oxygen, short-acting bronchodilators (with an anticholinergic in severe attacks) and systemic corticosteroids, keeping the child upright and calm. Avoid sedatives."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-4-disorders-of-the-lower-respiratory-system-asthma",
+        "section": "11.4 Disorders of the Lower Respiratory System: Asthma",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/23-2-introduction-to-the-lower-respiratory-system",
+        "section": "23.2 Introduction to the Lower Respiratory System",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-015-5",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-015",
+    "ncjmm": "take-action",
+    "type": "ordered",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "Place the steps for giving salbutamol by MDI with a spacer and mouthpiece in the correct order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Press the canister once to release one puff into the spacer"
+        },
+        "rationale": {
+          "en": "Fourth. Only one puff is released at a time."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Remove the cap and shake the inhaler"
+        },
+        "rationale": {
+          "en": "First. Shaking mixes the medication and propellant so each puff delivers the right dose."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Wait about 30 seconds and shake the inhaler again before the next puff"
+        },
+        "rationale": {
+          "en": "Last. Waiting and shaking before each puff ensures each dose is delivered correctly."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Have the child breathe out, then seal the lips around the mouthpiece"
+        },
+        "rationale": {
+          "en": "Third. Breathing out first allows a full breath in, and a good seal prevents medication loss."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Have the child take about 6 slow breaths in and out through the mouthpiece"
+        },
+        "rationale": {
+          "en": "Fifth. Slow breaths draw the medication from the spacer deep into the airways."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Insert the inhaler into the back of the spacer"
+        },
+        "rationale": {
+          "en": "Second. The spacer must be attached before the puff is released."
+        }
+      }
+    ],
+    "answer": [
+      "b",
+      "f",
+      "d",
+      "a",
+      "e",
+      "c"
+    ],
+    "rationale": {
+      "en": "Correct MDI and spacer technique (shake, attach, seal, one puff, slow breaths, repeat) improves medication delivery to the lungs, especially in children."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-4-disorders-of-the-lower-respiratory-system-asthma",
+        "section": "11.4 Disorders of the Lower Respiratory System: Asthma",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: verify spacer steps (number of breaths, wait time between puffs) against current Canadian asthma education materials."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-015-6",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-015",
+    "ncjmm": "evaluate-outcomes",
+    "type": "matrix",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "Six hours later, the nurse is preparing the child for discharge. For each finding, indicate whether it shows readiness for discharge or needs further follow-up."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "SpO2 95% on room air for the past 4 hours"
+        },
+        "rationale": {
+          "en": "Stable oxygenation without supplemental oxygen is a discharge criterion."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Has needed salbutamol only every 4 hours"
+        },
+        "rationale": {
+          "en": "Spacing reliever doses to every 4 hours or longer shows the exacerbation is settling."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Parent says, \"I'll give the fluticasone only when she's wheezing.\""
+        },
+        "rationale": {
+          "en": "Inhaled corticosteroids must be used every day to control inflammation; the parent needs more teaching."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Child correctly demonstrates using the spacer"
+        },
+        "rationale": {
+          "en": "Correct technique improves medication delivery at home."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Parent says, \"She should rinse her mouth after the fluticasone.\""
+        },
+        "rationale": {
+          "en": "Rinsing after an inhaled corticosteroid reduces the risk of oral thrush."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Parent plans to give the dexamethasone prescription only if symptoms return"
+        },
+        "rationale": {
+          "en": "Systemic corticosteroids are taken as prescribed after an exacerbation, not saved for later; the parent needs clarification."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Shows readiness"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Needs follow-up"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c1",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Before discharge, confirm stable oxygenation, spaced reliever use and correct inhaler technique, and that caregivers know controllers are taken daily as prescribed."
+    },
+    "references": [
+      {
+        "title": "Medical-Surgical Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/medical-surgical-nursing/pages/11-4-disorders-of-the-lower-respiratory-system-asthma",
+        "section": "11.4 Disorders of the Lower Respiratory System: Asthma",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-016-1",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-016",
+    "ncjmm": "recognize-cues",
+    "type": "highlight",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "Highlight the findings that are a change from the client's baseline and require follow-up."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Since yesterday afternoon he has been "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "confused and \"not himself\""
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A sudden change in mental status is the hallmark of delirium and may be the first sign of acute illness."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": ", "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "drowsy at times, then restless and picking at his blankets"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A fluctuating level of consciousness and activity is typical of mixed delirium."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": ". He "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "loses track of the conversation and cannot keep his attention on questions"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Inattention is the key feature that separates delirium from dementia."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "New urinary incontinence since yesterday"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "New incontinence can be a sign of UTI and of delirium in older adults."
+        }
+      },
+      {
+        "id": "s9",
+        "text": {
+          "en": ". He has been "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s10",
+        "text": {
+          "en": "forgetful of recent events for 2 years"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "This is his known baseline from Alzheimer disease, not a new change."
+        }
+      },
+      {
+        "id": "s11",
+        "text": {
+          "en": ". He "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s12",
+        "text": {
+          "en": "walks with a walker"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Walker use is his baseline mobility."
+        }
+      },
+      {
+        "id": "s13",
+        "text": {
+          "en": " and "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s14",
+        "text": {
+          "en": "wears hearing aids and glasses"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "These are baseline aids that should stay in place to reduce delirium."
+        }
+      },
+      {
+        "id": "s15",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s16",
+        "text": {
+          "en": "T 38.1 °C"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A new fever points to infection as a likely cause of the acute change."
+        }
+      },
+      {
+        "id": "s17",
+        "text": {
+          "en": "."
+        },
+        "selectable": false
+      }
+    ],
+    "answer": [
+      "s2",
+      "s4",
+      "s6",
+      "s8",
+      "s16"
+    ],
+    "rationale": {
+      "en": "Compare current findings with the person's baseline. Acute onset, fluctuating alertness, inattention and new signs of infection suggest delirium, not progression of dementia."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/24-4-delirium",
+        "section": "24.4 Delirium",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/14-2-delirium",
+        "section": "14.2 Delirium",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-016-2",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-016",
+    "ncjmm": "analyze-cues",
+    "type": "matrix",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "For each feature, indicate whether it is more typical of delirium or of his baseline dementia."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Onset over about 1 day"
+        },
+        "rationale": {
+          "en": "Delirium develops over hours to days."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Gradual memory decline over 2 years"
+        },
+        "rationale": {
+          "en": "Dementia progresses slowly over months to years."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Level of alertness changes during the day"
+        },
+        "rationale": {
+          "en": "Fluctuating consciousness, often worse at night, is typical of delirium."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Cannot keep attention on a question"
+        },
+        "rationale": {
+          "en": "Inattention is the most notable sign of delirium; people with dementia often stay attentive."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Alert and follows conversation at baseline visits"
+        },
+        "rationale": {
+          "en": "Normal alertness with memory loss fits his baseline dementia."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Slowly increasing difficulty naming objects over the years"
+        },
+        "rationale": {
+          "en": "Gradual language decline is a feature of progressive dementia."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Delirium"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Dementia (baseline)"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c1",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Delirium is acute, fluctuating and marked by inattention. Dementia is gradual with preserved alertness. A person with dementia is at high risk of delirium superimposed on dementia."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/24-4-delirium",
+        "section": "24.4 Delirium",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-016-3",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-016",
+    "ncjmm": "prioritize-hypotheses",
+    "type": "bowtie",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "Complete the diagram by selecting the condition the client is most likely experiencing, 2 actions the nurse should take to address it, and 2 parameters the nurse should monitor to assess progress."
+    },
+    "bowtie": {
+      "conditions": [
+        {
+          "id": "c1",
+          "text": {
+            "en": "Delirium caused by a urinary tract infection and medications"
+          },
+          "rationale": {
+            "en": "Correct. Acute, fluctuating confusion with inattention, fever, a positive urinalysis and new anticholinergic medications."
+          }
+        },
+        {
+          "id": "c2",
+          "text": {
+            "en": "Progression of Alzheimer disease"
+          },
+          "rationale": {
+            "en": "Incorrect. Dementia progresses over months to years, not overnight."
+          }
+        },
+        {
+          "id": "c3",
+          "text": {
+            "en": "Major depressive disorder"
+          },
+          "rationale": {
+            "en": "Incorrect. Depression does not cause fever, a positive urinalysis or a sudden fluctuating level of consciousness."
+          }
+        },
+        {
+          "id": "c4",
+          "text": {
+            "en": "Acute ischemic stroke"
+          },
+          "rationale": {
+            "en": "Incorrect. He has no facial droop, limb weakness or slurred speech."
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "a1",
+          "text": {
+            "en": "Get the urine culture, then give the first antibiotic dose"
+          },
+          "rationale": {
+            "en": "Correct. Treating the infection treats the cause of the delirium; the culture must be collected first."
+          }
+        },
+        {
+          "id": "a2",
+          "text": {
+            "en": "Hold oxybutynin and diphenhydramine as ordered"
+          },
+          "rationale": {
+            "en": "Correct. Anticholinergic drugs are a preventable cause of delirium in older adults."
+          }
+        },
+        {
+          "id": "a3",
+          "text": {
+            "en": "Apply wrist restraints to protect the IV"
+          },
+          "rationale": {
+            "en": "Incorrect. Restraints increase agitation, injury and delirium and should be avoided."
+          }
+        },
+        {
+          "id": "a4",
+          "text": {
+            "en": "Insert an indwelling catheter to manage the incontinence"
+          },
+          "rationale": {
+            "en": "Incorrect. A catheter adds infection risk and is not indicated for incontinence alone."
+          }
+        },
+        {
+          "id": "a5",
+          "text": {
+            "en": "Give lorazepam at bedtime to help him sleep"
+          },
+          "rationale": {
+            "en": "Incorrect. Benzodiazepines can worsen delirium in older adults."
+          }
+        }
+      ],
+      "parameters": [
+        {
+          "id": "p1",
+          "text": {
+            "en": "CAM screening results"
+          },
+          "rationale": {
+            "en": "Correct. The CAM tracks whether delirium is present and resolving."
+          }
+        },
+        {
+          "id": "p2",
+          "text": {
+            "en": "Temperature and heart rate"
+          },
+          "rationale": {
+            "en": "Correct. Falling fever and heart rate show the infection is responding to treatment."
+          }
+        },
+        {
+          "id": "p3",
+          "text": {
+            "en": "Hemoglobin A1C"
+          },
+          "rationale": {
+            "en": "Incorrect. A1C reflects glucose control over months, not this acute problem."
+          }
+        },
+        {
+          "id": "p4",
+          "text": {
+            "en": "Peak expiratory flow"
+          },
+          "rationale": {
+            "en": "Incorrect. He has no respiratory problem."
+          }
+        },
+        {
+          "id": "p5",
+          "text": {
+            "en": "Bone density scan results"
+          },
+          "rationale": {
+            "en": "Incorrect. Bone density does not reflect response to delirium treatment."
+          }
+        }
+      ]
+    },
+    "answer": {
+      "condition": "c1",
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    },
+    "rationale": {
+      "en": "Delirium is a medical emergency. Find and treat the cause (here, infection and anticholinergic drugs) and monitor cognition with a tool such as the CAM, along with signs of infection."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/24-4-delirium",
+        "section": "24.4 Delirium",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/14-2-delirium",
+        "section": "14.2 Delirium",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-016-4",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-016",
+    "ncjmm": "generate-solutions",
+    "type": "sata",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "Which non-drug interventions should the nurse include in the plan of care? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Make sure his hearing aids and glasses are in place"
+        },
+        "rationale": {
+          "en": "Correct. Sensory aids reduce misinterpretation of the surroundings."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Keep a clock and calendar in view and orient him in French"
+        },
+        "rationale": {
+          "en": "Correct. Orientation cues help, and using his first language supports understanding and respects his language rights."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Invite his daughter to stay and bring familiar items from home"
+        },
+        "rationale": {
+          "en": "Correct. Family presence and familiar objects are calming and reorienting."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Keep the curtains closed and lights off all day so he can rest"
+        },
+        "rationale": {
+          "en": "Incorrect. Daylight during the day and darkness at night support the sleep-wake cycle; a dark room all day worsens delirium."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Assign different staff each shift to give him more stimulation"
+        },
+        "rationale": {
+          "en": "Incorrect. Consistent caregivers reduce confusion."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Give haloperidol every evening to prevent agitation"
+        },
+        "rationale": {
+          "en": "Incorrect. Antipsychotics are not given routinely; they are reserved for severe distress or danger, and sedation can worsen delirium."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Non-drug delirium care: sensory aids, orientation cues in the person's language, family involvement, consistent caregivers, daytime light and mobility, and protected sleep at night."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/24-4-delirium",
+        "section": "24.4 Delirium",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/14-2-delirium",
+        "section": "14.2 Delirium",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-016-5",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-016",
+    "ncjmm": "take-action",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 3,
+    "stem": {
+      "en": "Which action should the nurse take first?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "0230 h"
+      },
+      "text": {
+        "en": "The client is trying to climb out of bed and is pulling at his IV, calling out in French, \"Je dois rentrer chez moi\" (\"I have to go home\"). The bed is in a low position and the bed alarm is sounding."
+      }
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Apply soft wrist restraints to both arms"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraints increase agitation, injury and delirium; they are a last resort after other measures fail."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stay with him, speak calmly in French, reorient him and check whether he needs to void or is in pain"
+        },
+        "rationale": {
+          "en": "Correct. Calm, person-centred communication in his language and meeting unmet needs often resolve the behaviour safely."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the PRN lorazepam to settle him"
+        },
+        "rationale": {
+          "en": "Incorrect. Benzodiazepines can worsen delirium and increase fall risk in older adults."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Raise all 4 side rails to keep him in bed"
+        },
+        "rationale": {
+          "en": "Incorrect. Full side rails are a restraint, and climbing over them increases the risk of a serious fall."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "For agitation in delirium, start with calm presence, reorientation in the person's language and checking for unmet needs such as toileting or pain. Avoid restraints and sedatives when possible."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/24-4-delirium",
+        "section": "24.4 Delirium",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/14-2-delirium",
+        "section": "14.2 Delirium",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-016-6",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-016",
+    "ncjmm": "evaluate-outcomes",
+    "type": "cloze",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "Complete the statement by choosing from the lists of options."
+    },
+    "exhibit": {
+      "title": {
+        "en": "Day 4"
+      },
+      "text": {
+        "en": "Afebrile, HR 82/min. Eating 75% of meals. Urine culture: E. coli sensitive to ceftriaxone. CAM negative on day and evening shifts. Daughter says, \"He is like himself again, just forgetful like before.\""
+      }
+    },
+    "template": {
+      "en": "The client's CAM result is [[b1]], which shows that the delirium is [[b2]]. A finding that would require follow-up is [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "negative"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "positive"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "inconclusive"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "The CAM is negative on two shifts, so the features of delirium are no longer present."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "resolving"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "worsening"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "unchanged"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Delirium usually resolves once the cause is treated; his cognition is returning to baseline."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "new inattention and drowsiness in the evening"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "forgetfulness of recent events, as before admission"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "asking his daughter to bring his own pyjamas"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "New inattention or drowsiness would suggest returning delirium. His usual forgetfulness is baseline, and asking for his own clothes is appropriate."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Evaluate delirium care by a return to the person's baseline cognition, confirmed with repeated CAM screening and the family's report. Watch for recurrence, often in the evening."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/24-4-delirium",
+        "section": "24.4 Delirium",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-017-1",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-017",
+    "ncjmm": "recognize-cues",
+    "type": "matrix",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "For each finding, indicate whether it requires follow-up or is not a concern at this time."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "HR 118/min and BP 164/98 mm Hg"
+        },
+        "rationale": {
+          "en": "Tachycardia and hypertension show the autonomic hyperactivity of alcohol withdrawal."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Hand tremor and heavy sweating"
+        },
+        "rationale": {
+          "en": "Tremor and diaphoresis are classic withdrawal signs."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Sees \"bugs crawling on the wall\""
+        },
+        "rationale": {
+          "en": "Visual hallucinations show moderate to severe withdrawal and a risk of delirium tremens."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Fingers warm and pink with brisk capillary refill below the cast"
+        },
+        "rationale": {
+          "en": "Normal circulation distal to the cast means there is no sign of neurovascular compromise."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Magnesium 0.62 mmol/L"
+        },
+        "rationale": {
+          "en": "Low magnesium is common in chronic alcohol use and lowers the seizure threshold."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "SpO2 96% on room air"
+        },
+        "rationale": {
+          "en": "Oxygen saturation is normal."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Requires follow-up"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Not a concern at this time"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c1",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Recognize alcohol withdrawal by autonomic hyperactivity, tremor, sweating, anxiety and perceptual disturbances, and look for related problems such as low magnesium."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-2-alcohol-use-disorder",
+        "section": "19.2 Alcohol Use Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-017-2",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-017",
+    "ncjmm": "analyze-cues",
+    "type": "cloze",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "Complete the statement by choosing from the lists of options."
+    },
+    "template": {
+      "en": "Symptoms beginning about 32 hours after his last drink are consistent with [[b1]]. They occur because chronic alcohol use [[b2]]. A CIWA-Ar score of 22 indicates [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "alcohol withdrawal"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "alcohol intoxication"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Wernicke encephalopathy"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Tremor, sweating, anxiety, autonomic signs and hallucinations after stopping heavy drinking are alcohol withdrawal."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "downregulates GABA receptors, so excitatory activity dominates when drinking stops"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "makes GABA receptors more sensitive"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "permanently blocks dopamine release"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Chronic alcohol use reduces GABA activity; when alcohol is removed, unopposed glutamate activity causes the excitatory symptoms."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "withdrawal severe enough to need medication"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "mild withdrawal that needs no medication"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "that withdrawal has ended"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Scores below 10 usually do not need medication. A score of 22 shows significant withdrawal that needs treatment under the protocol."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Alcohol withdrawal reflects central nervous system hyperexcitability after GABA downregulation. The CIWA-Ar measures severity and guides symptom-triggered treatment."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-2-alcohol-use-disorder",
+        "section": "19.2 Alcohol Use Disorder",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/15-3-alcohol-use-disorder-drugs",
+        "section": "15.3 Alcohol Use Disorder Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-017-3",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-017",
+    "ncjmm": "prioritize-hypotheses",
+    "type": "mcq",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "Which complication is the nurse's priority concern at this time?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Withdrawal seizures and progression to delirium tremens"
+        },
+        "rationale": {
+          "en": "Correct. Untreated severe withdrawal can lead to seizures and delirium tremens, which can be fatal."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Compartment syndrome in the casted arm"
+        },
+        "rationale": {
+          "en": "Incorrect. The fingers are warm and pink with brisk capillary refill, so there are no signs of compartment syndrome."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Alcohol-related liver cirrhosis"
+        },
+        "rationale": {
+          "en": "Incorrect. Liver disease is a chronic concern, not the immediate threat."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Return to drinking after discharge"
+        },
+        "rationale": {
+          "en": "Incorrect. Relapse prevention matters but is addressed once he is medically stable."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Alcohol withdrawal, unlike opioid withdrawal, can be fatal. Seizures and delirium tremens are the priority risks in moderate to severe withdrawal."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-2-alcohol-use-disorder",
+        "section": "19.2 Alcohol Use Disorder",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/15-3-alcohol-use-disorder-drugs",
+        "section": "15.3 Alcohol Use Disorder Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-017-4",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-017",
+    "ncjmm": "generate-solutions",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "Which safety measures should the nurse include in the plan of care? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Keep the bed low with the call bell in reach and check on him often"
+        },
+        "rationale": {
+          "en": "Correct. Tremor, confusion and sedating drugs increase his fall risk."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Set up oxygen and suction and pad the side rails as the seizure policy directs"
+        },
+        "rationale": {
+          "en": "Correct. Seizure precautions are ordered because withdrawal seizures can occur."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep the room quiet and well lit"
+        },
+        "rationale": {
+          "en": "Correct. Low stimulation calms him, and good lighting reduces shadows that can be misperceived."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Calmly reorient him and reassure him that he is safe"
+        },
+        "rationale": {
+          "en": "Correct. Calm reorientation reduces fear from hallucinations without arguing about them."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Apply restraints so he cannot get out of bed"
+        },
+        "rationale": {
+          "en": "Incorrect. Restraints increase agitation and injury and are not a first-line measure."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Keep the room dark so he can sleep"
+        },
+        "rationale": {
+          "en": "Incorrect. Darkness and shadows can worsen visual hallucinations."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Safety in alcohol withdrawal includes seizure and fall precautions, close observation, a calm well-lit room and frequent reorientation."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-2-alcohol-use-disorder",
+        "section": "19.2 Alcohol Use Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-017-5",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-017",
+    "ncjmm": "take-action",
+    "type": "ordered",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "Place the steps of symptom-triggered lorazepam dosing in the correct order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the lorazepam dose the protocol specifies"
+        },
+        "rationale": {
+          "en": "Third. The dose is given only when the score meets the threshold."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Notify the provider if scores keep rising despite treatment"
+        },
+        "rationale": {
+          "en": "Last. Rising scores after treatment show the protocol is not controlling withdrawal and the plan needs review."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Take vital signs and score the CIWA-Ar"
+        },
+        "rationale": {
+          "en": "First. Assessment gives the score that drives dosing."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Reassess sedation, respiratory rate and the CIWA-Ar when the protocol directs"
+        },
+        "rationale": {
+          "en": "Fourth. Reassessment checks the response and detects oversedation or respiratory depression."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Compare the score with the protocol threshold for medication"
+        },
+        "rationale": {
+          "en": "Second. The protocol states which scores need a dose and how much."
+        }
+      }
+    ],
+    "answer": [
+      "c",
+      "e",
+      "a",
+      "d",
+      "b"
+    ],
+    "rationale": {
+      "en": "Symptom-triggered treatment links each benzodiazepine dose to a CIWA-Ar score, followed by reassessment for effect and adverse effects such as sedation and respiratory depression."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/15-3-alcohol-use-disorder-drugs",
+        "section": "15.3 Alcohol Use Disorder Drugs",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-2-alcohol-use-disorder",
+        "section": "19.2 Alcohol Use Disorder",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-017-6",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-017",
+    "ncjmm": "evaluate-outcomes",
+    "type": "matrix",
+    "category": "psychosocial",
+    "difficulty": 3,
+    "stem": {
+      "en": "Over the next 48 hours, the nurse evaluates the client. For each finding, indicate whether it shows progress or requires immediate follow-up."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "CIWA-Ar score of 6"
+        },
+        "rationale": {
+          "en": "A score under 10 shows withdrawal is controlled."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "HR 86/min, BP 132/80 mm Hg"
+        },
+        "rationale": {
+          "en": "Vital signs returning to normal show less autonomic hyperactivity."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Slept 6 hours overnight; no hallucinations reported"
+        },
+        "rationale": {
+          "en": "Rest without perceptual disturbances shows improvement."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "RR 10/min and hard to rouse 1 hour after a lorazepam dose"
+        },
+        "rationale": {
+          "en": "This is oversedation with respiratory depression; hold further doses and notify the provider."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "New nystagmus, unsteady gait and confusion"
+        },
+        "rationale": {
+          "en": "These are signs of Wernicke encephalopathy from thiamine deficiency, a medical emergency."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Asks about outpatient addiction treatment programs"
+        },
+        "rationale": {
+          "en": "Interest in treatment is a positive step toward recovery."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Shows progress"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Requires immediate follow-up"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c2",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "Evaluate withdrawal treatment with CIWA-Ar scores and vital signs, watch for benzodiazepine oversedation and Wernicke encephalopathy, and support readiness for ongoing treatment."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/19-2-alcohol-use-disorder",
+        "section": "19.2 Alcohol Use Disorder",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/15-3-alcohol-use-disorder-drugs",
+        "section": "15.3 Alcohol Use Disorder Drugs",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-018-1",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-018",
+    "ncjmm": "recognize-cues",
+    "type": "highlight",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "Highlight the findings that increase the client's immediate risk of suicide."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "The roommate found a text the client sent to friends: "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "\"Thank you for everything. I'm sorry.\""
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Goodbye messages are a warning sign that the person may be preparing to act."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": " Last week "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "they gave their guitar to their brother"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Giving away valued belongings is a warning sign of suicide."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": ". They say, "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "\"Everyone would be better off without me\""
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Feeling like a burden is a strong warning sign."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "They have been saving their prescribed sertraline and have about 40 tablets at home"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Stockpiling medication gives access to a lethal means."
+        }
+      },
+      {
+        "id": "s9",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s10",
+        "text": {
+          "en": "They drank 4 beers tonight"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Alcohol increases impulsivity and lowers inhibitions."
+        }
+      },
+      {
+        "id": "s11",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s12",
+        "text": {
+          "en": "They are close to their older sister"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A close family relationship is a protective factor."
+        }
+      },
+      {
+        "id": "s13",
+        "text": {
+          "en": " and "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s14",
+        "text": {
+          "en": "say their cat \"needs me\""
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A reason for living is a protective factor."
+        }
+      },
+      {
+        "id": "s15",
+        "text": {
+          "en": "."
+        },
+        "selectable": false
+      }
+    ],
+    "answer": [
+      "s2",
+      "s4",
+      "s6",
+      "s8",
+      "s10"
+    ],
+    "rationale": {
+      "en": "Warning signs of imminent suicide include goodbye messages, giving away possessions, feeling like a burden, access to means and substance use. Note protective factors as well."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3 Self-Harm and Suicide",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-018-2",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-018",
+    "ncjmm": "analyze-cues",
+    "type": "matrix",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "For each factor, indicate whether it is a risk factor or a protective factor for suicide."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "History of self-harm at age 16"
+        },
+        "rationale": {
+          "en": "Past self-harm is a significant predictor of later suicide attempts."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Close relationship with an older sister"
+        },
+        "rationale": {
+          "en": "Social and family support protects against suicide."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Recent end of a relationship and failing courses"
+        },
+        "rationale": {
+          "en": "Major losses and stressors increase risk."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Alcohol use tonight"
+        },
+        "rationale": {
+          "en": "Alcohol increases impulsivity and risk."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Says their cat \"needs me\""
+        },
+        "rationale": {
+          "en": "Reasons for living, including responsibility for a pet, are protective."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Access to about 40 saved sertraline tablets"
+        },
+        "rationale": {
+          "en": "Access to lethal means greatly increases risk."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Risk factor"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Protective factor"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c1",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "Suicide risk assessment weighs risk factors (past self-harm, losses, substance use, access to means) against protective factors (support, reasons for living) to guide the level of care."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3 Self-Harm and Suicide",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-018-3",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-018",
+    "ncjmm": "prioritize-hypotheses",
+    "type": "cloze",
+    "category": "psychosocial",
+    "difficulty": 2,
+    "stem": {
+      "en": "Complete the statement by choosing from the lists of options."
+    },
+    "template": {
+      "en": "The client has [[b1]], which indicates a [[b2]] risk of suicide. The nurse's priority is [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a specific plan with a time and access to the means"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "passing thoughts of death without a plan"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "no thoughts of self-harm"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "They plan to take stockpiled tablets tomorrow when alone: a method, a time and the means."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "high"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "low"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "moderate but stable"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "A specific plan, intent, timeline and access to means show high and imminent risk."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "keeping the client safe with continuous observation"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "teaching stress management skills"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "booking outpatient follow-up for next week"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Safety comes first. Teaching and follow-up come after the immediate risk is managed."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Assess plan, means, timeline and intent; together they best predict imminent risk. High risk calls for one-to-one observation and removal of means."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3 Self-Harm and Suicide",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-018-4",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-018",
+    "ncjmm": "generate-solutions",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 2,
+    "stem": {
+      "en": "Which actions should the nurse take to keep the client safe in the emergency department? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Remove belongings that could be used for self-harm, such as belts, cords and sharp objects"
+        },
+        "rationale": {
+          "en": "Correct. Removing means in the care setting reduces the chance of a self-harm attempt."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Provide continuous one-to-one observation"
+        },
+        "rationale": {
+          "en": "Correct. High-risk clients need continuous observation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the client directly about their plan, intent and timeline"
+        },
+        "rationale": {
+          "en": "Correct. Asking directly does not plant the idea and is needed to assess risk."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "With the client's consent, plan with the sister to remove the saved tablets from the home"
+        },
+        "rationale": {
+          "en": "Correct. Restricting access to lethal means at home is a key part of safety planning, and involving family needs the client's consent."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Ask the client to sign a no-suicide contract"
+        },
+        "rationale": {
+          "en": "Incorrect. A no-suicide contract does not reduce risk and cannot replace assessment and observation."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Let the client use the washroom alone with the door closed for privacy"
+        },
+        "rationale": {
+          "en": "Incorrect. A high-risk client must stay under observation, including in the washroom."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "For high suicide risk, remove means, provide continuous observation, assess plan and intent directly, and restrict access to lethal means at home with family involvement when the client consents."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3 Self-Harm and Suicide",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: confirm current Canadian guidance on no-suicide contracts and on consent and disclosure to family under PHIPA in an emergency."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-018-5",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-018",
+    "ncjmm": "take-action",
+    "type": "mcq",
+    "category": "psychosocial",
+    "difficulty": 1,
+    "stem": {
+      "en": "The client says, \"There's no point. Nothing is ever going to change.\" Which response by the nurse is most therapeutic?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"You have so much to live for.\""
+        },
+        "rationale": {
+          "en": "Incorrect. This dismisses the client's feelings and can make them feel misunderstood."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Why would you say that?\""
+        },
+        "rationale": {
+          "en": "Incorrect. \"Why\" questions can sound judgmental and put the client on the defensive."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"It sounds like you're feeling hopeless. Tell me more about what has been happening.\""
+        },
+        "rationale": {
+          "en": "Correct. Reflecting the feeling and using an open-ended prompt shows empathy and invites the client to share."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Things will look better in the morning.\""
+        },
+        "rationale": {
+          "en": "Incorrect. False reassurance closes the conversation and minimizes the client's distress."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Use nonjudgmental, empathetic communication: reflect feelings, ask open-ended questions and listen actively. Avoid false reassurance and \"why\" questions."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3 Self-Harm and Suicide",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-018-6",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-018",
+    "ncjmm": "evaluate-outcomes",
+    "type": "matrix",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "Five days later, the client reviews their safety plan before discharge from the inpatient mental health unit. For each statement, indicate whether it shows understanding of the plan or needs further discussion."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "\"When I start isolating in my room, I'll call my sister.\""
+        },
+        "rationale": {
+          "en": "Recognizing a personal warning sign and contacting support is a core part of a safety plan."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "\"If I'm in crisis, I can call or text 9-8-8 any time.\""
+        },
+        "rationale": {
+          "en": "9-8-8 is Canada's Suicide Crisis Helpline, available by call or text."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "\"My sister will keep my medication and give me one week at a time.\""
+        },
+        "rationale": {
+          "en": "Limiting the amount of medication at home restricts access to lethal means."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "\"A few drinks help me sleep when I feel low, so I'll keep doing that.\""
+        },
+        "rationale": {
+          "en": "Alcohol increases impulsivity and worsens mood; healthier coping strategies need to be discussed."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "\"If the thoughts come back, I'll keep them to myself so no one worries.\""
+        },
+        "rationale": {
+          "en": "The plan depends on reaching out; keeping thoughts secret removes a key layer of protection."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Shows understanding"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Needs further discussion"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c2"
+    },
+    "rationale": {
+      "en": "A safety plan lists personal warning signs, coping strategies, people to contact, crisis lines such as 9-8-8, and ways to limit access to lethal means."
+    },
+    "references": [
+      {
+        "title": "Psychiatric-Mental Health Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/psychiatric-mental-health/pages/16-3-self-harm-and-suicide",
+        "section": "16.3 Self-Harm and Suicide",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Mental health support: get help",
+        "publisher": "Government of Canada (Canada.ca)",
+        "url": "https://www.canada.ca/en/public-health/services/mental-health-services/mental-health-get-help.html",
+        "section": "9-8-8: Suicide Crisis Helpline",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

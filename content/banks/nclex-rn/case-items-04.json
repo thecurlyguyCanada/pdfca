@@ -1,0 +1,2980 @@
+[
+  {
+    "id": "nclex-rn-case-011-1",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-011",
+    "ncjmm": "recognize-cues",
+    "type": "highlight",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "The nurse reviews the 1015 h assessment. Highlight the findings that require immediate follow-up."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Assessment at 1015 h: "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Fundus soft and boggy"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A soft, boggy fundus means the uterus is not contracting. Uterine atony is the most common cause of early postpartum hemorrhage."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": ", "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "palpated 2 cm above the umbilicus and displaced to the right"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A fundus that is high and pushed to one side suggests a distended bladder, which keeps the uterus from contracting well."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Perineal pad saturated in 15 minutes with several large clots"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Saturating a pad in 15 minutes with large clots is excessive bleeding that must be acted on and quantified right away."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "Lochia is dark red"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Dark red lochia (lochia rubra) is expected for the first days after birth. The amount of bleeding, not the colour, is the concern."
+        }
+      },
+      {
+        "id": "s9",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s10",
+        "text": {
+          "en": "Perineal repair intact with mild edema"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Mild edema around an intact first-degree repair is expected and does not explain the heavy bleeding."
+        }
+      },
+      {
+        "id": "s11",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s12",
+        "text": {
+          "en": "Client reports feeling dizzy and thirsty"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Dizziness and thirst are early signs of hypovolemia from blood loss."
+        }
+      },
+      {
+        "id": "s13",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s14",
+        "text": {
+          "en": "Newborn breastfeeding with an effective latch"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Effective breastfeeding is a positive finding. Suckling releases oxytocin, which helps the uterus contract."
+        }
+      },
+      {
+        "id": "s15",
+        "text": {
+          "en": "."
+        },
+        "selectable": false
+      }
+    ],
+    "answer": [
+      "s2",
+      "s4",
+      "s6",
+      "s12"
+    ],
+    "rationale": {
+      "en": "Early postpartum assessment focuses on fundal tone and position, the amount of bleeding and signs of hypovolemia. A boggy, displaced fundus with heavy bleeding and dizziness needs immediate action."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/21-2-postpartum-hemorrhage",
+        "section": "21.2 Postpartum Hemorrhage",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-011-2",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-011",
+    "ncjmm": "analyze-cues",
+    "type": "matrix",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "For each finding, indicate the problem it is most consistent with."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Soft, boggy fundus"
+        },
+        "rationale": {
+          "en": "A boggy fundus means the myometrium is not contracting to compress the open vessels at the placental site."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Fundus 2 cm above the umbilicus, displaced to the right"
+        },
+        "rationale": {
+          "en": "A full bladder pushes the uterus up and to the side, usually the right, and interferes with contraction."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Epidural during labour and last void at 0500 h"
+        },
+        "rationale": {
+          "en": "Epidural anesthesia reduces the urge to void, and the client has not voided for more than 5 hours."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "18-hour oxytocin-induced labour and a 4.3 kg newborn"
+        },
+        "rationale": {
+          "en": "Prolonged labour, oxytocin exposure and an overdistended uterus from a large baby are risk factors for atony."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "HR 108/min and BP 102/60 mm Hg"
+        },
+        "rationale": {
+          "en": "A rising heart rate with a falling blood pressure shows the body compensating for blood loss."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Dizziness and thirst"
+        },
+        "rationale": {
+          "en": "Dizziness and thirst are early symptoms of reduced circulating volume."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Uterine atony"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Bladder distension"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Hypovolemia"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c2",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c3",
+      "r6": "c3"
+    },
+    "rationale": {
+      "en": "Postpartum findings cluster into causes and effects: tone problems (atony and its risk factors), a full bladder that worsens atony, and the hemodynamic effects of blood loss."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/21-2-postpartum-hemorrhage",
+        "section": "21.2 Postpartum Hemorrhage",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-011-3",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-011",
+    "ncjmm": "prioritize-hypotheses",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "Complete the statement by choosing from the lists of options."
+    },
+    "template": {
+      "en": "The client is most likely experiencing [[b1]] caused primarily by [[b2]]. The finding that best supports this cause is [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "early (primary) postpartum hemorrhage"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "late (secondary) postpartum hemorrhage"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "expected postpartum lochia"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "amniotic fluid embolism"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Heavy bleeding within 24 hours of birth is early (primary) PPH. Late PPH occurs after the first 24 hours. The amount and clots are far more than normal lochia."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "uterine atony (tone)"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "genital tract trauma"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "retained placental tissue"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "a coagulation disorder"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Tone is the most common of the 4 Ts. Trauma usually bleeds with a firm fundus, the placenta was delivered intact, and the client is forming clots, which argues against a clotting disorder."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a soft, boggy fundus"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "dark red lochia"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "the repaired first-degree laceration"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "A boggy fundus is the hallmark of atony. Dark red lochia is expected, and a repaired laceration with a boggy uterus points away from trauma as the main cause."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Use the 4 Ts (tone, trauma, tissue, thrombin) to find the cause of PPH. A boggy uterus with heavy bleeding and clots after an intact placenta points to atony."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/21-2-postpartum-hemorrhage",
+        "section": "21.2 Postpartum Hemorrhage",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: verify the time definitions of early and late PPH against current SOGC guidance."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-011-4",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-011",
+    "ncjmm": "generate-solutions",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Which actions should the nurse include in the immediate plan of care? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Massage the fundus while supporting the lower uterine segment"
+        },
+        "rationale": {
+          "en": "Correct. Fundal massage stimulates contraction, and supporting the lower segment prevents uterine inversion."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Empty the bladder, using a straight catheter if the client cannot void"
+        },
+        "rationale": {
+          "en": "Correct. A distended bladder prevents the uterus from contracting; emptying it helps restore tone."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Weigh pads and linen to measure quantitative blood loss"
+        },
+        "rationale": {
+          "en": "Correct. Weighing gives an accurate blood loss; visual estimates often underestimate large losses."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Increase the oxytocin infusion as directed by the PPH protocol"
+        },
+        "rationale": {
+          "en": "Correct. Oxytocin is the first-line uterotonic, and the protocol directs rate increases for atony."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Walk the client to the bathroom to void on her own"
+        },
+        "rationale": {
+          "en": "Incorrect. The client is dizzy and losing blood, so walking risks fainting and a fall. Void on a bedpan or catheterize."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Apply an ice pack to the perineum and reassess in 1 hour"
+        },
+        "rationale": {
+          "en": "Incorrect. Ice helps perineal swelling but does not treat atony, and waiting an hour delays care for active hemorrhage."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "First actions for atony-related PPH are fundal massage, emptying the bladder, uterotonics per protocol and accurate (quantitative) measurement of blood loss."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/21-2-postpartum-hemorrhage",
+        "section": "21.2 Postpartum Hemorrhage",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-011-5",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-011",
+    "ncjmm": "take-action",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "The provider plans additional medications for the hemorrhage. Which medication should the nurse question?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "1035 h update"
+      },
+      "text": {
+        "en": "Fundus remains boggy after massage. Straight catheter drained 700 mL of urine. Quantitative blood loss 1,100 mL. Oxytocin infusing at the protocol maximum. BP 96/58 mm Hg, HR 116/min."
+      }
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Methylergonovine 0.2 mg IM"
+        },
+        "rationale": {
+          "en": "Incorrect. Methylergonovine is avoided in hypertension or preeclampsia, but this client is hypotensive, so it is not contraindicated here."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Misoprostol per the PPH protocol"
+        },
+        "rationale": {
+          "en": "Incorrect. Misoprostol is a uterotonic option for PPH and is not contraindicated by asthma."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Tranexamic acid 1 g IV over 10 minutes"
+        },
+        "rationale": {
+          "en": "Incorrect. Tranexamic acid given within 3 hours of birth, together with a uterotonic, helps reduce bleeding in PPH."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Carboprost 250 mcg IM"
+        },
+        "rationale": {
+          "en": "Correct. Carboprost can cause bronchospasm and is avoided in clients with asthma. The nurse should question it and ask for an alternative."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Before giving a second-line uterotonic, check for contraindications: carboprost in asthma (bronchospasm) and methylergonovine in hypertension or preeclampsia."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/21-2-postpartum-hemorrhage",
+        "section": "21.2 Postpartum Hemorrhage",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/36-3-uterine-motility-drugs-and-lactation-considerations",
+        "section": "36.3 Uterine Motility Drugs and Lactation Considerations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-011-6",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-011",
+    "ncjmm": "evaluate-outcomes",
+    "type": "matrix",
+    "category": "basic-care",
+    "difficulty": 3,
+    "stem": {
+      "en": "For each finding at 1300 h, indicate whether it shows the interventions were effective or that further follow-up is needed."
+    },
+    "exhibit": {
+      "title": {
+        "en": "1300 h reassessment"
+      },
+      "text": {
+        "en": "Methylergonovine and tranexamic acid were given at 1040 h. Total quantitative blood loss 1,250 mL."
+      }
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Fundus firm, midline, at the level of the umbilicus"
+        },
+        "rationale": {
+          "en": "A firm, midline fundus at the umbilicus shows the uterus is now contracted."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Perineal pad about one-quarter saturated in 1 hour"
+        },
+        "rationale": {
+          "en": "Light bleeding shows the hemorrhage is controlled."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "HR 88/min, BP 112/68 mm Hg"
+        },
+        "rationale": {
+          "en": "Vital signs returning toward baseline show improved circulating volume."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Urine output 20 mL/h over the past 2 hours"
+        },
+        "rationale": {
+          "en": "Output under 30 mL/h suggests poor kidney perfusion and must be reported."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Hemoglobin 78 g/L (118 g/L on admission)"
+        },
+        "rationale": {
+          "en": "A large drop in hemoglobin after hemorrhage needs to be reported so the provider can consider transfusion or iron therapy."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Light-headed when sitting on the edge of the bed"
+        },
+        "rationale": {
+          "en": "Orthostatic symptoms after blood loss raise the risk of fainting and falls; the client needs help with first ambulation."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Effective"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Needs follow-up"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c2",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Evaluate PPH care by uterine tone, bleeding, vital signs and perfusion (urine output, hemoglobin, orthostatic tolerance). Ongoing hypovolemia needs follow-up even when bleeding has stopped."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/21-2-postpartum-hemorrhage",
+        "section": "21.2 Postpartum Hemorrhage",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-012-1",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-012",
+    "ncjmm": "recognize-cues",
+    "type": "highlight",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "The nurse reviews the triage assessment. Highlight the findings that require immediate follow-up."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Client reports "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "a headache since this morning not relieved by acetaminophen"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A persistent headache that does not respond to analgesia is a warning sign of preeclampsia with severe features."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": ", "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "seeing spots"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Visual disturbances reflect cerebral involvement and are a warning sign of impending eclampsia."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": ", and "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "pain in the upper abdomen under the ribs"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Epigastric or right upper quadrant pain suggests liver involvement, as seen in severe preeclampsia or HELLP syndrome."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "Fetal movements are active"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Active fetal movement is reassuring."
+        }
+      },
+      {
+        "id": "s9",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s10",
+        "text": {
+          "en": "Mild swelling of the ankles at the end of the day"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Dependent ankle edema is common in late pregnancy and is not by itself a sign of preeclampsia."
+        }
+      },
+      {
+        "id": "s11",
+        "text": {
+          "en": ". BP "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s12",
+        "text": {
+          "en": "164/110 mm Hg on repeat measurement"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A sustained BP in the severe range needs urgent antihypertensive treatment to prevent stroke."
+        }
+      },
+      {
+        "id": "s13",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s14",
+        "text": {
+          "en": "FHR baseline 140/min with moderate variability"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A normal baseline with moderate variability is a reassuring fetal heart rate pattern."
+        }
+      },
+      {
+        "id": "s15",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s16",
+        "text": {
+          "en": "Platelets 92 × 10⁹/L"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "A low platelet count suggests HELLP syndrome or severe disease and increases bleeding risk."
+        }
+      },
+      {
+        "id": "s17",
+        "text": {
+          "en": "."
+        },
+        "selectable": false
+      }
+    ],
+    "answer": [
+      "s2",
+      "s4",
+      "s6",
+      "s12",
+      "s16"
+    ],
+    "rationale": {
+      "en": "In a pregnant client after 20 weeks, severe-range BP with headache, visual changes, epigastric pain or low platelets signals preeclampsia with severe features and needs urgent treatment."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/12-2-conditions-limited-to-pregnancy",
+        "section": "12.2 Conditions Limited to Pregnancy",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-012-2",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-012",
+    "ncjmm": "analyze-cues",
+    "type": "matrix",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "For each finding, indicate whether it is a severe feature of preeclampsia or an expected change of pregnancy."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "BP 164/110 mm Hg"
+        },
+        "rationale": {
+          "en": "Systolic 160 mm Hg or higher or diastolic 110 mm Hg or higher is severe-range hypertension."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Platelets 92 × 10⁹/L"
+        },
+        "rationale": {
+          "en": "Thrombocytopenia (under 100 × 10⁹/L) is a severe feature and is part of HELLP syndrome."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "AST 110 U/L and ALT 98 U/L"
+        },
+        "rationale": {
+          "en": "Liver enzymes about twice normal or more show liver involvement."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Hemoglobin 118 g/L"
+        },
+        "rationale": {
+          "en": "Plasma volume rises more than red cell mass in pregnancy, so a mildly lower hemoglobin is expected."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Ankle edema at the end of the day"
+        },
+        "rationale": {
+          "en": "Dependent edema is common in the third trimester. Sudden facial or hand swelling is more concerning."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Visual disturbances (\"seeing spots\")"
+        },
+        "rationale": {
+          "en": "New visual changes are a cerebral sign of severe disease."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Severe feature of preeclampsia"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Expected in pregnancy"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c2",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "Separate normal pregnancy changes (physiologic anemia, dependent edema) from severe features of preeclampsia (severe-range BP, low platelets, raised liver enzymes, cerebral or visual symptoms)."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/12-2-conditions-limited-to-pregnancy",
+        "section": "12.2 Conditions Limited to Pregnancy",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: verify severe-feature thresholds (BP 160/110 mm Hg or higher, platelets under 100 × 10⁹/L, transaminases twice normal) against the current SOGC hypertensive disorders of pregnancy guideline."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-012-3",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-012",
+    "ncjmm": "prioritize-hypotheses",
+    "type": "bowtie",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "Complete the diagram by selecting the condition the client is most likely experiencing, 2 actions the nurse should take to address it, and 2 parameters the nurse should monitor to assess the client's progress."
+    },
+    "bowtie": {
+      "conditions": [
+        {
+          "id": "c1",
+          "text": {
+            "en": "Gestational hypertension"
+          },
+          "rationale": {
+            "en": "Incorrect. Gestational hypertension has no proteinuria or end-organ signs; this client has both."
+          }
+        },
+        {
+          "id": "c2",
+          "text": {
+            "en": "Preeclampsia with severe features"
+          },
+          "rationale": {
+            "en": "Correct. Severe-range BP after 20 weeks with proteinuria, headache, visual changes, epigastric pain, low platelets and raised liver enzymes."
+          }
+        },
+        {
+          "id": "c3",
+          "text": {
+            "en": "Placental abruption"
+          },
+          "rationale": {
+            "en": "Incorrect. There is no vaginal bleeding, uterine rigidity or abnormal fetal heart rate."
+          }
+        },
+        {
+          "id": "c4",
+          "text": {
+            "en": "Chronic hypertension"
+          },
+          "rationale": {
+            "en": "Incorrect. BP was normal at 20 weeks, so the hypertension began in this pregnancy."
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "a1",
+          "text": {
+            "en": "Give magnesium sulfate as ordered"
+          },
+          "rationale": {
+            "en": "Correct. Magnesium sulfate is the drug of choice to prevent eclamptic seizures."
+          }
+        },
+        {
+          "id": "a2",
+          "text": {
+            "en": "Give IV labetalol as ordered"
+          },
+          "rationale": {
+            "en": "Correct. Severe-range BP must be lowered promptly to reduce the risk of stroke."
+          }
+        },
+        {
+          "id": "a3",
+          "text": {
+            "en": "Give methylergonovine to prevent hemorrhage"
+          },
+          "rationale": {
+            "en": "Incorrect. Methylergonovine raises BP and is contraindicated in hypertension and preeclampsia."
+          }
+        },
+        {
+          "id": "a4",
+          "text": {
+            "en": "Encourage walking in the hallway to promote labour"
+          },
+          "rationale": {
+            "en": "Incorrect. Activity and stimulation are limited because of seizure risk, and magnesium causes muscle weakness."
+          }
+        },
+        {
+          "id": "a5",
+          "text": {
+            "en": "Position the client flat on her back"
+          },
+          "rationale": {
+            "en": "Incorrect. The supine position compresses the vena cava and reduces placental blood flow; a side-lying position is preferred."
+          }
+        }
+      ],
+      "parameters": [
+        {
+          "id": "p1",
+          "text": {
+            "en": "Blood pressure"
+          },
+          "rationale": {
+            "en": "Correct. BP shows the response to antihypertensive therapy and the risk of stroke."
+          }
+        },
+        {
+          "id": "p2",
+          "text": {
+            "en": "Deep tendon reflexes"
+          },
+          "rationale": {
+            "en": "Correct. Reflexes show neuromuscular irritability and are the first sign of magnesium toxicity when lost."
+          }
+        },
+        {
+          "id": "p3",
+          "text": {
+            "en": "Fundal height"
+          },
+          "rationale": {
+            "en": "Incorrect. Fundal height tracks fetal growth over weeks, not the response to acute treatment."
+          }
+        },
+        {
+          "id": "p4",
+          "text": {
+            "en": "Capillary blood glucose"
+          },
+          "rationale": {
+            "en": "Incorrect. Nothing in the data suggests a glucose problem."
+          }
+        },
+        {
+          "id": "p5",
+          "text": {
+            "en": "Rubella immune status"
+          },
+          "rationale": {
+            "en": "Incorrect. Rubella immunity is a prenatal screening result, not a measure of preeclampsia treatment."
+          }
+        }
+      ]
+    },
+    "answer": {
+      "condition": "c2",
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    },
+    "rationale": {
+      "en": "Preeclampsia with severe features is treated with magnesium sulfate for seizure prevention and antihypertensives for severe BP. Monitor BP and reflexes, along with respirations and urine output."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/12-2-conditions-limited-to-pregnancy",
+        "section": "12.2 Conditions Limited to Pregnancy",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/36-3-uterine-motility-drugs-and-lactation-considerations",
+        "section": "36.3 Uterine Motility Drugs and Lactation Considerations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-012-4",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-012",
+    "ncjmm": "generate-solutions",
+    "type": "sata",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "The nurse prepares the client's room on the labour and birth unit. Which seizure precautions should the nurse plan? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Set up oxygen and suction and check that they work"
+        },
+        "rationale": {
+          "en": "Correct. Airway equipment must be ready in case of an eclamptic seizure."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Pad the side rails and keep the bed in a low position"
+        },
+        "rationale": {
+          "en": "Correct. Padding the rails and keeping the bed low protect the client from injury during a seizure."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Keep the room quiet with dim lighting and limited visitors"
+        },
+        "rationale": {
+          "en": "Correct. Reducing stimulation lowers central nervous system irritability."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Place a tongue blade at the bedside to insert during a seizure"
+        },
+        "rationale": {
+          "en": "Incorrect. Nothing is placed in the mouth during a seizure; it can injure the client or block the airway."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Keep the room brightly lit to watch for changes"
+        },
+        "rationale": {
+          "en": "Incorrect. Bright light is a stimulus that can increase seizure risk."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Have the client walk to the bathroom alone to stay independent"
+        },
+        "rationale": {
+          "en": "Incorrect. Seizure risk and magnesium-related weakness make walking alone unsafe."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Eclampsia seizure precautions: working oxygen and suction, padded rails, a low bed, a calm low-stimulation room, and staying with the client during a seizure."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/12-2-conditions-limited-to-pregnancy",
+        "section": "12.2 Conditions Limited to Pregnancy",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-012-5",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-012",
+    "ncjmm": "take-action",
+    "type": "cloze",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "Complete the statement by choosing from the lists of options."
+    },
+    "template": {
+      "en": "The nurse gives the magnesium sulfate loading dose [[b1]] using [[b2]], and keeps [[b3]] immediately available."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "IV over 20 to 30 minutes"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "by IV push over 2 minutes"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "IM into the ventrogluteal site"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "The loading dose (4 to 6 g) is infused IV over 20 to 30 minutes; a rapid push risks toxicity and cardiac effects."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "an infusion pump on a secondary line"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a gravity drip with a roller clamp"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a syringe for direct IV injection"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Magnesium sulfate is a high-alert medication. A pump on a secondary line allows exact control and lets the infusion stop without stopping the main line."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "calcium gluconate"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "naloxone"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "protamine sulfate"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "vitamin K"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "IV calcium gluconate is the antidote for magnesium toxicity. The other drugs reverse opioids, heparin and warfarin."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Magnesium sulfate is given by controlled IV infusion on a pump, with calcium gluconate at hand and close monitoring for toxicity."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/12-2-conditions-limited-to-pregnancy",
+        "section": "12.2 Conditions Limited to Pregnancy",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/36-3-uterine-motility-drugs-and-lactation-considerations",
+        "section": "36.3 Uterine Motility Drugs and Lactation Considerations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-012-6",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-012",
+    "ncjmm": "evaluate-outcomes",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "Which finding requires the nurse to stop the magnesium sulfate infusion and notify the provider immediately?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "1900 h assessment (magnesium sulfate infusing at 1 g/h)"
+      },
+      "table": [
+        [
+          {
+            "en": "Parameter"
+          },
+          {
+            "en": "Finding"
+          }
+        ],
+        [
+          {
+            "en": "Blood pressure"
+          },
+          {
+            "en": "146/94 mm Hg"
+          }
+        ],
+        [
+          {
+            "en": "Respiratory rate"
+          },
+          {
+            "en": "10/min"
+          }
+        ],
+        [
+          {
+            "en": "Patellar reflexes"
+          },
+          {
+            "en": "Absent"
+          }
+        ],
+        [
+          {
+            "en": "Client report"
+          },
+          {
+            "en": "Feels warm and flushed"
+          }
+        ],
+        [
+          {
+            "en": "Fetal heart rate"
+          },
+          {
+            "en": "Baseline 135/min, moderate variability"
+          }
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Respiratory rate 10/min with absent patellar reflexes"
+        },
+        "rationale": {
+          "en": "Correct. Loss of reflexes and respiratory depression are signs of magnesium toxicity. Stop the infusion, notify the provider and prepare calcium gluconate."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Blood pressure 146/94 mm Hg"
+        },
+        "rationale": {
+          "en": "Incorrect. BP has come down from the severe range, which shows the antihypertensive is working."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Feeling warm and flushed"
+        },
+        "rationale": {
+          "en": "Incorrect. Flushing and warmth are common, expected effects of magnesium sulfate."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "FHR baseline 135/min with moderate variability"
+        },
+        "rationale": {
+          "en": "Incorrect. This is a reassuring fetal heart rate pattern."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Monitor reflexes, respirations, urine output and level of consciousness during magnesium therapy. Loss of reflexes or respiratory depression means stopping the infusion and giving calcium gluconate as ordered."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/12-2-conditions-limited-to-pregnancy",
+        "section": "12.2 Conditions Limited to Pregnancy",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/36-3-uterine-motility-drugs-and-lactation-considerations",
+        "section": "36.3 Uterine Motility Drugs and Lactation Considerations",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-013-1",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-013",
+    "ncjmm": "recognize-cues",
+    "type": "highlight",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "The nurse reviews the 1000 h assessment. Highlight the findings that require follow-up."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "Newborn "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "is jittery when unwrapped"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Jitteriness is a common sign of low blood glucose in a newborn."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "Axillary temperature 36.2 °C"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "This is below the normal newborn range (about 36.5 to 37.5 °C). Cold stress uses up glucose."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "Weak suck; falls asleep after a few seconds at the breast"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Poor feeding is a sign of hypoglycemia and also limits glucose intake."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "Hands and feet bluish; trunk pink"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Acrocyanosis is normal in the first hours after birth."
+        }
+      },
+      {
+        "id": "s9",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s10",
+        "text": {
+          "en": "RR 52/min, HR 148/min"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Both values are within normal newborn ranges."
+        }
+      },
+      {
+        "id": "s11",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s12",
+        "text": {
+          "en": "Milia on the nose"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Milia are harmless blocked sebaceous glands that resolve on their own."
+        }
+      },
+      {
+        "id": "s13",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s14",
+        "text": {
+          "en": "Heel-stick blood glucose 2.1 mmol/L"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "This is below the protocol treatment threshold of 2.6 mmol/L."
+        }
+      },
+      {
+        "id": "s15",
+        "text": {
+          "en": "."
+        },
+        "selectable": false
+      }
+    ],
+    "answer": [
+      "s2",
+      "s4",
+      "s6",
+      "s14"
+    ],
+    "rationale": {
+      "en": "Signs of newborn hypoglycemia are often subtle: jitteriness, poor feeding, low temperature, lethargy or apnea. Screen at-risk newborns and act on low values."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/24-2-care-of-common-problems-in-the-newborn",
+        "section": "24.2 Care of Common Problems in the Newborn",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: the glucose thresholds in the case protocol (2.6 and 1.8 mmol/L) and the dextrose gel dose follow common Canadian practice; verify against the current CPS position statement on newborns at risk of low blood glucose and the unit policy."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-013-2",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-013",
+    "ncjmm": "analyze-cues",
+    "type": "matrix",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "For each factor, indicate whether it increases this newborn's risk of hypoglycemia."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "Parent with gestational diabetes treated with insulin"
+        },
+        "rationale": {
+          "en": "High maternal glucose causes fetal hyperinsulinism, which continues after the cord is clamped."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Birth weight 4.4 kg (large for gestational age)"
+        },
+        "rationale": {
+          "en": "Large-for-gestational-age newborns are at higher risk of low glucose."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Axillary temperature 36.2 °C"
+        },
+        "rationale": {
+          "en": "Cold stress increases glucose use."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Apgar scores 8 and 9"
+        },
+        "rationale": {
+          "en": "Good Apgar scores show a smooth transition and do not add risk."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Skin-to-skin contact after birth"
+        },
+        "rationale": {
+          "en": "Skin-to-skin keeps the newborn warm and supports early feeding, which lowers risk."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Born at 39 weeks"
+        },
+        "rationale": {
+          "en": "A term birth does not add risk; preterm birth does."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Increases risk"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Does not increase risk"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c2",
+      "r6": "c2"
+    },
+    "rationale": {
+      "en": "Risk factors for newborn hypoglycemia include an infant of a diabetic parent, large or small for gestational age, preterm birth, cold stress and birth asphyxia. Skin-to-skin and early feeding help prevent it."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/24-2-care-of-common-problems-in-the-newborn",
+        "section": "24.2 Care of Common Problems in the Newborn",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-013-3",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-013",
+    "ncjmm": "prioritize-hypotheses",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 2,
+    "stem": {
+      "en": "Complete the statement by choosing from the lists of options."
+    },
+    "template": {
+      "en": "The newborn's findings are most consistent with [[b1]]. The priority is to [[b2]], because severe or prolonged low glucose can cause [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "neonatal hypoglycemia"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "early-onset sepsis"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "physiologic jaundice"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "An infant of a diabetic parent who is large for gestational age, jittery and feeding poorly with a low glucose has hypoglycemia. Sepsis stays a consideration if signs persist after glucose is corrected."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "raise the blood glucose and rewarm the newborn"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "start phototherapy"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "get a blood culture before any feeding"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Correcting glucose and preventing cold stress are the immediate priorities. Phototherapy treats jaundice, and feeding must not be delayed."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "seizures and brain injury"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "kernicterus"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "necrotizing enterocolitis"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "The brain relies on glucose; prolonged hypoglycemia can cause seizures and lasting brain injury. Kernicterus is caused by high bilirubin."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Newborn hypoglycemia is most likely in the first hours after birth. Treat it promptly to protect the brain."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/24-2-care-of-common-problems-in-the-newborn",
+        "section": "24.2 Care of Common Problems in the Newborn",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-013-4",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-013",
+    "ncjmm": "generate-solutions",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "Using the unit protocol, which actions should the nurse take now? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Dry the newborn and place skin-to-skin with a warm blanket over both"
+        },
+        "rationale": {
+          "en": "Correct. Skin-to-skin contact rewarms the newborn and supports breastfeeding."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Give 40% dextrose gel 0.5 mL/kg buccally, then breastfeed"
+        },
+        "rationale": {
+          "en": "Correct. The glucose is below 2.6 mmol/L and the newborn can feed, so the protocol calls for gel followed by a feed."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Recheck the blood glucose 30 minutes after the feed"
+        },
+        "rationale": {
+          "en": "Correct. Rechecking shows whether treatment worked and whether to escalate."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Offer sterile water by bottle to settle the newborn"
+        },
+        "rationale": {
+          "en": "Incorrect. Water has no calories and does not raise glucose."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Hold all feeds until the next glucose result is available"
+        },
+        "rationale": {
+          "en": "Incorrect. Feeding is part of treatment; delaying it lets glucose fall further."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Stop breastfeeding and give formula until glucose is stable"
+        },
+        "rationale": {
+          "en": "Incorrect. Breastfeeding should continue; supplementation is added only if intake is inadequate."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "For an at-risk newborn who can feed, treat low glucose with warmth, dextrose gel per protocol and an early feed, then recheck. Escalate to IV dextrose if glucose stays low or neurologic signs appear."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/24-2-care-of-common-problems-in-the-newborn",
+        "section": "24.2 Care of Common Problems in the Newborn",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: the glucose thresholds in the case protocol (2.6 and 1.8 mmol/L) and the dextrose gel dose follow common Canadian practice; verify against the current CPS position statement on newborns at risk of low blood glucose and the unit policy."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-013-5",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-013",
+    "ncjmm": "take-action",
+    "type": "mcq",
+    "category": "safety-ipc",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which action should the nurse take when starting phototherapy?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "Day 2, 40 hours of age"
+      },
+      "text": {
+        "en": "Pre-feed glucose 2.9 to 3.4 mmol/L on the last 3 checks. Jaundice on the face and chest. Total serum bilirubin 255 µmol/L, above the phototherapy line for age and risk. Provider orders phototherapy."
+      }
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Apply moisturizing lotion to protect the skin under the lights"
+        },
+        "rationale": {
+          "en": "Incorrect. Lotions and oils can cause burns under phototherapy lights."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Cover the eyes with shields and undress the newborn to the diaper"
+        },
+        "rationale": {
+          "en": "Correct. Eye shields protect the retinas, and exposing as much skin as possible makes treatment more effective."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Limit breastfeeding to every 4 hours so the newborn stays under the lights"
+        },
+        "rationale": {
+          "en": "Incorrect. Feed about every 2 to 3 hours; good intake helps the newborn pass bilirubin in stool and prevents dehydration."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Leave the lights on while blood is drawn for bilirubin"
+        },
+        "rationale": {
+          "en": "Incorrect. Turn the lights off during the blood draw because light exposure alters the bilirubin result."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "During phototherapy, protect the eyes, maximize skin exposure, feed often, monitor temperature and hydration, and turn the lights off for bilirubin blood draws."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/24-2-care-of-common-problems-in-the-newborn",
+        "section": "24.2 Care of Common Problems in the Newborn",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Jaundice in newborns (Caring for Kids)",
+        "publisher": "Canadian Paediatric Society",
+        "url": "https://caringforkids.cps.ca/handouts/pregnancy-and-babies/jaundice_in_newborns",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: bilirubin value and phototherapy threshold are illustrative; verify against the current CPS hyperbilirubinemia guideline nomogram."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-013-6",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-013",
+    "ncjmm": "evaluate-outcomes",
+    "type": "matrix",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "On day 3, the nurse evaluates the newborn. For each finding, indicate whether it shows improvement or requires follow-up."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "6 wet diapers and 4 yellow, seedy stools in 24 hours"
+        },
+        "rationale": {
+          "en": "Good output shows adequate intake, and stooling removes bilirubin."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "Total serum bilirubin down from 255 to 190 µmol/L"
+        },
+        "rationale": {
+          "en": "A falling bilirubin shows phototherapy is working."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Axillary temperature 37.9 °C under the lights"
+        },
+        "rationale": {
+          "en": "Phototherapy can overheat the newborn; a raised temperature can also signal infection and must be reported."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "Feeds every 2 to 3 hours with audible swallowing"
+        },
+        "rationale": {
+          "en": "Frequent, effective feeding supports hydration and bilirubin removal."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Weight 11% below birth weight"
+        },
+        "rationale": {
+          "en": "Losing more than 10% of birth weight suggests poor intake and needs a feeding assessment and report."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Pre-feed blood glucose 3.4 mmol/L"
+        },
+        "rationale": {
+          "en": "A stable pre-feed glucose shows the hypoglycemia has resolved."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Shows improvement"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Requires follow-up"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c2",
+      "r4": "c1",
+      "r5": "c2",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "Evaluate a newborn on phototherapy by bilirubin trend, intake and output, weight loss and temperature. Weight loss over 10% or a raised temperature needs follow-up."
+    },
+    "references": [
+      {
+        "title": "Maternal-Newborn Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/maternal-newborn-nursing/pages/24-2-care-of-common-problems-in-the-newborn",
+        "section": "24.2 Care of Common Problems in the Newborn",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Jaundice in newborns (Caring for Kids)",
+        "publisher": "Canadian Paediatric Society",
+        "url": "https://caringforkids.cps.ca/handouts/pregnancy-and-babies/jaundice_in_newborns",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-014-1",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-014",
+    "ncjmm": "recognize-cues",
+    "type": "matrix",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "For each finding, indicate whether it requires follow-up or is expected for this child."
+    },
+    "rows": [
+      {
+        "id": "r1",
+        "text": {
+          "en": "1 wet diaper in the past 12 hours"
+        },
+        "rationale": {
+          "en": "Fewer than 4 wet diapers in 24 hours in a young child is a sign of dehydration."
+        }
+      },
+      {
+        "id": "r2",
+        "text": {
+          "en": "HR 150/min"
+        },
+        "rationale": {
+          "en": "Tachycardia is an early compensation for low circulating volume in children."
+        }
+      },
+      {
+        "id": "r3",
+        "text": {
+          "en": "Capillary refill 3 seconds"
+        },
+        "rationale": {
+          "en": "Delayed capillary refill shows reduced peripheral perfusion."
+        }
+      },
+      {
+        "id": "r4",
+        "text": {
+          "en": "RR 30/min"
+        },
+        "rationale": {
+          "en": "This rate is within the normal range for an 18-month-old."
+        }
+      },
+      {
+        "id": "r5",
+        "text": {
+          "en": "Irritable but consolable by a parent"
+        },
+        "rationale": {
+          "en": "A sick toddler who can be comforted is reassuring; lethargy or inconsolability would be concerning."
+        }
+      },
+      {
+        "id": "r6",
+        "text": {
+          "en": "Weight 11.0 kg (12.0 kg last week)"
+        },
+        "rationale": {
+          "en": "Acute weight loss in illness reflects fluid loss and is used to estimate how dehydrated the child is."
+        }
+      }
+    ],
+    "columns": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Requires follow-up"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Expected or not concerning"
+        }
+      }
+    ],
+    "multi": false,
+    "answer": {
+      "r1": "c1",
+      "r2": "c1",
+      "r3": "c1",
+      "r4": "c2",
+      "r5": "c2",
+      "r6": "c1"
+    },
+    "rationale": {
+      "en": "Signs of dehydration in young children include fewer wet diapers, no tears, dry mouth, sunken eyes, tachycardia, delayed capillary refill and acute weight loss."
+    },
+    "references": [
+      {
+        "title": "Dehydration and diarrhea in children: Prevention and treatment (Caring for Kids)",
+        "publisher": "Canadian Paediatric Society",
+        "url": "https://caringforkids.cps.ca/handouts/health-conditions-and-treatments/dehydration_and_diarrhea",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-014-2",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-014",
+    "ncjmm": "analyze-cues",
+    "type": "cloze",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "Complete the statement by choosing from the lists of options."
+    },
+    "template": {
+      "en": "The child has lost about [[b1]] of body weight, which is consistent with [[b2]] dehydration. The potassium of 3.3 mmol/L and bicarbonate of 17 mmol/L are most likely due to [[b3]]."
+    },
+    "blanks": [
+      {
+        "id": "b1",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2%"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "8%"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "15%"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "The child lost 1.0 kg from 12.0 kg: 1.0 ÷ 12.0 × 100 = about 8%."
+        }
+      },
+      {
+        "id": "b2",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "mild"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "moderate"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "severe"
+            }
+          }
+        ],
+        "answer": "b",
+        "rationale": {
+          "en": "A loss of about 6 to 9% with tachycardia, dry membranes, no tears and delayed capillary refill fits moderate dehydration. Severe dehydration shows signs of shock."
+        }
+      },
+      {
+        "id": "b3",
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "losses of potassium and bicarbonate in diarrheal stool"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "drinking too much oral rehydration solution"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "reduced potassium excretion by the kidneys"
+            }
+          }
+        ],
+        "answer": "a",
+        "rationale": {
+          "en": "Diarrheal stool is rich in potassium and bicarbonate, so ongoing losses cause hypokalemia and metabolic acidosis."
+        }
+      }
+    ],
+    "rationale": {
+      "en": "Acute weight change estimates the fluid deficit in children. Diarrhea commonly causes low potassium and a low bicarbonate (metabolic acidosis)."
+    },
+    "references": [
+      {
+        "title": "Dehydration and diarrhea in children: Prevention and treatment (Caring for Kids)",
+        "publisher": "Canadian Paediatric Society",
+        "url": "https://caringforkids.cps.ca/handouts/health-conditions-and-treatments/dehydration_and_diarrhea",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: verify the percentage cut-offs for mild, moderate and severe dehydration against a current Canadian pediatric source (e.g., CPS)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-014-3",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-014",
+    "ncjmm": "prioritize-hypotheses",
+    "type": "bowtie",
+    "category": "physiological-adaptation",
+    "difficulty": 3,
+    "stem": {
+      "en": "Complete the diagram by selecting the condition the child is most likely experiencing, 2 actions the nurse should take to address it, and 2 parameters the nurse should monitor to assess progress."
+    },
+    "bowtie": {
+      "conditions": [
+        {
+          "id": "c1",
+          "text": {
+            "en": "Moderate dehydration from acute gastroenteritis"
+          },
+          "rationale": {
+            "en": "Correct. Vomiting and watery diarrhea after daycare exposure, with about 8% weight loss and clinical signs of dehydration."
+          }
+        },
+        {
+          "id": "c2",
+          "text": {
+            "en": "Intussusception"
+          },
+          "rationale": {
+            "en": "Incorrect. There are no bloody \"currant jelly\" stools or episodes of severe colicky pain."
+          }
+        },
+        {
+          "id": "c3",
+          "text": {
+            "en": "Diabetic ketoacidosis"
+          },
+          "rationale": {
+            "en": "Incorrect. Blood glucose is 3.9 mmol/L, which rules out DKA."
+          }
+        },
+        {
+          "id": "c4",
+          "text": {
+            "en": "Hypertrophic pyloric stenosis"
+          },
+          "rationale": {
+            "en": "Incorrect. Pyloric stenosis occurs in young infants and causes projectile vomiting without diarrhea."
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "a1",
+          "text": {
+            "en": "Give oral rehydration solution in small, frequent amounts by syringe or spoon"
+          },
+          "rationale": {
+            "en": "Correct. ORS is first-line for mild to moderate dehydration, and small amounts are better tolerated when vomiting."
+          }
+        },
+        {
+          "id": "a2",
+          "text": {
+            "en": "Weigh diapers and record intake and output"
+          },
+          "rationale": {
+            "en": "Correct. Accurate intake and output show whether replacement is keeping up with losses."
+          }
+        },
+        {
+          "id": "a3",
+          "text": {
+            "en": "Offer apple juice or a sports drink"
+          },
+          "rationale": {
+            "en": "Incorrect. Sugary drinks have too much sugar and too little sodium and can worsen diarrhea."
+          }
+        },
+        {
+          "id": "a4",
+          "text": {
+            "en": "Withhold all fluids for 4 hours to rest the gut"
+          },
+          "rationale": {
+            "en": "Incorrect. Withholding fluids worsens dehydration."
+          }
+        },
+        {
+          "id": "a5",
+          "text": {
+            "en": "Give an over-the-counter antidiarrheal medicine"
+          },
+          "rationale": {
+            "en": "Incorrect. Antidiarrheals are not recommended for young children without a prescriber's advice."
+          }
+        }
+      ],
+      "parameters": [
+        {
+          "id": "p1",
+          "text": {
+            "en": "Number of wet diapers (urine output)"
+          },
+          "rationale": {
+            "en": "Correct. Urine output is a key sign of rehydration."
+          }
+        },
+        {
+          "id": "p2",
+          "text": {
+            "en": "Heart rate and capillary refill"
+          },
+          "rationale": {
+            "en": "Correct. A falling heart rate and faster capillary refill show improved circulating volume."
+          }
+        },
+        {
+          "id": "p3",
+          "text": {
+            "en": "Head circumference"
+          },
+          "rationale": {
+            "en": "Incorrect. Head circumference tracks growth, not hydration."
+          }
+        },
+        {
+          "id": "p4",
+          "text": {
+            "en": "Serum bilirubin"
+          },
+          "rationale": {
+            "en": "Incorrect. Bilirubin is not related to this child's problem."
+          }
+        },
+        {
+          "id": "p5",
+          "text": {
+            "en": "Developmental milestones"
+          },
+          "rationale": {
+            "en": "Incorrect. Development is assessed at well-child visits, not to track rehydration."
+          }
+        }
+      ]
+    },
+    "answer": {
+      "condition": "c1",
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    },
+    "rationale": {
+      "en": "Moderate dehydration from gastroenteritis is treated first with ORS in small, frequent amounts. Track urine output, heart rate and capillary refill to judge the response."
+    },
+    "references": [
+      {
+        "title": "Dehydration and diarrhea in children: Prevention and treatment (Caring for Kids)",
+        "publisher": "Canadian Paediatric Society",
+        "url": "https://caringforkids.cps.ca/handouts/health-conditions-and-treatments/dehydration_and_diarrhea",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-014-4",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-014",
+    "ncjmm": "generate-solutions",
+    "type": "sata",
+    "category": "basic-care",
+    "difficulty": 1,
+    "stem": {
+      "en": "The nurse teaches the parents how to give oral rehydration during the trial and at home. Which instructions should the nurse include? Select all that apply."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "If the child vomits, pause, then give about 15 mL every 10 to 15 minutes and slowly increase"
+        },
+        "rationale": {
+          "en": "Correct. Small amounts given often are absorbed even when the child is vomiting."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Use a commercial ORS rather than juice, pop, broth or plain water"
+        },
+        "rationale": {
+          "en": "Correct. ORS has the right balance of sodium and glucose; the other drinks do not."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Offer ORS by cup, spoon, syringe or as frozen ORS pops if the child refuses a bottle"
+        },
+        "rationale": {
+          "en": "Correct. Different methods help a reluctant toddler take enough fluid."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Restart the child's usual diet in small, frequent amounts once vomiting eases"
+        },
+        "rationale": {
+          "en": "Correct. Early return to normal food supports recovery and does not worsen diarrhea."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Give only clear fluids and no food for 48 hours"
+        },
+        "rationale": {
+          "en": "Incorrect. Long restriction is not recommended and delays nutritional recovery."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Give an over-the-counter antidiarrheal to stop the diarrhea"
+        },
+        "rationale": {
+          "en": "Incorrect. Parents should check with a doctor before giving any medicine to stop diarrhea."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Oral rehydration uses a commercial ORS in small, frequent amounts, with early return to the usual diet. Avoid sugary drinks and medicines to stop diarrhea unless a doctor advises them."
+    },
+    "references": [
+      {
+        "title": "Dehydration and diarrhea in children: Prevention and treatment (Caring for Kids)",
+        "publisher": "Canadian Paediatric Society",
+        "url": "https://caringforkids.cps.ca/handouts/health-conditions-and-treatments/dehydration_and_diarrhea",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-014-5",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-014",
+    "ncjmm": "take-action",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "How many millilitres should the nurse program for the IV bolus?"
+    },
+    "exhibit": {
+      "title": {
+        "en": "1300 h update"
+      },
+      "text": {
+        "en": "The child vomited after most ORS attempts over 2 hours. No wet diapers since arrival. HR 158/min, capillary refill 4 seconds, child is lethargic. The provider orders 0.9% sodium chloride 20 mL/kg IV bolus. Current weight 11.0 kg."
+      }
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "22 mL"
+        },
+        "rationale": {
+          "en": "Incorrect. This is 2 mL/kg; the decimal place has been misplaced."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "110 mL"
+        },
+        "rationale": {
+          "en": "Incorrect. This is 10 mL/kg, half of the ordered volume."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "220 mL"
+        },
+        "rationale": {
+          "en": "Correct. 20 mL/kg × 11.0 kg = 220 mL."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "440 mL"
+        },
+        "rationale": {
+          "en": "Incorrect. This is 40 mL/kg, twice the ordered volume."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "When ORS fails or the child shows worsening perfusion, an isotonic bolus is given by weight. Always calculate pediatric fluids in mL/kg and double-check the result."
+    },
+    "references": [
+      {
+        "title": "Dehydration and diarrhea in children: Prevention and treatment (Caring for Kids)",
+        "publisher": "Canadian Paediatric Society",
+        "url": "https://caringforkids.cps.ca/handouts/health-conditions-and-treatments/dehydration_and_diarrhea",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "nclex-rn-case-014-6",
+    "exam": "nclex-rn",
+    "caseId": "nclex-rn-case-014",
+    "ncjmm": "evaluate-outcomes",
+    "type": "highlight",
+    "category": "basic-care",
+    "difficulty": 2,
+    "stem": {
+      "en": "The nurse reassesses the child after the bolus and ORS. Highlight the findings that show the child's hydration has improved."
+    },
+    "segments": [
+      {
+        "id": "s1",
+        "text": {
+          "en": "1700 h reassessment: "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": {
+          "en": "Two wet diapers since the bolus"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Urine output has returned, which shows better kidney perfusion."
+        }
+      },
+      {
+        "id": "s3",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s4",
+        "text": {
+          "en": "HR 118/min"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "The heart rate is back in the normal range, so compensatory tachycardia has resolved."
+        }
+      },
+      {
+        "id": "s5",
+        "text": {
+          "en": ", "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s6",
+        "text": {
+          "en": "capillary refill less than 2 seconds"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Normal capillary refill shows restored peripheral perfusion."
+        }
+      },
+      {
+        "id": "s7",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s8",
+        "text": {
+          "en": "Tears present when crying"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Tears show improved hydration."
+        }
+      },
+      {
+        "id": "s9",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s10",
+        "text": {
+          "en": "One loose stool"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Ongoing diarrhea is expected for some days and does not measure hydration; losses are replaced with ORS."
+        }
+      },
+      {
+        "id": "s11",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s12",
+        "text": {
+          "en": "Temperature 37.9 °C"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Temperature reflects the infection, not hydration status."
+        }
+      },
+      {
+        "id": "s13",
+        "text": {
+          "en": ". "
+        },
+        "selectable": false
+      },
+      {
+        "id": "s14",
+        "text": {
+          "en": "Drinking ORS from a cup without vomiting"
+        },
+        "selectable": true,
+        "rationale": {
+          "en": "Tolerating oral fluids shows the child can now keep up with losses by mouth."
+        }
+      },
+      {
+        "id": "s15",
+        "text": {
+          "en": "."
+        },
+        "selectable": false
+      }
+    ],
+    "answer": [
+      "s2",
+      "s4",
+      "s6",
+      "s8",
+      "s14"
+    ],
+    "rationale": {
+      "en": "Improved hydration in a child shows as restored urine output, normal heart rate and capillary refill, tears, moist membranes and tolerance of oral fluids."
+    },
+    "references": [
+      {
+        "title": "Dehydration and diarrhea in children: Prevention and treatment (Caring for Kids)",
+        "publisher": "Canadian Paediatric Society",
+        "url": "https://caringforkids.cps.ca/handouts/health-conditions-and-treatments/dehydration_and_diarrhea",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

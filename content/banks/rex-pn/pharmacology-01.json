@@ -1,0 +1,1918 @@
+[
+  {
+    "id": "rex-pn-pharmacology-001",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN on a medical unit is about to give a scheduled oral medication to a client in bed 4B. Which method of identifying the client is most appropriate?",
+      "fr": "Une IAA d'une unité de médecine s'apprête à administrer un médicament oral prévu au client du lit 4B. Quelle méthode d'identification du client est la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Confirm that the room and bed number on the MAR match the client's location",
+          "fr": "Vérifier que le numéro de chambre et de lit inscrit au registre d'administration des médicaments (RAM) correspond à l'emplacement du client"
+        },
+        "rationale": {
+          "en": "Incorrect. A room or bed number is not a valid identifier; clients are moved and beds are reassigned.",
+          "fr": "Incorrect. Le numéro de chambre ou de lit n'est pas un identifiant valide; les clients changent de chambre et les lits sont réattribués."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask the client to state their full name and date of birth, and compare them with the identification band and the MAR",
+          "fr": "Demander au client de dire son nom complet et sa date de naissance, puis les comparer au bracelet d'identité et au RAM"
+        },
+        "rationale": {
+          "en": "Correct. Two client-specific identifiers (such as full name and date of birth), confirmed against the armband and the MAR, are required before every administration.",
+          "fr": "Bonne réponse. Deux identifiants propres au client (p. ex. nom complet et date de naissance), comparés au bracelet et au RAM, sont requis avant chaque administration."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the client, 'Are you Mr. Chen?' and proceed if the client nods",
+          "fr": "Demander au client « Êtes-vous M. Chen? » et poursuivre s'il fait signe que oui"
+        },
+        "rationale": {
+          "en": "Incorrect. A closed question invites a confused, drowsy or hard-of-hearing client to agree with the wrong name.",
+          "fr": "Incorrect. Une question fermée peut amener un client confus, somnolent ou malentendant à accepter un nom erroné."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Check the name card posted above the bed against the MAR",
+          "fr": "Comparer l'affichette nominative au-dessus du lit avec le RAM"
+        },
+        "rationale": {
+          "en": "Incorrect. Bedside signs are not attached to the client and may be outdated; they are not an acceptable identifier.",
+          "fr": "Incorrect. Une affichette n'est pas attachée au client et peut être périmée; ce n'est pas un identifiant acceptable."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Right client is confirmed with at least two client-specific identifiers (for example, full name and date of birth) checked against the identification band and the MAR every time a medication is given. Room numbers and bed signs are never identifiers.",
+      "fr": "Le bon client se confirme à l'aide d'au moins deux identifiants propres au client (p. ex. nom complet et date de naissance) comparés au bracelet d'identité et au RAM à chaque administration. Le numéro de chambre ou l'affichette du lit ne sont jamais des identifiants."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
+        "section": "11.1 Rights of Medication Administration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-002",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "In a long-term care home, an RPN finds a new order transcribed as 'furosemide 40 mg PO' with no frequency. The resident has heart failure and mild ankle edema. What should the RPN do?",
+      "fr": "Dans un foyer de soins de longue durée, une IAA trouve une nouvelle ordonnance transcrite « furosémide 40 mg PO » sans fréquence. La résidente a une insuffisance cardiaque et un léger œdème aux chevilles. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Give the dose once daily in the morning, as is usual for diuretics",
+          "fr": "Donner la dose une fois par jour le matin, comme c'est l'usage pour les diurétiques"
+        },
+        "rationale": {
+          "en": "Incorrect. Assuming a frequency means acting without a complete order; the nurse may not fill in missing parts of an order.",
+          "fr": "Incorrect. Supposer une fréquence revient à agir sans ordonnance complète; l'infirmière ne peut pas compléter elle-même une ordonnance."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask another RPN on the unit how they would interpret the order",
+          "fr": "Demander à une autre IAA de l'unité comment elle interpréterait l'ordonnance"
+        },
+        "rationale": {
+          "en": "Incorrect. A colleague's guess does not make the order complete; only the prescriber can clarify it.",
+          "fr": "Incorrect. L'avis d'une collègue ne rend pas l'ordonnance complète; seul le prescripteur peut la clarifier."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Withhold the medication and contact the prescriber to clarify the order before giving it",
+          "fr": "Ne pas administrer le médicament et joindre le prescripteur pour clarifier l'ordonnance avant de l'administrer"
+        },
+        "rationale": {
+          "en": "Correct. CNO's Medication standard states that when an order is unclear, incomplete or inappropriate, the nurse must not carry it out and must follow up with the prescriber in a timely manner.",
+          "fr": "Bonne réponse. La norme Médicaments de l'Ordre des infirmières et infirmiers de l'Ontario précise que, devant une ordonnance imprécise, incomplète ou inappropriée, l'infirmière ne l'exécute pas et fait un suivi rapide auprès du prescripteur."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give the dose now and document 'frequency not specified' in the progress notes",
+          "fr": "Donner la dose maintenant et noter « fréquence non précisée » dans les notes d'évolution"
+        },
+        "rationale": {
+          "en": "Incorrect. Documenting the problem does not make it safe to give a medication from an incomplete order.",
+          "fr": "Incorrect. Documenter le problème ne rend pas sécuritaire l'administration d'un médicament à partir d'une ordonnance incomplète."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Nurses accept only orders that are clear, complete and appropriate. A missing frequency, dose, route or drug name means the order cannot be carried out until the prescriber clarifies it; follow up promptly so treatment is not unduly delayed.",
+      "fr": "L'infirmière n'accepte que des ordonnances claires, complètes et appropriées. S'il manque la fréquence, la dose, la voie ou le nom du médicament, l'ordonnance ne peut être exécutée tant que le prescripteur ne l'a pas clarifiée; le suivi doit être rapide pour ne pas retarder le traitement."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Medication",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41007_medication.pdf",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
+        "section": "11.1 Rights of Medication Administration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-003",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN is giving morning medications from an automated dispensing cabinet. At which points should the RPN compare the medication label with the MAR to complete the three checks? Select all that apply.",
+      "fr": "Une IAA administre les médicaments du matin à partir d'un distributeur automatisé. À quels moments doit-elle comparer l'étiquette du médicament avec le RAM pour effectuer les trois vérifications? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "When removing the medication from the dispensing cabinet",
+          "fr": "Au moment de retirer le médicament du distributeur"
+        },
+        "rationale": {
+          "en": "Correct. The first check is done when the medication is obtained from storage.",
+          "fr": "Bonne réponse. La première vérification se fait au moment où le médicament est pris dans le lieu d'entreposage."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "While preparing the dose (pouring, drawing up or opening the package)",
+          "fr": "Pendant la préparation de la dose (verser, prélever ou ouvrir l'emballage)"
+        },
+        "rationale": {
+          "en": "Correct. The second check is done during preparation, before the dose is altered or drawn up.",
+          "fr": "Bonne réponse. La deuxième vérification se fait pendant la préparation, avant de prélever ou de modifier la dose."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "At the bedside, immediately before giving the medication to the client",
+          "fr": "Au chevet, juste avant de donner le médicament au client"
+        },
+        "rationale": {
+          "en": "Correct. The third check is done at the bedside, together with client identification, before administration.",
+          "fr": "Bonne réponse. La troisième vérification se fait au chevet, avec l'identification du client, avant l'administration."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "After the client has swallowed the medication",
+          "fr": "Après que le client a avalé le médicament"
+        },
+        "rationale": {
+          "en": "Incorrect. A check after administration cannot prevent an error from reaching the client.",
+          "fr": "Incorrect. Une vérification après l'administration ne peut pas empêcher une erreur d'atteindre le client."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "When documenting all medications at the end of the shift",
+          "fr": "Au moment de documenter tous les médicaments à la fin du quart"
+        },
+        "rationale": {
+          "en": "Incorrect. Documentation should be done right after administration, and checking at the end of the shift is too late to prevent errors.",
+          "fr": "Incorrect. La documentation se fait immédiatement après l'administration, et vérifier en fin de quart est trop tard pour prévenir une erreur."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Only when the medication is on the high-alert list",
+          "fr": "Seulement lorsque le médicament figure sur la liste des médicaments de niveau d'alerte élevé"
+        },
+        "rationale": {
+          "en": "Incorrect. The three checks apply to every medication; high-alert medications need additional safeguards on top of them.",
+          "fr": "Incorrect. Les trois vérifications s'appliquent à tous les médicaments; les médicaments de niveau d'alerte élevé exigent des mesures supplémentaires en plus."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Confirm the rights of medication administration at three checkpoints: when the medication is obtained, when it is prepared and at the bedside before it is given, comparing the label with the order or MAR each time.",
+      "fr": "Les « bons » de l'administration des médicaments se confirment à trois moments : quand on prend le médicament, quand on le prépare et au chevet avant de le donner, en comparant chaque fois l'étiquette avec l'ordonnance ou le RAM."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
+        "section": "11.1 Rights of Medication Administration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-004",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "Order: metoprolol 37.5 mg PO BID. Available: metoprolol 25 mg scored tablets. How many tablets should the RPN give per dose?",
+      "fr": "Ordonnance : métoprolol 37,5 mg PO BID. Disponible : comprimés sécables de métoprolol à 25 mg. Combien de comprimés l'IAA doit-elle donner par dose?"
+    },
+    "answer": {
+      "value": 1.5,
+      "tolerance": 0,
+      "unit": "tab"
+    },
+    "rationale": {
+      "en": "Desired ÷ have × quantity: 37.5 mg ÷ 25 mg × 1 tablet = 1.5 tablets. Only scored tablets may be split, ideally with a pill splitter.",
+      "fr": "Dose prescrite ÷ dose disponible × quantité : 37,5 mg ÷ 25 mg × 1 comprimé = 1,5 comprimé. Seuls les comprimés sécables peuvent être coupés, idéalement avec un coupe-comprimés."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing",
+        "section": "11.2 Dosing",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/12-1-administering-oral-medications",
+        "section": "12.1 Administering Oral Medications",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-005",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "Order: cephalexin 375 mg PO q6h. Available: cephalexin oral suspension 250 mg/5 mL. How many mL should the RPN give per dose? Round to the nearest tenth if needed.",
+      "fr": "Ordonnance : céphalexine 375 mg PO q6h. Disponible : suspension orale de céphalexine à 250 mg/5 mL. Combien de mL l'IAA doit-elle donner par dose? Arrondir au dixième près au besoin."
+    },
+    "answer": {
+      "value": 7.5,
+      "tolerance": 0.01,
+      "unit": "mL"
+    },
+    "rationale": {
+      "en": "Desired ÷ have × quantity: 375 mg ÷ 250 mg × 5 mL = 7.5 mL. Shake the suspension well and measure it with an oral syringe or dosing cup, never a household spoon.",
+      "fr": "Dose prescrite ÷ dose disponible × quantité : 375 mg ÷ 250 mg × 5 mL = 7,5 mL. Bien agiter la suspension et la mesurer avec une seringue orale ou un godet gradué, jamais une cuillère de cuisine."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing",
+        "section": "11.2 Dosing",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/12-1-administering-oral-medications",
+        "section": "12.1 Administering Oral Medications",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-006",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN will give an IM injection into the ventrogluteal site of an adult client lying on their side. Which hand placement correctly locates the injection site?",
+      "fr": "Une IAA doit faire une injection IM dans le site ventro-fessier d'une cliente adulte couchée sur le côté. Quel positionnement de la main permet de repérer correctement le point d'injection?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Palm on the greater trochanter, index finger on the anterior superior iliac spine and middle finger spread toward the iliac crest; inject in the centre of the V",
+          "fr": "Paume sur le grand trochanter, index sur l'épine iliaque antéro-supérieure et majeur écarté vers la crête iliaque; injecter au centre du V"
+        },
+        "rationale": {
+          "en": "Correct. These landmarks locate the gluteus medius away from major nerves and vessels; the ventrogluteal site is one of the safest IM sites in adults.",
+          "fr": "Bonne réponse. Ces repères situent le moyen fessier, loin des gros nerfs et vaisseaux; le site ventro-fessier est l'un des plus sécuritaires chez l'adulte."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Divide the buttock into quadrants and inject into the upper outer quadrant",
+          "fr": "Diviser la fesse en quadrants et injecter dans le quadrant supéro-externe"
+        },
+        "rationale": {
+          "en": "Incorrect. This describes the dorsogluteal site, which is avoided because of the risk of sciatic nerve injury.",
+          "fr": "Incorrect. Cela décrit le site dorso-fessier, qu'on évite à cause du risque de lésion du nerf sciatique."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Place three fingerbreadths below the acromion process and inject in the middle of the muscle",
+          "fr": "Placer trois travers de doigt sous l'acromion et injecter au centre du muscle"
+        },
+        "rationale": {
+          "en": "Incorrect. This locates the deltoid site, not the ventrogluteal site.",
+          "fr": "Incorrect. Ces repères situent le deltoïde, et non le site ventro-fessier."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Place one hand's breadth below the greater trochanter and one above the knee; inject into the middle third of the anterolateral thigh",
+          "fr": "Placer une main sous le grand trochanter et une au-dessus du genou; injecter dans le tiers moyen de la face antérolatérale de la cuisse"
+        },
+        "rationale": {
+          "en": "Incorrect. This locates the vastus lateralis, the preferred site for infants, not the ventrogluteal site.",
+          "fr": "Incorrect. Ces repères situent le vaste externe, site privilégié chez le nourrisson, et non le site ventro-fessier."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "The ventrogluteal site is found with the palm on the greater trochanter, the index finger toward the anterior superior iliac spine and the middle finger toward the iliac crest. Avoid the dorsogluteal site unless specifically recommended.",
+      "fr": "Le site ventro-fessier se repère avec la paume sur le grand trochanter, l'index vers l'épine iliaque antéro-supérieure et le majeur vers la crête iliaque. On évite le site dorso-fessier sauf indication particulière."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/12-6-administering-intramuscular-injections",
+        "section": "12.6 Administering Intramuscular Injections",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-007",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN is using the Z-track method to give an irritating medication by IM injection. Which action is correct?",
+      "fr": "Une IAA utilise la technique en Z pour administrer par voie IM un médicament irritant. Quelle action est correcte?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Massage the site firmly after the injection to disperse the medication",
+          "fr": "Masser fermement le site après l'injection pour disperser le médicament"
+        },
+        "rationale": {
+          "en": "Incorrect. Massaging can force the irritating medication back into subcutaneous tissue, defeating the purpose of the Z-track.",
+          "fr": "Incorrect. Masser peut refouler le médicament irritant dans le tissu sous-cutané, ce qui annule l'effet de la technique en Z."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Release the displaced skin right after inserting the needle, before injecting",
+          "fr": "Relâcher la peau déplacée juste après l'insertion de l'aiguille, avant d'injecter"
+        },
+        "rationale": {
+          "en": "Incorrect. The skin must stay displaced until the needle is withdrawn so the track is sealed.",
+          "fr": "Incorrect. La peau doit rester déplacée jusqu'au retrait de l'aiguille pour que le trajet soit scellé."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Pinch up a fold of skin and insert the needle at a 45° angle",
+          "fr": "Pincer un pli cutané et insérer l'aiguille à 45°"
+        },
+        "rationale": {
+          "en": "Incorrect. Pinching and a 45° angle describe a subcutaneous injection; IM injections are given at 90°.",
+          "fr": "Incorrect. Le pli cutané et l'angle de 45° décrivent une injection sous-cutanée; l'injection IM se fait à 90°."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Pull the skin about 2.5 cm to the side, hold it while injecting, wait about 10 seconds, withdraw the needle, then release the skin",
+          "fr": "Tirer la peau d'environ 2,5 cm sur le côté, la maintenir pendant l'injection, attendre environ 10 secondes, retirer l'aiguille, puis relâcher la peau"
+        },
+        "rationale": {
+          "en": "Correct. Displacing the skin and releasing it only after withdrawal seals the needle track and prevents leakage into subcutaneous tissue.",
+          "fr": "Bonne réponse. Déplacer la peau et ne la relâcher qu'après le retrait de l'aiguille scelle le trajet et empêche la fuite dans le tissu sous-cutané."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Z-track: displace the skin about 2.5 cm laterally, inject at 90° while holding the skin, leave the needle in place about 10 seconds, withdraw at the same angle, then release. Do not massage the site.",
+      "fr": "Technique en Z : déplacer la peau d'environ 2,5 cm latéralement, injecter à 90° en la maintenant, laisser l'aiguille en place environ 10 secondes, la retirer au même angle, puis relâcher la peau. Ne pas masser le site."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/12-6-administering-intramuscular-injections",
+        "section": "12.6 Administering Intramuscular Injections",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-008",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "Order: dimenhydrinate 25 mg IM q4h PRN for nausea. Available: dimenhydrinate injection 50 mg/mL. How many mL should the RPN draw up? Round to the nearest tenth if needed.",
+      "fr": "Ordonnance : dimenhydrinate 25 mg IM q4h PRN pour les nausées. Disponible : dimenhydrinate injectable à 50 mg/mL. Combien de mL l'IAA doit-elle prélever? Arrondir au dixième près au besoin."
+    },
+    "answer": {
+      "value": 0.5,
+      "tolerance": 0.01,
+      "unit": "mL"
+    },
+    "rationale": {
+      "en": "Desired ÷ have × quantity: 25 mg ÷ 50 mg × 1 mL = 0.5 mL. Check the concentration on the vial label at each of the three checks, because injectable products come in several strengths.",
+      "fr": "Dose prescrite ÷ dose disponible × quantité : 25 mg ÷ 50 mg × 1 mL = 0,5 mL. Vérifier la concentration sur l'étiquette du flacon à chacune des trois vérifications, car les produits injectables existent en plusieurs teneurs."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing",
+        "section": "11.2 Dosing",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/12-6-administering-intramuscular-injections",
+        "section": "12.6 Administering Intramuscular Injections",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-009",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN is giving a subcutaneous injection to a thin older adult who has very little subcutaneous tissue on the abdomen. Which technique is most appropriate?",
+      "fr": "Une IAA administre une injection sous-cutanée à une personne âgée mince qui a très peu de tissu sous-cutané à l'abdomen. Quelle technique est la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Insert the needle at a 5° to 15° angle with the bevel up",
+          "fr": "Insérer l'aiguille à un angle de 5° à 15°, biseau vers le haut"
+        },
+        "rationale": {
+          "en": "Incorrect. A 5° to 15° angle places the medication in the dermis; it is the intradermal technique.",
+          "fr": "Incorrect. Un angle de 5° à 15° dépose le médicament dans le derme; c'est la technique intradermique."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Insert a 25 mm (1 inch) needle at a 90° angle",
+          "fr": "Insérer une aiguille de 25 mm (1 po) à un angle de 90°"
+        },
+        "rationale": {
+          "en": "Incorrect. A 25 mm needle at 90° in a thin client is likely to reach muscle, not subcutaneous tissue.",
+          "fr": "Incorrect. Une aiguille de 25 mm à 90° chez une personne mince risque d'atteindre le muscle plutôt que le tissu sous-cutané."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Pinch up the skin and insert a short subcutaneous needle at a 45° angle",
+          "fr": "Pincer la peau et insérer une aiguille sous-cutanée courte à un angle de 45°"
+        },
+        "rationale": {
+          "en": "Correct. A 45° angle is used for clients with minimal subcutaneous fat; pinching lifts the tissue away from muscle.",
+          "fr": "Bonne réponse. On utilise un angle de 45° chez les personnes qui ont peu de tissu adipeux; le pli cutané éloigne le tissu du muscle."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Insert the needle at 90° and aspirate for a blood return before injecting",
+          "fr": "Insérer l'aiguille à 90° et aspirer pour vérifier le retour sanguin avant d'injecter"
+        },
+        "rationale": {
+          "en": "Incorrect. Aspiration is not needed for subcutaneous injections, and 90° is for clients with adequate fatty tissue.",
+          "fr": "Incorrect. L'aspiration n'est pas nécessaire pour une injection sous-cutanée, et l'angle de 90° convient aux personnes qui ont suffisamment de tissu adipeux."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Subcutaneous injections use a short, fine needle (about 9.5 to 16 mm, 25 to 30 gauge), usually no more than 1 mL, at 90° when there is adequate fat or 45° when there is little. Aspiration is not required.",
+      "fr": "L'injection sous-cutanée se fait avec une aiguille courte et fine (environ 9,5 à 16 mm, calibre 25 à 30), habituellement 1 mL au maximum, à 90° si le tissu adipeux est suffisant ou à 45° s'il est mince. L'aspiration n'est pas requise."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/12-5-administering-subcutaneous-injections",
+        "section": "12.5 Administering Subcutaneous Injections",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-010",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN is preparing to give heparin 5000 units subcut to a client on a surgical unit. Which actions are appropriate? Select all that apply.",
+      "fr": "Une IAA se prépare à administrer de l'héparine 5000 unités par voie sous-cutanée à une cliente d'une unité de chirurgie. Quelles actions sont appropriées? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Choose a site on the abdomen at least 5 cm from the umbilicus",
+          "fr": "Choisir un site sur l'abdomen à au moins 5 cm du nombril"
+        },
+        "rationale": {
+          "en": "Correct. Heparin is given in the abdomen at least 5 cm (2 in) from the umbilicus.",
+          "fr": "Bonne réponse. L'héparine s'injecte dans l'abdomen à au moins 5 cm du nombril."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Massage the site after the injection to help absorption",
+          "fr": "Masser le site après l'injection pour favoriser l'absorption"
+        },
+        "rationale": {
+          "en": "Incorrect. Massaging after heparin can cause a hematoma.",
+          "fr": "Incorrect. Masser après une injection d'héparine peut causer un hématome."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Inject the medication slowly",
+          "fr": "Injecter le médicament lentement"
+        },
+        "rationale": {
+          "en": "Correct. Slow injection reduces pressure, capillary bleeding and pain.",
+          "fr": "Bonne réponse. Une injection lente réduit la pression, le saignement capillaire et la douleur."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Review recent coagulation results and the platelet count as required by agency policy",
+          "fr": "Consulter les résultats récents de coagulation et la numération plaquettaire selon la politique de l'établissement"
+        },
+        "rationale": {
+          "en": "Correct. Reviewing aPTT and platelet trends helps detect excessive anticoagulation and heparin-induced thrombocytopenia.",
+          "fr": "Bonne réponse. Le suivi du TCA et des plaquettes aide à détecter une anticoagulation excessive et la thrombocytopénie induite par l'héparine."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Aspirate for a blood return before injecting",
+          "fr": "Aspirer pour vérifier le retour sanguin avant d'injecter"
+        },
+        "rationale": {
+          "en": "Incorrect. Aspiration is not needed for subcutaneous injections and increases tissue trauma and bruising with heparin.",
+          "fr": "Incorrect. L'aspiration n'est pas nécessaire en sous-cutané et augmente le traumatisme tissulaire et les ecchymoses avec l'héparine."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Apply a warm compress to the site to prevent bruising",
+          "fr": "Appliquer une compresse chaude sur le site pour prévenir les ecchymoses"
+        },
+        "rationale": {
+          "en": "Incorrect. Heat increases local blood flow and does not prevent bruising; only gentle pressure without rubbing is recommended.",
+          "fr": "Incorrect. La chaleur augmente le débit sanguin local et ne prévient pas les ecchymoses; on recommande seulement une légère pression, sans frotter."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Subcutaneous heparin: abdomen at least 5 cm from the umbilicus, inject slowly, no aspiration and no massage, and review aPTT and platelets per policy. Because concentrations vary, a second nurse often double-checks the dose.",
+      "fr": "Héparine sous-cutanée : abdomen à au moins 5 cm du nombril, injection lente, sans aspiration ni massage, et suivi du TCA et des plaquettes selon la politique. Comme les concentrations varient, une deuxième infirmière vérifie souvent la dose."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/12-5-administering-subcutaneous-injections",
+        "section": "12.5 Administering Subcutaneous Injections",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/20-2-anticoagulants",
+        "section": "20.2 Anticoagulants",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-011",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN is giving an intradermal injection on the inner forearm. Which technique is correct?",
+      "fr": "Une IAA administre une injection intradermique à la face interne de l'avant-bras. Quelle technique est correcte?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Insert the needle at 45° and inject quickly",
+          "fr": "Insérer l'aiguille à 45° et injecter rapidement"
+        },
+        "rationale": {
+          "en": "Incorrect. A 45° angle places the medication in subcutaneous tissue.",
+          "fr": "Incorrect. Un angle de 45° dépose le médicament dans le tissu sous-cutané."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Insert the needle bevel up at 5° to 15° and inject slowly until a small bleb forms",
+          "fr": "Insérer l'aiguille biseau vers le haut à 5° à 15° et injecter lentement jusqu'à la formation d'une petite papule"
+        },
+        "rationale": {
+          "en": "Correct. The shallow angle places the medication in the dermis, and a raised bleb (wheal) confirms correct placement.",
+          "fr": "Bonne réponse. L'angle très faible dépose le médicament dans le derme, et une papule surélevée confirme le bon positionnement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Insert the needle at 90° and aspirate before injecting",
+          "fr": "Insérer l'aiguille à 90° et aspirer avant d'injecter"
+        },
+        "rationale": {
+          "en": "Incorrect. A 90° angle is for IM or some subcutaneous injections; aspiration is not needed in the dermis.",
+          "fr": "Incorrect. L'angle de 90° est pour l'injection IM ou certaines injections sous-cutanées; l'aspiration est inutile dans le derme."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Insert the needle at 15° and massage the site afterward",
+          "fr": "Insérer l'aiguille à 15° et masser le site ensuite"
+        },
+        "rationale": {
+          "en": "Incorrect. Massaging can push the medication into deeper tissue and alter the result.",
+          "fr": "Incorrect. Masser peut pousser le médicament dans les tissus profonds et fausser le résultat."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Intradermal injections use a tuberculin syringe with a 26 or 27 gauge needle, bevel up at 5° to 15°, injected slowly to form a bleb. Do not aspirate or massage.",
+      "fr": "L'injection intradermique se fait avec une seringue à tuberculine et une aiguille de calibre 26 ou 27, biseau vers le haut à 5° à 15°, en injectant lentement pour former une papule. Ne pas aspirer ni masser."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/12-4-administering-intradermal-injections",
+        "section": "12.4 Administering Intradermal Injections",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-012",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client returns 48 hours after a tuberculin skin test. The RPN sees an area of redness 15 mm across with a firm, raised area 6 mm across in the centre. What should the RPN record?",
+      "fr": "Un client revient 48 heures après un test cutané à la tuberculine. L'IAA observe une rougeur de 15 mm de diamètre avec, au centre, une zone ferme et surélevée de 6 mm. Que doit-elle consigner?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "15 mm of redness",
+          "fr": "Rougeur de 15 mm"
+        },
+        "rationale": {
+          "en": "Incorrect. Redness (erythema) is not measured when reading a tuberculin skin test.",
+          "fr": "Incorrect. La rougeur (érythème) ne se mesure pas lors de la lecture du test cutané à la tuberculine."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "21 mm, the total of the redness and the raised area",
+          "fr": "21 mm, soit le total de la rougeur et de la zone surélevée"
+        },
+        "rationale": {
+          "en": "Incorrect. The measurements are not added together; only induration counts.",
+          "fr": "Incorrect. On n'additionne pas les mesures; seule l'induration compte."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "'Positive', without a measurement",
+          "fr": "« Positif », sans mesure"
+        },
+        "rationale": {
+          "en": "Incorrect. The result must be recorded in millimetres of induration; interpretation depends on the client's risk factors.",
+          "fr": "Incorrect. Le résultat doit être consigné en millimètres d'induration; son interprétation dépend des facteurs de risque du client."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "6 mm of induration",
+          "fr": "Induration de 6 mm"
+        },
+        "rationale": {
+          "en": "Correct. Only the firm, raised induration is measured, in millimetres, 48 to 72 hours after the test.",
+          "fr": "Bonne réponse. Seule l'induration ferme et surélevée se mesure, en millimètres, 48 à 72 heures après le test."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "A tuberculin skin test is read 48 to 72 hours after it is placed by measuring the induration (firm swelling) in millimetres, not the redness. If it is not read within 72 hours, it must be repeated.",
+      "fr": "Le test cutané à la tuberculine se lit 48 à 72 heures après l'injection en mesurant l'induration (enflure ferme) en millimètres, et non la rougeur. S'il n'est pas lu dans les 72 heures, il doit être refait."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/12-4-administering-intradermal-injections",
+        "section": "12.4 Administering Intradermal Injections",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-013",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client has orders for an antibiotic eye drop and an antibiotic eye ointment in the left eye at the same time. What should the RPN do?",
+      "fr": "Une cliente a des ordonnances pour un collyre antibiotique et une pommade ophtalmique antibiotique dans l'œil gauche au même moment. Que doit faire l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Instil the drops first, wait several minutes, then apply the ointment",
+          "fr": "Instiller d'abord les gouttes, attendre quelques minutes, puis appliquer la pommade"
+        },
+        "rationale": {
+          "en": "Correct. Drops go first; ointment applied first would form a film that keeps the drops from being absorbed.",
+          "fr": "Bonne réponse. Les gouttes se donnent en premier; la pommade appliquée d'abord formerait un film qui empêcherait l'absorption des gouttes."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Apply the ointment first so that it protects the cornea",
+          "fr": "Appliquer d'abord la pommade pour protéger la cornée"
+        },
+        "rationale": {
+          "en": "Incorrect. Ointment first would block absorption of the drops.",
+          "fr": "Incorrect. La pommade appliquée en premier bloquerait l'absorption des gouttes."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Mix the drops into the ointment and apply them together",
+          "fr": "Mélanger les gouttes à la pommade et les appliquer ensemble"
+        },
+        "rationale": {
+          "en": "Incorrect. Ophthalmic products must never be mixed.",
+          "fr": "Incorrect. Les produits ophtalmiques ne doivent jamais être mélangés."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give them in either order, as long as both go into the conjunctival sac",
+          "fr": "Les donner dans n'importe quel ordre, tant qu'ils vont dans le sac conjonctival"
+        },
+        "rationale": {
+          "en": "Incorrect. The order matters for absorption.",
+          "fr": "Incorrect. L'ordre est important pour l'absorption."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Instil eye drops into the lower conjunctival sac without touching the tip to the eye; wait 5 to 10 minutes between drops. When drops and ointment are both ordered, give the drops first; apply ointment from the inner to the outer canthus.",
+      "fr": "Instiller les gouttes dans le cul-de-sac conjonctival inférieur sans que l'embout touche l'œil; attendre 5 à 10 minutes entre deux gouttes. Si des gouttes et une pommade sont prescrites, donner d'abord les gouttes; appliquer la pommade de l'angle interne vers l'angle externe."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/14-1-administering-eye-medications",
+        "section": "14.1 Administering Eye Medications",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-014",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN is instilling ear drops for an adult client with otitis externa. Which action is correct?",
+      "fr": "Une IAA instille des gouttes otiques à un client adulte atteint d'otite externe. Quelle action est correcte?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Pull the auricle down and back to straighten the ear canal",
+          "fr": "Tirer le pavillon vers le bas et l'arrière pour redresser le conduit auditif"
+        },
+        "rationale": {
+          "en": "Incorrect. Pulling down and back is used for young children; in adults the auricle is pulled up and back.",
+          "fr": "Incorrect. Tirer vers le bas et l'arrière convient aux jeunes enfants; chez l'adulte, on tire le pavillon vers le haut et l'arrière."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Instil the drops straight from the refrigerator so they soothe the canal",
+          "fr": "Instiller les gouttes sortant du réfrigérateur pour apaiser le conduit"
+        },
+        "rationale": {
+          "en": "Incorrect. Cold drops can cause dizziness, vertigo and nausea; warm them to room temperature.",
+          "fr": "Incorrect. Des gouttes froides peuvent causer étourdissements, vertiges et nausées; il faut les amener à la température ambiante."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Pull the auricle up and back, aim the drops at the side of the canal and have the client stay on their side for about 5 minutes",
+          "fr": "Tirer le pavillon vers le haut et l'arrière, diriger les gouttes vers la paroi du conduit et demander au client de rester sur le côté environ 5 minutes"
+        },
+        "rationale": {
+          "en": "Correct. This straightens the adult canal, avoids dropping directly on the eardrum and lets the medication reach the canal.",
+          "fr": "Bonne réponse. Cela redresse le conduit chez l'adulte, évite de viser directement le tympan et permet au médicament d'atteindre le conduit."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Aim the dropper directly at the eardrum so the medication reaches the middle ear",
+          "fr": "Diriger le compte-gouttes directement vers le tympan pour que le médicament atteigne l'oreille moyenne"
+        },
+        "rationale": {
+          "en": "Incorrect. Aiming at the tympanic membrane can cause discomfort and injury; drops are aimed at the canal wall.",
+          "fr": "Incorrect. Viser le tympan peut causer de l'inconfort et une blessure; les gouttes sont dirigées vers la paroi du conduit."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Ear drops: room-temperature medication, client lying with the affected ear up, auricle pulled up and back in adults (down and back in children), drops aimed at the canal wall, then the client stays on their side about 5 minutes.",
+      "fr": "Gouttes otiques : médicament à la température ambiante, client couché l'oreille atteinte vers le haut, pavillon tiré vers le haut et l'arrière chez l'adulte (vers le bas et l'arrière chez l'enfant), gouttes dirigées vers la paroi du conduit, puis le client reste sur le côté environ 5 minutes."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/14-2-administering-ear-medications",
+        "section": "14.2 Administering Ear Medications",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-015",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with asthma uses a salbutamol metered-dose inhaler and a fluticasone metered-dose inhaler, both with a spacer, at the same times each day. Which instructions should the RPN reinforce? Select all that apply.",
+      "fr": "Une cliente asthmatique utilise un aérosol-doseur de salbutamol et un aérosol-doseur de fluticasone, tous deux avec une chambre d'espacement, aux mêmes heures chaque jour. Quelles consignes l'IAA doit-elle renforcer? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Shake the inhaler before each use",
+          "fr": "Agiter l'aérosol-doseur avant chaque utilisation"
+        },
+        "rationale": {
+          "en": "Correct. Metered-dose inhalers are shaken before use so each puff delivers a consistent dose.",
+          "fr": "Bonne réponse. On agite l'aérosol-doseur avant l'utilisation pour que chaque bouffée libère une dose constante."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Take the salbutamol before the fluticasone",
+          "fr": "Prendre le salbutamol avant la fluticasone"
+        },
+        "rationale": {
+          "en": "Correct. The bronchodilator opens the airways first so the corticosteroid can reach deeper into the lungs.",
+          "fr": "Bonne réponse. Le bronchodilatateur ouvre d'abord les voies respiratoires pour que le corticostéroïde pénètre plus profondément."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Rinse the mouth with water and spit after the fluticasone",
+          "fr": "Se rincer la bouche avec de l'eau et recracher après la fluticasone"
+        },
+        "rationale": {
+          "en": "Correct. Rinsing and spitting reduce the risk of oral thrush from inhaled corticosteroids.",
+          "fr": "Bonne réponse. Se rincer la bouche et recracher réduit le risque de muguet causé par les corticostéroïdes inhalés."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Inhale quickly and forcefully as the canister is pressed",
+          "fr": "Inspirer rapidement et avec force en appuyant sur la cartouche"
+        },
+        "rationale": {
+          "en": "Incorrect. A slow, deep breath is used with a metered-dose inhaler and spacer; a forceful breath is the technique for dry powder inhalers.",
+          "fr": "Incorrect. On inspire lentement et profondément avec un aérosol-doseur et une chambre d'espacement; l'inspiration forte est la technique des inhalateurs de poudre sèche."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Hold the breath for 5 to 10 seconds after each puff",
+          "fr": "Retenir son souffle 5 à 10 secondes après chaque bouffée"
+        },
+        "rationale": {
+          "en": "Correct. Holding the breath lets the medication settle in the airways.",
+          "fr": "Bonne réponse. Retenir son souffle permet au médicament de se déposer dans les voies respiratoires."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Swallow the rinse water to wash down any remaining medication",
+          "fr": "Avaler l'eau de rinçage pour faire descendre le reste du médicament"
+        },
+        "rationale": {
+          "en": "Incorrect. The rinse water should be spat out, not swallowed.",
+          "fr": "Incorrect. L'eau de rinçage doit être recrachée, pas avalée."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": {
+      "en": "Metered-dose inhaler with spacer: shake, exhale, press the canister and inhale slowly and deeply, hold the breath 5 to 10 seconds. Give the bronchodilator before the inhaled corticosteroid, then rinse and spit to prevent thrush.",
+      "fr": "Aérosol-doseur avec chambre d'espacement : agiter, expirer, appuyer sur la cartouche et inspirer lentement et profondément, retenir son souffle 5 à 10 secondes. Donner le bronchodilatateur avant le corticostéroïde inhalé, puis se rincer la bouche et recracher pour prévenir le muguet."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/14-4-administering-inhaled-medications",
+        "section": "14.4 Administering Inhaled Medications",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-016",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "The RPN reviews orders for acetaminophen 650 mg by rectal suppository for fever. For which client should the RPN question the order before giving it?",
+      "fr": "L'IAA examine des ordonnances d'acétaminophène 650 mg en suppositoire rectal contre la fièvre. Pour quel client doit-elle remettre en question l'ordonnance avant de l'administrer?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A client who is vomiting and cannot keep oral medications down",
+          "fr": "Un client qui vomit et ne garde pas les médicaments oraux"
+        },
+        "rationale": {
+          "en": "Incorrect. The rectal route is useful for clients who are actively vomiting.",
+          "fr": "Incorrect. La voie rectale est utile chez les clients qui vomissent."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A client who had rectal surgery yesterday",
+          "fr": "Une cliente qui a subi une chirurgie rectale hier"
+        },
+        "rationale": {
+          "en": "Correct. Rectal medications are avoided after recent rectal or prostate surgery and with rectal bleeding or trauma.",
+          "fr": "Bonne réponse. On évite les médicaments par voie rectale après une chirurgie rectale ou prostatique récente et en présence de saignement ou de traumatisme rectal."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A client with dysphagia after a stroke",
+          "fr": "Un client dysphagique à la suite d'un AVC"
+        },
+        "rationale": {
+          "en": "Incorrect. Dysphagia is a reason to use a non-oral route such as rectal; it does not contraindicate a suppository.",
+          "fr": "Incorrect. La dysphagie justifie une voie autre qu'orale, comme la voie rectale; elle ne contre-indique pas le suppositoire."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A client who is NPO before a procedure",
+          "fr": "Une cliente à jeun avant une intervention"
+        },
+        "rationale": {
+          "en": "Incorrect. Being NPO does not prevent rectal administration.",
+          "fr": "Incorrect. Le jeûne n'empêche pas l'administration par voie rectale."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Rectal suppositories: left side-lying (Sims') position, water-soluble lubricant, insert past the internal sphincter along the rectal wall, not into stool. Avoid with rectal bleeding, diarrhea, recent rectal or prostate surgery, or rectal trauma.",
+      "fr": "Suppositoires rectaux : position latérale gauche (Sims), lubrifiant hydrosoluble, insertion au-delà du sphincter interne le long de la paroi rectale, pas dans les selles. À éviter en cas de saignement rectal, de diarrhée, de chirurgie rectale ou prostatique récente ou de traumatisme rectal."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/2-3-drug-administration-routes-preparation-and-administration",
+        "section": "2.3 Drug Administration Routes, Preparation, and Administration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-017",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN is giving three medications through a client's gastrostomy tube during a continuous tube feeding. Which actions are appropriate? Select all that apply.",
+      "fr": "Une IAA administre trois médicaments par la sonde de gastrostomie d'un client qui reçoit une alimentation entérale continue. Quelles actions sont appropriées? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Raise the head of the bed to at least 30° to 45°",
+          "fr": "Relever la tête du lit à au moins 30° à 45°"
+        },
+        "rationale": {
+          "en": "Correct. Elevating the head of the bed reduces the risk of aspiration.",
+          "fr": "Bonne réponse. Relever la tête du lit réduit le risque d'aspiration."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Verify tube placement according to agency policy before giving the medications",
+          "fr": "Vérifier la position de la sonde selon la politique de l'établissement avant de donner les médicaments"
+        },
+        "rationale": {
+          "en": "Correct. Placement is confirmed before anything is put through the tube.",
+          "fr": "Bonne réponse. On confirme la position de la sonde avant d'y administrer quoi que ce soit."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give each medication separately and flush with about 15 mL of water between them unless contraindicated",
+          "fr": "Donner chaque médicament séparément et rincer avec environ 15 mL d'eau entre chacun, sauf contre-indication"
+        },
+        "rationale": {
+          "en": "Correct. Giving medications separately with flushes prevents clogging and drug interactions in the tube.",
+          "fr": "Bonne réponse. Donner les médicaments séparément avec un rinçage évite l'obstruction et les interactions dans la sonde."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Record the total volume of flush water on the intake and output record",
+          "fr": "Consigner le volume total d'eau de rinçage au bilan des ingesta et excreta"
+        },
+        "rationale": {
+          "en": "Correct. Flush water is fluid intake and must be counted, especially for clients at risk of fluid overload.",
+          "fr": "Bonne réponse. L'eau de rinçage est un apport liquidien et doit être comptée, surtout chez les clients à risque de surcharge."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Crush all the tablets together in one cup to save time",
+          "fr": "Écraser tous les comprimés ensemble dans un seul godet pour gagner du temps"
+        },
+        "rationale": {
+          "en": "Incorrect. Each medication is prepared in its own cup; mixing can cause incompatibilities and tube blockage.",
+          "fr": "Incorrect. Chaque médicament se prépare dans son propre godet; les mélanger peut causer des incompatibilités et obstruer la sonde."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Add the crushed medications to the feeding bag so they infuse with the formula",
+          "fr": "Ajouter les médicaments écrasés au sac d'alimentation pour qu'ils passent avec la préparation"
+        },
+        "rationale": {
+          "en": "Incorrect. Medications are never added to the feeding formula; the dose would be delivered unpredictably and the formula could be contaminated.",
+          "fr": "Incorrect. On n'ajoute jamais de médicaments à la préparation nutritive; la dose serait imprévisible et la préparation pourrait être contaminée."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Enteral tube medications: pause the feeding as required, elevate the head of the bed, verify placement, flush before, between and after each medication (about 15 mL), prepare each drug separately, and record flush volumes.",
+      "fr": "Médicaments par sonde entérale : interrompre l'alimentation au besoin, relever la tête du lit, vérifier la position, rincer avant, entre et après chaque médicament (environ 15 mL), préparer chaque médicament séparément et consigner les volumes de rinçage."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills (Open RN)",
+        "publisher": "Open RN (Chippewa Valley Technical College), hosted by LibreTexts",
+        "url": "https://med.libretexts.org/Courses/University_of_South_Carolina_Upstate/Nursing_Skills_(OpenRN)/05%3A_Administration_of_Enteral_Medications/5.06%3A_Checklist_for_Enteral_Tube_Medication_Administration",
+        "section": "Checklist for Enteral Tube Medication Administration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-018",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 3,
+    "stem": {
+      "en": "A client who now has a PEG tube and is NPO has an order for nifedipine extended-release 30 mg 'via PEG' daily. What is the RPN's best action?",
+      "fr": "Un client qui a maintenant une sonde de gastrostomie endoscopique percutanée (GEP) et qui est à jeun a une ordonnance de nifédipine à libération prolongée 30 mg « par GEP » die. Quelle est la meilleure action de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Crush the tablet finely, dissolve it in water and give it through the tube",
+          "fr": "Écraser finement le comprimé, le dissoudre dans l'eau et le donner par la sonde"
+        },
+        "rationale": {
+          "en": "Incorrect. Crushing an extended-release tablet releases the whole dose at once and can cause severe hypotension.",
+          "fr": "Incorrect. Écraser un comprimé à libération prolongée libère toute la dose d'un coup et peut causer une hypotension grave."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Cut the tablet into small pieces small enough to pass through the tube",
+          "fr": "Couper le comprimé en petits morceaux assez petits pour passer dans la sonde"
+        },
+        "rationale": {
+          "en": "Incorrect. Cutting also destroys the extended-release mechanism and may block the tube.",
+          "fr": "Incorrect. Couper le comprimé détruit aussi le mécanisme de libération prolongée et peut obstruer la sonde."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Give the whole tablet by mouth with a small sip of water",
+          "fr": "Donner le comprimé entier par la bouche avec une petite gorgée d'eau"
+        },
+        "rationale": {
+          "en": "Incorrect. The client is NPO, and changing the route without an order is outside the nurse's authority.",
+          "fr": "Incorrect. Le client est à jeun, et changer la voie sans ordonnance dépasse l'autorité de l'infirmière."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Withhold the dose and contact the prescriber or pharmacist about an alternative formulation",
+          "fr": "Ne pas donner la dose et communiquer avec le prescripteur ou le pharmacien au sujet d'une autre formulation"
+        },
+        "rationale": {
+          "en": "Correct. Extended-release products must not be crushed; the order is inappropriate as written and needs prompt clarification.",
+          "fr": "Bonne réponse. Les produits à libération prolongée ne doivent pas être écrasés; l'ordonnance telle qu'écrite est inappropriée et doit être clarifiée rapidement."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Never crush extended-release, sustained-release or enteric-coated tablets. When such a product is ordered through a feeding tube, the order is inappropriate; contact the prescriber or pharmacist promptly for an alternative and administer using the route the prescriber indicates.",
+      "fr": "On n'écrase jamais un comprimé à libération prolongée, à libération soutenue ou à enrobage entérique. Si un tel produit est prescrit par sonde, l'ordonnance est inappropriée; il faut joindre rapidement le prescripteur ou le pharmacien pour une solution de rechange et respecter la voie prescrite."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/2-3-drug-administration-routes-preparation-and-administration",
+        "section": "2.3 Drug Administration Routes, Preparation, and Administration",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Practice Standard: Medication",
+        "publisher": "College of Nurses of Ontario",
+        "url": "https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41007_medication.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-019",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN in home care is replacing a client's fentanyl transdermal patch, which is due every 72 hours. Which actions are correct? Select all that apply.",
+      "fr": "Une IAA en soins à domicile remplace le timbre transdermique de fentanyl d'une cliente, à changer toutes les 72 heures. Quelles actions sont correctes? Choisissez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Remove the old patch and check the skin before applying the new one",
+          "fr": "Retirer l'ancien timbre et vérifier la peau avant d'appliquer le nouveau"
+        },
+        "rationale": {
+          "en": "Correct. Leaving an old patch on can cause opioid overdose; many patches are clear and easy to miss.",
+          "fr": "Bonne réponse. Laisser l'ancien timbre en place peut causer une surdose d'opioïde; plusieurs timbres sont transparents et faciles à oublier."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Write the date, time and initials on the new patch",
+          "fr": "Inscrire la date, l'heure et ses initiales sur le nouveau timbre"
+        },
+        "rationale": {
+          "en": "Correct. Labelling the patch shows when it was applied and when it is due to be changed.",
+          "fr": "Bonne réponse. L'étiquetage du timbre indique quand il a été appliqué et quand le changer."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Apply the new patch to a different clean, dry, intact site with little hair",
+          "fr": "Appliquer le nouveau timbre sur un autre site propre, sec, intact et peu poilu"
+        },
+        "rationale": {
+          "en": "Correct. Rotating to clean, dry, intact skin supports consistent absorption and prevents irritation.",
+          "fr": "Bonne réponse. Changer de site sur une peau propre, sèche et intacte favorise une absorption constante et prévient l'irritation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Cut the patch in half if the client was drowsy yesterday",
+          "fr": "Couper le timbre en deux si la cliente était somnolente hier"
+        },
+        "rationale": {
+          "en": "Incorrect. Patches must not be cut unless the labelling allows it; drowsiness is reported to the prescriber.",
+          "fr": "Incorrect. On ne coupe pas un timbre sauf si l'étiquette le permet; la somnolence doit être signalée au prescripteur."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Place a heating pad over the patch to help absorption",
+          "fr": "Placer un coussin chauffant sur le timbre pour favoriser l'absorption"
+        },
+        "rationale": {
+          "en": "Incorrect. Heat increases fentanyl absorption and can cause a dangerous overdose.",
+          "fr": "Incorrect. La chaleur augmente l'absorption du fentanyl et peut causer une surdose dangereuse."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Throw the used patch into the household garbage",
+          "fr": "Jeter le timbre usagé dans les ordures ménagères"
+        },
+        "rationale": {
+          "en": "Incorrect. Used patches still contain drug and must be disposed of safely, away from children and pets, never in the trash.",
+          "fr": "Incorrect. Les timbres usagés contiennent encore du médicament et doivent être éliminés de façon sécuritaire, hors de portée des enfants et des animaux, jamais aux ordures."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": {
+      "en": "Transdermal patches: remove and safely dispose of the old patch, clean and dry the new site, rotate sites, label the patch with date, time and initials, and never cut a patch unless labelling permits. Effects can last after removal.",
+      "fr": "Timbres transdermiques : retirer et éliminer de façon sécuritaire l'ancien timbre, nettoyer et sécher le nouveau site, alterner les sites, inscrire la date, l'heure et ses initiales, et ne jamais couper un timbre sauf si l'étiquette le permet. L'effet peut persister après le retrait."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/2-3-drug-administration-routes-preparation-and-administration",
+        "section": "2.3 Drug Administration Routes, Preparation, and Administration",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Confirm that heat exposure increasing fentanyl absorption is stated in the current Canadian product monograph (not in the cited OpenStax section)."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-020",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client with stable angina is prescribed nitroglycerin 0.4 mg sublingual tablet PRN for chest pain. How should the RPN give the medication?",
+      "fr": "Un client atteint d'angine stable a une ordonnance de nitroglycérine 0,4 mg en comprimé sublingual PRN pour la douleur thoracique. Comment l'IAA doit-elle administrer ce médicament?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Place the tablet under the tongue and let it dissolve completely without swallowing",
+          "fr": "Placer le comprimé sous la langue et le laisser fondre complètement sans l'avaler"
+        },
+        "rationale": {
+          "en": "Correct. Sublingual absorption is rapid and avoids first-pass metabolism in the liver.",
+          "fr": "Bonne réponse. L'absorption sublinguale est rapide et évite l'effet de premier passage hépatique."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Have the client swallow the tablet with a full glass of water",
+          "fr": "Faire avaler le comprimé avec un grand verre d'eau"
+        },
+        "rationale": {
+          "en": "Incorrect. Swallowing exposes the drug to first-pass metabolism and delays relief.",
+          "fr": "Incorrect. Avaler le comprimé l'expose à l'effet de premier passage et retarde le soulagement."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Ask the client to chew the tablet, then swallow",
+          "fr": "Demander au client de croquer le comprimé, puis de l'avaler"
+        },
+        "rationale": {
+          "en": "Incorrect. Sublingual tablets are not chewed or swallowed.",
+          "fr": "Incorrect. Les comprimés sublinguaux ne se croquent ni ne s'avalent."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Place the tablet between the cheek and gum and offer sips of water",
+          "fr": "Placer le comprimé entre la joue et la gencive et offrir des gorgées d'eau"
+        },
+        "rationale": {
+          "en": "Incorrect. This is the buccal route, and drinking interferes with absorption.",
+          "fr": "Incorrect. C'est la voie buccale, et boire nuit à l'absorption."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Sublingual and buccal medications are absorbed through the oral mucosa, bypassing first-pass metabolism. The client must not chew, swallow, eat, drink or smoke until the tablet has dissolved.",
+      "fr": "Les médicaments sublinguaux et buccaux sont absorbés par la muqueuse buccale et évitent l'effet de premier passage. Le client ne doit pas croquer, avaler, manger, boire ni fumer avant la dissolution complète."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/2-3-drug-administration-routes-preparation-and-administration",
+        "section": "2.3 Drug Administration Routes, Preparation, and Administration",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/12-1-administering-oral-medications",
+        "section": "12.1 Administering Oral Medications",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-021",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "A child weighing 20 kg has an order for amoxicillin 40 mg/kg/day PO divided into two equal doses (q12h). Available: amoxicillin oral suspension 250 mg/5 mL. How many mL should the RPN give per dose? Round to the nearest tenth if needed.",
+      "fr": "Un enfant de 20 kg a une ordonnance d'amoxicilline 40 mg/kg/jour PO répartie en deux doses égales (q12h). Disponible : suspension orale d'amoxicilline à 250 mg/5 mL. Combien de mL l'IAA doit-elle donner par dose? Arrondir au dixième près au besoin."
+    },
+    "answer": {
+      "value": 8,
+      "tolerance": 0.01,
+      "unit": "mL"
+    },
+    "rationale": {
+      "en": "Daily dose: 20 kg × 40 mg/kg/day = 800 mg/day. Per dose: 800 mg ÷ 2 = 400 mg. Volume: 400 mg ÷ 250 mg × 5 mL = 8 mL. Do not round until the final step.",
+      "fr": "Dose quotidienne : 20 kg × 40 mg/kg/jour = 800 mg/jour. Par dose : 800 mg ÷ 2 = 400 mg. Volume : 400 mg ÷ 250 mg × 5 mL = 8 mL. N'arrondir qu'à la dernière étape."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-2-dosing",
+        "section": "11.2 Dosing",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-022",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "Order: 0.9% sodium chloride 1000 mL IV over 8 hours by infusion pump. At what rate, in mL/h, should the pump be set? Round to the nearest whole number if needed.",
+      "fr": "Ordonnance : chlorure de sodium à 0,9 % 1000 mL IV en 8 heures par pompe volumétrique. À quel débit, en mL/h, faut-il régler la pompe? Arrondir au nombre entier près au besoin."
+    },
+    "answer": {
+      "value": 125,
+      "tolerance": 0,
+      "unit": "mL/h"
+    },
+    "rationale": {
+      "en": "Infusion pumps are programmed in mL/h: total volume ÷ total hours = 1000 mL ÷ 8 h = 125 mL/h.",
+      "fr": "Les pompes volumétriques se programment en mL/h : volume total ÷ nombre d'heures = 1000 mL ÷ 8 h = 125 mL/h."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills (Open RN)",
+        "publisher": "Open RN (Chippewa Valley Technical College), hosted by LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/05%3A_Math_Calculations/5.14%3A_IV_Infusion_by_Gravity",
+        "section": "5.14 IV Infusion by Gravity",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-023",
+    "exam": "rex-pn",
+    "type": "calc",
+    "category": "pharmacology",
+    "difficulty": 2,
+    "stem": {
+      "en": "Order: lactated Ringer's 500 mL IV over 4 hours. No pump is available, and the gravity tubing has a drop factor of 15 gtt/mL. How many drops per minute should the RPN set? Round to the nearest whole drop.",
+      "fr": "Ordonnance : lactate de Ringer 500 mL IV en 4 heures. Aucune pompe n'est disponible et la tubulure par gravité a un facteur d'écoulement de 15 gouttes/mL. Combien de gouttes par minute (gtt/min) l'IAA doit-elle régler? Arrondir à la goutte entière près."
+    },
+    "answer": {
+      "value": 31,
+      "tolerance": 0,
+      "unit": "gtt/min"
+    },
+    "rationale": {
+      "en": "gtt/min = volume (mL) × drop factor (gtt/mL) ÷ time (min) = 500 × 15 ÷ 240 = 31.25, rounded to 31 gtt/min. Drops cannot be divided, so gravity rates are rounded to whole numbers.",
+      "fr": "gtt/min = volume (mL) × facteur d'écoulement (gtt/mL) ÷ durée (min) = 500 × 15 ÷ 240 = 31,25, arrondi à 31 gtt/min. Une goutte ne peut être fractionnée; les débits par gravité s'arrondissent au nombre entier."
+    },
+    "references": [
+      {
+        "title": "Nursing Skills (Open RN)",
+        "publisher": "Open RN (Chippewa Valley Technical College), hosted by LibreTexts",
+        "url": "https://med.libretexts.org/Bookshelves/Nursing/Nursing_Skills_(OpenRN)/05%3A_Math_Calculations/5.14%3A_IV_Infusion_by_Gravity",
+        "section": "5.14 IV Infusion by Gravity",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-024",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client with type 1 diabetes has an order for insulin lispro before breakfast. When should the RPN give the insulin?",
+      "fr": "Une cliente atteinte de diabète de type 1 a une ordonnance d'insuline lispro avant le déjeuner. Quand l'IAA doit-elle administrer l'insuline?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "At bedtime the evening before, so it is working by breakfast",
+          "fr": "Au coucher la veille, pour qu'elle agisse au déjeuner"
+        },
+        "rationale": {
+          "en": "Incorrect. Lispro lasts only 2 to 4 hours; given at bedtime it would cause overnight hypoglycemia and miss the meal.",
+          "fr": "Incorrect. La lispro n'agit que 2 à 4 heures; donnée au coucher, elle causerait une hypoglycémie nocturne sans couvrir le repas."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Two hours before breakfast, when the client wakes up",
+          "fr": "Deux heures avant le déjeuner, au réveil"
+        },
+        "rationale": {
+          "en": "Incorrect. Lispro starts working in about 15 minutes; giving it 2 hours early risks hypoglycemia before the meal.",
+          "fr": "Incorrect. La lispro commence à agir en 15 minutes environ; la donner 2 heures avant expose à une hypoglycémie avant le repas."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Within about 15 minutes before the meal, once the breakfast tray is available",
+          "fr": "Environ 15 minutes ou moins avant le repas, une fois le plateau arrivé"
+        },
+        "rationale": {
+          "en": "Correct. Rapid-acting insulin has an onset of about 15 minutes and must be matched to food intake.",
+          "fr": "Bonne réponse. L'insuline à action rapide agit en 15 minutes environ et doit être synchronisée avec la prise alimentaire."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "One hour after the client finishes eating",
+          "fr": "Une heure après la fin du repas"
+        },
+        "rationale": {
+          "en": "Incorrect. Giving rapid-acting insulin long after eating does not match the meal's glucose rise and is not how a pre-meal order is written.",
+          "fr": "Incorrect. Donner l'insuline rapide longtemps après le repas ne correspond pas à la hausse glycémique du repas ni à une ordonnance avant le repas."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Rapid-acting insulins (lispro, aspart, glulisine) start in about 15 to 30 minutes, peak at 1 to 2 hours and last 2 to 4 hours, so they are given just before a meal with food available.",
+      "fr": "Les insulines à action rapide (lispro, asparte, glulisine) agissent en 15 à 30 minutes environ, atteignent un pic en 1 à 2 heures et durent 2 à 4 heures; on les donne juste avant un repas, la nourriture étant disponible."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+        "section": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/12-5-administering-subcutaneous-injections",
+        "section": "12.5 Administering Subcutaneous Injections",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-pharmacology-025",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "pharmacology",
+    "difficulty": 1,
+    "stem": {
+      "en": "A client's order calls for regular insulin and NPH insulin to be given together in one syringe. Which sequence should the RPN follow?",
+      "fr": "L'ordonnance d'un client prévoit d'administrer de l'insuline régulière et de l'insuline NPH ensemble dans une même seringue. Quelle séquence l'IAA doit-elle suivre?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Draw up the NPH insulin first, then the regular insulin",
+          "fr": "Prélever d'abord l'insuline NPH, puis l'insuline régulière"
+        },
+        "rationale": {
+          "en": "Incorrect. Drawing NPH first risks contaminating the clear regular insulin vial with intermediate-acting insulin.",
+          "fr": "Incorrect. Prélever la NPH en premier risque de contaminer le flacon d'insuline régulière avec l'insuline à action intermédiaire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Draw up the clear regular insulin first, then the cloudy NPH insulin",
+          "fr": "Prélever d'abord l'insuline régulière claire, puis l'insuline NPH trouble"
+        },
+        "rationale": {
+          "en": "Correct. 'Clear before cloudy' keeps the short-acting vial free of NPH, which would change its action.",
+          "fr": "Bonne réponse. « Clair avant trouble » évite que le flacon d'insuline à courte durée d'action soit contaminé par la NPH, ce qui en modifierait l'action."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Shake the NPH vial vigorously, then draw up either insulin first",
+          "fr": "Agiter vigoureusement le flacon de NPH, puis prélever l'une ou l'autre insuline en premier"
+        },
+        "rationale": {
+          "en": "Incorrect. NPH is gently rolled, not shaken, and the order of drawing up matters.",
+          "fr": "Incorrect. On roule doucement le flacon de NPH sans l'agiter, et l'ordre de prélèvement est important."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Draw each insulin into a separate syringe, then combine them in a third syringe",
+          "fr": "Prélever chaque insuline dans une seringue distincte, puis les combiner dans une troisième seringue"
+        },
+        "rationale": {
+          "en": "Incorrect. Transferring between syringes is not a safe or accepted practice and risks dose errors.",
+          "fr": "Incorrect. Transférer d'une seringue à l'autre n'est ni sécuritaire ni accepté et expose à des erreurs de dose."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Regular insulin is clear and NPH is cloudy. When mixing, draw up clear before cloudy, roll (do not shake) NPH, use an insulin syringe, and have the dose verified per agency policy. Long-acting insulins are not mixed.",
+      "fr": "L'insuline régulière est claire et la NPH est trouble. Pour les mélanger, on prélève le clair avant le trouble, on roule (sans agiter) la NPH, on utilise une seringue à insuline et on fait vérifier la dose selon la politique de l'établissement. Les insulines à action prolongée ne se mélangent pas."
+    },
+    "references": [
+      {
+        "title": "Pharmacology for Nurses",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+        "section": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/12-5-administering-subcutaneous-injections",
+        "section": "12.5 Administering Subcutaneous Injections",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: The cited OpenStax sections state that regular insulin is clear and NPH cloudy but do not state the mixing sequence; verify the clear-before-cloudy sequence and the no-mixing rule for long-acting insulin against a current Canadian source."
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

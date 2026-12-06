@@ -1,0 +1,433 @@
+[
+  {
+    "id": "nclex-rn-case-001",
+    "title": {
+      "en": "Sepsis from a urinary source in an older adult (medical unit)"
+    },
+    "tabs": [
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' notes"
+        },
+        "content": {
+          "en": "Day 2, 0800. Mrs. Agnes Kowalczyk, 79 years old, 62 kg, was admitted at 1900 yesterday after a fall at home; hip X-rays showed no fracture. History: type 2 diabetes (metformin), hypertension (amlodipine), wears a hearing aid in the right ear. Lives alone; her daughter visits daily.\n\nThe daughter reports that her mother \"is not herself this morning\" and mentioned burning on urination 2 days ago. Client is oriented to person only (oriented to person, place and time on admission). Skin warm and flushed; capillary refill 3 seconds. Lungs clear bilaterally. Voided 120 mL of dark, cloudy, foul-smelling urine since 0000. Bruise on left hip unchanged; pain 3/10. Ate 2 bites of breakfast."
+        }
+      },
+      {
+        "id": "vitals",
+        "label": {
+          "en": "Vital signs"
+        },
+        "content": {
+          "en": "Day 1, 1900: T 37.0 °C, HR 82/min, RR 16/min, BP 138/76 mm Hg (MAP 97), SpO2 96% on room air.\nDay 2, 0400: T 37.9 °C, HR 98/min, RR 20/min, BP 118/68 mm Hg (MAP 85), SpO2 95% on room air.\nDay 2, 0800: T 38.9 °C, HR 118/min, RR 26/min, BP 92/54 mm Hg (MAP 67), SpO2 93% on room air.\nCapillary blood glucose 0800: 13.8 mmol/L."
+        }
+      },
+      {
+        "id": "labs",
+        "label": {
+          "en": "Laboratory results"
+        },
+        "content": {
+          "en": "Day 2, 0830 (Day 1 value in brackets):\nWBC 18.4 × 10⁹/L (8.9)\nPlatelets 142 × 10⁹/L (236)\nSerum lactate 3.6 mmol/L (not done)\nCreatinine 148 µmol/L (82)\nUrea 11.2 mmol/L (6.0)\nSodium 134 mmol/L (138)\nPotassium 4.6 mmol/L (4.2)\nUrinalysis: cloudy, positive for nitrites and leukocyte esterase."
+        }
+      },
+      {
+        "id": "orders",
+        "label": {
+          "en": "Provider orders"
+        },
+        "content": {
+          "en": "Day 2, 0845 (sepsis order set):\n• Blood cultures × 2 sets from two separate sites before antibiotics\n• Urine culture from catheter specimen\n• Ceftriaxone 2 g IV within 1 hour\n• Ringer's lactate 30 mL/kg (1860 mL) IV within the first 3 hours\n• Insert indwelling urinary catheter; measure urine output hourly\n• Repeat serum lactate 2 hours after the first result\n• Oxygen by nasal cannula to keep SpO2 92% or higher\n• Hold metformin\n• Call the critical care outreach team if MAP is below 65 mm Hg after the fluid bolus or lactate is not decreasing"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nclex-rn-case-002",
+    "title": {
+      "en": "Acute decompensated heart failure (medical cardiology unit)"
+    },
+    "tabs": [
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' notes"
+        },
+        "content": {
+          "en": "Day 1, 0500. Mr. Daniel Okafor, 68 years old, admitted from the emergency department with shortness of breath. History: heart failure with reduced ejection fraction (ejection fraction 30%), hypertension. Home medications: furosemide 40 mg PO daily, ramipril 5 mg PO daily, bisoprolol 5 mg PO daily, spironolactone 25 mg PO daily. Lives with his spouse.\n\nWoke at 0200 unable to breathe lying down and has slept upright in a recliner for the past 3 nights. Reports a 2.5 kg weight gain in 4 days. Ran out of furosemide 5 days ago and ate salty takeout food at a family celebration. Speaks in short phrases; anxious. Fine crackles bilaterally to mid-lung fields. Coughing frothy, pink-tinged sputum. Jugular venous distension to the angle of the jaw with head of bed at 45°. 3+ pitting edema to mid-shin bilaterally. Alert and oriented × 3. Skin cool and pale. Bowel sounds present in all quadrants."
+        }
+      },
+      {
+        "id": "vitals",
+        "label": {
+          "en": "Vital signs"
+        },
+        "content": {
+          "en": "Day 1, 0500: T 36.8 °C, HR 112/min (regular), RR 30/min, BP 162/94 mm Hg, SpO2 88% on room air.\nWeight 92.4 kg (dry weight recorded at heart function clinic: 89.9 kg)."
+        }
+      },
+      {
+        "id": "labs",
+        "label": {
+          "en": "Laboratory and imaging"
+        },
+        "content": {
+          "en": "Day 1, 0430:\nBNP 1450 ng/L (380 ng/L three months ago)\nTroponin within normal limits, unchanged on repeat\nSodium 133 mmol/L\nPotassium 3.6 mmol/L\nCreatinine 118 µmol/L (baseline 104)\nUrea 9.4 mmol/L\nHemoglobin 128 g/L\nChest X-ray: cardiomegaly, pulmonary vascular congestion, bilateral interstitial edema."
+        }
+      },
+      {
+        "id": "orders",
+        "label": {
+          "en": "Provider orders"
+        },
+        "content": {
+          "en": "Day 1, 0515:\n• Oxygen to keep SpO2 92% or higher\n• High Fowler's position\n• Furosemide 40 mg IV now, then 40 mg IV every 12 hours\n• Strict intake and output; daily weight before breakfast\n• Fluid restriction 1.5 L/day; sodium less than 2 g/day\n• Electrolytes and creatinine every morning\n• Continuous telemetry\n• Continue bisoprolol; hold if HR below 55/min or systolic BP below 90 mm Hg"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nclex-rn-case-003",
+    "title": {
+      "en": "COPD exacerbation (respirology unit)"
+    },
+    "tabs": [
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' notes"
+        },
+        "content": {
+          "en": "Day 1, 1400. M. Lucien Bélanger, 71 years old, is admitted with 3 days of increasing shortness of breath. He prefers to receive care in French; a French-speaking nurse is assigned. History: COPD (FEV1 38% of predicted), 50 pack-year smoking history (quit 2 years ago). Not on home oxygen; resting SpO2 at his last clinic visit was 89–91% on room air. Home medications: tiotropium–olodaterol inhaler daily, salbutamol inhaler as needed.\n\nSputum has increased in amount and changed from white to green. Sitting forward with arms on the over-bed table, using pursed-lip breathing and neck accessory muscles. Speaks 3–4 words at a time. Expiratory wheezes throughout; diminished breath sounds at both bases. Barrel chest; finger clubbing. Alert and oriented."
+        }
+      },
+      {
+        "id": "vitals",
+        "label": {
+          "en": "Vital signs"
+        },
+        "content": {
+          "en": "Day 1, 1400: T 37.9 °C, HR 108/min, RR 28/min, BP 148/86 mm Hg, SpO2 85% on room air."
+        }
+      },
+      {
+        "id": "labs",
+        "label": {
+          "en": "Laboratory and imaging"
+        },
+        "content": {
+          "en": "Day 1, 1400 (arterial blood gas on room air):\npH 7.36\nPaCO2 52 mm Hg\nPaO2 50 mm Hg\nHCO3⁻ 29 mmol/L\n\nWBC 13.2 × 10⁹/L\nHemoglobin 168 g/L\nPotassium 4.0 mmol/L\nGlucose 7.2 mmol/L\nChest X-ray: hyperinflation with flattened diaphragms; no consolidation."
+        }
+      },
+      {
+        "id": "orders",
+        "label": {
+          "en": "Provider orders"
+        },
+        "content": {
+          "en": "Day 1, 1420:\n• Oxygen by nasal cannula, titrate to SpO2 88–92%\n• Salbutamol MDI 100 mcg/puff, 4 puffs via spacer every hour × 3, then every 4 hours\n• Ipratropium MDI 20 mcg/puff, 4 puffs via spacer every 6 hours\n• Prednisone 40 mg PO daily × 5 days\n• Doxycycline 100 mg PO twice daily\n• Sputum culture\n• Repeat arterial blood gas if drowsy or SpO2 outside target\n• Notify respiratory therapist and provider for noninvasive ventilation if pH below 7.35 with rising PaCO2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nclex-rn-case-004",
+    "title": {
+      "en": "Diabetic ketoacidosis in a young adult (medical step-down unit)"
+    },
+    "tabs": [
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' notes"
+        },
+        "content": {
+          "en": "Day 1, 0200. Ms. Kayla Thunderchild, 22 years old, 58 kg, university student with type 1 diabetes since age 9 (insulin glargine 18 units at bedtime and insulin lispro with meals). Two days of vomiting and diarrhea; she stopped her glargine because she \"wasn't eating.\" Her mother is on the phone and asks to be kept informed; the client agrees.\n\nDrowsy but oriented; answers slowly. Pupils equal and reactive to light. Deep, rapid respirations; fruity odour on breath. Temperature 37.4 °C. Mucous membranes dry; skin turgor poor. No peripheral edema. Reports diffuse abdominal pain 6/10, nausea, thirst, and frequent urination for 2 days. HR 124/min, BP 98/58 mm Hg."
+        }
+      },
+      {
+        "id": "vitals",
+        "label": {
+          "en": "Vital signs"
+        },
+        "content": {
+          "en": "Day 1, 0200: T 37.4 °C, HR 124/min, RR 32/min (deep), BP 98/58 mm Hg, SpO2 98% on room air."
+        }
+      },
+      {
+        "id": "labs",
+        "label": {
+          "en": "Laboratory results"
+        },
+        "content": {
+          "en": "Day 1, 0130:\nPlasma glucose 28.6 mmol/L\nVenous pH 7.14\nBicarbonate 9 mmol/L\nAnion gap 26 mmol/L\nBeta-hydroxybutyrate 6.2 mmol/L\nSodium 131 mmol/L\nPotassium 5.6 mmol/L\nChloride 96 mmol/L\nCreatinine 128 µmol/L (baseline 70)\nUrea 12.4 mmol/L\nWBC 14.1 × 10⁹/L"
+        }
+      },
+      {
+        "id": "orders",
+        "label": {
+          "en": "Provider orders"
+        },
+        "content": {
+          "en": "Day 1, 0210 (adult DKA protocol):\n• 0.9% NaCl 500 mL/h × 4 hours, then 250 mL/h × 4 hours\n• Regular insulin IV infusion 0.1 units/kg/h (5.8 units/h); no bolus. Start only if serum potassium is 3.3 mmol/L or higher\n• Add KCl 20–40 mmol/L to IV fluid once potassium is below 5.0–5.5 mmol/L and the client is passing urine\n• Capillary glucose every hour; electrolytes, venous gas and anion gap every 2 hours\n• When glucose falls to 14 mmol/L, add dextrose to keep glucose 12–14 mmol/L\n• Strict intake and output; continuous cardiac monitoring\n• NPO except ice chips"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nclex-rn-case-005",
+    "title": {
+      "en": "Hemorrhage after abdominal surgery (surgical unit)"
+    },
+    "tabs": [
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' notes"
+        },
+        "content": {
+          "en": "Day 0. Mr. Wei Chen, 63 years old, 74 kg, had an open right hemicolectomy for colon cancer this morning. History: atrial fibrillation (apixaban stopped 3 days before surgery), hypertension.\n\n1400: Arrived from the post-anesthesia care unit. Alert, pain 4/10. Abdominal dressing dry and intact. Jackson-Pratt (JP) drain 30 mL serosanguineous. Abdomen soft. Indwelling catheter draining 50 mL/h clear yellow urine.\n\n1800: Restless, keeps trying to get out of bed, and says \"something is wrong.\" Skin pale, cool and clammy; capillary refill 4 seconds. Abdominal dressing saturated with bright red blood. JP drain 280 mL bright red blood since 1600. Abdomen more distended and firm. Urine output 30 mL over the past 2 hours. Pain 5/10 at incision. Bowel sounds absent. SpO2 96% on 2 L/min."
+        }
+      },
+      {
+        "id": "vitals",
+        "label": {
+          "en": "Vital signs"
+        },
+        "content": {
+          "en": "1400: BP 134/80 mm Hg, HR 84/min, RR 16/min, T 36.4 °C, SpO2 97% on 2 L/min\n1600: BP 124/84 mm Hg, HR 98/min, RR 18/min\n1800: BP 106/88 mm Hg, HR 122/min, RR 24/min, T 36.0 °C, SpO2 96% on 2 L/min"
+        }
+      },
+      {
+        "id": "labs",
+        "label": {
+          "en": "Laboratory results"
+        },
+        "content": {
+          "en": "Hemoglobin: 142 g/L (pre-op), 126 g/L (1500), 92 g/L (1815)\nPlatelets 210 × 10⁹/L\nINR 1.1"
+        }
+      },
+      {
+        "id": "orders",
+        "label": {
+          "en": "Post-operative orders"
+        },
+        "content": {
+          "en": "• Vital signs every 1 hour × 4, then every 4 hours\n• Ringer's lactate 100 mL/h\n• Hydromorphone 0.5–1 mg IV every 2 hours as needed for pain\n• Enoxaparin 40 mg subcut daily starting post-operative day 1 at 0800\n• Indwelling catheter to straight drainage; JP drain to bulb suction\n• Incentive spirometer 10 times per hour while awake"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nclex-rn-case-006",
+    "title": {
+      "en": "Acute ischemic stroke in hospital (telemetry unit)"
+    },
+    "tabs": [
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' notes"
+        },
+        "content": {
+          "en": "Day 2. Mme Josée Tremblay, 67 years old, 70 kg, right-handed, bilingual (French and English). Admitted yesterday with new atrial fibrillation; an anticoagulant is planned but has not been started (echocardiogram pending). History: hypertension, high cholesterol.\n\n0930: Ate breakfast and was talking normally with her son.\n1015: Found with right facial droop. Right arm drifts down within 5 seconds. Speech slow and halting with word-finding difficulty. Follows commands. Capillary glucose 6.4 mmol/L. Temperature 36.9 °C. BP 192/104 mm Hg. Code stroke called at 1017."
+        }
+      },
+      {
+        "id": "vitals",
+        "label": {
+          "en": "Vital signs"
+        },
+        "content": {
+          "en": "Day 2, 1015: BP 192/104 mm Hg, HR 96/min (irregular, atrial fibrillation), RR 18/min, SpO2 96% on room air, T 36.9 °C."
+        }
+      },
+      {
+        "id": "labs",
+        "label": {
+          "en": "Imaging and laboratory"
+        },
+        "content": {
+          "en": "Day 2, 1040:\nNon-contrast CT head: no intracranial hemorrhage\nCT angiography: occlusion of a left middle cerebral artery branch; stroke neurologist determines the client is not a candidate for thrombectomy\nNIHSS score 8\nPlatelets 210 × 10⁹/L\nINR 1.0; PTT within normal limits"
+        }
+      },
+      {
+        "id": "orders",
+        "label": {
+          "en": "Provider orders"
+        },
+        "content": {
+          "en": "Day 2, 1045:\n• Labetalol 10 mg IV now; recheck BP in 10 minutes; target below 185/110 mm Hg\n• Tenecteplase 0.25 mg/kg (17.5 mg) IV bolus over 5 seconds once BP is below 185/110 mm Hg\n• Keep BP below 185/110 mm Hg for 24 hours after thrombolysis\n• Neurological checks and vital signs per post-thrombolysis protocol\n• NPO, including oral medications, until a swallowing screen is passed\n• No antithrombotic medications until the 24-hour CT confirms no hemorrhage\n• Avoid invasive procedures (IM injections, arterial punctures, nasogastric tube, urinary catheter) for 24 hours unless essential"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nclex-rn-case-007",
+    "title": {
+      "en": "Community-acquired pneumonia with hypoxemia (medical unit)"
+    },
+    "tabs": [
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' notes"
+        },
+        "content": {
+          "en": "Day 1, 1000. Mr. Rajinder Gill, 81 years old, admitted from the emergency department at 0800. His first language is Punjabi; a professional interpreter is used by phone for assessments. Lives with his son's family. History: hypertension (amlodipine), osteoarthritis. Wears a hearing aid in the left ear.\n\nProductive cough with rust-coloured sputum for 3 days; fever and chills. His son reports new confusion: this morning he did not recognize his grandchildren (usually fully oriented). Crackles and bronchial breath sounds over the right lower lobe; dull to percussion at the right base. Left lung clear. Poor oral intake for 2 days. 1+ bilateral ankle edema (son says this is his usual). Capillary glucose 6.8 mmol/L."
+        }
+      },
+      {
+        "id": "vitals",
+        "label": {
+          "en": "Vital signs"
+        },
+        "content": {
+          "en": "Day 1, 1000: T 38.7 °C, HR 112/min, RR 28/min, BP 104/62 mm Hg (usual 138/80), SpO2 86% on room air."
+        }
+      },
+      {
+        "id": "labs",
+        "label": {
+          "en": "Laboratory and imaging"
+        },
+        "content": {
+          "en": "Day 1, 0830:\nWBC 16.8 × 10⁹/L\nUrea 9.6 mmol/L\nCreatinine 104 µmol/L\nSerum lactate 1.9 mmol/L\nSodium 136 mmol/L\nChest X-ray: right lower lobe consolidation."
+        }
+      },
+      {
+        "id": "orders",
+        "label": {
+          "en": "Provider orders"
+        },
+        "content": {
+          "en": "Day 1, 1010:\n• Oxygen by nasal cannula, titrate to SpO2 92% or higher\n• Sputum culture and blood cultures × 2 before the first antibiotic doses\n• Ceftriaxone 1 g IV every 24 hours and azithromycin 500 mg IV every 24 hours\n• NPO until a bedside swallowing screen is completed\n• Ringer's lactate 100 mL/h\n• Acetaminophen 650 mg PO or PR every 4 hours as needed for temperature above 38.5 °C\n• Incentive spirometer 10 times per hour while awake\n• Vital signs every 2 hours"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nclex-rn-case-008",
+    "title": {
+      "en": "Upper gastrointestinal bleeding (medical unit)"
+    },
+    "tabs": [
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' notes"
+        },
+        "content": {
+          "en": "Day 1, 0900. Mr. Gordon McLeod, 58 years old, construction supervisor, admitted at 0800 awaiting endoscopy. Takes naproxen 500 mg PO twice daily for knee osteoarthritis (3 months) and aspirin 81 mg daily that he started on his own. Drinks 3–4 beers daily; last drink 2 days ago.\n\nVomited 150 mL of coffee-ground emesis at 0700. Black, tarry, sticky stools × 3 in 2 days. Dizzy and diaphoretic when standing to void. Mild epigastric tenderness; abdomen soft. Alert and oriented. Lungs clear. Knee pain 3/10."
+        }
+      },
+      {
+        "id": "vitals",
+        "label": {
+          "en": "Vital signs"
+        },
+        "content": {
+          "en": "Day 1, 0900:\nLying: BP 112/70 mm Hg, HR 104/min\nStanding: BP 88/58 mm Hg, HR 128/min (dizzy)\nRR 20/min, SpO2 97% on room air, T 36.6 °C"
+        }
+      },
+      {
+        "id": "labs",
+        "label": {
+          "en": "Laboratory results"
+        },
+        "content": {
+          "en": "Day 1, 0830:\nHemoglobin 82 g/L (138 g/L six months ago)\nUrea 18.4 mmol/L\nCreatinine 96 µmol/L\nPlatelets 245 × 10⁹/L\nINR 1.1\nSerum lactate 2.4 mmol/L"
+        }
+      },
+      {
+        "id": "orders",
+        "label": {
+          "en": "Provider orders"
+        },
+        "content": {
+          "en": "Day 1, 0910:\n• NPO\n• Insert two large-bore peripheral IVs\n• Ringer's lactate 1 L bolus, then 125 mL/h\n• Pantoprazole 80 mg IV bolus, then 8 mg/h continuous infusion\n• Group and screen; crossmatch 2 units packed red blood cells\n• Hold naproxen and aspirin\n• CBC every 6 hours\n• Endoscopy within 24 hours\n• Alcohol withdrawal assessment (CIWA-Ar) every 4 hours"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nclex-rn-case-009",
+    "title": {
+      "en": "Acute kidney injury with hyperkalemia (medical unit)"
+    },
+    "tabs": [
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' notes"
+        },
+        "content": {
+          "en": "Day 2, 0600. Mrs. Priya Natarajan, 72 years old, 64 kg, admitted yesterday with 3 days of vomiting and diarrhea. Home medications (continued on admission, reconciliation pending): ramipril 10 mg PO daily, spironolactone 25 mg PO daily, ibuprofen 400 mg PO three times daily (over the counter, for back pain), levothyroxine 75 mcg PO daily, atorvastatin 20 mg PO daily, acetaminophen 650 mg PO every 6 hours as needed.\n\nReports generalized weakness, legs feel \"heavy,\" palpitations and nausea. Urine output 90 mL in the past 8 hours; indwelling catheter patent, no kinks; bladder scan 40 mL. Mucous membranes dry. Telemetry: sinus bradycardia 54/min with tall, peaked T waves. Alert and oriented. Lungs clear. Temperature 37.1 °C."
+        }
+      },
+      {
+        "id": "vitals",
+        "label": {
+          "en": "Vital signs"
+        },
+        "content": {
+          "en": "Day 2, 0600: T 37.1 °C, HR 54/min, RR 18/min, BP 102/60 mm Hg, SpO2 96% on room air."
+        }
+      },
+      {
+        "id": "labs",
+        "label": {
+          "en": "Laboratory results"
+        },
+        "content": {
+          "en": "Day 2, 0530 (Day 1 value in brackets):\nPotassium 6.8 mmol/L (5.2)\nCreatinine 312 µmol/L (168; baseline 88 three months ago)\nUrea 24.6 mmol/L (14.0)\nBicarbonate 16 mmol/L (20)\nSodium 133 mmol/L\nGlucose 6.1 mmol/L"
+        }
+      },
+      {
+        "id": "orders",
+        "label": {
+          "en": "Provider orders"
+        },
+        "content": {
+          "en": "Day 2, 0620:\n• Continuous cardiac monitoring\n• Calcium gluconate 10% IV now per hyperkalemia protocol\n• Regular insulin 10 units IV with dextrose 50% 50 mL IV\n• Capillary glucose every hour × 6 hours\n• Sodium polystyrene sulfonate 30 g PO\n• Repeat serum potassium 1 hour and 4 hours after treatment\n• Hold ramipril, spironolactone and ibuprofen\n• 0.9% NaCl 500 mL IV over 1 hour, then 100 mL/h\n• Hourly urine output; nephrology consult"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nclex-rn-case-010",
+    "title": {
+      "en": "Opioid-induced respiratory depression after knee replacement (orthopedic unit)"
+    },
+    "tabs": [
+      {
+        "id": "notes",
+        "label": {
+          "en": "Nurses' notes"
+        },
+        "content": {
+          "en": "Post-operative day 1, 0300. Jordan Lee, 54 years old, uses they/them pronouns. Right total knee arthroplasty yesterday. BMI 38. Obstructive sleep apnea; uses CPAP at home but did not bring the machine. Did not take opioids before surgery.\n\nMedications given: hydromorphone 2 mg PO at 1945 and 2350; pregabalin 75 mg PO at 2000; lorazepam 1 mg SL at 2200 (as needed for sleep); acetaminophen 1 g PO every 6 hours (scheduled).\n\n0300: Found sleeping with loud snoring and pauses in breathing lasting about 15 seconds. Opens eyes only to a loud voice and a shoulder shake, then falls asleep mid-sentence. RR 8/min, shallow. SpO2 86% on 2 L/min. Pupils pinpoint. HR 64/min, BP 104/62 mm Hg. Pain 2/10 when roused. Dressing dry and intact; pedal pulses strong."
+        }
+      },
+      {
+        "id": "vitals",
+        "label": {
+          "en": "Vital signs"
+        },
+        "content": {
+          "en": "2000: RR 16/min, SpO2 95% on 2 L/min, HR 82/min, BP 132/78 mm Hg, awake and alert\n2350: RR 14/min, SpO2 93% on 2 L/min, HR 74/min, BP 120/70 mm Hg, drowsy but easily roused\n0300: RR 8/min, SpO2 86% on 2 L/min, HR 64/min, BP 104/62 mm Hg, difficult to rouse"
+        }
+      },
+      {
+        "id": "orders",
+        "label": {
+          "en": "Provider orders"
+        },
+        "content": {
+          "en": "• Hydromorphone 2 mg PO every 4 hours as needed for pain\n• Acetaminophen 1 g PO every 6 hours\n• Pregabalin 75 mg PO twice daily\n• Lorazepam 1 mg SL at bedtime as needed for sleep\n• Naloxone (0.4 mg diluted to 10 mL with 0.9% NaCl): give 0.1 mg IV every 2 minutes as needed for RR below 10/min or if difficult to rouse, until RR is 10/min or higher and the client is rousable; notify the prescriber\n• Continuous pulse oximetry\n• Enoxaparin 40 mg subcut daily"
+        }
+      }
+    ]
+  }
+]

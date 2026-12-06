@@ -1,0 +1,2154 @@
+[
+  {
+    "id": "rex-pn-health-promotion-026",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client at 20 weeks' gestation received Tdap vaccine during a pregnancy 2 years ago. She asks whether she needs it again. Which response by the RPN is correct?",
+      "fr": "Une cliente enceinte de 20 semaines a reçu le vaccin dcaT lors d'une grossesse il y a 2 ans. Elle demande si elle doit le recevoir de nouveau. Quelle réponse de l'IAA est juste?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Yes. Tdap is recommended in every pregnancy, ideally between 27 and 32 weeks.\"",
+          "fr": "« Oui. Le dcaT est recommandé à chaque grossesse, idéalement entre 27 et 32 semaines. »"
+        },
+        "rationale": {
+          "en": "Correct. Tdap is given in every pregnancy regardless of previous doses, ideally at 27 to 32 weeks, to protect the newborn from pertussis.",
+          "fr": "Bonne réponse. Le dcaT est donné à chaque grossesse, peu importe les doses antérieures, idéalement entre 27 et 32 semaines, pour protéger le nouveau-né contre la coqueluche."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"No. One dose of Tdap in adulthood is enough.\"",
+          "fr": "« Non. Une seule dose de dcaT à l'âge adulte suffit. »"
+        },
+        "rationale": {
+          "en": "Incorrect. One adult dose applies to people who are not pregnant; a dose is recommended in each pregnancy.",
+          "fr": "Incorrect. La dose unique à l'âge adulte s'applique aux personnes qui ne sont pas enceintes; une dose est recommandée à chaque grossesse."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Yes, but it must be given today because the second trimester is the only safe time.\"",
+          "fr": "« Oui, mais il doit être donné aujourd'hui, car le deuxième trimestre est le seul moment sécuritaire. »"
+        },
+        "rationale": {
+          "en": "Incorrect. The ideal window is 27 to 32 weeks; earlier dosing is considered only in specific situations such as higher preterm birth risk.",
+          "fr": "Incorrect. La période idéale est de 27 à 32 semaines; une dose plus précoce n'est envisagée que dans certaines situations, comme un risque accru de naissance prématurée."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"No. Pertussis vaccine is a live vaccine and is avoided in pregnancy.\"",
+          "fr": "« Non. Le vaccin contre la coqueluche est un vaccin vivant et on l'évite pendant la grossesse. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Tdap is not a live vaccine and is recommended during pregnancy.",
+          "fr": "Incorrect. Le dcaT n'est pas un vaccin vivant et il est recommandé pendant la grossesse."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Tdap is recommended in every pregnancy, regardless of previous immunization, ideally between 27 and 32 weeks' gestation. Maternal antibodies cross the placenta and protect the infant from pertussis before the infant can be immunized.",
+      "fr": "Le dcaT est recommandé à chaque grossesse, peu importe les vaccins reçus antérieurement, idéalement entre 27 et 32 semaines de gestation. Les anticorps maternels traversent le placenta et protègent le nourrisson contre la coqueluche avant qu'il puisse être vacciné."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide, Part 3: Immunization in pregnancy and breastfeeding",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-3-vaccination-specific-populations/page-4-immunization-pregnancy-breastfeeding.html",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Ontario's routine immunization schedule",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/ontarios-routine-immunization-schedule",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-027",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "A postpartum client's prenatal record shows she is not immune to rubella. She is breastfeeding and expects to go home tomorrow. Which action by the RPN is most appropriate?",
+      "fr": "Le dossier prénatal d'une cliente en post-partum indique qu'elle n'est pas immunisée contre la rubéole. Elle allaite et prévoit retourner à la maison demain. Quelle action de l'IAA est la plus appropriée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Advise her to wait until she has finished breastfeeding before receiving MMR",
+          "fr": "Lui conseiller d'attendre d'avoir fini d'allaiter avant de recevoir le RRO"
+        },
+        "rationale": {
+          "en": "Incorrect. MMR is recommended for non-immune people, including during breastfeeding.",
+          "fr": "Incorrect. Le RRO est recommandé aux personnes non immunisées, y compris pendant l'allaitement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Confirm MMR is ordered before discharge; teach her to avoid pregnancy for at least 4 weeks after",
+          "fr": "Vérifier que le RRO est prescrit avant le congé; lui enseigner à éviter une grossesse pendant au moins 4 semaines après"
+        },
+        "rationale": {
+          "en": "Correct. Rubella non-immune clients should receive MMR immediately postpartum, before discharge, and avoid pregnancy for at least 28 days after a live vaccine.",
+          "fr": "Bonne réponse. Les clientes non immunisées contre la rubéole devraient recevoir le RRO immédiatement après l'accouchement, avant le congé, et éviter une grossesse pendant au moins 28 jours après un vaccin vivant."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Explain that MMR cannot be given because it passes to the baby in breast milk",
+          "fr": "Expliquer que le RRO ne peut être donné parce qu'il passe au bébé dans le lait maternel"
+        },
+        "rationale": {
+          "en": "Incorrect. Breastfeeding is not a reason to withhold MMR.",
+          "fr": "Incorrect. L'allaitement n'est pas une raison de ne pas administrer le RRO."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Plan to give MMR early in her next pregnancy so the next baby is protected",
+          "fr": "Prévoir d'administrer le RRO au début de sa prochaine grossesse afin de protéger le prochain bébé"
+        },
+        "rationale": {
+          "en": "Incorrect. MMR is a live vaccine and is generally contraindicated during pregnancy.",
+          "fr": "Incorrect. Le RRO est un vaccin vivant et il est généralement contre-indiqué pendant la grossesse."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "People who are not immune to rubella should receive MMR immediately postpartum, before discharge (unless they recently received Rh immunoglobulin or other blood products, which affects timing). Breastfeeding is not a contraindication, and pregnancy should be avoided for at least 28 days after a live vaccine.",
+      "fr": "Les personnes non immunisées contre la rubéole devraient recevoir le RRO immédiatement après l'accouchement, avant le congé (sauf si elles ont reçu récemment des immunoglobulines anti-Rh ou d'autres produits sanguins, ce qui influe sur le moment). L'allaitement n'est pas une contre-indication, et il faut éviter une grossesse pendant au moins 28 jours après un vaccin vivant."
+    },
+    "references": [
+      {
+        "title": "Canadian Immunization Guide, Part 3: Immunization in pregnancy and breastfeeding",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/publications/healthy-living/canadian-immunization-guide-part-3-vaccination-specific-populations/page-4-immunization-pregnancy-breastfeeding.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-028",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A healthy 66-year-old client in Ontario asks which publicly funded vaccines are recommended for someone their age. Which vaccines should the RPN include? Select all that apply.",
+      "fr": "Une personne de 66 ans en bonne santé vivant en Ontario demande quels vaccins financés par le secteur public sont recommandés à son âge. Quels vaccins l'IAA devrait-elle mentionner? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A tetanus-diphtheria (Td) booster every 10 years",
+          "fr": "Un rappel contre le tétanos et la diphtérie (dT) tous les 10 ans"
+        },
+        "rationale": {
+          "en": "Correct. Adults should receive a Td booster every 10 years.",
+          "fr": "Bonne réponse. Les adultes devraient recevoir un rappel dT tous les 10 ans."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "One dose of Tdap in adulthood, if not already received",
+          "fr": "Une dose de dcaT à l'âge adulte, si elle n'a pas déjà été reçue"
+        },
+        "rationale": {
+          "en": "Correct. Ontario recommends one Tdap dose in adulthood (and one in every pregnancy).",
+          "fr": "Bonne réponse. L'Ontario recommande une dose de dcaT à l'âge adulte (et une à chaque grossesse)."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A 2-dose shingles (herpes zoster) vaccine series",
+          "fr": "Une série de 2 doses du vaccin contre le zona"
+        },
+        "rationale": {
+          "en": "Correct. Ontario funds a 2-dose shingles series for people aged 65 to 70.",
+          "fr": "Bonne réponse. L'Ontario finance une série de 2 doses contre le zona pour les personnes de 65 à 70 ans."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Pneumococcal vaccine",
+          "fr": "Vaccin pneumococcique"
+        },
+        "rationale": {
+          "en": "Correct. Pneumococcal vaccine is recommended at age 65.",
+          "fr": "Bonne réponse. Le vaccin pneumococcique est recommandé à 65 ans."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Routine RSV vaccine for all healthy adults at age 66",
+          "fr": "Vaccin systématique contre le VRS pour tous les adultes en bonne santé à 66 ans"
+        },
+        "rationale": {
+          "en": "Incorrect. Ontario's routine RSV vaccine is for adults aged 75 and older; adults 60 to 74 are eligible only if they meet high-risk criteria.",
+          "fr": "Incorrect. Le vaccin systématique contre le VRS en Ontario vise les adultes de 75 ans et plus; les adultes de 60 à 74 ans y sont admissibles seulement s'ils répondent à des critères de risque élevé."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Human papillomavirus (HPV) vaccine",
+          "fr": "Vaccin contre le virus du papillome humain (VPH)"
+        },
+        "rationale": {
+          "en": "Incorrect. Publicly funded HPV vaccine is offered through the Grade 7 school program, not routinely to older adults.",
+          "fr": "Incorrect. Le vaccin contre le VPH financé par l'État est offert dans le programme scolaire de 7e année, et non systématiquement aux aînés."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Ontario's adult schedule includes Tdap once in adulthood, a Td booster every 10 years, a 2-dose shingles series between 65 and 70, pneumococcal vaccine at 65, RSV vaccine at 75 or older (or 60 to 74 if high risk), and influenza and COVID-19 vaccines every fall.",
+      "fr": "Le calendrier ontarien pour adultes comprend le dcaT une fois à l'âge adulte, un rappel dT tous les 10 ans, une série de 2 doses contre le zona entre 65 et 70 ans, le vaccin pneumococcique à 65 ans, le vaccin contre le VRS à 75 ans ou plus (ou de 60 à 74 ans en cas de risque élevé), ainsi que les vaccins contre la grippe et la COVID-19 chaque automne."
+    },
+    "references": [
+      {
+        "title": "Ontario's routine immunization schedule",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/ontarios-routine-immunization-schedule",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Immunizations for adults",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/vaccines-adults",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Ontario adult eligibility (shingles 65-70, RSV 75+ or 60-74 high risk) as listed on ontario.ca in 2026; confirm current before publication."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-029",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 52-year-old client in Ontario with no personal or family history of breast cancer asks how often she should have a screening mammogram and whether she needs a referral. Which response is accurate?",
+      "fr": "Une cliente ontarienne de 52 ans, sans antécédents personnels ou familiaux de cancer du sein, demande à quelle fréquence elle devrait passer une mammographie de dépistage et si elle a besoin d'une recommandation. Quelle réponse est juste?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Every year, and you will need a referral from your primary care provider.\"",
+          "fr": "« Chaque année, et vous aurez besoin d'une recommandation de votre prestataire de soins primaires. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Annual screening is for people at high risk; average-risk people aged 50 to 74 do not need a referral.",
+          "fr": "Incorrect. Le dépistage annuel vise les personnes à risque élevé; les personnes à risque moyen de 50 à 74 ans n'ont pas besoin de recommandation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Every 3 years, starting at age 55, with a referral.\"",
+          "fr": "« Tous les 3 ans, à partir de 55 ans, avec une recommandation. »"
+        },
+        "rationale": {
+          "en": "Incorrect. This interval and starting age do not match the Ontario Breast Screening Program.",
+          "fr": "Incorrect. Cet intervalle et cet âge de début ne correspondent pas au Programme ontarien de dépistage du cancer du sein."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Every 2 years through the Ontario Breast Screening Program; you do not need a referral.\"",
+          "fr": "« Tous les 2 ans dans le cadre du Programme ontarien de dépistage du cancer du sein; vous n'avez pas besoin de recommandation. »"
+        },
+        "rationale": {
+          "en": "Correct. The OBSP recommends a mammogram every 2 years for people aged 50 to 74, without a referral, covered by OHIP.",
+          "fr": "Bonne réponse. Le PODCS recommande une mammographie tous les 2 ans aux personnes de 50 à 74 ans, sans recommandation, couverte par l'Assurance-santé de l'Ontario."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Only if you notice a lump or another change in your breast tissue.\"",
+          "fr": "« Seulement si vous remarquez une bosse ou un autre changement dans votre tissu mammaire. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Screening is done in people without symptoms; a lump needs prompt diagnostic assessment, not screening.",
+          "fr": "Incorrect. Le dépistage s'adresse aux personnes sans symptômes; une bosse exige une évaluation diagnostique rapide, et non un dépistage."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "In Ontario, people aged 50 to 74 at average risk should have a mammogram every 2 years through the OBSP without a referral. People aged 40 to 49 can self-refer after discussing benefits and harms, and confirmed high-risk people aged 30 to 69 have yearly mammogram plus MRI or ultrasound.",
+      "fr": "En Ontario, les personnes de 50 à 74 ans à risque moyen devraient passer une mammographie tous les 2 ans dans le cadre du PODCS, sans recommandation. Les personnes de 40 à 49 ans peuvent s'y inscrire elles-mêmes après avoir discuté des avantages et des inconvénients, et les personnes de 30 à 69 ans dont le risque élevé est confirmé passent chaque année une mammographie et une IRM ou une échographie."
+    },
+    "references": [
+      {
+        "title": "Breast cancer testing and prevention",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/breast-cancer-testing-and-prevention",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-030",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 34-year-old transgender man who has a cervix asks the RPN whether he still needs cervical screening in Ontario and what the test involves. Which response is accurate?",
+      "fr": "Un homme trans de 34 ans qui a un col de l'utérus demande à l'IAA s'il doit encore passer un test de dépistage du cancer du col en Ontario et en quoi consiste ce test. Quelle réponse est juste?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Cervical screening is only for women, so you do not need it.\"",
+          "fr": "« Le dépistage du cancer du col ne s'adresse qu'aux femmes; vous n'en avez pas besoin. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Screening is based on having a cervix, not on gender identity.",
+          "fr": "Incorrect. Le dépistage dépend de la présence d'un col de l'utérus, et non de l'identité de genre."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Yes, and you will need a Pap test every year from now on.\"",
+          "fr": "« Oui, et vous devrez passer un test Pap chaque année à partir de maintenant. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Ontario replaced the Pap test with an HPV-based cervical screening test in March 2025, and most people screen every 5 years.",
+          "fr": "Incorrect. En mars 2025, l'Ontario a remplacé le test Pap par un test de dépistage du VPH, et la plupart des gens sont dépistés tous les 5 ans."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"If you received the HPV vaccine, you no longer need screening.\"",
+          "fr": "« Si vous avez reçu le vaccin contre le VPH, vous n'avez plus besoin de dépistage. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Vaccinated people still need regular screening because the vaccine does not cover every cancer-causing HPV type or treat existing infection.",
+          "fr": "Incorrect. Les personnes vaccinées ont tout de même besoin d'un dépistage régulier, car le vaccin ne couvre pas tous les types de VPH cancérigènes et ne traite pas une infection existante."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Yes, from age 25 if you have a cervix; Ontario now uses an HPV test, usually every 5 years.\"",
+          "fr": "« Oui, dès 25 ans si vous avez un col; l'Ontario utilise maintenant un test du VPH, habituellement tous les 5 ans. »"
+        },
+        "rationale": {
+          "en": "Correct. Ontario's cervical screening test detects cancer-causing HPV types and is recommended every 5 years for most eligible people from age 25.",
+          "fr": "Bonne réponse. Le test de dépistage de l'Ontario détecte les types de VPH cancérigènes et est recommandé tous les 5 ans pour la plupart des personnes admissibles à partir de 25 ans."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Since March 2025, Ontario uses an HPV test instead of the Pap test for cervical screening. Anyone with a cervix, including trans men and non-binary people, should screen from age 25, usually every 5 years, even if they received the HPV vaccine. Use inclusive, affirming language.",
+      "fr": "Depuis mars 2025, l'Ontario utilise un test du VPH plutôt que le test Pap pour le dépistage du cancer du col. Toute personne ayant un col, y compris les hommes trans et les personnes non binaires, devrait être dépistée à partir de 25 ans, habituellement tous les 5 ans, même si elle a reçu le vaccin contre le VPH. Il faut utiliser un langage inclusif et respectueux."
+    },
+    "references": [
+      {
+        "title": "Cervical cancer screening and prevention",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/cervical-cancer-screening-and-prevention",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Cervix screening",
+        "publisher": "BC Cancer (Provincial Health Services Authority)",
+        "url": "https://www.bccancer.bc.ca/screening/cervix",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-031",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 42-year-old client in Ontario tells the RPN that his father was diagnosed with colon cancer at age 52. The client has no symptoms. Which screening approach should the RPN expect to be recommended?",
+      "fr": "Un client ontarien de 42 ans indique à l'IAA que son père a reçu un diagnostic de cancer du côlon à 52 ans. Le client n'a aucun symptôme. Quelle approche de dépistage l'IAA s'attend-elle à voir recommandée?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A fecal immunochemical test (FIT) every 2 years starting at age 45",
+          "fr": "Un test immunochimique fécal (TIF) tous les 2 ans à partir de 45 ans"
+        },
+        "rationale": {
+          "en": "Incorrect. FIT is for people at average risk; a parent diagnosed before age 60 puts this client at increased risk.",
+          "fr": "Incorrect. Le TIF s'adresse aux personnes à risque moyen; un parent ayant reçu un diagnostic avant 60 ans place ce client à risque accru."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "No screening until age 50, when routine screening becomes available",
+          "fr": "Aucun dépistage avant 50 ans, lorsque le dépistage systématique devient accessible"
+        },
+        "rationale": {
+          "en": "Incorrect. People at increased risk start screening earlier, not later.",
+          "fr": "Incorrect. Les personnes à risque accru commencent le dépistage plus tôt, et non plus tard."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Colonoscopy starting at 40 or 10 years before the father's age at diagnosis, whichever is earlier",
+          "fr": "Une coloscopie à partir de 40 ans ou 10 ans avant l'âge du diagnostic du père, selon la première éventualité"
+        },
+        "rationale": {
+          "en": "Correct. One first-degree relative diagnosed before 60 means increased risk: colonoscopy every 5 years, starting at 40 or 10 years before the relative's diagnosis, whichever is earlier.",
+          "fr": "Bonne réponse. Un parent du premier degré ayant reçu un diagnostic avant 60 ans signifie un risque accru : coloscopie tous les 5 ans, à partir de 40 ans ou 10 ans avant l'âge du diagnostic du parent, selon la première éventualité."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A fecal immunochemical test (FIT) every year, starting now",
+          "fr": "Un test immunochimique fécal (TIF) chaque année, dès maintenant"
+        },
+        "rationale": {
+          "en": "Incorrect. Annual FIT is not the recommended approach for increased risk; colonoscopy is recommended.",
+          "fr": "Incorrect. Le TIF annuel n'est pas l'approche recommandée en cas de risque accru; la coloscopie est recommandée."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Ontario's ColonCancerCheck uses FIT every 2 years for average-risk people aged 45 to 74. People with one first-degree relative diagnosed before 60, or two or more first-degree relatives at any age, should have colonoscopy every 5 years, starting at 40 or 10 years before the youngest relative's diagnosis, whichever comes first.",
+      "fr": "Le programme ContrôleCancerColorectal de l'Ontario utilise le TIF tous les 2 ans pour les personnes à risque moyen de 45 à 74 ans. Les personnes ayant un parent du premier degré atteint avant 60 ans, ou au moins deux parents du premier degré atteints à tout âge, devraient passer une coloscopie tous les 5 ans, à partir de 40 ans ou 10 ans avant l'âge du diagnostic du parent le plus jeune, selon la première éventualité."
+    },
+    "references": [
+      {
+        "title": "Colon cancer testing and prevention",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/colon-cancer-testing-and-prevention",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": "CHECK: Ontario lowered colon screening eligibility to 45 (average risk) and 40 (increased risk) on July 1, 2026; confirm the program details and French program name."
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-032",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 44-year-old client in British Columbia whose sister had breast cancer asks the RPN about screening mammograms. Which information reflects BC Cancer's recommendations?",
+      "fr": "Une cliente de 44 ans en Colombie-Britannique, dont la sœur a eu un cancer du sein, interroge l'IAA sur la mammographie de dépistage. Quelle information correspond aux recommandations de BC Cancer?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Screening mammograms start at age 50 for everyone, whatever their family history.\"",
+          "fr": "« La mammographie de dépistage commence à 50 ans pour tout le monde, peu importe les antécédents familiaux. »"
+        },
+        "rationale": {
+          "en": "Incorrect. In BC, screening is available from age 40, and a first-degree relative with breast cancer changes the recommendation.",
+          "fr": "Incorrect. En Colombie-Britannique, le dépistage est offert dès 40 ans, et un parent du premier degré atteint d'un cancer du sein modifie la recommandation."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"You can have a mammogram every 2 years, but only with a referral.\"",
+          "fr": "« Vous pouvez passer une mammographie tous les 2 ans, mais seulement avec une recommandation. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Every 2 years applies to people without a family history, and BC screening mammograms do not require a referral.",
+          "fr": "Incorrect. L'intervalle de 2 ans s'applique aux personnes sans antécédents familiaux, et la mammographie de dépistage en Colombie-Britannique n'exige pas de recommandation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"You should have a breast MRI every 6 months instead of mammograms.\"",
+          "fr": "« Vous devriez passer une IRM mammaire tous les 6 mois plutôt que des mammographies. »"
+        },
+        "rationale": {
+          "en": "Incorrect. MRI is part of screening for some people assessed as high risk, not every 6 months for a first-degree family history alone.",
+          "fr": "Incorrect. L'IRM fait partie du dépistage de certaines personnes évaluées à risque élevé; elle n'est pas faite tous les 6 mois en raison du seul antécédent familial au premier degré."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"A mammogram every year from age 40 to 74, because a first-degree relative had breast cancer.\"",
+          "fr": "« Une mammographie chaque année de 40 à 74 ans, puisqu'un parent du premier degré a eu un cancer du sein. »"
+        },
+        "rationale": {
+          "en": "Correct. People aged 40 to 74 with a first-degree relative with breast cancer are advised to screen every year.",
+          "fr": "Bonne réponse. Les personnes de 40 à 74 ans ayant un parent du premier degré atteint d'un cancer du sein sont invitées à passer une mammographie chaque année."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "BC Cancer recommends yearly mammograms for people aged 40 to 74 with a first-degree relative with breast cancer, and mammograms every 2 years for people aged 50 to 74 without a family history; those aged 40 to 49 without a family history may choose screening every 2 years.",
+      "fr": "BC Cancer recommande une mammographie annuelle aux personnes de 40 à 74 ans ayant un parent du premier degré atteint d'un cancer du sein, et une mammographie tous les 2 ans aux personnes de 50 à 74 ans sans antécédents familiaux; les personnes de 40 à 49 ans sans antécédents familiaux peuvent choisir un dépistage tous les 2 ans."
+    },
+    "references": [
+      {
+        "title": "Breast screening: Who should screen",
+        "publisher": "BC Cancer (Provincial Health Services Authority)",
+        "url": "https://www.bccancer.bc.ca/screening/breast/who-should-screen",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-033",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "A 40-year-old Two-Spirit client in British Columbia who has a cervix tells the RPN that past pelvic exams were distressing and asks about other options for cervical screening. Which information should the RPN provide?",
+      "fr": "Une personne bispirituelle de 40 ans en Colombie-Britannique qui a un col de l'utérus dit à l'IAA que ses examens pelviens antérieurs ont été éprouvants et demande s'il existe d'autres options de dépistage du cancer du col. Quelle information l'IAA devrait-elle donner?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"BC offers a free cervix self-screening kit you can use at home, instead of a Pap test.\"",
+          "fr": "« La Colombie-Britannique offre une trousse gratuite d'autodépistage du col à utiliser à la maison, au lieu du test Pap. »"
+        },
+        "rationale": {
+          "en": "Correct. Cervix self-screening is a free alternative to the Pap test for people with a cervix aged 25 to 69, done wherever the person feels safe.",
+          "fr": "Bonne réponse. L'autodépistage du col est une solution de rechange gratuite au test Pap pour les personnes de 25 à 69 ans ayant un col, réalisé là où la personne se sent en sécurité."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"You can skip cervical screening as long as you have no symptoms.\"",
+          "fr": "« Vous pouvez sauter le dépistage du cancer du col tant que vous n'avez pas de symptômes. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Screening is meant for people without symptoms, to find changes before cancer develops.",
+          "fr": "Incorrect. Le dépistage s'adresse aux personnes sans symptômes, afin de détecter les changements avant l'apparition d'un cancer."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"A blood test for HPV can now replace cervical screening.\"",
+          "fr": "« Une prise de sang pour le VPH peut maintenant remplacer le dépistage du col. »"
+        },
+        "rationale": {
+          "en": "Incorrect. No blood test replaces cervical screening.",
+          "fr": "Incorrect. Aucune prise de sang ne remplace le dépistage du cancer du col."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Self-screening kits are only available to people over age 70.\"",
+          "fr": "« Les trousses d'autodépistage ne sont offertes qu'aux personnes de plus de 70 ans. »"
+        },
+        "rationale": {
+          "en": "Incorrect. BC cervix screening, including self-screening, is for people aged 25 to 69.",
+          "fr": "Incorrect. Le dépistage du cancer du col en Colombie-Britannique, y compris l'autodépistage, vise les personnes de 25 à 69 ans."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "BC recommends cervix screening for anyone with a cervix, including women and Two-Spirit, transgender and non-binary people aged 25 to 69. A free self-screening kit offers a trauma-informed alternative to the Pap test.",
+      "fr": "La Colombie-Britannique recommande le dépistage du cancer du col à toute personne ayant un col, y compris les femmes et les personnes bispirituelles, trans et non binaires de 25 à 69 ans. Une trousse d'autodépistage gratuite offre une solution de rechange au test Pap qui tient compte des traumatismes."
+    },
+    "references": [
+      {
+        "title": "Cervix screening",
+        "publisher": "BC Cancer (Provincial Health Services Authority)",
+        "url": "https://www.bccancer.bc.ca/screening/cervix",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-034",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which activity is an example of secondary prevention?",
+      "fr": "Quelle activité est un exemple de prévention secondaire?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Giving the HPV vaccine to a Grade 7 student",
+          "fr": "Administrer le vaccin contre le VPH à un élève de 7e année"
+        },
+        "rationale": {
+          "en": "Incorrect. Immunization prevents disease before it occurs, which is primary prevention.",
+          "fr": "Incorrect. La vaccination prévient la maladie avant qu'elle survienne, ce qui relève de la prévention primaire."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A fecal immunochemical test (FIT) for an adult without symptoms",
+          "fr": "Un test immunochimique fécal (TIF) chez un adulte sans symptômes"
+        },
+        "rationale": {
+          "en": "Correct. Screening detects disease early, before symptoms, which is secondary prevention.",
+          "fr": "Bonne réponse. Le dépistage détecte la maladie tôt, avant les symptômes, ce qui relève de la prévention secondaire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Cardiac rehabilitation after a myocardial infarction",
+          "fr": "La réadaptation cardiaque après un infarctus du myocarde"
+        },
+        "rationale": {
+          "en": "Incorrect. Rehabilitation limits complications of an existing disease, which is tertiary prevention.",
+          "fr": "Incorrect. La réadaptation limite les complications d'une maladie existante, ce qui relève de la prévention tertiaire."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Teaching a community group about Canada's food guide",
+          "fr": "Enseigner le Guide alimentaire canadien à un groupe communautaire"
+        },
+        "rationale": {
+          "en": "Incorrect. Promoting healthy eating to prevent disease is primary prevention.",
+          "fr": "Incorrect. Promouvoir une saine alimentation pour prévenir la maladie relève de la prévention primaire."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Primary prevention stops disease before it starts (immunization, healthy lifestyle), secondary prevention finds disease early through screening, and tertiary prevention limits complications and disability from existing disease (rehabilitation).",
+      "fr": "La prévention primaire empêche la maladie d'apparaître (vaccination, saines habitudes de vie), la prévention secondaire détecte la maladie tôt par le dépistage, et la prévention tertiaire limite les complications et l'incapacité liées à une maladie existante (réadaptation)."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/4-3-health-promotion-and-illness-prevention",
+        "section": "4.3 Health Promotion and Illness Prevention",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-035",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN is teaching a client how to plan meals using Canada's food guide. Which description of a healthy plate is accurate?",
+      "fr": "Une IAA enseigne à une personne comment planifier ses repas à l'aide du Guide alimentaire canadien. Quelle description d'une assiette saine est juste?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Half grain foods, a quarter protein foods and a quarter vegetables, with juice",
+          "fr": "La moitié en aliments à grains, un quart en aliments protéinés et un quart en légumes, avec du jus"
+        },
+        "rationale": {
+          "en": "Incorrect. Vegetables and fruits, not grains, should fill half the plate, and water is the drink of choice.",
+          "fr": "Incorrect. Les légumes et les fruits, et non les grains, devraient occuper la moitié de l'assiette, et l'eau est la boisson de choix."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Half vegetables and fruits, a quarter whole grain foods and a quarter protein foods, with water",
+          "fr": "La moitié en légumes et fruits, un quart en aliments à grains entiers et un quart en aliments protéinés, avec de l'eau"
+        },
+        "rationale": {
+          "en": "Correct. Canada's food guide plate shows half vegetables and fruits, a quarter whole grains and a quarter protein foods, with water as the drink of choice.",
+          "fr": "Bonne réponse. L'assiette du Guide alimentaire canadien montre la moitié en légumes et fruits, un quart en grains entiers et un quart en aliments protéinés, avec l'eau comme boisson de choix."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Equal thirds of meat, milk products and grain foods, with milk",
+          "fr": "Des tiers égaux de viande, de produits laitiers et d'aliments à grains, avec du lait"
+        },
+        "rationale": {
+          "en": "Incorrect. This reflects older food-group thinking; the current guide does not divide the plate this way.",
+          "fr": "Incorrect. Cette description reflète une ancienne approche par groupes alimentaires; le guide actuel ne divise pas l'assiette ainsi."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Mostly protein foods with a small side of vegetables, with milk",
+          "fr": "Surtout des aliments protéinés avec un petit accompagnement de légumes, avec du lait"
+        },
+        "rationale": {
+          "en": "Incorrect. Protein foods should fill about a quarter of the plate, with plant-based proteins chosen more often.",
+          "fr": "Incorrect. Les aliments protéinés devraient occuper environ le quart de l'assiette, en privilégiant plus souvent les protéines végétales."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Canada's food guide recommends filling half the plate with vegetables and fruits, a quarter with whole grain foods and a quarter with protein foods (choosing plant-based protein more often), and making water the drink of choice.",
+      "fr": "Le Guide alimentaire canadien recommande de remplir la moitié de l'assiette de légumes et de fruits, un quart d'aliments à grains entiers et un quart d'aliments protéinés (en choisissant plus souvent des protéines végétales), et de faire de l'eau la boisson de choix."
+    },
+    "references": [
+      {
+        "title": "Canada's food guide snapshot",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/food-guide/explore/snapshot.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-036",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "Which healthy eating habits does Canada's food guide promote? Select all that apply.",
+      "fr": "Quelles habitudes de saine alimentation le Guide alimentaire canadien encourage-t-il? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Cook more often",
+          "fr": "Cuisiner plus souvent"
+        },
+        "rationale": {
+          "en": "Correct. Cooking more often is one of the guide's healthy eating habits.",
+          "fr": "Bonne réponse. Cuisiner plus souvent fait partie des habitudes de saine alimentation du guide."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Eat meals with others",
+          "fr": "Prendre ses repas avec d'autres personnes"
+        },
+        "rationale": {
+          "en": "Correct. Eating with others is promoted as part of healthy eating.",
+          "fr": "Bonne réponse. Manger avec d'autres est encouragé comme faisant partie d'une saine alimentation."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Use food labels",
+          "fr": "Utiliser les étiquettes des aliments"
+        },
+        "rationale": {
+          "en": "Correct. The guide encourages people to use food labels to make informed choices.",
+          "fr": "Bonne réponse. Le guide encourage l'utilisation des étiquettes pour faire des choix éclairés."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Be aware of food marketing",
+          "fr": "Être conscient du marketing alimentaire"
+        },
+        "rationale": {
+          "en": "Correct. Awareness of how marketing influences choices is one of the guide's habits.",
+          "fr": "Bonne réponse. Prendre conscience de l'influence du marketing sur les choix fait partie des habitudes du guide."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Make fruit juice your main drink",
+          "fr": "Faire du jus de fruits sa boisson principale"
+        },
+        "rationale": {
+          "en": "Incorrect. The guide recommends water as the drink of choice; juice is high in sugar.",
+          "fr": "Incorrect. Le guide recommande l'eau comme boisson de choix; le jus est riche en sucre."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Skip meals to reduce calories",
+          "fr": "Sauter des repas pour réduire les calories"
+        },
+        "rationale": {
+          "en": "Incorrect. Skipping meals is not a recommended habit; the guide encourages mindful eating.",
+          "fr": "Incorrect. Sauter des repas n'est pas une habitude recommandée; le guide encourage à être attentif à ses habitudes alimentaires."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Canada's food guide says healthy eating is more than the foods you eat: be mindful of eating habits, cook more often, enjoy your food, eat meals with others, use food labels, limit highly processed foods and be aware of food marketing.",
+      "fr": "Selon le Guide alimentaire canadien, une saine alimentation va au-delà des aliments : être attentif à ses habitudes, cuisiner plus souvent, savourer ses aliments, prendre ses repas en bonne compagnie, utiliser les étiquettes, limiter les aliments hautement transformés et être conscient du marketing alimentaire."
+    },
+    "references": [
+      {
+        "title": "Canada's food guide snapshot",
+        "publisher": "Health Canada",
+        "url": "https://www.canada.ca/en/health-canada/services/food-guide/explore/snapshot.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-037",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A 45-year-old client with a desk job asks how much physical activity is recommended. According to the Canadian 24-Hour Movement Guidelines, which advice should the RPN give?",
+      "fr": "Une personne de 45 ans qui travaille dans un bureau demande quelle quantité d'activité physique est recommandée. Selon les Directives canadiennes en matière de mouvement sur 24 heures, quel conseil l'IAA devrait-elle donner?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Do 30 minutes of vigorous activity every day; strength training is optional at your age.\"",
+          "fr": "« Faites 30 minutes d'activité vigoureuse chaque jour; le renforcement musculaire est facultatif à votre âge. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Muscle-strengthening activities are part of the guideline, at least twice a week.",
+          "fr": "Incorrect. Les activités de renforcement musculaire font partie des directives, au moins deux fois par semaine."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"Do 60 minutes of moderate activity daily; sitting time does not matter if you exercise.\"",
+          "fr": "« Faites 60 minutes d'activité modérée par jour; le temps assis n'a pas d'importance si vous faites de l'exercice. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Sixty minutes a day is the guideline for children and youth, and adults should also limit sedentary time.",
+          "fr": "Incorrect. Soixante minutes par jour est la directive pour les enfants et les jeunes, et les adultes doivent aussi limiter leur temps sédentaire."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"Aim for at least 150 minutes a week of moderate to vigorous aerobic activity, plus muscle strengthening at least twice a week.\"",
+          "fr": "« Visez au moins 150 minutes par semaine d'activité aérobique d'intensité modérée à élevée, plus du renforcement musculaire au moins deux fois par semaine. »"
+        },
+        "rationale": {
+          "en": "Correct. This matches the guideline for adults aged 18 to 64, along with several hours of light activity and limiting sedentary time.",
+          "fr": "Bonne réponse. Cela correspond à la directive pour les adultes de 18 à 64 ans, avec plusieurs heures d'activité légère et une limite du temps sédentaire."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"Walking 10,000 steps a day meets the guideline and replaces any need for strength training.\"",
+          "fr": "« Marcher 10 000 pas par jour respecte la directive et remplace tout besoin de renforcement musculaire. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Step counts are not the guideline target, and muscle strengthening is still recommended.",
+          "fr": "Incorrect. Le nombre de pas n'est pas la cible des directives, et le renforcement musculaire reste recommandé."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Adults aged 18 to 64 should accumulate at least 150 minutes of moderate to vigorous aerobic activity per week, do muscle strengthening at least twice a week, add several hours of light activity, limit sedentary time to 8 hours or less (no more than 3 hours of recreational screen time) and get 7 to 9 hours of sleep.",
+      "fr": "Les adultes de 18 à 64 ans devraient cumuler au moins 150 minutes d'activité aérobique d'intensité modérée à élevée par semaine, faire du renforcement musculaire au moins deux fois par semaine, ajouter plusieurs heures d'activité légère, limiter le temps sédentaire à 8 heures ou moins (au plus 3 heures de loisirs devant un écran) et dormir de 7 à 9 heures."
+    },
+    "references": [
+      {
+        "title": "Canadian 24-Hour Movement Guidelines for Adults aged 18-64 years",
+        "publisher": "Canadian Society for Exercise Physiology",
+        "url": "https://csepguidelines.ca/guidelines/adults-18-64/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-038",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN is planning a wellness session for adults aged 65 and older. Which recommendations from the Canadian 24-Hour Movement Guidelines should the RPN include? Select all that apply.",
+      "fr": "Une IAA planifie une séance de mieux-être pour des adultes de 65 ans et plus. Quelles recommandations des Directives canadiennes en matière de mouvement sur 24 heures l'IAA devrait-elle inclure? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "At least 150 minutes a week of moderate to vigorous aerobic activity",
+          "fr": "Au moins 150 minutes par semaine d'activité aérobique d'intensité modérée à élevée"
+        },
+        "rationale": {
+          "en": "Correct. Older adults have the same aerobic target as younger adults.",
+          "fr": "Bonne réponse. Les aînés ont la même cible d'activité aérobique que les adultes plus jeunes."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Muscle-strengthening activities at least twice a week",
+          "fr": "Des activités de renforcement musculaire au moins deux fois par semaine"
+        },
+        "rationale": {
+          "en": "Correct. Strength training using major muscle groups is recommended at least twice weekly.",
+          "fr": "Bonne réponse. Le renforcement des grands groupes musculaires est recommandé au moins deux fois par semaine."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Physical activities that challenge balance",
+          "fr": "Des activités physiques qui sollicitent l'équilibre"
+        },
+        "rationale": {
+          "en": "Correct. Balance activities are specifically recommended for older adults and help reduce falls.",
+          "fr": "Bonne réponse. Les activités d'équilibre sont expressément recommandées aux aînés et aident à réduire les chutes."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "7 to 8 hours of good-quality sleep with regular bed and wake-up times",
+          "fr": "De 7 à 8 heures de sommeil de qualité avec des heures de coucher et de lever régulières"
+        },
+        "rationale": {
+          "en": "Correct. This is the sleep recommendation for adults aged 65 and older.",
+          "fr": "Bonne réponse. C'est la recommandation de sommeil pour les adultes de 65 ans et plus."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Avoiding strength training after age 65 to prevent injury",
+          "fr": "Éviter le renforcement musculaire après 65 ans pour prévenir les blessures"
+        },
+        "rationale": {
+          "en": "Incorrect. Strength training is recommended for older adults and supports function and bone health.",
+          "fr": "Incorrect. Le renforcement musculaire est recommandé aux aînés et soutient l'autonomie et la santé osseuse."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Limiting sleep to 5 or 6 hours to prevent daytime confusion",
+          "fr": "Limiter le sommeil à 5 ou 6 heures pour prévenir la confusion pendant la journée"
+        },
+        "rationale": {
+          "en": "Incorrect. Short sleep is not recommended; the target is 7 to 8 hours.",
+          "fr": "Incorrect. Un sommeil court n'est pas recommandé; la cible est de 7 à 8 heures."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "For adults 65 and older, a healthy 24 hours includes at least 150 minutes a week of moderate to vigorous aerobic activity, strength training at least twice a week, activities that challenge balance, several hours of light activity, limited sedentary time and 7 to 8 hours of good-quality sleep.",
+      "fr": "Pour les adultes de 65 ans et plus, une journée saine de 24 heures comprend au moins 150 minutes par semaine d'activité aérobique d'intensité modérée à élevée, du renforcement musculaire au moins deux fois par semaine, des activités qui sollicitent l'équilibre, plusieurs heures d'activité légère, un temps sédentaire limité et de 7 à 8 heures de sommeil de qualité."
+    },
+    "references": [
+      {
+        "title": "Canadian 24-Hour Movement Guidelines for Adults aged 65 years and older",
+        "publisher": "Canadian Society for Exercise Physiology",
+        "url": "https://csepguidelines.ca/guidelines/adults-65/",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-039",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client who drinks about 5 standard drinks a week, usually 3 on Saturday night, asks what Canada's Guidance on Alcohol and Health says about this. Which response by the RPN is accurate?",
+      "fr": "Une personne qui boit environ 5 verres standard par semaine, dont habituellement 3 le samedi soir, demande ce que dit le Repère canadien sur l'alcool et la santé à ce sujet. Quelle réponse de l'IAA est juste?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "\"Up to 10 drinks a week is considered low risk, so you are well within the limit.\"",
+          "fr": "« Jusqu'à 10 verres par semaine est considéré comme à faible risque; vous êtes donc bien en deçà de la limite. »"
+        },
+        "rationale": {
+          "en": "Incorrect. This reflects older drinking guidelines; current guidance places 3 to 6 drinks a week at moderate risk.",
+          "fr": "Incorrect. Cela reflète d'anciennes directives; selon le repère actuel, 3 à 6 verres par semaine représentent un risque modéré."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "\"At 5 drinks a week, your weekly intake is still in the low-risk range.\"",
+          "fr": "« À 5 verres par semaine, votre consommation se situe encore dans la zone à faible risque. »"
+        },
+        "rationale": {
+          "en": "Incorrect. Low risk is 2 or fewer drinks a week; 5 drinks is in the moderate-risk range.",
+          "fr": "Incorrect. Le faible risque correspond à 2 verres ou moins par semaine; 5 verres se situent dans la zone de risque modéré."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "\"How many drinks you have at one time does not matter, only the weekly total.\"",
+          "fr": "« Le nombre de verres pris en une seule occasion n'a pas d'importance, seul le total hebdomadaire compte. »"
+        },
+        "rationale": {
+          "en": "Incorrect. The guidance also advises no more than 2 drinks on any one occasion.",
+          "fr": "Incorrect. Le repère recommande aussi de ne pas dépasser 2 verres par occasion."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "\"At 3 to 6 drinks a week, cancer risk rises; lower risk is 2 or fewer a week and no more than 2 at once.\"",
+          "fr": "« À 3 à 6 verres par semaine, le risque de cancer augmente; le risque est plus faible à 2 verres ou moins par semaine, sans dépasser 2 par occasion. »"
+        },
+        "rationale": {
+          "en": "Correct. This matches the guidance's continuum of risk and its advice on drinks per occasion.",
+          "fr": "Bonne réponse. Cela correspond au continuum de risque du repère et à son conseil sur le nombre de verres par occasion."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Canada's Guidance on Alcohol and Health describes a continuum: 0 drinks has benefits, 1 to 2 drinks a week is low risk, 3 to 6 is moderate risk (higher risk of cancers such as breast and colon) and 7 or more is increasingly high risk. People who drink should have no more than 2 drinks on any occasion.",
+      "fr": "Le Repère canadien sur l'alcool et la santé décrit un continuum : ne pas boire a des bienfaits, 1 à 2 verres par semaine est un risque faible, 3 à 6 verres un risque modéré (risque accru de cancers comme ceux du sein et du côlon) et 7 verres ou plus un risque de plus en plus élevé. Les personnes qui boivent ne devraient pas dépasser 2 verres par occasion."
+    },
+    "references": [
+      {
+        "title": "Canada's Guidance on Alcohol and Health",
+        "publisher": "Canadian Centre on Substance Use and Addiction",
+        "url": "https://www.ccsa.ca/canadas-guidance-alcohol-and-health",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-040",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client who smokes about 20 cigarettes a day tells the RPN she wants to quit but has relapsed twice before. Which strategies should the RPN suggest? Select all that apply.",
+      "fr": "Une cliente qui fume environ 20 cigarettes par jour dit à l'IAA qu'elle veut cesser de fumer, mais qu'elle a rechuté deux fois. Quelles stratégies l'IAA devrait-elle proposer? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Talk with a pharmacist or primary care provider about nicotine replacement therapy",
+          "fr": "Parler avec un pharmacien ou un prestataire de soins primaires d'une thérapie de remplacement de la nicotine"
+        },
+        "rationale": {
+          "en": "Correct. Nicotine replacement products reduce withdrawal symptoms and increase the chance of success.",
+          "fr": "Bonne réponse. Les produits de remplacement de la nicotine réduisent les symptômes de sevrage et augmentent les chances de réussite."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "List the situations that trigger smoking and plan alternatives",
+          "fr": "Dresser la liste des situations qui déclenchent l'envie de fumer et prévoir des solutions de rechange"
+        },
+        "rationale": {
+          "en": "Correct. Identifying and avoiding or changing triggers helps prevent relapse.",
+          "fr": "Bonne réponse. Reconnaître les déclencheurs, puis les éviter ou les modifier aide à prévenir les rechutes."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Connect with counselling or support, such as the local public health unit or Health811",
+          "fr": "Obtenir du counseling ou du soutien, par exemple auprès du bureau de santé publique local ou de Santé811"
+        },
+        "rationale": {
+          "en": "Correct. Counselling and support programs improve quit success.",
+          "fr": "Bonne réponse. Le counseling et les programmes de soutien augmentent les chances de réussite."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Use physical activity, such as a short walk, to manage cravings",
+          "fr": "Faire de l'activité physique, comme une courte marche, pour gérer les envies"
+        },
+        "rationale": {
+          "en": "Correct. Exercise relaxes the body and mind and can help manage cravings.",
+          "fr": "Bonne réponse. L'exercice détend le corps et l'esprit et peut aider à gérer les envies."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Wait until life is less stressful, because earlier failed attempts lower the chance of success",
+          "fr": "Attendre une période moins stressante, car les échecs antérieurs diminuent les chances de réussite"
+        },
+        "rationale": {
+          "en": "Incorrect. Earlier attempts are common and are part of the quitting process; they are not a reason to delay.",
+          "fr": "Incorrect. Les tentatives antérieures sont fréquentes et font partie du processus d'abandon; elles ne justifient pas de remettre à plus tard."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Switch to smoking cannabis to manage nicotine cravings",
+          "fr": "Fumer du cannabis pour gérer les envies de nicotine"
+        },
+        "rationale": {
+          "en": "Incorrect. Smoking cannabis is not a cessation strategy and has its own health risks.",
+          "fr": "Incorrect. Fumer du cannabis n'est pas une stratégie d'abandon et comporte ses propres risques pour la santé."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Most people need several attempts to quit smoking. Effective support combines medication such as nicotine replacement, counselling or support programs, and practical strategies such as identifying triggers, delaying cigarettes and using activity to manage cravings.",
+      "fr": "La plupart des gens ont besoin de plusieurs tentatives pour cesser de fumer. Un soutien efficace combine des médicaments comme le remplacement de la nicotine, du counseling ou des programmes de soutien, et des stratégies pratiques comme reconnaître les déclencheurs, retarder les cigarettes et utiliser l'activité physique pour gérer les envies."
+    },
+    "references": [
+      {
+        "title": "Support to quit smoking",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/support-quit-smoking",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-041",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "During an admission history, the RPN wants to screen a client for risky alcohol use. Which approach is best?",
+      "fr": "Lors de l'anamnèse à l'admission, l'IAA veut dépister une consommation d'alcool à risque. Quelle approche est la meilleure?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use a validated tool such as the AUDIT-C, with open-ended questions about how often and how much",
+          "fr": "Utiliser un outil validé comme l'AUDIT-C, avec des questions ouvertes sur la fréquence et la quantité"
+        },
+        "rationale": {
+          "en": "Correct. Validated screening tools with open-ended questions give more accurate information than yes-or-no questions.",
+          "fr": "Bonne réponse. Les outils de dépistage validés, avec des questions ouvertes, donnent des renseignements plus justes que des questions fermées."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Ask, \"You don't drink too much, do you?\" to put the client at ease",
+          "fr": "Demander : « Vous ne buvez pas trop, n'est-ce pas? » pour mettre la personne à l'aise"
+        },
+        "rationale": {
+          "en": "Incorrect. A leading, closed question suggests the expected answer and discourages honest disclosure.",
+          "fr": "Incorrect. Une question fermée et suggestive oriente la réponse et décourage une divulgation honnête."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Skip the alcohol questions unless the client smells of alcohol on admission",
+          "fr": "Omettre les questions sur l'alcool, sauf si la personne sent l'alcool à l'admission"
+        },
+        "rationale": {
+          "en": "Incorrect. Screening should be routine; relying on odour misses most risky drinking.",
+          "fr": "Incorrect. Le dépistage doit être systématique; se fier à l'odeur passe à côté de la plupart des consommations à risque."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask the client's family members privately about drinking instead of asking the client",
+          "fr": "Interroger en privé les membres de la famille sur la consommation plutôt que la personne"
+        },
+        "rationale": {
+          "en": "Incorrect. The client is the primary source, and asking others without consent breaches privacy.",
+          "fr": "Incorrect. La personne est la source principale, et questionner d'autres personnes sans son consentement porte atteinte à la vie privée."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Routine, nonjudgmental screening with a validated tool such as the AUDIT or AUDIT-C, using open-ended questions about frequency and quantity, helps identify risky alcohol use early so the client can receive brief intervention or referral.",
+      "fr": "Un dépistage systématique et non moralisateur à l'aide d'un outil validé comme l'AUDIT ou l'AUDIT-C, avec des questions ouvertes sur la fréquence et la quantité, aide à repérer tôt une consommation d'alcool à risque afin d'offrir une intervention brève ou une orientation."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/20-2-substance-use-disorder-assessment",
+        "section": "20.2 Substance Use Disorder Assessment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-042",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "After teaching a client how to take a newly prescribed medication, which action by the RPN best confirms that the client understood?",
+      "fr": "Après avoir enseigné à une personne comment prendre un nouveau médicament, quelle action de l'IAA confirme le mieux que la personne a compris?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Asking, \"Do you have any questions about this medication?\"",
+          "fr": "Demander : « Avez-vous des questions sur ce médicament? »"
+        },
+        "rationale": {
+          "en": "Incorrect. Clients may not know what they misunderstood, so this does not confirm understanding.",
+          "fr": "Incorrect. La personne peut ignorer ce qu'elle a mal compris; cette question ne confirme donc pas la compréhension."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Giving the client a printed medication information sheet to take home",
+          "fr": "Remettre à la personne une fiche d'information imprimée sur le médicament"
+        },
+        "rationale": {
+          "en": "Incorrect. Written material supports teaching but does not show whether the client understood.",
+          "fr": "Incorrect. La documentation écrite soutient l'enseignement, mais ne montre pas si la personne a compris."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Asking, \"Do you understand how to take this medication?\"",
+          "fr": "Demander : « Comprenez-vous comment prendre ce médicament? »"
+        },
+        "rationale": {
+          "en": "Incorrect. Clients often answer yes even when they have not understood.",
+          "fr": "Incorrect. Les gens répondent souvent oui même s'ils n'ont pas compris."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Asking the client to explain in their own words how and when they will take the medication",
+          "fr": "Demander à la personne d'expliquer dans ses propres mots comment et quand elle prendra le médicament"
+        },
+        "rationale": {
+          "en": "Correct. The teach-back method checks understanding and lets the nurse correct misunderstandings right away.",
+          "fr": "Bonne réponse. La méthode de reformulation (teach-back) vérifie la compréhension et permet de corriger immédiatement les malentendus."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Teach-back (asking clients to explain or show in their own words what they learned) is an effective way to confirm understanding, especially for clients with limited health literacy.",
+      "fr": "La méthode de reformulation (demander à la personne d'expliquer ou de montrer dans ses propres mots ce qu'elle a appris) est un moyen efficace de confirmer la compréhension, surtout chez les personnes ayant une littératie en santé limitée."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/3-3-patient-education-and-teaching",
+        "section": "3.3 Patient Education and Teaching",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/4-3-health-promotion-and-illness-prevention",
+        "section": "4.3 Health Promotion and Illness Prevention",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-043",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "An RPN is preparing discharge teaching for a client who has limited health literacy. Which strategies should the RPN use? Select all that apply.",
+      "fr": "Une IAA prépare l'enseignement au congé d'une personne dont la littératie en santé est limitée. Quelles stratégies l'IAA devrait-elle utiliser? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Use plain language and avoid medical jargon",
+          "fr": "Utiliser un langage simple et éviter le jargon médical"
+        },
+        "rationale": {
+          "en": "Correct. Plain language makes information easier to understand and act on.",
+          "fr": "Bonne réponse. Un langage simple rend l'information plus facile à comprendre et à appliquer."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Use pictures or other visual aids",
+          "fr": "Utiliser des images ou d'autres aides visuelles"
+        },
+        "rationale": {
+          "en": "Correct. Visual aids support understanding for clients with low literacy.",
+          "fr": "Bonne réponse. Les aides visuelles favorisent la compréhension chez les personnes ayant une faible littératie."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Break information into small steps and focus on about three key points",
+          "fr": "Diviser l'information en petites étapes et se concentrer sur environ trois points clés"
+        },
+        "rationale": {
+          "en": "Correct. Limiting teaching to a few key points and concrete steps improves retention.",
+          "fr": "Bonne réponse. Limiter l'enseignement à quelques points clés et à des étapes concrètes améliore la rétention."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Give written material at about a Grade 6 reading level or lower",
+          "fr": "Fournir de la documentation écrite d'un niveau de lecture de 6e année ou moins"
+        },
+        "rationale": {
+          "en": "Correct. Written information at or below a sixth-grade level is recommended.",
+          "fr": "Bonne réponse. Une documentation écrite d'un niveau de 6e année ou moins est recommandée."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "Give all the information at once in a detailed booklet",
+          "fr": "Donner toute l'information en une seule fois dans un livret détaillé"
+        },
+        "rationale": {
+          "en": "Incorrect. Large amounts of detailed information overwhelm clients and reduce understanding.",
+          "fr": "Incorrect. Une grande quantité d'information détaillée submerge la personne et nuit à la compréhension."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "Speak faster to cover all the material before discharge",
+          "fr": "Parler plus vite pour couvrir toute la matière avant le congé"
+        },
+        "rationale": {
+          "en": "Incorrect. Rushing reduces understanding; pace teaching to the client.",
+          "fr": "Incorrect. Se presser nuit à la compréhension; il faut adapter le rythme à la personne."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Health literacy strategies include plain language, visual aids, small concrete steps, limiting teaching to about three key points, written material at or below a sixth-grade level and checking understanding with teach-back.",
+      "fr": "Les stratégies liées à la littératie en santé comprennent un langage simple, des aides visuelles, de petites étapes concrètes, un enseignement limité à environ trois points clés, de la documentation d'un niveau de 6e année ou moins et la vérification de la compréhension par la reformulation."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/4-3-health-promotion-and-illness-prevention",
+        "section": "4.3 Health Promotion and Illness Prevention",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-044",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "On the first day after abdominal surgery, a client rates incisional pain at 8 out of 10 and is grimacing. The RPN had planned to teach the client about home wound care this morning. What should the RPN do first?",
+      "fr": "Le lendemain d'une chirurgie abdominale, une personne évalue sa douleur à l'incision à 8 sur 10 et grimace. L'IAA avait prévu lui enseigner les soins de la plaie à domicile ce matin. Que devrait faire l'IAA en premier?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Manage the client's pain as ordered and teach when the client is more comfortable",
+          "fr": "Soulager la douleur selon l'ordonnance et donner l'enseignement lorsque la personne sera plus confortable"
+        },
+        "rationale": {
+          "en": "Correct. A client in severe pain is not ready to learn; addressing pain first improves learning.",
+          "fr": "Bonne réponse. Une personne qui a une douleur intense n'est pas prête à apprendre; soulager d'abord la douleur favorise l'apprentissage."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Proceed with the full teaching session as planned",
+          "fr": "Donner toute la séance d'enseignement comme prévu"
+        },
+        "rationale": {
+          "en": "Incorrect. Pain interferes with attention and retention, so teaching now is unlikely to be effective.",
+          "fr": "Incorrect. La douleur nuit à l'attention et à la rétention; l'enseignement serait donc peu efficace maintenant."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Leave a pamphlet at the bedside for the client to read later",
+          "fr": "Laisser une brochure au chevet pour que la personne la lise plus tard"
+        },
+        "rationale": {
+          "en": "Incorrect. A pamphlet alone does not address the pain or confirm learning.",
+          "fr": "Incorrect. Une brochure seule ne soulage pas la douleur et ne confirme pas l'apprentissage."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Teach a family member instead, without asking the client",
+          "fr": "Donner plutôt l'enseignement à un membre de la famille, sans demander à la personne"
+        },
+        "rationale": {
+          "en": "Incorrect. Sharing health information without the client's consent breaches privacy, and the client remains the main learner.",
+          "fr": "Incorrect. Transmettre de l'information de santé sans le consentement de la personne porte atteinte à la vie privée, et la personne demeure la principale apprenante."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "Before teaching, the nurse assesses readiness to learn. Pain, anxiety and distress reduce the ability to learn, so physical needs are met first and teaching is timed for when the client can attend to it.",
+      "fr": "Avant d'enseigner, l'infirmière évalue la disposition à apprendre. La douleur, l'anxiété et la détresse réduisent la capacité d'apprendre; il faut d'abord répondre aux besoins physiques et choisir un moment où la personne peut être attentive."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/3-3-patient-education-and-teaching",
+        "section": "3.3 Patient Education and Teaching",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-045",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "A client with newly diagnosed type 1 diabetes needs to learn how to self-inject insulin. Which teaching strategy best fits this learning need?",
+      "fr": "Une personne ayant reçu un diagnostic récent de diabète de type 1 doit apprendre à s'injecter de l'insuline. Quelle stratégie d'enseignement convient le mieux à ce besoin d'apprentissage?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "A detailed verbal explanation of how insulin works",
+          "fr": "Une explication verbale détaillée du fonctionnement de l'insuline"
+        },
+        "rationale": {
+          "en": "Incorrect. Explaining how insulin works addresses the cognitive domain, not the skill of injecting.",
+          "fr": "Incorrect. Expliquer le fonctionnement de l'insuline relève du domaine cognitif, et non de l'habileté à s'injecter."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "A discussion of the client's feelings about the diagnosis",
+          "fr": "Une discussion sur les sentiments de la personne face au diagnostic"
+        },
+        "rationale": {
+          "en": "Incorrect. Exploring feelings addresses the affective domain; it is important but does not teach the skill.",
+          "fr": "Incorrect. Explorer les sentiments relève du domaine affectif; c'est important, mais cela n'enseigne pas l'habileté."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "A demonstration followed by the client's return demonstration and practice",
+          "fr": "Une démonstration suivie d'une démonstration en retour et de pratique par la personne"
+        },
+        "rationale": {
+          "en": "Correct. Self-injection is a psychomotor skill, best learned through demonstration, practice and return demonstration.",
+          "fr": "Bonne réponse. L'auto-injection est une habileté psychomotrice, qui s'apprend le mieux par la démonstration, la pratique et la démonstration en retour."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "A written quiz on insulin types and onset times",
+          "fr": "Un questionnaire écrit sur les types d'insuline et leurs délais d'action"
+        },
+        "rationale": {
+          "en": "Incorrect. A quiz evaluates knowledge (cognitive), not the ability to perform the skill.",
+          "fr": "Incorrect. Un questionnaire évalue les connaissances (domaine cognitif), et non la capacité d'exécuter l'habileté."
+        }
+      }
+    ],
+    "answer": "c",
+    "rationale": {
+      "en": "Learning has cognitive (knowledge), affective (attitudes and feelings) and psychomotor (skills) domains. Psychomotor skills such as self-injection are taught by demonstration and practice and evaluated by return demonstration.",
+      "fr": "L'apprentissage comporte les domaines cognitif (connaissances), affectif (attitudes et sentiments) et psychomoteur (habiletés). Les habiletés psychomotrices comme l'auto-injection s'enseignent par la démonstration et la pratique et s'évaluent par une démonstration en retour."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/17-2-methods-and-approaches-to-learning-and-teaching",
+        "section": "17.2 Methods and Approaches to Learning and Teaching",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-046",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "A 55-year-old client in Ontario says, \"I know colon cancer screening is important, but I can't take time off work and the idea of the test is embarrassing.\" Using the Health Belief Model, which interpretation and approach are most appropriate?",
+      "fr": "Une personne ontarienne de 55 ans dit : « Je sais que le dépistage du cancer du côlon est important, mais je ne peux pas m'absenter du travail et l'idée du test me gêne. » Selon le modèle des croyances relatives à la santé, quelle interprétation et quelle approche sont les plus appropriées?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Perceived susceptibility; review her family history to show she is at risk",
+          "fr": "Vulnérabilité perçue; revoir ses antécédents familiaux pour lui montrer qu'elle est à risque"
+        },
+        "rationale": {
+          "en": "Incorrect. The client already accepts that screening matters; her statements describe obstacles, not doubts about risk.",
+          "fr": "Incorrect. La personne reconnaît déjà l'importance du dépistage; ses propos décrivent des obstacles, et non des doutes sur son risque."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Perceived barriers; address them, such as explaining the FIT is a private at-home test",
+          "fr": "Obstacles perçus; y répondre, par exemple en expliquant que le TIF est un test fait en privé à la maison"
+        },
+        "rationale": {
+          "en": "Correct. Time and embarrassment are perceived barriers; reducing them makes action more likely.",
+          "fr": "Bonne réponse. Le manque de temps et la gêne sont des obstacles perçus; les réduire rend l'action plus probable."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Cues to action; mail her a screening reminder letter next month",
+          "fr": "Incitatifs à l'action; lui envoyer une lettre de rappel de dépistage le mois prochain"
+        },
+        "rationale": {
+          "en": "Incorrect. Reminders are cues to action, but they do not address the barriers she named.",
+          "fr": "Incorrect. Les rappels sont des incitatifs à l'action, mais ils ne répondent pas aux obstacles qu'elle a nommés."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Perceived severity; describe the outcomes of advanced colon cancer in detail",
+          "fr": "Gravité perçue; décrire en détail les conséquences d'un cancer du côlon avancé"
+        },
+        "rationale": {
+          "en": "Incorrect. She already sees screening as important; fear-based messages do not remove her practical barriers.",
+          "fr": "Incorrect. Elle considère déjà le dépistage comme important; des messages fondés sur la peur n'éliminent pas ses obstacles pratiques."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "The Health Belief Model includes perceived susceptibility, severity, benefits and barriers, self-efficacy and cues to action. When a client names obstacles such as time or embarrassment, the nurse targets those perceived barriers; for example, the FIT is an at-home test that needs no diet or medication changes.",
+      "fr": "Le modèle des croyances relatives à la santé comprend la vulnérabilité perçue, la gravité perçue, les avantages et obstacles perçus, l'auto-efficacité et les incitatifs à l'action. Lorsqu'une personne nomme des obstacles comme le temps ou la gêne, l'infirmière cible ces obstacles perçus; par exemple, le TIF est un test fait à la maison qui n'exige aucun changement d'alimentation ni de médicaments."
+    },
+    "references": [
+      {
+        "title": "Fundamentals of Nursing",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/fundamentals-nursing/pages/4-2-models-of-health",
+        "section": "4.2 Models of Health",
+        "accessed": "2026-12-05"
+      },
+      {
+        "title": "Colon cancer testing and prevention",
+        "publisher": "Government of Ontario",
+        "url": "https://www.ontario.ca/page/colon-cancer-testing-and-prevention",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-047",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "When assessing a client's abdomen, which technique should the RPN perform immediately after inspection?",
+      "fr": "Lors de l'examen de l'abdomen d'une personne, quelle technique l'IAA devrait-elle effectuer immédiatement après l'inspection?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Auscultation",
+          "fr": "Auscultation"
+        },
+        "rationale": {
+          "en": "Correct. Bowel sounds are auscultated before palpation or percussion so that they are not altered.",
+          "fr": "Bonne réponse. Les bruits intestinaux sont auscultés avant la palpation ou la percussion pour ne pas les modifier."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Deep palpation",
+          "fr": "Palpation profonde"
+        },
+        "rationale": {
+          "en": "Incorrect. Palpation before auscultation can stimulate the bowel and change bowel sounds.",
+          "fr": "Incorrect. La palpation avant l'auscultation peut stimuler l'intestin et modifier les bruits intestinaux."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Percussion",
+          "fr": "Percussion"
+        },
+        "rationale": {
+          "en": "Incorrect. Percussion also stimulates the bowel and is done after auscultation.",
+          "fr": "Incorrect. La percussion stimule aussi l'intestin et se fait après l'auscultation."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Light palpation",
+          "fr": "Palpation légère"
+        },
+        "rationale": {
+          "en": "Incorrect. Even light palpation is done after auscultation in the abdominal exam.",
+          "fr": "Incorrect. Même la palpation légère se fait après l'auscultation lors de l'examen abdominal."
+        }
+      }
+    ],
+    "answer": "a",
+    "rationale": {
+      "en": "The abdomen is the exception to the usual assessment order: inspect, then auscultate, then percuss and palpate, so that manipulation does not alter bowel sounds.",
+      "fr": "L'abdomen est l'exception à l'ordre habituel de l'examen : inspecter, puis ausculter, puis percuter et palper, afin que la manipulation ne modifie pas les bruits intestinaux."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/27-2-physical-assessment",
+        "section": "27.2 Physical Assessment",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-048",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 1,
+    "stem": {
+      "en": "Before testing a client's distance vision with a Snellen chart, which instruction is correct?",
+      "fr": "Avant d'évaluer la vision de loin d'une personne à l'aide d'une échelle de Snellen, quelle consigne est juste?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Remove glasses or contact lenses so that uncorrected vision is measured",
+          "fr": "Retirer lunettes ou lentilles cornéennes pour mesurer la vision non corrigée"
+        },
+        "rationale": {
+          "en": "Incorrect. The client should wear the corrective lenses they normally use.",
+          "fr": "Incorrect. La personne devrait porter les verres correcteurs qu'elle utilise habituellement."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Stand 1 metre from the chart so that the smaller letters are easy to see",
+          "fr": "Se placer à 1 mètre de l'échelle pour bien voir les petites lettres"
+        },
+        "rationale": {
+          "en": "Incorrect. One metre is far too close for distance acuity testing.",
+          "fr": "Incorrect. Un mètre est beaucoup trop près pour évaluer l'acuité visuelle de loin."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Dim the room lights so that the letters on the chart stand out more",
+          "fr": "Tamiser l'éclairage de la pièce pour que les lettres de l'échelle ressortent davantage"
+        },
+        "rationale": {
+          "en": "Incorrect. The room should be well lit.",
+          "fr": "Incorrect. La pièce doit être bien éclairée."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Wear usual corrective lenses and stand 6 metres (20 feet) from the chart in good light",
+          "fr": "Porter ses verres correcteurs habituels et se placer à 6 mètres (20 pieds) de l'échelle, dans un bon éclairage"
+        },
+        "rationale": {
+          "en": "Correct. Distance acuity is tested at 6 metres (20 feet), in good light, with the client's usual lenses.",
+          "fr": "Bonne réponse. L'acuité visuelle de loin s'évalue à 6 mètres (20 pieds), dans une pièce bien éclairée, avec les verres habituels de la personne."
+        }
+      }
+    ],
+    "answer": "d",
+    "rationale": {
+      "en": "Distance visual acuity is measured with a Snellen chart at 6 metres (20 feet) in a well-lit room, with the client wearing their usual corrective lenses; results are recorded as a fraction, such as 20/40.",
+      "fr": "L'acuité visuelle de loin se mesure avec une échelle de Snellen à 6 mètres (20 pieds), dans une pièce bien éclairée, la personne portant ses verres correcteurs habituels; le résultat est noté sous forme de fraction, par exemple 20/40."
+    },
+    "references": [
+      {
+        "title": "Clinical Nursing Skills",
+        "publisher": "OpenStax",
+        "url": "https://openstax.org/books/clinical-nursing-skills/pages/22-2-eyes",
+        "section": "22.2 Eyes",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-049",
+    "exam": "rex-pn",
+    "type": "mcq",
+    "category": "health-promotion",
+    "difficulty": 3,
+    "stem": {
+      "en": "An RPN is about to complete a skin assessment for a 70-year-old First Nations Elder who was just admitted to a medical unit. The client appears tense and says past hospital stays were \"not good.\" What is the RPN's best approach?",
+      "fr": "Une IAA s'apprête à faire l'évaluation de la peau d'un Aîné des Premières Nations de 70 ans qui vient d'être admis dans une unité de médecine. Le client semble tendu et dit que ses séjours antérieurs à l'hôpital « n'ont pas été bons ». Quelle est la meilleure approche de l'IAA?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Complete the assessment quickly and quietly to keep the encounter as short as possible",
+          "fr": "Faire l'évaluation rapidement et en silence pour écourter le plus possible la rencontre"
+        },
+        "rationale": {
+          "en": "Incorrect. Rushing without explanation or consent can repeat harmful past experiences.",
+          "fr": "Incorrect. Se presser sans explication ni consentement peut reproduire des expériences passées néfastes."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Explain the assessment, ask permission before starting and offer to include a support person",
+          "fr": "Expliquer l'évaluation, demander la permission avant de commencer et offrir la présence d'une personne de soutien"
+        },
+        "rationale": {
+          "en": "Correct. Seeking permission and offering supports reflects trauma-informed, culturally safe care.",
+          "fr": "Bonne réponse. Demander la permission et offrir du soutien reflète des soins tenant compte des traumatismes et culturellement sécuritaires."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Postpone all assessments until the client says he trusts the staff",
+          "fr": "Reporter toutes les évaluations jusqu'à ce que le client dise faire confiance au personnel"
+        },
+        "rationale": {
+          "en": "Incorrect. Needed assessments should not be delayed indefinitely; trust is built by how care is offered.",
+          "fr": "Incorrect. Les évaluations nécessaires ne doivent pas être reportées indéfiniment; la confiance se bâtit par la façon d'offrir les soins."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Ask an Indigenous coworker to do the assessment because they share the same culture",
+          "fr": "Demander à une collègue autochtone de faire l'évaluation parce qu'elle partage la même culture"
+        },
+        "rationale": {
+          "en": "Incorrect. This assumes all Indigenous Peoples share one culture and shifts the RPN's responsibility to provide safe care.",
+          "fr": "Incorrect. Cette approche suppose que tous les peuples autochtones partagent une même culture et transfère la responsabilité de l'IAA d'offrir des soins sécuritaires."
+        }
+      }
+    ],
+    "answer": "b",
+    "rationale": {
+      "en": "Trauma-informed, culturally safe care recognizes that colonialism and past trauma affect how Indigenous clients experience health care. Nurses explain care, seek permission before assessments, and involve family, Elders or other supports as the client requests.",
+      "fr": "Des soins tenant compte des traumatismes et culturellement sécuritaires reconnaissent que le colonialisme et les traumatismes passés influencent l'expérience des soins chez les clients autochtones. L'infirmière explique les soins, demande la permission avant les évaluations et fait participer la famille, les Aînés ou d'autres personnes de soutien selon les souhaits du client."
+    },
+    "references": [
+      {
+        "title": "Practice Standard: Indigenous Cultural Safety, Cultural Humility, and Anti-racism",
+        "publisher": "BC College of Nurses and Midwives",
+        "url": "https://www.bccnm.ca/Documents/cultural_safety_humility/All_PS_cultural_safety_humility.pdf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  },
+  {
+    "id": "rex-pn-health-promotion-050",
+    "exam": "rex-pn",
+    "type": "sata",
+    "category": "health-promotion",
+    "difficulty": 2,
+    "stem": {
+      "en": "An RPN at a community health centre is reviewing a client's circumstances. Which factors are social determinants of health? Select all that apply.",
+      "fr": "Une IAA d'un centre de santé communautaire examine la situation d'une personne. Quels facteurs sont des déterminants sociaux de la santé? Sélectionnez toutes les réponses qui s'appliquent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "en": "Income below a living wage",
+          "fr": "Un revenu inférieur au salaire décent"
+        },
+        "rationale": {
+          "en": "Correct. Income is a key social determinant of health.",
+          "fr": "Bonne réponse. Le revenu est un déterminant social clé de la santé."
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "en": "Crowded, unaffordable housing",
+          "fr": "Un logement surpeuplé et inabordable"
+        },
+        "rationale": {
+          "en": "Correct. Access to affordable, adequate housing is a social determinant of health.",
+          "fr": "Bonne réponse. L'accès à un logement abordable et adéquat est un déterminant social de la santé."
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "en": "Experiences of racism and discrimination",
+          "fr": "Des expériences de racisme et de discrimination"
+        },
+        "rationale": {
+          "en": "Correct. Racism, colonialism and discrimination are systemic inequities that affect health.",
+          "fr": "Bonne réponse. Le racisme, le colonialisme et la discrimination sont des inégalités systémiques qui influent sur la santé."
+        }
+      },
+      {
+        "id": "d",
+        "text": {
+          "en": "Unstable, temporary employment",
+          "fr": "Un emploi instable et temporaire"
+        },
+        "rationale": {
+          "en": "Correct. Stable employment and safe workplaces are social determinants of health.",
+          "fr": "Bonne réponse. Un emploi stable et des milieux de travail sécuritaires sont des déterminants sociaux de la santé."
+        }
+      },
+      {
+        "id": "e",
+        "text": {
+          "en": "A blood pressure reading of 152/94 mm Hg",
+          "fr": "Une tension artérielle de 152/94 mm Hg"
+        },
+        "rationale": {
+          "en": "Incorrect. A blood pressure reading is a clinical finding, which may be influenced by social determinants.",
+          "fr": "Incorrect. Une mesure de tension artérielle est une donnée clinique, qui peut être influencée par les déterminants sociaux."
+        }
+      },
+      {
+        "id": "f",
+        "text": {
+          "en": "A diagnosis of type 2 diabetes",
+          "fr": "Un diagnostic de diabète de type 2"
+        },
+        "rationale": {
+          "en": "Incorrect. A diagnosis is a health outcome, not a social determinant.",
+          "fr": "Incorrect. Un diagnostic est un résultat de santé, et non un déterminant social."
+        }
+      }
+    ],
+    "answer": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": {
+      "en": "Social determinants of health include income, education, employment and working conditions, housing, social support and freedom from discrimination and violence. Structural factors such as racism and colonialism create health inequities that nurses consider when planning care.",
+      "fr": "Les déterminants sociaux de la santé comprennent le revenu, l'éducation, l'emploi et les conditions de travail, le logement, le soutien social et l'absence de discrimination et de violence. Des facteurs structurels comme le racisme et le colonialisme créent des inégalités de santé dont l'infirmière tient compte dans la planification des soins."
+    },
+    "references": [
+      {
+        "title": "Social determinants of health and health inequalities",
+        "publisher": "Public Health Agency of Canada",
+        "url": "https://www.canada.ca/en/public-health/services/health-promotion/population-health/what-determines-health.html",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerId": null,
+      "reviewedAt": null,
+      "notes": null
+    },
+    "author": "llm-draft",
+    "version": 1
+  }
+]

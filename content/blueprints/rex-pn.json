@@ -1,0 +1,26 @@
+{
+  "exam": "rex-pn",
+  "title": "2027 REx-PN Test Plan",
+  "publisher": "REx-PN (developed for BCCNM and the College of Nurses of Ontario, with NCSBN)",
+  "effective": "2027-01-01",
+  "previous": { "title": "2022 REx-PN Test Plan (revised)", "effective": "2022-01-04", "url": "https://www.rexpn.com/files/2025_RexPN-Update.pdf" },
+  "sources": [
+    { "title": "REx-PN test plan page", "url": "https://www.rexpn.com/test-plan.page" },
+    { "title": "2027 REx-PN Test Plan (PDF)", "url": "https://www.rexpn.com/files/2027_RExPN-TestPlan.pdf" },
+    { "title": "Plan de l'examen REx-PN 2027 (PDF)", "url": "https://www.rexpn.com/files/2027_RExPN-TestPlan-fr-CA.pdf" },
+    { "title": "REx-PN passing standard", "url": "https://www.rexpn.com/passing-standard.page" }
+  ],
+  "checked": "2026-12-05",
+  "weightSource": "published",
+  "note": "Ranges are identical in the 2022 and 2027 plans; 'Safety and Infection Control' is renamed 'Safety and Infection Prevention and Control' in 2027. Individual exams may vary by up to ±3%.",
+  "categories": [
+    { "id": "management-of-care", "group": "Safe and Effective Care Environment", "name": { "en": "Management of Care (Coordinated Care)", "fr": "Gestion des soins" }, "range": [18, 24], "weight": 21 },
+    { "id": "safety-ipc", "group": "Safe and Effective Care Environment", "name": { "en": "Safety and Infection Prevention and Control", "fr": "Sécurité, prévention et contrôle des infections" }, "range": [10, 16], "weight": 13 },
+    { "id": "health-promotion", "group": "Health Promotion and Maintenance", "name": { "en": "Health Promotion and Maintenance", "fr": "Promotion et maintien de la santé" }, "range": [6, 12], "weight": 9 },
+    { "id": "psychosocial", "group": "Psychosocial Integrity", "name": { "en": "Psychosocial Integrity", "fr": "Intégrité psychosociale" }, "range": [8, 14], "weight": 11 },
+    { "id": "basic-care", "group": "Physiological Integrity", "name": { "en": "Basic Care and Comfort", "fr": "Soins de base et confort" }, "range": [6, 12], "weight": 9 },
+    { "id": "pharmacology", "group": "Physiological Integrity", "name": { "en": "Pharmacological and Parenteral Therapies", "fr": "Thérapies pharmacologiques et parentérales" }, "range": [14, 20], "weight": 17 },
+    { "id": "risk-reduction", "group": "Physiological Integrity", "name": { "en": "Reduction of Risk Potential", "fr": "Réduction du risque" }, "range": [8, 14], "weight": 11 },
+    { "id": "physiological-adaptation", "group": "Physiological Integrity", "name": { "en": "Physiological Adaptation", "fr": "Adaptation physiologique" }, "range": [6, 12], "weight": 9 }
+  ]
+}
