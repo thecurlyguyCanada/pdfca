@@ -16,6 +16,8 @@
     "prebuild": "node scripts/copy-vendor.mjs && node scripts/check-content.mjs && node scripts/packs/qa.mjs",
     "test": "vitest run",
     "packs:qa": "node scripts/packs/qa.mjs",
+    "packs:review-export": "node scripts/packs/review-export.mjs",
+    "packs:review-import": "node scripts/packs/review-import.mjs",
     "packs:stripe-setup": "node --no-warnings=MODULE_TYPELESS_PACKAGE_JSON scripts/packs/stripe-setup.mjs"
   },
   "dependencies": {

@@ -9,6 +9,8 @@ import { MapleLeaf } from './MapleLeaf';
 
 interface FooterProps {
    lang: Language;
+   /** On paid pack pages the "100% Free" badge would be untrue for that page: say the PDF tools are free instead. */
+   paidPage?: boolean;
 }
 
 const FooterSection = ({ title, children }: { title: string, children: React.ReactNode }) => {
@@ -36,7 +38,7 @@ const FooterSection = ({ title, children }: { title: string, children: React.Rea
    );
 };
 
-const FooterComponent: React.FC<FooterProps> = ({ lang }) => {
+const FooterComponent: React.FC<FooterProps> = ({ lang, paidPage }) => {
    const t = translations[lang];
    const year = useMemo(() => new Date().getFullYear(), []);
 
@@ -120,6 +122,7 @@ const FooterComponent: React.FC<FooterProps> = ({ lang }) => {
                <div className="lg:col-span-1">
                   <FooterSection title={t.footerResources}>
                      <ul className="space-y-3.5 text-sm font-medium text-modern-neutral-300">
+                        {lang !== 'pt' && <li><Link href={`/${lang}/${lang === 'fr' ? 'forfaits' : 'packs'}`} className="hover:text-white transition-colors">{lang === 'fr' ? 'Forfaits (préparation aux examens, formulaires)' : 'Packs (exam prep, forms)'}</Link></li>}
                         <li><Link href={`/${lang}/about`} className="hover:text-white transition-colors">{t.footerAboutUs}</Link></li>
                         <li><Link href={`/${lang}/privacy`} className="hover:text-white transition-colors">{t.privacy}</Link></li>
                         <li><Link href={`/${lang}/terms`} className="hover:text-white transition-colors">{t.termsService}</Link></li>
@@ -147,7 +150,7 @@ const FooterComponent: React.FC<FooterProps> = ({ lang }) => {
                      </div>
                      <div className="flex items-center gap-2 bg-white/5 border border-white/10 px-3 py-1.5 rounded-full text-[10px] font-black uppercase tracking-widest text-modern-neutral-300">
                         <Heart className="w-3.5 h-3.5 text-canada-red/70" />
-                        {t.hpFreeTitle}
+                        {paidPage ? (lang === 'fr' ? 'Outils PDF gratuits' : 'PDF tools free') : t.hpFreeTitle}
                      </div>
                   </div>
                </div>

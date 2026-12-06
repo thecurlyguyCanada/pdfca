@@ -74,6 +74,12 @@ showing what changed.
 
 ## Review workflow (licensed RN/RPN)
 
+First add the reviewer to `content/packs/reviewers.json`:
+`[{ "id": "RN-001", "name": "…", "credential": "RN", "registration": "<regulator registration number>", "regulator": "CNO" }]`.
+The export lists drafts and items marked `changes` by default (`--status all` for everything, `--category <id>` to
+split the work). The import refuses an item whose `version` changed after export, needs a note for `changes` and
+`reject`, and writes nothing if any row has a problem; `--dry-run` shows what it would do.
+
 1. `npm run packs:review-export -- --exam nacc-psw` writes `review/nacc-psw.html` (readable, printable, with every
    rationale and reference) and `review/nacc-psw.csv`.
 2. The reviewer marks each row `approve`, `reject` or `changes` (with a note) in the CSV.

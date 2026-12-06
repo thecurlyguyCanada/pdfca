@@ -52,7 +52,7 @@ export function PackFrame({ lang, crumbs, disclaimer, children, jsonLd }: {
                     <p className="max-w-[80ch] border-t border-pack-rule pt-5 text-[0.88rem] leading-relaxed text-pack-muted">{disclaimer}</p>
                 </aside>
             </main>
-            <Footer lang={lang} />
+            <Footer lang={lang} paidPage />
             <PackAnalytics />
         </div>
     );

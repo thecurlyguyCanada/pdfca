@@ -17,6 +17,7 @@ import { getToolConfig, getAllToolSlugs } from '@/lib/toolConfig';
 import { isToolLive } from '@/lib/retired';
 import { articleSteps, getToolArticle } from '@/lib/toolArticles';
 import { ToolArticle } from '@/components/ToolArticle';
+import { PackCrossSell } from '@/components/packs/PackCrossSell';
 import { AUTHOR } from '@/config/author';
 import { Language, translations } from '@/utils/i18n';
 import { Locale, i18n } from '@/lib/i18n-config';
@@ -180,6 +181,8 @@ export default async function ToolPage({
                                 ? <div className="max-w-4xl mx-auto"><StandaloneTool slug={config.slug} lang={currentLang} /></div>
                                 : <ToolPageClient toolConfig={config} lang={currentLang} />}
                         </Suspense>
+
+                        <PackCrossSell slug={config.slug} lang={currentLang} />
 
                         {article && <ToolArticle article={article} lang={lang} />}
 
