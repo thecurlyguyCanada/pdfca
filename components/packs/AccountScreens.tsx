@@ -6,7 +6,7 @@ import { CheckCircle2, Mail } from 'lucide-react';
 import type { Scope } from '@/lib/packs/catalog';
 import { examPath, href, landlordPath, letterPath, pagePath, type Lang } from '@/lib/packs/routes';
 import { STR } from '@/lib/packs/strings';
-import { saveTokens, saveManage, manageCap, allTokens, type StoredToken } from '@/lib/packs/client/tokens';
+import { saveTokens, saveManage, takeResume, manageCap, allTokens, type StoredToken } from '@/lib/packs/client/tokens';
 import { trackPurchase } from '@/lib/packs/client/analytics';
 
 const fmtDate = (sec: number, lang: Lang) => new Date(sec * 1000).toLocaleDateString(lang === 'fr' ? 'fr-CA' : 'en-CA', { year: 'numeric', month: 'long', day: 'numeric' });
@@ -19,7 +19,7 @@ export function scopeLink(lang: Lang, scope: Scope): { label: string; href: stri
         const names = { 'nacc-psw': fr ? 'PSSP de la NACC' : 'NACC PSW', 'rex-pn': 'REx-PN', 'nclex-rn': 'NCLEX-RN' };
         return { label: fr ? `Étudier : ${names[e]}` : `Study ${names[e]}`, href: href(lang, examPath(lang, e, 'app')) };
     }
-    if (scope === 'landlord') return { label: fr ? 'Formulaires propriétaire-locataire' : 'Landlord & tenant forms', href: href(lang, landlordPath(lang)) };
+    if (scope === 'landlord') return { label: fr ? 'Formulaires locateur-locataire' : 'Landlord & tenant forms', href: href(lang, landlordPath(lang)) };
     if (scope === 'letters:statdec') return { label: fr ? 'Déclaration solennelle' : 'Statutory declaration', href: href(lang, letterPath(lang, 'statdec')) };
     return { label: fr ? 'Lettre de consentement au voyage' : 'Travel consent letter', href: href(lang, letterPath(lang, 'travel')) };
 }
@@ -45,6 +45,7 @@ interface Claim { tokens: StoredToken[]; product: string | null; plan: string | 
 export function SuccessScreen({ lang }: { lang: Lang }) {
     const fr = lang === 'fr';
     const [state, setState] = useState<{ claim?: Claim; error?: string; waiting?: boolean }>({ waiting: true });
+    const [resume, setResumePath] = useState<string | null>(null);
     useEffect(() => {
         const id = new URLSearchParams(window.location.search).get('session_id');
         if (!id) { setState({ error: fr ? 'Lien de confirmation incomplet. Votre courriel de reçu contient un lien de restauration.' : 'This confirmation link is incomplete. Your receipt email has a restore link.' }); return; }
@@ -56,6 +57,7 @@ export function SuccessScreen({ lang }: { lang: Lang }) {
                 saveTokens(claim.tokens);
                 const key = `pdfca.packs.tracked.${id}`;
                 if (!sessionStorage.getItem(key) && claim.product) { trackPurchase({ transactionId: id, valueCents: claim.valueCents, item: claim.product }); sessionStorage.setItem(key, '1'); }
+                setResumePath(takeResume());
                 setState({ claim });
                 return;
             }
@@ -72,6 +74,7 @@ export function SuccessScreen({ lang }: { lang: Lang }) {
         <div className="max-w-3xl">
             <h1 className="flex items-center gap-3 text-[2.2rem] font-bold leading-tight"><CheckCircle2 aria-hidden className="h-9 w-9 text-pack-ok" />{fr ? 'C’est débloqué' : 'You’re all set'}</h1>
             <p className="mt-3 text-[1.15rem]">{fr ? `Un reçu et un lien de restauration ont été envoyés à ${c.email}.` : `A receipt and a restore link are on their way to ${c.email}.`}</p>
+            {resume && <p className="mt-6"><Link href={resume} className="pack-btn">{fr ? 'Retour à votre document' : 'Back to your document'}</Link></p>}
             <Unlocked lang={lang} tokens={c.tokens} />
             <ul className="mt-6 space-y-2 text-[1rem]">
                 {c.accessEnds && <li>{fr ? `Accès jusqu’au ${fmtDate(c.accessEnds, lang)}. Rien ne se renouvelle automatiquement${c.firstCharge ? ' sauf le forfait mensuel que vous avez choisi' : ''}.` : `Access until ${fmtDate(c.accessEnds, lang)}. Nothing renews automatically${c.firstCharge ? ' except the monthly plan you chose' : ''}.`}</li>}

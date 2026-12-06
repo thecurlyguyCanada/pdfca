@@ -80,7 +80,7 @@ export const PRODUCTS: Record<ProductId, Product> = {
     'ext:nclex-rn': ext('nclex-rn', 'NCLEX-RN', 'NCLEX-RN'),
     landlord: {
         id: 'landlord', pack: 'B', kind: 'base', priceCents: 1999, days: 90, grants: ['landlord'],
-        name: { en: 'Ontario Landlord & Tenant Forms pack: 90 days', fr: 'Forfait formulaires propriétaire-locataire de l\'Ontario : 90 jours' },
+        name: { en: 'Ontario Landlord & Tenant Forms pack: 90 days', fr: 'Forfait formulaires locateur-locataire de l\'Ontario : 90 jours' },
         priceEnv: 'STRIPE_PRICE_LANDLORD', plan: 'sub:landlord',
     },
     'letters:statdec': {
@@ -111,7 +111,7 @@ export const PLANS: Record<PlanId, Plan> = {
     },
     'sub:landlord': {
         id: 'sub:landlord', priceCents: 499, grants: ['landlord'],
-        name: { en: 'Landlord pack: monthly after your 90 days (unlimited notices, saved properties)', fr: 'Forfait propriétaire : mensuel après vos 90 jours (avis illimités, immeubles enregistrés)' },
+        name: { en: 'Landlord pack: monthly after your 90 days (unlimited notices, saved properties)', fr: 'Forfait locateur : mensuel après vos 90 jours (avis illimités, immeubles enregistrés)' },
         priceEnv: 'STRIPE_PRICE_SUB_LANDLORD',
     },
 };

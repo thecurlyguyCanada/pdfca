@@ -288,7 +288,7 @@ export interface FillResult { bytes: Uint8Array; written: number; skipped: strin
  * Write `values` (only the fields the user changed) and save. Appearances are regenerated with Helvetica for the
  * changed fields; untouched fields keep the appearance the form shipped with.
  */
-export async function fillForm(bytes: Uint8Array, values: Record<string, FieldValue>, opts: { flatten: boolean }): Promise<FillResult> {
+export async function fillForm(bytes: Uint8Array, values: Record<string, FieldValue>, opts: { flatten: boolean; unlock?: string[] }): Promise<FillResult> {
     const lib = await loadLib();
     const { encrypted } = await readEncryption(lib, bytes);
     const doc = await openDoc(lib, bytes, encrypted);
@@ -299,6 +299,8 @@ export async function fillForm(bytes: Uint8Array, values: Record<string, FieldVa
     for (const [name, value] of Object.entries(values)) {
         let f: PDFFieldT | undefined;
         try { f = form.getField(name); } catch { f = undefined; }
+        // `unlock` (used by guided wizards only): fields a hybrid form ships locked because its XFA logic would unlock them.
+        if (f && f.isReadOnly() && opts.unlock?.some((u) => name === u || name.endsWith('.' + u))) f.disableReadOnly();
         if (!f || f.isReadOnly()) { skipped.push(name); continue; }
         try {
             if (f instanceof lib.PDFTextField) {

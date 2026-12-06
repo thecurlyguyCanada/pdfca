@@ -23,8 +23,9 @@ export interface SkillsDoc { note: Loc; sources: { title: string; url: string }[
 export interface CheatDoc { note: Loc; sources: { title: string; url: string }[]; sections: { title: Loc; rows: [L, L][] }[] }
 
 async function pdfDoc() {
-    const { jsPDF } = await import('jspdf');
-    const doc = new jsPDF({ unit: 'pt', format: 'letter' });
+    const mod = await import('jspdf');
+    const JsPDF = ((mod as unknown as { jsPDF?: typeof mod.default }).jsPDF ?? mod.default) as typeof mod.default;
+    const doc = new JsPDF({ unit: 'pt', format: 'letter' });
     const W = doc.internal.pageSize.getWidth(); const H = doc.internal.pageSize.getHeight(); const M = 54;
     let y = M;
     const ensure = (h: number) => { if (y + h > H - M) { doc.addPage(); y = M; } };

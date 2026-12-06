@@ -56,3 +56,9 @@ export function printableContent(name: 'nacc-psw-skills' | 'lab-cheatsheet'): Pr
     const doc = JSON.parse(fs.readFileSync(file, 'utf8')) as PrintableDoc;
     return doc.review.status === 'approved' || (allowDrafts() && doc.review.status !== 'rejected') ? doc : null;
 }
+
+export function landlordChoices(lang: Lang): CheckoutChoice[] {
+    const p = PRODUCTS.landlord;
+    const fr = lang === 'fr';
+    return [{ product: p.id, label: fr ? 'N4, N12, N9 et bail type, 90 jours' : 'N4, N12, N9 and Standard Lease, 90 days', priceCents: p.priceCents, monthlyCents: p.plan ? PLANS[p.plan].priceCents : null, note: fr ? 'Avis et baux illimités pendant 90 jours' : 'Unlimited notices and leases for 90 days' }];
+}

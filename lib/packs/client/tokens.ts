@@ -70,3 +70,18 @@ export async function refreshTokens(force = false): Promise<StoredToken[]> {
         return list;
     }
 }
+
+// ---------- Resume after checkout ----------
+// A wizard (Pack B/C) remembers where the buyer was, so the success page can send them straight back to their
+// document. Only a same-site path is stored; it expires after 3 hours.
+const RESUME = 'pdfca.packs.resume.v1';
+export function setResume(path: string) {
+    try { if (/^\/(en|fr)\/[a-z0-9/-]+$/.test(path)) localStorage.setItem(RESUME, JSON.stringify({ path, at: Date.now() })); } catch { /* storage off */ }
+}
+export function takeResume(): string | null {
+    try {
+        const v = JSON.parse(localStorage.getItem(RESUME) || 'null') as { path: string; at: number } | null;
+        localStorage.removeItem(RESUME);
+        return v && Date.now() - v.at < 3 * 3600_000 && /^\/(en|fr)\/[a-z0-9/-]+$/.test(v.path) ? v.path : null;
+    } catch { return null; }
+}
